@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 29 Nov 2026 02:54:58 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 29 Nov 2026 04:19:37 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Developer Builds Live Browser Replica of SFO Airport</title><link>https://tinysfo.com/</link><guid isPermaLink="true">https://tinysfo.com/</guid>
+<pubDate>Sun, 29 Nov 2026 04:19:37 +0800</pubDate>
+<description>&lt;p&gt;Developer Eliot Hertenstein released a tiny live browser-based replica of San Francisco International Airport, with planes, trains and ATC mostly fed by real-time data. The project aggregates ADS-B, flysfo flight data, ATIS, BART and Caltrain schedules and packs in many easter eggs, showcasing real-time data visualization and front-end engineering.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开发者打造 SFO 机场实时浏览器复刻版&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多源实时数据在浏览器中融合可视化的有趣工程实践，对做实时数据看板的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 42/100&lt;/p&gt;</description>
+<source url="https://tinysfo.com/">Hacker News AI</source>
+<category>实时数据可视化</category>
+<category>开源项目</category>
+<category>前端工程</category>
+</item>
+<item><title>DeepMind Shows Large Language Models Are General-Purpose Compressors</title><link>https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</link><guid isPermaLink="true">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</guid>
+<pubDate>Sun, 29 Nov 2026 04:03:12 +0800</pubDate>
+<description>&lt;p&gt;A DeepMind team reframes prediction through compression and measures how well large models compress. Chinchilla 70B, trained mainly on text, shrinks ImageNet patches to 43.4% and LibriSpeech audio to 16.4% of raw size, beating PNG (58.5%) and FLAC (30%). The compression lens also yields new insight into scaling laws, tokenization and in-context learning.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 证实大模型即通用压缩器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以扎实实验把大模型与无损压缩理论打通，为理解缩放定律与分词提供新框架。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf">Hacker News AI</source>
+<category>大模型</category>
+<category>压缩</category>
+<category>DeepMind</category>
+<category>缩放定律</category>
+</item>
 <item><title>Samsung Tests Recompose Feature to Change Photo Angles After Capture</title><link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link><guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
 <pubDate>Sun, 29 Nov 2026 02:54:58 +0800</pubDate>
 <description>&lt;p&gt;Code in the One UI 9.5 beta reveals a Samsung Photo Editor feature called Recompose that lets users change the perspective of photos already taken. It reportedly uses a separate Spatial Core app to convert images into a depth-map-based 3D rendering, then relies on cloud generative AI to fill in missing regions after the viewpoint shifts. The feature is unreleased, found only via APK teardown, with no launch date or quality data.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星测试照片重构图功能 拍完可改视角&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是移动端生成式影像编辑的新方向，涉及深度图 3D 重建与云端补全的工程路径，值得关注但尚处测试阶段。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -209,17 +226,17 @@
 <category>供应链攻击</category>
 <category>GGUF</category>
 </item>
-<item><title>Heretic Archives Training-Free LLM Behavior Steering Tool</title><link>https://github.com/p-e-w/heretic/issues/601</link><guid isPermaLink="true">https://github.com/p-e-w/heretic/issues/601</guid>
+<item><title>Heretic 项目归档 免训练模型行为修改工具停更</title><link>https://github.com/p-e-w/heretic/issues/601</link><guid isPermaLink="true">https://github.com/p-e-w/heretic/issues/601</guid>
 <pubDate>Sat, 28 Nov 2026 19:42:26 +0800</pubDate>
-<description>&lt;p&gt;The open-source Heretic project has been archived. It let users modify rather than merely run local LLMs without training, steering behavior via contrasting example prompts and matching scorers to suppress refusals, slop and sycophancy, with bitsandbytes 4-bit quantization and a plugin system for custom scorers and modifiers. The repository gives no reason for archival beyond a link to a GitHub issue.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Heretic 项目归档 免训练模型行为修改工具停更&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;免训练模型行为修改是本地开源模型定制的重要技术路线，项目归档意味着该工具链停止维护，对依赖它的开发者有实际影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;开源项目 Heretic 宣布归档停更，该工具通过对比示例提示与配套评分器，以纯数学方法在消费级显卡上免训练地修改大模型行为，可抑制拒答、减少谄媚与低质输出，并支持 bitsandbytes 4-bit 量化与自定义插件。项目方未在正文说明归档原因，仅指向 GitHub issue 供查阅。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;免训练模型行为修改是本地开源模型定制的重要技术路线，项目归档意味着该工具链停止维护，对依赖它的开发者有实际影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/p-e-w/heretic/issues/601">Hacker News AI</source>
 <category>开源项目</category>
 <category>模型微调</category>
 <category>本地部署</category>
 </item>
-<item><title>Game Science CEO Says AI Detaches Intelligence From the Human Body</title><link>https://www.ithome.com/1/033/986.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/986.htm</guid>
+<item><title>冯骥长文研判 AI 让智力首次脱离肉身成为资本要素</title><link>https://www.ithome.com/1/033/986.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/986.htm</guid>
 <pubDate>Sat, 28 Nov 2026 19:32:55 +0800</pubDate>
-<description>&lt;p&gt;Game Science founder Feng Ji published an 8,000-word essay arguing that AI breaks the centuries-old biological bottleneck that tied intelligence to individual human bodies, turning intelligence from a labor input into a replicable capital asset. He says this undermines the social contract of study, skill and income, extending his earlier claims about AIGC and the scale of content production.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;冯骥长文研判 AI 让智力首次脱离肉身成为资本要素&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏制作人对 AI 冲击劳动力与社会契约的系统性判断，属高关注度行业观点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;游戏科学创始人冯骥发布约 8000 字长文，提出 AI 正打破数百年来智力依附于个体肉身的生理瓶颈，使智力从劳动要素转为可复制的资本要素。他认为这将动摇“勤学苦练换收入与尊重”的社会契约，并延续其此前对 AIGC 时代与内容生产量级跃迁的判断。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏制作人对 AI 冲击劳动力与社会契约的系统性判断，属高关注度行业观点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/033/986.htm">IT之家 · 智能时代</source>
 <category>行业观点</category>
 <category>AI 与就业</category>
@@ -252,24 +269,6 @@
 <category>图像生成</category>
 <category>字节跳动</category>
 <category>全双工交互</category>
-</item>
-<item><title>机器人初创 Embo 获 1.1 亿美元种子轮融资</title><link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link><guid isPermaLink="true">https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</guid>
-<pubDate>Sat, 28 Nov 2026 18:48:18 +0800</pubDate>
-<description>&lt;p&gt;机器人 AI 初创公司 Embo 完成 1.1 亿美元种子轮融资，由 Andreessen Horowitz 领投，Khosla Ventures、DST Global 与英伟达参投。公司正在构建统一的世界模型，先以海量互联网视频预训练学习物体与物理交互规律，再在仿真环境中练习运动技能，最后用人形机器人集群的真实经验微调。团队称曾参与 Dreamer、VideoGPT 与 Diffusion Forcing 等工作，成员来自 Google DeepMind、Meta Superintelligence Labs、英伟达 Cosmos、UC Berkeley 与 MIT。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能赛道单笔超大额种子轮，且明确给出世界模型预训练加仿真加真机微调的技术路线。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 72/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/">The Decoder</source>
-<category>具身智能</category>
-<category>世界模型</category>
-<category>融资</category>
-<category>人形机器人</category>
-</item>
-<item><title>开源鸿蒙发布具身智能系统 RoboOH 2.0</title><link>https://www.ithome.com/1/033/980.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/980.htm</guid>
-<pubDate>Sat, 28 Nov 2026 18:46:19 +0800</pubDate>
-<description>&lt;p&gt;2026 开源鸿蒙技术大会在南京发布 RoboOH 2.0 Release，这是首个由开源鸿蒙社区打造的具身智能操作系统。系统以 RoboMaestro 运行底座与 RoboFrame 本体抽象层为核心，支持多模型推理、数据采集与运动控制，覆盖双足、四足、轮式及旋翼机器人形态。大会同期发布设备平台 1.0 与统一互联 3.0。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源具身智能系统级底座落地，为机器人厂商提供自主可控的开放架构选择。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/033/980.htm">IT之家 · 智能时代</source>
-<category>具身智能</category>
-<category>开源鸿蒙</category>
-<category>操作系统</category>
-<category>机器人</category>
 </item>
 </channel>
 </rss>
