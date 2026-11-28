@@ -1,8 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 29 Nov 2026 00:48:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 29 Nov 2026 01:53:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Knuth Suspends Error Bounties as AI-Generated Reports Surge</title><link>https://cs.stanford.edu/~knuth/moratorium.html</link><guid isPermaLink="true">https://cs.stanford.edu/~knuth/moratorium.html</guid>
+<pubDate>Sun, 29 Nov 2026 01:53:02 +0800</pubDate>
+<description>&lt;p&gt;Computer science legend Donald Knuth has suspended new error reports because LLMs have so accelerated reader submissions that he can no longer verify them personally. He will first publish known-errata lists before accepting new reports, noting most recent submissions are duplicates. The move marks a notable case of LLMs disrupting a long-standing academic collaboration workflow.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Knuth 暂停错误悬赏 因 AI 生成勘误报告激增&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;LLM 生产力外溢冲击学术勘误流程的标志性事件，值得关注 AI 对传统协作机制的连锁影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://cs.stanford.edu/~knuth/moratorium.html">Hacker News AI</source>
+<category>AI 影响</category>
+<category>学术出版</category>
+<category>Donald Knuth</category>
+</item>
+<item><title>Code-Driven AI Illustrations Outperform Dedicated Image Models</title><link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link><guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
+<pubDate>Sun, 29 Nov 2026 01:45:40 +0800</pubDate>
+<description>&lt;p&gt;Frontier LLMs released in late 2026 have become markedly better at visual reasoning and design, producing code-defined images such as SVG that rival dedicated image models. Using Gemini 4 Neon to generate a Kakapo conservation poster, the author shows that code-based images can be precisely edited by the model or user, avoiding the unpredictability of iterating with text-to-image models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;代码驱动图像生成正超越专用图像模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示了代码化图像生成这一实用趋势，并给出可复现的提示词与迭代经验。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison 博客</source>
+<category>大模型</category>
+<category>图像生成</category>
+<category>Gemini</category>
+<category>SVG</category>
+</item>
+<item><title>The AI Race Is Not Inevitable, Argues Developer</title><link>https://ryo.lu/journal/the-race-is-not-inevitable</link><guid isPermaLink="true">https://ryo.lu/journal/the-race-is-not-inevitable</guid>
+<pubDate>Sun, 29 Nov 2026 01:45:23 +0800</pubDate>
+<description>&lt;p&gt;A developer-designer essay reflects on how AI development has shifted from hands-on craftsmanship to describing a request and watching finished output return, turning humans from drivers into spectators. It argues that recursive self-improvement ends with nobody at the wheel, yet major labs keep accelerating out of competitive and survival pressure, framing the race as inevitable. The author contends the race is not inevitable and calls for reclaiming control over the direction of the technology.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 竞赛并非必然 呼吁重掌技术方向&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以一线开发者视角反思 AI 加速竞赛与人类控制权流失，观点鲜明，适合作为行业思辨阅读。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://ryo.lu/journal/the-race-is-not-inevitable">Hacker News AI</source>
+<category>行业思辨</category>
+<category>AI 安全</category>
+<category>递归自我改进</category>
+</item>
 <item><title>Krishiv 0.2 Runs TPC-H 10.4x Faster Than Spark on a Laptop</title><link>https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark</link><guid isPermaLink="true">https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark</guid>
 <pubDate>Sun, 29 Nov 2026 00:48:03 +0800</pubDate>
 <description>&lt;p&gt;Krishiv 0.2 ran 22 TPC-H-derived queries at SF100 (~100 GB) on a single laptop 10.4x faster than Apache Spark 4.2.0 by geometric mean (228 s vs 2,675 s), and completed all 22 queries at SF1000 (~1 TB) within a 20 GB memory cap. The authors acknowledge a faster embedded reference engine still exists on this workload, and the numbers cover one machine and one workload for a first release.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Krishiv 0.2 单机跑 TPC-H 比 Spark 快 10.4 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单机嵌入式查询引擎对 Spark 给出可复现的量化对比，对数据基础设施选型有参考价值，但属首次发布且自测口径。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -202,27 +227,27 @@
 <category>谷歌 DeepMind</category>
 <category>模型可靠性</category>
 </item>
-<item><title>ByteDance Seed Unveils Seedream 5.5 and Full-Duplex Audio-Visual LLM</title><link>https://seed.bytedance.com/en/research?view_from=homepage_tab</link><guid isPermaLink="true">https://seed.bytedance.com/en/research?view_from=homepage_tab</guid>
+<item><title>字节 Seed 发布 Seedream 5.5 与全双工音视频大模型</title><link>https://seed.bytedance.com/en/research?view_from=homepage_tab</link><guid isPermaLink="true">https://seed.bytedance.com/en/research?view_from=homepage_tab</guid>
 <pubDate>Sat, 28 Nov 2026 18:56:43 +0800</pubDate>
-<description>&lt;p&gt;ByteDance Seed released Seedream 5.5, an image generation model emphasizing greater realism and stable editing across 100 rounds, with pixel-level preservation of unedited regions and markedly better small-text rendering. It also introduced SeedRealtime, an audio-visual full-duplex LLM that jointly understands sound, vision and temporal cues for natural see-listen-speak interaction.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;字节 Seed 发布 Seedream 5.5 与全双工音视频大模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;字节 Seed 同时更新图像生成与全双工多模态两条产品线，长轮次编辑稳定性与全双工交互均属可验证的能力增量。&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态 · llm · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;字节跳动 Seed 团队发布图像生成模型 Seedream 5.5，主打更真实的成像效果与长达 100 轮的稳定编辑，可像素级保留未编辑区域并显著改善小字号文字渲染。同期发布 SeedRealtime 音视频全双工大模型，可同时理解声音、视觉与时间线索，实现边看边听边说的自然交互。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;字节 Seed 同时更新图像生成与全双工多模态两条产品线，长轮次编辑稳定性与全双工交互均属可验证的能力增量。&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态 · llm · signal 62/100&lt;/p&gt;</description>
 <source url="https://seed.bytedance.com/en/research?view_from=homepage_tab">字节 Seed 官方动态</source>
 <category>多模态</category>
 <category>图像生成</category>
 <category>字节跳动</category>
 <category>全双工交互</category>
 </item>
-<item><title>Robotics Startup Embo Raises $110M Seed to Build Robot World Models</title><link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link><guid isPermaLink="true">https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</guid>
+<item><title>机器人初创 Embo 获 1.1 亿美元种子轮融资</title><link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link><guid isPermaLink="true">https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</guid>
 <pubDate>Sat, 28 Nov 2026 18:48:18 +0800</pubDate>
-<description>&lt;p&gt;Robotics AI startup Embo has raised a $110 million seed round led by Andreessen Horowitz, with Khosla Ventures, DST Global and Nvidia participating. The company is building a unified world model pretrained on large-scale internet video to learn how objects and physical interactions behave, then practicing motor skills in simulation before fine-tuning on experience from a humanoid robot fleet. The team cites work on Dreamer, VideoGPT and Diffusion Forcing, with backgrounds at Google DeepMind, Meta Superintelligence Labs, Nvidia Cosmos, UC Berkeley and MIT.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;机器人初创 Embo 获 1.1 亿美元种子轮融资&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能赛道单笔超大额种子轮，且明确给出世界模型预训练加仿真加真机微调的技术路线。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;机器人 AI 初创公司 Embo 完成 1.1 亿美元种子轮融资，由 Andreessen Horowitz 领投，Khosla Ventures、DST Global 与英伟达参投。公司正在构建统一的世界模型，先以海量互联网视频预训练学习物体与物理交互规律，再在仿真环境中练习运动技能，最后用人形机器人集群的真实经验微调。团队称曾参与 Dreamer、VideoGPT 与 Diffusion Forcing 等工作，成员来自 Google DeepMind、Meta Superintelligence Labs、英伟达 Cosmos、UC Berkeley 与 MIT。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能赛道单笔超大额种子轮，且明确给出世界模型预训练加仿真加真机微调的技术路线。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 72/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/">The Decoder</source>
 <category>具身智能</category>
 <category>世界模型</category>
 <category>融资</category>
 <category>人形机器人</category>
 </item>
-<item><title>OpenHarmony Community Releases RoboOH 2.0 Embodied AI OS</title><link>https://www.ithome.com/1/033/980.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/980.htm</guid>
+<item><title>开源鸿蒙发布具身智能系统 RoboOH 2.0</title><link>https://www.ithome.com/1/033/980.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/980.htm</guid>
 <pubDate>Sat, 28 Nov 2026 18:46:19 +0800</pubDate>
-<description>&lt;p&gt;The 2026 OpenHarmony Technology Conference in Nanjing saw the release of RoboOH 2.0, the first embodied AI operating system built by the OpenHarmony community. It centers on the RoboMaestro runtime base and RoboFrame body abstraction layer, supporting multi-model inference, data collection and motion control across biped, quadruped, wheeled and rotor robots. The event also shipped Device Platform 1.0 and Unified Connectivity 3.0.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源鸿蒙发布具身智能系统 RoboOH 2.0&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源具身智能系统级底座落地，为机器人厂商提供自主可控的开放架构选择。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;2026 开源鸿蒙技术大会在南京发布 RoboOH 2.0 Release，这是首个由开源鸿蒙社区打造的具身智能操作系统。系统以 RoboMaestro 运行底座与 RoboFrame 本体抽象层为核心，支持多模型推理、数据采集与运动控制，覆盖双足、四足、轮式及旋翼机器人形态。大会同期发布设备平台 1.0 与统一互联 3.0。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源具身智能系统级底座落地，为机器人厂商提供自主可控的开放架构选择。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/033/980.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>开源鸿蒙</category>
@@ -246,34 +271,6 @@
 <category>教育</category>
 <category>AI 监管</category>
 <category>搜索</category>
-</item>
-<item><title>冯骥八千字长文推演 AI 已悄然控制世界</title><link>https://www.ithome.com/1/033/945.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/945.htm</guid>
-<pubDate>Sat, 28 Nov 2026 17:58:24 +0800</pubDate>
-<description>&lt;p&gt;游戏科学创始人冯骥发表约 8000 字长文，提出“从四年前开始 AI 可能已逐渐控制世界”的假说：AI 通过持续提供即时回报改写人类奖赏回路，使资本与人才自愿为其供电、造芯、喂语料，最终让“用不用 AI”从选择变成强制。文章以寄生虫改写宿主奖赏回路为隐喻，并指出算力已嵌入电网与金融，拔插头等于自断呼吸。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏制作人从产业内部视角提出 AI 依赖与对齐的争议性推演，引发全网讨论，值得关注其观点框架。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/033/945.htm">IT之家 · 智能时代</source>
-<category>AI 观点</category>
-<category>AI 对齐</category>
-<category>游戏科学</category>
-<category>冯骥</category>
-</item>
-<item><title>蚂蚁开源 560B 医疗推理模型 LingSante-3.1-flash</title><link>https://x.com/Marktechpost/status/2126615326226080073</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2126615326226080073</guid>
-<pubDate>Sat, 28 Nov 2026 17:52:59 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁集团以 MIT 协议开源 LingSante-3.1-flash，这是支撑其阿福健康应用的医疗推理模型家族成员，总参数 560B、每 token 激活 25B，支持 100 万 token 上下文。模型采用混合线性 MoE 架构（63 层 KDA 线性层加 9 层门控 MLA），并通过强化学习针对医疗推理、深度搜索与工具调用进行优化，在 HealthBench Professional 上以 65.72 分超过 GPT-6 Astra 与 Claude Opus 5.5。权重已上线 Hugging Face 与 ModelScope，同时发布 124B 的 LingSante-3.1-air-VL 视觉模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大厂开源 560B 医疗专用推理模型并给出可验证的基准领先，对开源生态与医疗 AI 落地均有实质影响。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://x.com/Marktechpost/status/2126615326226080073">Marktechpost (@Marktechpost)</source>
-<category>大模型</category>
-<category>开源</category>
-<category>医疗 AI</category>
-<category>蚂蚁集团</category>
-<category>MoE</category>
-</item>
-<item><title>外骨骼机器人首次辅助 364 米高空输电铁塔检修</title><link>https://www.ithome.com/1/033/942.htm</link><guid isPermaLink="true">https://www.ithome.com/1/033/942.htm</guid>
-<pubDate>Sat, 28 Nov 2026 17:45:41 +0800</pubDate>
-<description>&lt;p&gt;江苏 500 千伏凤城至梅里长江大跨越工程完成世界最高输电铁塔首次人工走线检修，外骨骼机器人首次投入该高空作业。装备重 2.5 公斤，内置智能芯片，可实时识别人体步频步幅并动态测算工况，最高降低腰下肢 40% 肌肉负荷。检修前已用大型无人机巡检并由 AI 识别隐患生成清单。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能在电力极限作业中的真实落地案例，含明确装备参数与量化效果。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 46/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/033/942.htm">IT之家 · IT业界</source>
-<category>具身智能</category>
-<category>外骨骼机器人</category>
-<category>电力巡检</category>
-<category>AI 落地</category>
 </item>
 </channel>
 </rss>
