@@ -39,14 +39,6 @@ LingBot-Navi 则构建了可跨任务复用的三维空间记忆，机器人无�
 <pubDate>Sun, 29 Nov 2026 00:16:02 +0800</pubDate>
 <description>&lt;p&gt;Hugging Face 工程师 Leandro von Werra 指出，循环 Transformer（looped transformers）正被越来越多模型采用，可能是自 MoE 以来最大的架构变化。Thinking Machines 的 Inkling 2 Mini 与 GLM-5.4 已确认使用该结构，另有传闻称 Astra 也在跟进。该架构通过让网络中间层循环复用参数来提升推理深度，相关入门资料已在 Hugging Face 上线。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 修复 GPT-6.2 计费错误 额度消耗加快 40%</title><link>https://todayforai.com/en/story/story-f42b6579-1ca</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f42b6579-1ca</guid>
-<pubDate>Sat, 28 Nov 2026 12:06:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 承认其最新模型 GPT-6.2 在上线初期存在计费折扣计算错误，导致 Astra 与 Sol 两个变体的用量被低估。修复后，用户达到用量上限的速度分别加快 40% 和 25%，但官方强调其用量效率仍优于前代模型，且不追溯历史差额，并向 Go、Plus、Pro、Business 用户提供一次额度重置作为补偿。
-
-综合多家信源，此次错误源于折扣计算逻辑，并非系统故障。OpenAI 员工 Tibo 在开发者社区披露了细节，新智元、IT之家等媒体均报道了开发者对额度消耗加快的不满。与此同时，OpenAI 还推出了面向企业客户的隐私推理模式，主打零数据保留下的自动化安全审查，并正在小范围测试 Chat 与 Work 模式合并，Business 用户可在 2026 年底前免费使用 Fast Mode。
-
-尽管补偿措施部分缓解了用户情绪，但此次事件暴露出 AI 服务在计费透明度上的挑战。额度消耗加快可能影响开发者成本结构，尤其是依赖 API 的初创企业。OpenAI 需在模型升级与用户信任之间找到平衡，而隐私推理模式的推出也显示其正试图在企业市场建立更稳固的合规优势。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 新智元 (微信公众号), IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
-</item>
 <item><title>FCC 批准 SpaceX 部署百万颗 AI 算力卫星</title><link>https://todayforai.com/en/story/story-08987834-4f4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-08987834-4f4</guid>
 <pubDate>Sat, 28 Nov 2026 21:21:21 +0800</pubDate>
 <description>&lt;p&gt;美国联邦通信委员会（FCC）正式批准 SpaceX 推进 Starmind 计划，允许其在轨部署最多 100 万颗搭载 AI 芯片的卫星，构建太空数据中心星座。这是监管机构首次批准完整的 AI 卫星星座，标志着轨道算力从概念走向监管落地。审批设定了明确的时间表：SpaceX 须在 2033 年前完成首颗卫星部署，2040 年前达成百万颗规模。
@@ -62,6 +54,14 @@ SpaceX 的 Starmind 星座旨在缓解地面算力需求的快速增长，将 AI
 <item><title>蚂蚁开源 560B 医疗推理模型 LingSante-3.1-flash</title><link>https://todayforai.com/en/story/story-1d7171c0-60c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d7171c0-60c</guid>
 <pubDate>Sat, 28 Nov 2026 17:52:59 +0800</pubDate>
 <description>&lt;p&gt;蚂蚁集团以 MIT 协议开源 LingSante-3.1-flash，这是支撑其阿福健康应用的医疗推理模型家族成员，总参数 560B、每 token 激活 25B，支持 100 万 token 上下文。模型采用混合线性 MoE 架构（63 层 KDA 线性层加 9 层门控 MLA），并通过强化学习针对医疗推理、深度搜索与工具调用进行优化，在 HealthBench Professional 上以 65.72 分超过 GPT-6 Astra 与 Claude Opus 5.5。权重已上线 Hugging Face 与 ModelScope，同时发布 124B 的 LingSante-3.1-air-VL 视觉模型。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
+<item><title>SAP 拟裁员逾万人推进 AI 重组</title><link>https://todayforai.com/en/story/story-65fdc0d1-a81</link><guid isPermaLink="true">https://todayforai.com/en/story/story-65fdc0d1-a81</guid>
+<pubDate>Fri, 27 Nov 2026 22:57:25 +0800</pubDate>
+<description>&lt;p&gt;SAP 正计划裁减至少 1 万个工作岗位，约占其全球逾 11 万员工的 9%，这是继 2024 年裁撤约 1 万人后的第二轮大规模 AI 重组。裁员将主要集中在产品研发、工程与销售部门，最终人数尚未确定，德国区员工享有至 2028 年的就业保障。
+
+此次重组并非源于业绩压力，而是 CEO Christian Klein 推动“AI 优先”战略的资源再配置。SAP 第三季度总营收同比增长 13% 至约 113 亿美元，云业务收入增长 26% 至约 73 亿美元，利润增长 18%。公司希望将生成式 AI 与智能体深度嵌入全线企业软件产品，并调整开发与销售模式。
+
+SAP 的举措是当前企业软件行业 AI 转型浪潮的缩影。Oracle 在十二个月内裁减 2.1 万人，微软向约 6 万人提供买断，行业性收缩同步发生。分析认为，传统软件巨头正通过组织重构将资源转向 AI 研发与商业化，以应对日益激烈的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
