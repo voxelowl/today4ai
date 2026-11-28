@@ -23,14 +23,6 @@
 
 此案凸显了 AI 巨头在硬件领域竞争的白热化，人才争夺与供应链控制成为焦点。已有 400 多名苹果员工跳槽 OpenAI，双方关系从合作转向对抗。诉讼结果可能对科技行业的人才流动、商业机密保护与供应商关系产生深远影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
-<item><title>蚂蚁灵波开源 LingBot-Map 2.0 轨迹误差骤降 85%</title><link>https://todayforai.com/en/story/story-291f2171-22b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-291f2171-22b</guid>
-<pubDate>Fri, 27 Nov 2026 16:39:49 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁集团旗下具身智能公司蚂蚁灵波（Robbyant）发布并开源了流式三维重建模型 LingBot-Map 2.0 与空间记忆导航模型 LingBot-Navi。LingBot-Map 2.0 的核心突破在于将建图纠偏能力内置于模型推理过程，无需外接优化后端，即可在相机运动过程中实时修正长距离建图累积的漂移误差。在罗马多公里级 VBR 基准（最长 5.2 公里、约 18800 帧）上，其平均轨迹误差从 1.0 版本的 31.12 米骤降至 4.72 米，降幅约 85%。
-
-LingBot-Navi 则构建了可跨任务复用的三维空间记忆，机器人无需预先建图，在探索中自建包含布局、物体位置与可通行路径的 3D 记忆，并将 3D 表面位置与视觉语言特征配对，从而定位视野外的目标。系统由场景级规划器负责全局路线预测，局部规划器负责避障与到达判定，推理全程在设备端完成。两款模型的权重、技术报告、代码及 511 个真实场景数据集已全面开源。
-
-此次发布直指机器人在真实场所长期自主作业的两大瓶颈：建图漂移与经验无法复用。LingBot-Map 2.0 的 Refine 步骤可随时修正空间记忆并将结果写回缓存，供后续帧复用，使机器人边走边建图并实时纠错；LingBot-Navi 让机器人到访一次即可复用环境地图，同一场景内效率随使用提升。前代 LingBot-Map 1.0 于今年 4 月开源后 GitHub Star 已超 1.9 万，生态基础扎实，新模型有望进一步推动具身智能在家庭、仓储等场景的落地。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位官网, Rohan Paul (@rohanpaul_ai), 新智元 (微信公众号), InfoQ 中文&lt;/p&gt;</description>
-</item>
 <item><title>马斯克称 Grok Bot 目标是让用户构建完整公司</title><link>https://todayforai.com/en/story/story-d104c989-ec0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d104c989-ec0</guid>
 <pubDate>Sat, 28 Nov 2026 12:21:13 +0800</pubDate>
 <description>&lt;p&gt;马斯克在 X 上表示，Grok Bot 的核心设计是让用户像经营真实企业一样，为不同职能配置专属 Bot，并设置管理 Bot 协调其余 Bot 的工作。他称该产品的终极目标是让用户能够构建完整的公司。Grok Bot 于 2026 年 8 月以测试版上线，定位为可执行任务的 AI 智能体，无免费层级。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代&lt;/p&gt;</description>
@@ -58,6 +50,14 @@ SpaceX 的 Starmind 星座旨在缓解地面算力需求的快速增长，将 AI
 <item><title>蚂蚁开源 560B 医疗推理模型 LingSante-3.1-flash</title><link>https://todayforai.com/en/story/story-1d7171c0-60c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d7171c0-60c</guid>
 <pubDate>Sat, 28 Nov 2026 17:52:59 +0800</pubDate>
 <description>&lt;p&gt;蚂蚁集团以 MIT 协议开源 LingSante-3.1-flash，这是支撑其阿福健康应用的医疗推理模型家族成员，总参数 560B、每 token 激活 25B，支持 100 万 token 上下文。模型采用混合线性 MoE 架构（63 层 KDA 线性层加 9 层门控 MLA），并通过强化学习针对医疗推理、深度搜索与工具调用进行优化，在 HealthBench Professional 上以 65.72 分超过 GPT-6 Astra 与 Claude Opus 5.5。权重已上线 Hugging Face 与 ModelScope，同时发布 124B 的 LingSante-3.1-air-VL 视觉模型。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
+<item><title>陶哲轩称 AI 将开启大数学时代 但大厂证明是毒垃圾</title><link>https://todayforai.com/en/story/story-7ec140d1-7fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ec140d1-7fa</guid>
+<pubDate>Sat, 28 Nov 2026 22:45:01 +0800</pubDate>
+<description>&lt;p&gt;菲尔兹奖得主陶哲轩近日对 AI 与数学的关系发表了一系列尖锐观点。他预言 AI 将推动数学进入“大数学”工业化时代，模型已能解决开放问题并做出技术贡献。但他同时严厉批评大厂为测试模型而批量生成的 AI 证明缺乏理解、无法解释，只是训练副产物，形同“毒垃圾”甚至“核废料”，并指出 AI 生成论文大量涌入期刊却少有开辟新方向。
+
+在方法论上，陶哲轩建议不要一次性让 AI 输出完整证明，而应先要求其将高维论证降维简化，先读懂简化版再回到原证明。他强调白板推演仍是核心，AI 更适合清理整理与处理无需深究符号细节的繁琐计算，并指出判断何时不该用 AI 同样关键。他本人已将编程与文献检索交给 AI，但坚持独立推导数学，并正跟进解读新公布的黎曼猜想证明，在博客发起公开协作梳理该项目。
+
+这些观点在数学界与 AI 界引发广泛共鸣。一方面，AI 在数学发现中的潜力毋庸置疑；另一方面，大厂“为测模型而生成证明”的工业化模式被批为资源浪费与学术污染。陶哲轩主张 AI 公司与数学家合作选题以产出更易理解的结果，这或将成为 AI 数学未来发展的关键转向。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Rohan Paul (@rohanpaul_ai), 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
