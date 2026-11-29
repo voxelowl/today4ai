@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 29 Nov 2026 15:03:47 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 29 Nov 2026 15:23:45 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Google DeepMind Credits Recursive Self-Improvement for Model Gains</title><link>https://www.ithome.com/1/034/132.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/132.htm</guid>
+<pubDate>Sun, 29 Nov 2026 15:23:45 +0800</pubDate>
+<description>&lt;p&gt;Google DeepMind head Koray Kavukcuoglu told the Financial Times that recent jumps in model capability and a faster release cadence stem from progress in recursive self-improvement, while stressing Google will not abandon human oversight. He singled out the mid-tier Neon model as the best price-performance balance, saying it hit single-day usage records in the Antigravity coding tool and the Gemini app since launch, though he declined to disclose user figures.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 DeepMind 称递归自我改进推动模型能力跃升&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepMind 负责人首次公开将模型跃升归因于递归自我改进，并披露 Neon 使用量创新高，是观察前沿实验室技术路线与产品节奏的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/034/132.htm">IT之家 · 智能时代</source>
+<category>大模型</category>
+<category>谷歌 DeepMind</category>
+<category>递归自我改进</category>
+<category>Gemini</category>
+</item>
 <item><title>Tencent to Launch AI-Native Voice Assistant Chatterfly on November 30</title><link>https://www.ithome.com/1/034/109.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/109.htm</guid>
 <pubDate>Sun, 29 Nov 2026 15:03:47 +0800</pubDate>
 <description>&lt;p&gt;Tencent has announced that it will officially launch Chatterfly, its AI-native voice assistant, at 10:00 on November 30, pitching pure voice control for tasks such as weekly reports, planning, email and AI coding. The product previously ran as an input method in beta on macOS, Windows and Android; its site claims context understanding, intent recognition and task execution, while the iOS version is still pending.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;腾讯 11 月 30 日发布 AI 语音助手 Chatterfly&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;腾讯入局 AI 原生语音入口，语音驱动办公任务的产品形态值得关注，但发布前尚无参数与实测数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
@@ -30,6 +39,15 @@
 <category>优必选</category>
 <category>VLA</category>
 </item>
+<item><title>Ex-OpenAI Researcher Bets Anthropic Hits $1T Revenue by 2027</title><link>https://www.qbitai.com/2026/11/513695.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/11/513695.html</guid>
+<pubDate>Sun, 29 Nov 2026 14:37:47 +0800</pubDate>
+<description>&lt;p&gt;Former OpenAI researcher and hedge fund manager Leopold Aschenbrenner argues in a leaked 167-page investor letter that recursive self-improvement (RSI) has begun, with 2027 alone delivering three years&amp;#x27; worth of AI progress and Anthropic surpassing $1 trillion in annualized revenue by end-2027 to become the world&amp;#x27;s most valuable company. He cites internal Anthropic data showing 19 hours of parallel agent experiments per researcher hour and per-capita code merges at 45x the 2024 level, and predicts roughly $500 trillion of new wealth created alongside $500 trillion destroyed. The letter surfaced after his fund fell 67% in a single month in July, making the claims high-profile forecasts rather than verified facts.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;前 OpenAI 研究员内部信押注 Anthropic 2027 年破万亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自前沿实验室内部视角的激进 RSI 与产业格局预测，虽属观点而非事实，但对判断 AI 加速节奏与 Anthropic 竞争位势有参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/11/513695.html">量子位官网</source>
+<category>产业预测</category>
+<category>Anthropic</category>
+<category>递归自我改进</category>
+<category>对冲基金</category>
+</item>
 <item><title>Posit Arithmetic Challenges IEEE Floating Point on Accuracy and Efficiency</title><link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link><guid isPermaLink="true">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
 <pubDate>Sun, 29 Nov 2026 13:43:28 +0800</pubDate>
 <description>&lt;p&gt;John L. Gustafson and Isaac Yonemoto propose the posit data type as a drop-in replacement for IEEE 754 floating-point numbers. The paper claims posits offer larger dynamic range, higher accuracy, bitwise identical results across systems, and simpler hardware and exception handling, with no overflow to infinity or underflow to zero. The authors argue a posit processing unit needs less circuitry than an IEEE float FPU, so chips could achieve far higher posit operations per second than FLOPS on similar hardware, benefiting GPU accelerators and deep learning processors in performance per watt and per dollar.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Posit 算术挑战 IEEE 浮点 精度与能效双优&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出可替代 IEEE 754 的新型数值格式，直接关系 AI 芯片算力效率与推理精度，值得算力与硬件读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
@@ -56,6 +74,15 @@
 <category>三星</category>
 <category>具身智能</category>
 <category>CES</category>
+</item>
+<item><title>Knowin Robotics Unveils Foldable Dual-Arm Home Robot for 2027 Mass Production</title><link>https://www.qbitai.com/2026/11/513654.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/11/513654.html</guid>
+<pubDate>Sun, 29 Nov 2026 12:53:48 +0800</pubDate>
+<description>&lt;p&gt;Founded in August 2025, Knowin Robotics showcased 25 home embodied robots working autonomously in parallel at the China Hi-Tech Fair, with no teleoperation. Its self-developed model base enables one-shot learning from human demonstration, generalizing to new tools and object positions rather than replaying fixed trajectories. The company plans to mass-produce its foldable dual-arm home robot next year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;诺因智能折叠双臂机器人亮相 明年量产进家庭&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;家用具身机器人从实验室走向量产的关键节点，且展示了多机自主协作与泛化学习能力。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/11/513654.html">量子位官网</source>
+<category>具身智能</category>
+<category>家庭机器人</category>
+<category>诺因智能</category>
+<category>量产</category>
 </item>
 <item><title>QEMU Emulator Boots Unmodified Armbian on RK3588</title><link>https://github.com/petabyt/clanker-rkqemu</link><guid isPermaLink="true">https://github.com/petabyt/clanker-rkqemu</guid>
 <pubDate>Sun, 29 Nov 2026 12:52:21 +0800</pubDate>
@@ -163,27 +190,27 @@
 <category>数据中心</category>
 <category>美国陆军</category>
 </item>
-<item><title>Hackers Breach College Board Systems Using Open-Source AI Tool ARTEX</title><link>https://www.ithome.com/1/034/039.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/039.htm</guid>
+<item><title>黑客借开源 AI 工具 ARTEX 入侵美国大学理事会</title><link>https://www.ithome.com/1/034/039.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/039.htm</guid>
 <pubDate>Sun, 29 Nov 2026 07:50:37 +0800</pubDate>
-<description>&lt;p&gt;The College Board confirmed that hackers breached its account-registration and financial-aid application systems, exposing basic user data such as names and emails, and has suspended new sign-ups. Initial findings show attackers used the open-source AI tool ARTEX, which the FBI recently warned has been deployed against enterprises and government agencies since August. No unauthorized access to exam score databases or test content has been found.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;黑客借开源 AI 工具 ARTEX 入侵美国大学理事会&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 工具被用于真实网络攻击的关键案例，涉及数百万用户的美国教育核心系统，具备行业警示价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;美国大学理事会确认其账号注册与助学金申请系统遭黑客入侵，部分用户姓名、邮箱等基础信息泄露，机构已暂停新账号注册。初步调查显示攻击者使用了开源 AI 工具 ARTEX，FBI 此前已警告该工具自 8 月起被用于针对企业和政府机构的攻击。考试分数库与试题内容未发现被非法访问。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 工具被用于真实网络攻击的关键案例，涉及数百万用户的美国教育核心系统，具备行业警示价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/039.htm">IT之家 · IT业界</source>
 <category>网络安全</category>
 <category>AI 攻击工具</category>
 <category>美国大学理事会</category>
 <category>ARTEX</category>
 </item>
-<item><title>US AI Data Center Boom Sparks Fierce Bidding War for Skilled Trades</title><link>https://www.ithome.com/1/034/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/038.htm</guid>
+<item><title>美国 AI 数据中心建设争抢熟练建筑工</title><link>https://www.ithome.com/1/034/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/038.htm</guid>
 <pubDate>Sun, 29 Nov 2026 07:46:37 +0800</pubDate>
-<description>&lt;p&gt;US tech giants are poaching electricians and plumbers from residential builders with far higher pay to speed up AI data center construction, with one Abilene, Texas electrical firm losing 42 workers in a single day. The Associated Builders and Contractors estimates the industry needs 349,000 net new workers in 2026, and Meta, Google and Amazon have poured millions into paid training. Yet voters&amp;#x27; strong support for data center restrictions in the midterms clouds future expansion.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国 AI 数据中心建设争抢熟练建筑工&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 AI 算力扩张对劳动力市场的真实冲击，是算力基建瓶颈的稀缺一线视角。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;美国科技巨头为加快建设 AI 数据中心，正以高薪从住宅建筑商手中抢走电工、管道工等熟练工人，得州阿比林有电气公司一天被挖走 42 人。美国建筑商与承包商协会估计 2026 年建筑行业需净增 34.9 万名工人，Meta、谷歌、亚马逊已投入数百万美元开展带薪培训。但中期选举中选民压倒性支持限制数据中心项目，后续扩张面临阻力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 AI 算力扩张对劳动力市场的真实冲击，是算力基建瓶颈的稀缺一线视角。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/038.htm">IT之家 · 智能时代</source>
 <category>算力基建</category>
 <category>数据中心</category>
 <category>劳动力市场</category>
 <category>Meta</category>
 </item>
-<item><title>Tesla Moves to Acquire German Machine Tool Maker Emag for Optimus Supply Chain</title><link>https://www.ithome.com/1/034/034.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/034.htm</guid>
+<item><title>特斯拉拟收购德国机床商 Emag 强化 Optimus 供应链</title><link>https://www.ithome.com/1/034/034.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/034.htm</guid>
 <pubDate>Sun, 29 Nov 2026 07:27:11 +0800</pubDate>
-<description>&lt;p&gt;Tesla has asked Germany&amp;#x27;s Federal Cartel Office to approve its acquisition of Emag, a machine tool maker whose systems mass-produce metal components including humanoid robot drive systems. The deal would give Tesla tighter control over the machine tools behind Optimus mass production, aligned with targets of 1 million units a year in Fremont and up to 10 million at Giga Texas. Emag, struggling amid a machine tool downturn, plans roughly 300 layoffs at its Salach headquarters; the deal still needs antitrust clearance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;特斯拉拟收购德国机床商 Emag 强化 Optimus 供应链&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是特斯拉垂直整合人形机器人制造链的关键一步，直接关系 Optimus 量产节奏。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;特斯拉已向德国联邦卡特尔局申请批准收购机床制造商 Emag，后者生产人形机器人驱动系统所需的金属零部件批量制造设备。交易将强化特斯拉对 Optimus 量产所需机床的掌控，配合弗里蒙特年产 100 万台、得州最高 1000 万台的产能目标。Emag 因机床行业放缓正处困境并计划裁员约 300 人，交易仍需反垄断审批。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是特斯拉垂直整合人形机器人制造链的关键一步，直接关系 Optimus 量产节奏。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/034.htm">IT之家 · 智能时代</source>
 <category>人形机器人</category>
 <category>特斯拉</category>
@@ -240,32 +267,6 @@
 <category>Anthropic</category>
 <category>模型行为</category>
 <category>智能体</category>
-</item>
-<item><title>开发者打造 SFO 机场实时浏览器复刻版</title><link>https://tinysfo.com/</link><guid isPermaLink="true">https://tinysfo.com/</guid>
-<pubDate>Sun, 29 Nov 2026 04:19:37 +0800</pubDate>
-<description>&lt;p&gt;开发者 Eliot Hertenstein 发布了一个运行在浏览器中的旧金山国际机场（SFO）实时微缩模型，飞机、列车与空管（ATC）数据大多为实时接入。项目整合了 ADS-B 航班、flysfo 航班信息、ATIS、BART 与 Caltrain 时刻等多路数据源，并内置大量彩蛋，属于展示实时数据可视化与前端工程能力的个人开源作品。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多源实时数据在浏览器中融合可视化的有趣工程实践，对做实时数据看板的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 42/100&lt;/p&gt;</description>
-<source url="https://tinysfo.com/">Hacker News AI</source>
-<category>实时数据可视化</category>
-<category>开源项目</category>
-<category>前端工程</category>
-</item>
-<item><title>DeepMind 证实大模型即通用压缩器</title><link>https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</link><guid isPermaLink="true">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</guid>
-<pubDate>Sun, 29 Nov 2026 04:03:12 +0800</pubDate>
-<description>&lt;p&gt;DeepMind 团队提出从压缩视角重新审视预测问题，并实测大模型的压缩能力：Chinchilla 70B 虽仅以文本训练，却能将 ImageNet 图像块压缩至原始大小的 43.4%、LibriSpeech 音频压缩至 16.4%，分别优于 PNG 的 58.5% 与 FLAC 的 30%。该工作还借助压缩视角为缩放定律、分词与上下文学习提供了新解释。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以扎实实验把大模型与无损压缩理论打通，为理解缩放定律与分词提供新框架。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf">Hacker News AI</source>
-<category>大模型</category>
-<category>压缩</category>
-<category>DeepMind</category>
-<category>缩放定律</category>
-</item>
-<item><title>三星测试照片重构图功能 拍完可改视角</title><link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link><guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
-<pubDate>Sun, 29 Nov 2026 02:54:58 +0800</pubDate>
-<description>&lt;p&gt;三星 One UI 9.5 测试版代码显示，其相册编辑器将新增 Recompose 功能，可对已拍摄照片调整视角与透视。该功能借助 Spatial Core 将照片转为带深度图的 3D 渲染，再由云端生成式 AI 补全视角变化后缺失的画面。目前仅为 APK 拆解发现的未发布功能，尚无上线时间与效果数据。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是移动端生成式影像编辑的新方向，涉及深度图 3D 重建与云端补全的工程路径，值得关注但尚处测试阶段。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera">The Verge AI</source>
-<category>三星</category>
-<category>生成式影像</category>
-<category>移动端 AI</category>
-<category>One UI</category>
 </item>
 </channel>
 </rss>
