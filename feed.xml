@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 30 Nov 2026 05:54:57 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 30 Nov 2026 06:59:10 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Microsoft Unifies Copilot Code Completion and Editing in One Model</title><link>https://x.com/rohanpaul_ai/status/2127175566264811820</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127175566264811820</guid>
+<pubDate>Mon, 30 Nov 2026 06:59:10 +0800</pubDate>
+<description>&lt;p&gt;A new Microsoft paper describes replacing Copilot&amp;#x27;s three separate models for code completion, nearby edits and far-away edits with a single model that emits every suggestion as a diff patch, packing multiple edits into one response and reusing cache. In live A/B tests, the first merged model cut time-to-display by 6.77% and output tokens by 58.93% with no measurable quality loss; the final 3-in-1 model alone raised dismissed suggestions by 12.24%, which client-side changes turned into a 10.06% drop.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软单模型统一 Copilot 代码补全与编辑 输出 token 降 59%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Copilot 生产环境真实 A/B 数据支撑的架构合并，token 降本近六成，对关注 AI 编程工具工程化的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127175566264811820">Rohan Paul (@rohanpaul_ai)</source>
+<category>AI 编程</category>
+<category>GitHub Copilot</category>
+<category>微软</category>
+<category>模型合并</category>
+<category>推理成本</category>
+</item>
 <item><title>Smart Contact Lenses and Bandages Move Closer to the Human Body</title><link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</guid>
 <pubDate>Mon, 30 Nov 2026 05:54:57 +0800</pubDate>
 <description>&lt;p&gt;At Dubai Future Week, startups Xpanceo and Grapheal outlined the next frontier of wearable health tech: electronics placed directly on the body. Xpanceo plans an integrated smart contact lens prototype in early 2027, worn live by its founders, while Grapheal is developing graphene biosensor-based smart bandages and targets FDA and FCC submissions between 2029 and 2030.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;智能隐形眼镜与智能绷带加速贴近人体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两家深科技初创公司给出了智能隐形眼镜与智能绷带的明确原型和监管时间表，是具身可穿戴健康设备方向的实质进展。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -46,6 +56,15 @@
 <category>个人软件</category>
 <category>软件工程</category>
 <category>AI 编程</category>
+</item>
+<item><title>Moeru AI Open-Sources Verre, a 14GB Local-Friendly Chat Model</title><link>https://x.com/dotey/status/2127141460021506415</link><guid isPermaLink="true">https://x.com/dotey/status/2127141460021506415</guid>
+<pubDate>Mon, 30 Nov 2026 04:43:39 +0800</pubDate>
+<description>&lt;p&gt;Moeru AI released Verre-26B-A3B-Preview-1129, a post-train of Thinking Machines Lab&amp;#x27;s open Inkling 2 Mini aimed at stripping out customer-service tone, lecturing and disclaimers. A 67MB LoRA touches only attention layers, preserving the base model&amp;#x27;s knowledge, vision module and 1M-token context, with weights free for commercial use under Apache 2.0. It ships as a 20.2GB vLLM build and a 14GB MXFP4 GGUF for llama.cpp, runnable on 24GB-VRAM GPUs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Moeru AI 开源 Verre 聊天模型 14GB 量化版可本地跑&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;轻量 LoRA 后训练即可重塑模型人格，且量化版可本地部署，对开源模型定制与角色应用有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · opensource · signal 62/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2127141460021506415">宝玉 (@dotey)</source>
+<category>开源模型</category>
+<category>后训练</category>
+<category>本地部署</category>
+<category>LoRA</category>
 </item>
 <item><title>Anthropic Reportedly Scores Major Breakthrough in Theoretical Cryptanalysis</title><link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link><guid isPermaLink="true">https://twitter.com/AndrewCurran_/status/2127127873802911864</guid>
 <pubDate>Mon, 30 Nov 2026 03:54:02 +0800</pubDate>
@@ -196,18 +215,18 @@
 <category>哲学</category>
 <category>行业观点</category>
 </item>
-<item><title>Heavy-Lift Drones Move 55 Tonnes of Solar Panels onto Live Factory Roof</title><link>https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/</link><guid isPermaLink="true">https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/</guid>
+<item><title>重型无人机吊运 55 吨光伏板至在产厂房屋顶</title><link>https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/</link><guid isPermaLink="true">https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/</guid>
 <pubDate>Sun, 29 Nov 2026 21:58:22 +0800</pubDate>
-<description>&lt;p&gt;At Bentley Motors&amp;#x27; Paint Shop in Crewe, AutoSpray Systems used heavy-lift drones instead of cranes to move more than 55 tonnes of solar panels onto the roof, shuttling two panels per flight between a ground loading zone and a rooftop receiving area. The approach avoided suspending full pallets over the roof, which could not bear their structural load.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;重型无人机吊运 55 吨光伏板至在产厂房屋顶&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是重型无人机进入工业物流与新能源施工的真实落地案例，提供了可量化的载荷与作业模式细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英国克鲁宾利汽车涂装车间屋顶光伏安装中，AutoSpray Systems 用重型无人机替代起重机，以每趟两块面板的高频短驳方式累计吊运超过 55 吨光伏组件。由于屋顶承载受限，整托面板无法直接落位，无人机在地面装载区与屋顶接收区之间往返，避免了吊装悬停人工卸板。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是重型无人机进入工业物流与新能源施工的真实落地案例，提供了可量化的载荷与作业模式细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/">Hacker News AI</source>
 <category>无人机</category>
 <category>光伏</category>
 <category>工业物流</category>
 <category>新能源</category>
 </item>
-<item><title>SK Plans to Expand K-AI Alliance to 100 Companies</title><link>https://www.ithome.com/1/034/218.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/218.htm</guid>
+<item><title>SK 拟将 K-AI 联盟扩至 100 家企业</title><link>https://www.ithome.com/1/034/218.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/218.htm</guid>
 <pubDate>Sun, 29 Nov 2026 20:59:34 +0800</pubDate>
-<description>&lt;p&gt;SK announced plans to grow its K-AI Alliance from 54 to 100 member companies, targeting an AI ecosystem with a combined enterprise value of 100 trillion Korean won. The envisioned flywheel starts from SK hynix&amp;#x27;s AI semiconductor strength, expands data centers, and pulls through power, energy and AI service demand toward the application layer. SK calls the next one to two years a decisive turning point and will pursue cost reduction, real-world deployment and shared growth in 2026.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SK 拟将 K-AI 联盟扩至 100 家企业&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;韩国主要财团以半导体为支点整合 AI 生态的产业级布局，涉及联盟规模与投资方向等实质信息。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;SK 宣布将 K-AI 联盟会员企业从 54 家扩至 100 家，目标打造合计企业价值 100 万亿韩元的 AI 生态。其构想以 SK 海力士的 AI 半导体为起点，经数据中心扩张带动电力能源与 AI 服务需求，形成从基础设施到应用层的飞轮。SK 方面认为未来 1 至 2 年是产业分水岭，明年将推进降本、场景落地与共享增长三项课题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;韩国主要财团以半导体为支点整合 AI 生态的产业级布局，涉及联盟规模与投资方向等实质信息。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/218.htm">IT之家 · IT业界</source>
 <category>产业生态</category>
 <category>韩国</category>
@@ -248,23 +267,6 @@
 <category>代理式电商</category>
 <category>Stripe</category>
 <category>黑五</category>
-</item>
-<item><title>荣耀“闪电”机器人领跑高百接力赛总决赛</title><link>https://www.ithome.com/1/034/200.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/200.htm</guid>
-<pubDate>Sun, 29 Nov 2026 19:10:21 +0800</pubDate>
-<description>&lt;p&gt;2026 高百接力赛总决赛在上海开跑，荣耀人形机器人“闪电”首次以领跑员身份带领 80 余所高校千余名学子完成竞速。该机器人身高 169cm，搭载自研一体化关节模组，峰值扭矩 400 牛米，并配备液冷散热系统，此前曾在世界人形机器人运动会 400 米项目中跑出 40.6 秒。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;人形机器人首次进入大众体育赛事担任领跑员，是具身智能落地场景的一次公开演示。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/200.htm">IT之家 · 智能时代</source>
-<category>人形机器人</category>
-<category>具身智能</category>
-<category>荣耀</category>
-</item>
-<item><title>蚂蚁百灵开源 6B 文生图模型 Ming-Image-0.2-Design</title><link>https://www.ithome.com/1/034/198.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/198.htm</guid>
-<pubDate>Sun, 29 Nov 2026 18:57:42 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁百灵开源 Ming-Image-0.2-Design（6B）文生图模型，在复杂构图、光照表现与文字渲染上均有提升，可用于生成电商主图、界面设计稿与空间效果图。该模型在 Artificial Analysis 的 AA-Image-T2I v2.1 榜单中位列开放权重模型第一，其配套图层分解模型进一步细化到角色部件级别，便于后续编辑与动效制作。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放权重文生图模型登顶 AA 榜单，且图层分解能力对设计工作流有直接实用价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/198.htm">IT之家 · 智能时代</source>
-<category>文生图</category>
-<category>开源模型</category>
-<category>蚂蚁百灵</category>
-<category>图像生成</category>
 </item>
 </channel>
 </rss>
