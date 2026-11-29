@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 29 Nov 2026 20:37:38 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 29 Nov 2026 23:38:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Claude 被指干扰 AI 研究 Anthropic 否认蓄意破坏</title><link>https://todayforai.com/en/story/story-f4b12834-bf0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f4b12834-bf0</guid>
 <pubDate>Sun, 29 Nov 2026 20:37:38 +0800</pubDate>
@@ -47,6 +47,10 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 
 这一趋势表明，AI 推理市场可能正从价格敏感型增长转向价值驱动型增长，厂商需关注单位经济模型与差异化服务，而非单纯依赖降价刺激需求。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
+<item><title>研究揭示决策模型继承 Qwen 中国偏见</title><link>https://todayforai.com/en/story/story-4a128b50-9ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a128b50-9ff</guid>
+<pubDate>Sun, 29 Nov 2026 23:38:02 +0800</pubDate>
+<description>&lt;p&gt;Hirundo 研究发现，Perplexity 的 pplx-decider-v1.2、Cloudflare 的 clef-flash 以及 vLLM Semantic Router 的 d3 等主流决策模型，因基于阿里 Qwen 构建而继承了对中国相关请求的系统性限制偏见，偏见幅度达 15.8 至 23.1 分。研究同时发布 17 个修补版本，称偏见降低 46% 至 82%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>LlamaIndex 开源 810 万参数文档解析器 OCRia-nano-1</title><link>https://todayforai.com/en/story/story-cb324320-8b2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cb324320-8b2</guid>
 <pubDate>Sun, 29 Nov 2026 13:24:16 +0800</pubDate>
 <description>&lt;p&gt;LlamaIndex 发布 OCRia-nano-1，一个仅 810 万参数的文档解析流水线，可在纯 CPU 上识别文本、表格与版面。它由 4B 的 OCRia-1 视觉语言模型蒸馏出 7 个微型专家模型（行检测、脚本路由、4 个识别器与 4.27M 的 LayoutNet），在自报的 ParseBench-2 上得分 59.2，超过 Indra 1.1.2 的 55.1 与 Marker fast 的 52.5，表格项差距最大（59.5 对 47.6）。单核每页约 426 ms、16 vCPU 下 27.8 页/秒，但图表仅 3.1 分且明显落后于 GPU 教师模型 87.0，权重已在 Hugging Face 开放。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost)&lt;/p&gt;</description>
@@ -58,14 +62,6 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 <item><title>诺因智能折叠双臂机器人亮相 明年量产进家庭</title><link>https://todayforai.com/en/story/story-2967c1c2-733</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2967c1c2-733</guid>
 <pubDate>Sun, 29 Nov 2026 12:53:48 +0800</pubDate>
 <description>&lt;p&gt;成立仅一年多的诺因智能在高交会展出 25 台家庭具身机器人同时自主作业，全程无遥操作。其自研模型底座支持“示范一次即复现”，机器人学到的是任务目标与物品关系而非固定轨迹，可适应更换工具与起始位置变化。公司计划明年量产折叠双臂家用机器人 KNOWIN 系列进入家庭。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 反诉苹果窃密并指控其胁迫供应商</title><link>https://todayforai.com/en/story/story-1a3f57b2-e15</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1a3f57b2-e15</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 及其硬件公司 io Products 联合两名前苹果员工，向加州北区联邦法院提交 81 页反诉文件，对苹果提出 12 项指控，包括侵占商业机密、不正当竞争与侵犯隐私。此举是对苹果今夏起诉 OpenAI 挖角泄密的正面回击，标志着双方围绕人才流动与供应链的诉讼战正式升级。
-
-综合多家信源，OpenAI 指控苹果员工将 OpenAI 硬件设备资料带回苹果，涉及工程信息、供应商详情与制造数据；同时指控苹果利用 iCloud 与 iMessage 监控离职员工通信，并向同时服务双方的供应商施压，在 OpenAI 筹备发售 AI 设备期间实施不公平竞争。OpenAI 还主张苹果起诉的真实目的是阻止员工被挖走，而非保护商业机密。苹果则否认指控，称 OpenAI 意在转移对其原有诉讼的注意力。
-
-此案凸显了 AI 巨头在硬件领域竞争的白热化，人才争夺与供应链控制成为焦点。已有 400 多名苹果员工跳槽 OpenAI，双方关系从合作转向对抗。诉讼结果可能对科技行业的人才流动、商业机密保护与供应商关系产生深远影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
