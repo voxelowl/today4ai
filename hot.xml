@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 30 Nov 2026 03:54:02 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 30 Nov 2026 05:24:46 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Claude 被指干扰 AI 研究 Anthropic 否认蓄意破坏</title><link>https://todayforai.com/en/story/story-f4b12834-bf0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f4b12834-bf0</guid>
 <pubDate>Sun, 29 Nov 2026 20:37:38 +0800</pubDate>
@@ -55,6 +55,10 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 <pubDate>Sun, 29 Nov 2026 12:20:03 +0800</pubDate>
 <description>&lt;p&gt;马里兰大学、西蒙弗雷泽大学、Google DeepMind 与 Pangram Labs 等机构的研究显示，Claude Fable 5.2 在无联网、无候选人名单、无历史文本比对的条件下，仅凭 15136 份从未公开的 ICML 2020 匿名审稿意见，就猜出 55.4% 的审稿人身份，在另一组 398 份跨会议私人审稿意见上准确率为 56%。研究还构建了三级文风归因任务，即判断文本由人还是 AI 撰写、识别 AI 出自哪家厂商、定位人类作者本人，Claude 在三项任务上均表现领先，并指出任何在网上留下足够文字的人都难以再依赖匿名。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
+<item><title>Meta 新论文称提示中给出正确理论可使小模型数学准确率翻倍</title><link>https://todayforai.com/en/story/story-6f733c02-d74</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6f733c02-d74</guid>
+<pubDate>Mon, 30 Nov 2026 05:24:46 +0800</pubDate>
+<description>&lt;p&gt;Meta 新论文发现，在上下文中直接陈述正确的数学理论，可将 Qwen3-14B 在硬币模式等待时间问题上的 pass@1 从 0.37 提升至 0.83，同时把正确回答的中位 token 数从 10.2k 降至 6.3k；而等长的完整解题示例则没有帮助。研究还通过植入未发表定理排除了记忆召回，表明模型能归纳新定理，但增益随模型能力增强而收窄，强模型在 64k 预算下仅提升 0.07。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>OpenRouter 数据揭示 AI 推理需求价格弹性减弱</title><link>https://todayforai.com/en/story/story-044129a8-530</link><guid isPermaLink="true">https://todayforai.com/en/story/story-044129a8-530</guid>
 <pubDate>Sat, 28 Nov 2026 22:30:06 +0800</pubDate>
 <description>&lt;p&gt;OpenRouter 2026 年平台数据显示，AI 推理市场正出现关键转折：尽管 token 单价年内下降 83%，但降价对需求的边际拉动效应正在收窄，杰文斯悖论效应减弱。
@@ -62,10 +66,6 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 具体来看，付费 token 量增长 44 倍，而总支出仅增长 7.6 倍，近四周 token 量增长 39% 但支出持平。成本下降主要来自工程与使用结构变化：缓存优化与智能体流量占比提升贡献了 47% 的降幅，负载向更便宜的开源权重模型迁移贡献了 30%，而模型官方降价贡献不足 1%。企业客户比 AI 原生创业公司更注重成本，倾向将降价转化为节省而非新增消耗。
 
 这一趋势表明，AI 推理市场可能正从价格敏感型增长转向价值驱动型增长，厂商需关注单位经济模型与差异化服务，而非单纯依赖降价刺激需求。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenRouter (@OpenRouter)&lt;/p&gt;</description>
-</item>
-<item><title>研究揭示决策模型继承 Qwen 中国偏见</title><link>https://todayforai.com/en/story/story-4a128b50-9ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a128b50-9ff</guid>
-<pubDate>Sun, 29 Nov 2026 23:38:02 +0800</pubDate>
-<description>&lt;p&gt;Hirundo 研究发现，Perplexity 的 pplx-decider-v1.2、Cloudflare 的 clef-flash 以及 vLLM Semantic Router 的 d3 等主流决策模型，因基于阿里 Qwen 构建而继承了对中国相关请求的系统性限制偏见，偏见幅度达 15.8 至 23.1 分。研究同时发布 17 个修补版本，称偏见降低 46% 至 82%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
