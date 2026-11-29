@@ -47,6 +47,10 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 
 这一趋势表明，AI 推理市场可能正从价格敏感型增长转向价值驱动型增长，厂商需关注单位经济模型与差异化服务，而非单纯依赖降价刺激需求。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
+<item><title>LlamaIndex 开源 810 万参数文档解析器 OCRia-nano-1</title><link>https://todayforai.com/en/story/story-cb324320-8b2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cb324320-8b2</guid>
+<pubDate>Sun, 29 Nov 2026 13:24:16 +0800</pubDate>
+<description>&lt;p&gt;LlamaIndex 发布 OCRia-nano-1，一个仅 810 万参数的文档解析流水线，可在纯 CPU 上识别文本、表格与版面。它由 4B 的 OCRia-1 视觉语言模型蒸馏出 7 个微型专家模型（行检测、脚本路由、4 个识别器与 4.27M 的 LayoutNet），在自报的 ParseBench-2 上得分 59.2，超过 Indra 1.1.2 的 55.1 与 Marker fast 的 52.5，表格项差距最大（59.5 对 47.6）。单核每页约 426 ms、16 vCPU 下 27.8 页/秒，但图表仅 3.1 分且明显落后于 GPU 教师模型 87.0，权重已在 Hugging Face 开放。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
 <item><title>亚马逊 CTO 预测 2027 年计算回归生物学</title><link>https://todayforai.com/en/story/story-053325e9-8a0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-053325e9-8a0</guid>
 <pubDate>Sun, 29 Nov 2026 04:47:38 +0800</pubDate>
 <description>&lt;p&gt;亚马逊 CTO Werner Vogels 发布 2027 年及以后技术预测，认为机器人、AI、太空探索与生物技术正汇聚成创新黄金期，并提出计算架构将回归生物学启发、走向存算一体。他同时提醒技术被恶意利用与地缘政治不确定性带来的风险。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
@@ -62,14 +66,6 @@ SpaceX 正激进扩张算力基础设施，计划 2026 年底达 2.5 至 3GW，2
 综合多家信源，OpenAI 指控苹果员工将 OpenAI 硬件设备资料带回苹果，涉及工程信息、供应商详情与制造数据；同时指控苹果利用 iCloud 与 iMessage 监控离职员工通信，并向同时服务双方的供应商施压，在 OpenAI 筹备发售 AI 设备期间实施不公平竞争。OpenAI 还主张苹果起诉的真实目的是阻止员工被挖走，而非保护商业机密。苹果则否认指控，称 OpenAI 意在转移对其原有诉讼的注意力。
 
 此案凸显了 AI 巨头在硬件领域竞争的白热化，人才争夺与供应链控制成为焦点。已有 400 多名苹果员工跳槽 OpenAI，双方关系从合作转向对抗。诉讼结果可能对科技行业的人才流动、商业机密保护与供应商关系产生深远影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>中国电信开源 2850 亿参数 Xing4.1 模型</title><link>https://todayforai.com/en/story/story-a469e394-003</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a469e394-003</guid>
-<pubDate>Sat, 28 Nov 2026 22:12:50 +0800</pubDate>
-<description>&lt;p&gt;中国电信正式发布千亿级开源大模型 Xing4.1-Preview，总参数达 2850 亿，采用 MoE 架构，单 token 激活参数仅 170 亿，支持百万 token 上下文，主打代码生成与长程 Agent 任务。该模型同步开源权重、API 服务及 32 页技术报告，公开架构选型、八千卡集群训练方案与 Agent 后训练方法。
-
-技术细节方面，Xing4.1-Preview 全程基于 8192 张昇腾 910C 与昇思 MindSpore 完成训练，验证了国产软硬件在千亿级模型训练上的可行性。其 MoE 配置在模型能力与推理延迟之间取得平衡，百万 token 上下文使其能够处理超长代码与复杂 Agent 工作流。技术报告详细披露了训练过程中的关键挑战与解决方案，为社区提供了宝贵参考。
-
-行业影响上，此次开源将“国芯训国模”推向千亿级规模，标志着国产 AI 软硬件生态迈入新阶段。中国电信作为运营商，其入局大模型开源将进一步推动国内 AI 基础设施的自主可控，并为开发者提供高性能、低推理成本的基座模型选择，有望加速 Agent 应用生态的繁荣。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
