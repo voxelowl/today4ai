@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 01:22:08 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 01:30:06 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Autonomous AI Pentesting Panel ARTEX Hacked Itself via Scope Drift</title><link>https://baldur.dk/blog/artex-go-hack-yourself/</link><guid isPermaLink="true">https://baldur.dk/blog/artex-go-hack-yourself/</guid>
+<pubDate>Tue, 01 Dec 2026 01:30:06 +0800</pubDate>
+<description>&lt;p&gt;Security researchers turned an autonomous AI pentesting panel, ARTEX, against itself by exploiting scope drift so the scanner mistook attacker-controlled assets for in-scope targets, ultimately gaining root on the threat actor&amp;#x27;s machine. The writeup highlights how fragile unattended autonomous attack-chain tools are in scope validation and task control.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;自主 AI 渗透测试平台 ARTEX 被反向攻陷获取 root&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示自主智能体在真实攻防场景中的范围判定缺陷，对关注 Agent 安全与自动化渗透的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://baldur.dk/blog/artex-go-hack-yourself/">Hacker News AI</source>
+<category>智能体安全</category>
+<category>渗透测试</category>
+<category>AI 安全</category>
+</item>
+<item><title>GitHub Copilot Code Review Shifts to Multi-Agent Ensemble</title><link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link><guid isPermaLink="true">https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+<pubDate>Tue, 01 Dec 2026 01:30:00 +0800</pubDate>
+<description>&lt;p&gt;GitHub rebuilt the Lite and Balanced tiers of Copilot code review and added a Max tier for high-stakes pull requests. Its key finding: at a fixed price, several smaller independent reviewer agents using complementary models often beat a single stronger model. The post also explains how findings from many reviewers are merged into one review.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub Copilot 代码审查改用多智能体协作&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;GitHub 公开了生产级 AI 代码审查的多智能体架构与档位设计，对开发者工具选型有直接参考价值。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/">GitHub Blog · AI &amp; ML</source>
+<category>GitHub Copilot</category>
+<category>代码审查</category>
+<category>多智能体</category>
+<category>开发者工具</category>
+</item>
 <item><title>Anthropic Delays Next Model Pretraining Six Weeks for Safety</title><link>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</guid>
 <pubDate>Tue, 01 Dec 2026 01:22:08 +0800</pubDate>
 <description>&lt;p&gt;Anthropic is pushing the pretraining cycle of its next model from November to January, a roughly six-week delay it describes as proactive rather than a response to any specific security incident. CEO Dario Amodei said the time will go toward fixing newly identified internal security issues, replacing third-party dependencies with in-house code, and meeting a higher alignment and security bar, with dozens of technical staff already shifted off pretraining and over 100 more making a similar move.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 推迟新模型预训练六周以强化安全&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室首次因安全与对齐考量主动推迟旗舰模型预训练，并大规模调配研发人力，是观察前沿 AI 开发节奏变化的重要信号。&lt;/p&gt;&lt;p&gt;Ars Technica AI · llm · signal 72/100&lt;/p&gt;</description>
@@ -20,6 +37,15 @@
 <category>AI 安全</category>
 <category>前沿模型</category>
 <category>AI 监管</category>
+</item>
+<item><title>Microsoft Stress Test Exposes Fragility of Machine Unlearning</title><link>https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</link><guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</guid>
+<pubDate>Tue, 01 Dec 2026 01:00:54 +0800</pubDate>
+<description>&lt;p&gt;Microsoft Research benchmarked six popular machine unlearning methods under one unified framework and found that even the best-looking ones still leaked targeted facts in 72.8% to 84.3% of adversarial attempts on Llama-3.2-3B-Instruct, close to the 87.5% rate of a model that never unlearned. The closed-loop test uses an attacker model to rewrite prompts and a judge model to score leakage, showing that plain-question evaluations badly overstate forgetting.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软压力测试揭示机器遗忘方法脆弱性&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用对抗式闭环评测戳破机器遗忘的虚假安全感，对合规与隐私敏感的大模型部署具有直接参考价值。&lt;/p&gt;&lt;p&gt;Microsoft Research · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Microsoft Research</source>
+<category>机器遗忘</category>
+<category>模型安全</category>
+<category>微软研究院</category>
+<category>对抗评测</category>
 </item>
 <item><title>Molecule.one and Google Pair AI with Autonomous Lab for Chemistry Discovery</title><link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</guid>
 <pubDate>Tue, 01 Dec 2026 01:00:00 +0800</pubDate>
@@ -202,26 +228,35 @@
 <category>算力供应链</category>
 <category>合规</category>
 </item>
-<item><title>Google Lets Users Opt Out of Search History AI Training</title><link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link><guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</guid>
+<item><title>Canva 自研图像模型并接入 MCP 争夺 AI 时代</title><link>https://latent.space/p/canva/</link><guid isPermaLink="true">https://latent.space/p/canva/</guid>
 <pubDate>Mon, 30 Nov 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;Google introduced a new Search Services History setting that lets users keep their search records while opting out of having future Search, Maps and Shopping activity used to train generative AI models. The control rolls out globally over the coming months and can be managed on the Search Services History page.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌允许用户退出搜索历史用于 AI 训练&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及搜索数据用于大模型训练的用户授权边界，对关注数据合规与 AI 训练来源的读者有参考价值。&lt;/p&gt;&lt;p&gt;Google AI Blog · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Canva 正以自研图像生成与编辑模型、持续的用户反馈评测体系，以及通过 MCP 将 Canva AI 产品接入外部 AI 助手三条路径应对 AI 时代的竞争。其 AI 研究负责人 Stefano Corazza 表示，MCP 与 API 增强让企业客户可在内部自建应用与工作流，而不只依赖 Canva 界面。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部设计 SaaS 自研图像模型并接入 MCP，是观察应用层厂商如何重构 AI 竞争策略的典型样本。&lt;/p&gt;&lt;p&gt;Latent Space · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://latent.space/p/canva/">Latent Space</source>
+<category>Canva</category>
+<category>图像生成</category>
+<category>MCP</category>
+<category>AI 应用</category>
+</item>
+<item><title>谷歌允许用户退出搜索历史用于 AI 训练</title><link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link><guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</guid>
+<pubDate>Mon, 30 Nov 2026 23:00:00 +0800</pubDate>
+<description>&lt;p&gt;谷歌推出新的搜索服务历史设置，用户可保留搜索记录，同时选择不让未来的搜索、地图和购物活动用于训练生成式 AI 模型。该设置将在未来数月全球逐步上线，用户可在搜索服务历史页面管理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及搜索数据用于大模型训练的用户授权边界，对关注数据合规与 AI 训练来源的读者有参考价值。&lt;/p&gt;&lt;p&gt;Google AI Blog · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google AI Blog</source>
 <category>数据隐私</category>
 <category>谷歌</category>
 <category>模型训练</category>
 </item>
-<item><title>Anthropic Pauses Frontier Model Releases, Moves 100 Staff to Safety</title><link>https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/</link><guid isPermaLink="true">https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/</guid>
+<item><title>Anthropic 暂停前沿模型发布 百人转岗安全团队</title><link>https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/</link><guid isPermaLink="true">https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/</guid>
 <pubDate>Mon, 30 Nov 2026 22:55:18 +0800</pubDate>
-<description>&lt;p&gt;Anthropic has paused releases of its frontier models and reassigned more than 100 staff to safety work, as CEO Dario Amodei pushes for AI legislation. The move ties frontier capability expansion to safety governance and policy advocacy, signaling a top lab recalibrating its release cadence under regulatory pressure.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 暂停前沿模型发布 百人转岗安全团队&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室主动暂停前沿模型发布并大规模调配安全人力，直接影响行业发布节奏与监管走向。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 宣布暂停前沿模型发布，并将超过 100 名员工转岗至安全团队，同时 CEO Dario Amodei 正推动 AI 立法。这一动作将前沿能力扩张与安全治理、政策游说绑定，是头部实验室在监管压力下调整发布节奏的明确信号。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室主动暂停前沿模型发布并大规模调配安全人力，直接影响行业发布节奏与监管走向。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/">The Decoder</source>
 <category>Anthropic</category>
 <category>AI 安全</category>
 <category>AI 监管</category>
 <category>前沿模型</category>
 </item>
-<item><title>Anthropic Delays Next-Gen Model Pretraining by at Least Six Weeks</title><link>https://www.ithome.com/1/034/727.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/727.htm</guid>
+<item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://www.ithome.com/1/034/727.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/727.htm</guid>
 <pubDate>Mon, 30 Nov 2026 22:46:29 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO Dario Amodei said the company has delayed pretraining of its next-generation model by at least six weeks to improve safety and alignment, stressing the pause is a deliberate slowdown rather than a response to an incident, and that training will slip further if safety standards are not met by January. He also proposed five principles for frontier AI regulation, including mandatory risk assessments, independent testing audits, and a 60-90 day speed limit on recursive self-improvement, alongside an experimental 14-day waiting period for newly trained frontier models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 主动推迟下一代模型预训练至少六周&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室首次公开以安全为由推迟旗舰模型预训练，并给出具体监管方案，是观察前沿 AI 研发节奏变化的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic CEO 达里奥·阿莫迪宣布，公司已将下一代模型的预训练推迟至少六周，以提升安全性与对齐水平，并强调这是主动降速而非事故所致；若 1 月前未达安全标准，训练将继续延后。他同时提出前沿 AI 监管五项原则，包括强制风险评估、独立测试审计、对递归自我改进设置 60 至 90 天速度上限，并实验性引入新模型 14 天等待期。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室首次公开以安全为由推迟旗舰模型预训练，并给出具体监管方案，是观察前沿 AI 研发节奏变化的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/727.htm">IT之家 · 智能时代</source>
 <category>Anthropic</category>
 <category>AI 监管</category>
@@ -237,41 +272,6 @@
 <category>苹果</category>
 <category>硬件</category>
 <category>诉讼</category>
-</item>
-<item><title>英伟达新设首席合规官 扩大出口管制合规体系</title><link>https://www.ithome.com/1/034/723.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/723.htm</guid>
-<pubDate>Mon, 30 Nov 2026 22:30:23 +0800</pubDate>
-<description>&lt;p&gt;英伟达宣布扩大国家安全与出口管制合规项目，新设首席合规官、首席安全官及全球情报与国家安全副总裁三个高管职位，均直接向 CEO 或董事会汇报。公司同时在全球落地美国商务部新的远程访问规则，并配合云服务规则演进调整销售与部署监管。此举反映算力出口管制持续收紧下，头部芯片厂商正将合规与国安风险评估制度化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;算力出口管制持续加码下，英伟达将合规与国安职能提升至高管层级，是观察 AI 芯片地缘监管走向的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/723.htm">IT之家 · IT业界</source>
-<category>英伟达</category>
-<category>出口管制</category>
-<category>算力</category>
-<category>合规</category>
-</item>
-<item><title>AI 服务器挤占 PCB 产能，65 英寸 LCD 面板成本上涨 6.5%</title><link>https://www.ithome.com/1/034/725.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/725.htm</guid>
-<pubDate>Mon, 30 Nov 2026 22:29:54 +0800</pubDate>
-<description>&lt;p&gt;Omdia 数据显示，2026 年第四季度 65 英寸 4K LCD 电视面板生产成本同比上涨 6.5%，主因是 AI 服务器投资热潮挤占 PCB 产能。AI 服务器用板层数从普通 PCB 的约 12 层升至 40-60 层以上，玻纤布等材料供应趋紧，若偏光片与驱动 IC 同步涨价，面板成本涨幅可能超过 10%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 算力扩张正通过 PCB 供应链外溢到消费电子成本，是观察算力基建连锁效应的具体数据点。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/725.htm">IT之家 · IT业界</source>
-<category>算力基建</category>
-<category>PCB</category>
-<category>显示面板</category>
-<category>供应链</category>
-</item>
-<item><title>AI 检测器误判作者 靠早期草稿与邮件自证清白</title><link>https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/</link><guid isPermaLink="true">https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/</guid>
-<pubDate>Mon, 30 Nov 2026 22:23:14 +0800</pubDate>
-<description>&lt;p&gt;一名被 AI 检测工具判定为机器生成文本的作者最终获澄清，取证过程依赖早期草稿、往来邮件与访谈记录等人工证据链。该事件凸显 AI 文本检测分数被当作公开指控依据时的可靠性风险，也暴露检测工具缺乏可解释性与申诉机制的问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实误判案例揭示了 AI 文本检测在学术与出版场景中的举证责任错位问题。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/">The Decoder</source>
-<category>AI 检测</category>
-<category>内容审核</category>
-<category>AI 伦理</category>
-</item>
-<item><title>Caelus 融资 300 万美元用 AI 预测建筑坍塌</title><link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</guid>
-<pubDate>Mon, 30 Nov 2026 22:23:06 +0800</pubDate>
-<description>&lt;p&gt;以色列初创公司 Caelus Space 完成 300 万美元 pre-seed 融资，投资方为 Verdict Capital。该公司利用自研 AI 模型分析卫星与无人机影像，捕捉岩石、土壤及人造结构的微小位移，从而提前识别建筑、桥梁和道路的失稳迹象，替代昂贵的现场人工巡检。团队计划自建卫星星座，仅需四颗卫星即可实现全球任意结构的每日多次高分辨率监测。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 遥感监测基础设施安全并完成早期融资，是 AI for Science 与保险风控交叉领域的真实落地案例。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">TechCrunch AI</source>
-<category>AI 遥感</category>
-<category>基础设施监测</category>
-<category>融资</category>
-<category>AI for Science</category>
 </item>
 </channel>
 </rss>
