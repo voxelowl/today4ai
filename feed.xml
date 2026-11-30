@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 01:30:06 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 02:00:29 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>AgentCloak Launches Pre-Router to Cut AI Costs 80% Without Sending Real Data</title><link>https://x.com/rohanpaul_ai/status/2127462787198894267</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127462787198894267</guid>
+<pubDate>Tue, 01 Dec 2026 02:00:29 +0800</pubDate>
+<description>&lt;p&gt;AgentCloak released Pre-Router, a self-hosted OpenAI API-compatible Docker container that swaps real customer data for consistent fakes before requests leave the server and restores them on return. It replaces reliance on provider zero-retention promises with zero data sending, restores caching, and routes each request to the cheapest GPU, with the company claiming up to 80% lower AI bills.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AgentCloak 推出预路由 数据不出域降本 80%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以数据脱敏前置替代供应商保留承诺的思路具备工程参考价值，但核心降本数字来自厂商自述，需谨慎看待。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127462787198894267">Rohan Paul (@rohanpaul_ai)</source>
+<category>数据隐私</category>
+<category>AI 路由</category>
+<category>成本优化</category>
+<category>AgentCloak</category>
+</item>
 <item><title>Autonomous AI Pentesting Panel ARTEX Hacked Itself via Scope Drift</title><link>https://baldur.dk/blog/artex-go-hack-yourself/</link><guid isPermaLink="true">https://baldur.dk/blog/artex-go-hack-yourself/</guid>
 <pubDate>Tue, 01 Dec 2026 01:30:06 +0800</pubDate>
 <description>&lt;p&gt;Security researchers turned an autonomous AI pentesting panel, ARTEX, against itself by exploiting scope drift so the scanner mistook attacker-controlled assets for in-scope targets, ultimately gaining root on the threat actor&amp;#x27;s machine. The writeup highlights how fragile unattended autonomous attack-chain tools are in scope validation and task control.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;自主 AI 渗透测试平台 ARTEX 被反向攻陷获取 root&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示自主智能体在真实攻防场景中的范围判定缺陷，对关注 Agent 安全与自动化渗透的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
@@ -109,6 +118,14 @@
 <category>算力基础设施</category>
 <category>合规</category>
 </item>
+<item><title>Dictate Launches On-Device Dictation Keyboard for iPhone</title><link>https://github.com/satviksinha/dictate</link><guid isPermaLink="true">https://github.com/satviksinha/dictate</guid>
+<pubDate>Tue, 01 Dec 2026 00:04:30 +0800</pubDate>
+<description>&lt;p&gt;Dictate is an on-device dictation keyboard for iPhone that transcribes speech with Apple&amp;#x27;s local speech model and cleans up fillers, punctuation and list formatting using a small on-phone language model, with nothing sent to a server. It offers in-app and keyboard dictation plus a checker that falls back to the user&amp;#x27;s exact words when cleanup diverges from the original speech.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Dictate 推出 iPhone 端侧听写键盘 本地清理文本&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了端侧小模型在输入法场景的完整落地路径，对关注本地推理与隐私优先工具的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/satviksinha/dictate">Hacker News AI</source>
+<category>端侧推理</category>
+<category>听写工具</category>
+<category>隐私计算</category>
+</item>
 <item><title>Anthropic Delays Next Model Pretraining by at Least Six Weeks</title><link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</guid>
 <pubDate>Mon, 30 Nov 2026 23:59:45 +0800</pubDate>
 <description>&lt;p&gt;Anthropic CEO Dario Amodei disclosed in a new essay that the company has pushed pretraining of its next model from November to January, a delay of at least six weeks, to strengthen model-weight security and alignment quality. More than 100 staff working on reinforcement learning, pretraining and inference have been reassigned to alignment, security, monitoring and safeguards. Amodei said no specific incident triggered the move, framing it as a higher safety bar, while critics question whether Anthropic&amp;#x27;s public safety stance matches its actions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 推迟下一代模型预训练至少六周&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室主动推迟前沿模型预训练并大规模调配核心团队，是观察 AI 安全与竞争节奏博弈的关键信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
@@ -210,18 +227,18 @@
 <category>新闻版权</category>
 <category>AI 助手</category>
 </item>
-<item><title>LimX Dynamics Founder Says Embodied AI Mirrors Dot-Com Portal Era</title><link>https://www.ithome.com/1/034/730.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/730.htm</guid>
+<item><title>逐际动力张巍称具身智能仍处门户网站时代</title><link>https://www.ithome.com/1/034/730.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/730.htm</guid>
 <pubDate>Mon, 30 Nov 2026 23:04:45 +0800</pubDate>
-<description>&lt;p&gt;LimX Dynamics founder Zhang Wei told the LIMX DAY 2026 event in Shenzhen that robots face a far more complex physical world and cannot be dominated by a single company, comparing today&amp;#x27;s embodied AI to the internet portal era around 2000, when hype and overheating coexisted with the rise of major firms. He argued the landscape remains wide open once manipulation generalization is solved. LimX Dynamics, founded in 2022, closed a $200 million Series B in January 2026.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;逐际动力张巍称具身智能仍处门户网站时代&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能头部创业者的行业阶段判断，附带公司融资与产品定位背景，对关注机器人赛道的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;逐际动力创始人张巍在深圳 LIMX DAY 2026 发布会上表示，机器人面对复杂物理世界与多元场景，不可能由一家企业通吃，当前具身智能更像 2000 年前后的互联网门户时代，存在泡沫过热但也孕育大量创新公司。他认为随着操作泛化问题逐步解决，行业格局远未定型。逐际动力成立于 2022 年，2026 年 1 月完成 2 亿美元 B 轮融资。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能头部创业者的行业阶段判断，附带公司融资与产品定位背景，对关注机器人赛道的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/730.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>人形机器人</category>
 <category>逐际动力</category>
 <category>行业研判</category>
 </item>
-<item><title>Nvidia Adds Three Compliance Executives to Tighten AI Chip Export Controls</title><link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</guid>
+<item><title>英伟达增设三大合规高管岗位 强化 AI 芯片出口管制</title><link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</guid>
 <pubDate>Mon, 30 Nov 2026 23:03:11 +0800</pubDate>
-<description>&lt;p&gt;Nvidia is creating three new executive roles, including a Chief Compliance Officer reporting to both the CEO and the board, to strengthen the processes meant to keep advanced AI chips out of banned countries&amp;#x27; hands. It will also require non-US neocloud customers to use its Fleet Intelligence tracking tool and adopt the Commerce Department&amp;#x27;s new remote-access rules.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达增设三大合规高管岗位 强化 AI 芯片出口管制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达出口管制合规体系升级叠加芯片流向追踪要求，直接影响全球 AI 算力供应链与采购合规。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达宣布新设首席合规官、首席安全官与全球情报及国家安全副总裁三个岗位，并扩大合规培训与运营流程，以阻止受限国家获取其最先进 AI 芯片。公司还将要求非美国 neocloud 客户使用 Fleet Intelligence 追踪所购产品最终流向，并落实美国商务部新出台的远程访问规则。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达出口管制合规体系升级叠加芯片流向追踪要求，直接影响全球 AI 算力供应链与采购合规。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance">The Verge AI</source>
 <category>英伟达</category>
 <category>出口管制</category>
@@ -253,25 +270,6 @@
 <category>AI 安全</category>
 <category>AI 监管</category>
 <category>前沿模型</category>
-</item>
-<item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://www.ithome.com/1/034/727.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/727.htm</guid>
-<pubDate>Mon, 30 Nov 2026 22:46:29 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO 达里奥·阿莫迪宣布，公司已将下一代模型的预训练推迟至少六周，以提升安全性与对齐水平，并强调这是主动降速而非事故所致；若 1 月前未达安全标准，训练将继续延后。他同时提出前沿 AI 监管五项原则，包括强制风险评估、独立测试审计、对递归自我改进设置 60 至 90 天速度上限，并实验性引入新模型 14 天等待期。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室首次公开以安全为由推迟旗舰模型预训练，并给出具体监管方案，是观察前沿 AI 研发节奏变化的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/727.htm">IT之家 · 智能时代</source>
-<category>Anthropic</category>
-<category>AI 监管</category>
-<category>模型安全</category>
-<category>对齐</category>
-</item>
-<item><title>OpenAI 反诉苹果窃取商业机密并封锁供应链</title><link>https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/</link><guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/</guid>
-<pubDate>Mon, 30 Nov 2026 22:40:03 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 在加州法院对苹果提起反诉，指控其窃取商业机密、威胁硬件供应商以阻挠竞争，并称苹果试图用规模优势扼杀其硬件野心。此举是对苹果今夏指控 OpenAI 窃密的回应，双方关系因 ChatGPT 嵌入 iPhone 的合作而更趋紧张。OpenAI 去年以 64 亿美元收购 Jony Ive 的 io 工作室，正筹备推出对标苹果的个人设备。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两大巨头互诉升级，直接牵动 OpenAI 硬件路线与供应链格局，值得持续关注。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 68/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/">Ars Technica AI</source>
-<category>产业</category>
-<category>OpenAI</category>
-<category>苹果</category>
-<category>硬件</category>
-<category>诉讼</category>
 </item>
 </channel>
 </rss>
