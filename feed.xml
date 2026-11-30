@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 05:27:13 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 06:01:17 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>UiPath Paper Shows ReAct Agent Cuts Prompt Optimization Cost by 75%</title><link>https://x.com/rohanpaul_ai/status/2127523387790803287</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127523387790803287</guid>
+<pubDate>Tue, 01 Dec 2026 06:01:17 +0800</pubDate>
+<description>&lt;p&gt;A new UiPath paper introduces ReAPO, which uses a single ReAct agent to read failing examples and edit prompts directly, keeping or reverting each change by training score along one line of edits instead of a population. It matched or beat GEPA on 6 public benchmarks with 2 to 7 times fewer evaluation runs, spending $17.4 versus $64.5 in API costs, and won 3 of 5 enterprise agent tasks. The takeaway: try a tool-using agent loop before adopting a complex prompt optimizer, and validate over several runs on your own tasks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;UiPath 新论文：ReAct 智能体提示优化成本仅四分之一&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用极低成本复现甚至超越复杂进化式提示优化，为智能体工程提供了可直接落地的简化路线。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127523387790803287">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>提示优化</category>
+<category>UiPath</category>
+<category>ReAct</category>
+</item>
+<item><title>Lightsage Launches Agent Usability Testing After 44% Failure Rate</title><link>https://x.com/rohanpaul_ai/status/2127516843195924641</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127516843195924641</guid>
+<pubDate>Tue, 01 Dec 2026 05:35:17 +0800</pubDate>
+<description>&lt;p&gt;Lightsage has launched usability testing for AI agents, running coding agents against companies&amp;#x27; developer tools and pinpointing exactly where they fail. The team reports a 44% failure rate across 71,746 attempts, driven by confusing docs, broken API endpoints and faulty login flows. It adds a new acceptance dimension for developer-tool vendors: products must work not only for humans but also for agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Lightsage 推出智能体可用性测试 7 万次运行失败率 44%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 7 万余次真实运行数据揭示智能体调用开发者工具的高失败率，并给出可定位到具体修复点的测试方法。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127516843195924641">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>开发者工具</category>
+<category>可用性测试</category>
+</item>
 <item><title>Journal Editor Says AI-Written Papers Erase Publishing Signal</title><link>https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</link><guid isPermaLink="true">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</guid>
 <pubDate>Tue, 01 Dec 2026 05:27:13 +0800</pubDate>
 <description>&lt;p&gt;A well-established journal editor reports a sharp post-spring surge in weekly submissions, peaking at 112, and says AI agents now let them produce a full paper with plots, tables and discussion every other day. The core argument: writing a paper is no longer difficult, so it no longer signals ability, and the prestige attached to papers and PhD theses will erode while social norms lag behind.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;期刊编辑称 AI 代写论文令发表失去信号价值&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线期刊编辑的量化观察，直指 AI 对学术出版评价体系的实质冲击。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
@@ -19,6 +36,15 @@
 <category>Linux 内核</category>
 <category>USB</category>
 <category>提权</category>
+</item>
+<item><title>Meta and Georgia Tech Unveil MemRSI for Self-Improving Agent Memory</title><link>https://x.com/rohanpaul_ai/status/2127514056659771601</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127514056659771601</guid>
+<pubDate>Tue, 01 Dec 2026 05:24:13 +0800</pubDate>
+<description>&lt;p&gt;A new Meta and Georgia Tech paper introduces MemRSI, which lets a memory agent diagnose its own failures and rewrite its training rewards, keeping only changes that raise validation scores so improvement continues after standard RL plateaus. It beats the strongest baseline by 8.6 judge points on average across 3 multimodal memory benchmarks, outperforms GPT and Claude, and a policy trained on 1 benchmark beats its untrained version on all 7 unseen settings by up to 11.3 points.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 与佐治亚理工提出 MemRSI 让智能体记忆自我进化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把递归自我改进落到智能体记忆训练上，并给出跨基准与跨设定的可验证增益，对做 Agent 记忆与 RL 训练的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127514056659771601">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体记忆</category>
+<category>强化学习</category>
+<category>递归自我改进</category>
+<category>Meta</category>
 </item>
 <item><title>OpenAI Echoes Anthropic&#x27;s Call to Pace AI Without Enforcement Details</title><link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</guid>
 <pubDate>Tue, 01 Dec 2026 05:17:40 +0800</pubDate>
@@ -198,27 +224,27 @@
 <category>模型微调</category>
 <category>合规</category>
 </item>
-<item><title>Google Researcher Explains Fly Brain Mapping and Simulation Limits</title><link>https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</link><guid isPermaLink="true">https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</guid>
+<item><title>谷歌研究科学家拆解果蝇大脑图谱与仿真边界</title><link>https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</link><guid isPermaLink="true">https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</guid>
 <pubDate>Tue, 01 Dec 2026 02:51:36 +0800</pubDate>
-<description>&lt;p&gt;In this Latent Space episode, Google Research scientist Viren Jain explains how his team turns nanometer-scale fly brain imaging into a searchable wiring diagram using machine learning plus human proofreading, and demos Neuroglancer for browsing petabytes of brain imagery. He also discusses scaling from flies to mouse connectomes, what synapses reveal, and what it would take to turn a wiring diagram into a behavior-predicting simulation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌研究科学家拆解果蝇大脑图谱与仿真边界&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI for Science 领域连接组重建的一手技术访谈，涵盖方法、工具与仿真边界，对关注 AI 驱动科学发现的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;这期 Latent Space 播客中，谷歌研究科学家 Viren Jain 详细介绍了团队如何用机器学习与人工校对，把果蝇大脑的纳米级成像重建为可检索的神经连接图谱，并演示了用 Neuroglancer 浏览 PB 级脑影像。他同时讨论了从果蝇扩展到小鼠连接组、突触与神经递质层面的信息，以及把连接组变成能预测行为的仿真所需的条件与局限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI for Science 领域连接组重建的一手技术访谈，涵盖方法、工具与仿真边界，对关注 AI 驱动科学发现的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">Latent Space</source>
 <category>AI for Science</category>
 <category>连接组</category>
 <category>谷歌研究</category>
 <category>神经科学</category>
 </item>
-<item><title>Altman Proposes Caps on Superintelligence Relative to Humans</title><link>https://x.com/sama/status/2127475421830852976</link><guid isPermaLink="true">https://x.com/sama/status/2127475421830852976</guid>
+<item><title>Altman 提出为超级智能设定相对人类的智能上限</title><link>https://x.com/sama/status/2127475421830852976</link><guid isPermaLink="true">https://x.com/sama/status/2127475421830852976</guid>
 <pubDate>Tue, 01 Dec 2026 02:50:41 +0800</pubDate>
-<description>&lt;p&gt;OpenAI CEO Sam Altman publicly argued that superintelligence should be capped in how much smarter it can become relative to humans, with the ceiling raised gradually as safety confidence and human capabilities grow. He said systems far beyond human understanding may also be beyond human control, and that near-term constraints will center on monitorability and alignment before society must decide how much smarter than people AI should be allowed to get.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Altman 提出为超级智能设定相对人类的智能上限&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室掌门人首次明确表态支持对超级智能设相对人类的能力上限，是 AI 治理路线讨论的重要信号。&lt;/p&gt;&lt;p&gt;Sam Altman (@sama) · llm · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI CEO Sam Altman 公开主张，应对超级智能相对人类的智能水平设置上限，并随安全措施成熟与人类能力提升逐步放宽。他认为远超人类理解的系统可能同样超出人类控制，近期约束将集中在可监控性与对齐上，但社会终须回答“AI 比人聪明多少才可接受”这一深层问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室掌门人首次明确表态支持对超级智能设相对人类的能力上限，是 AI 治理路线讨论的重要信号。&lt;/p&gt;&lt;p&gt;Sam Altman (@sama) · llm · signal 62/100&lt;/p&gt;</description>
 <source url="https://x.com/sama/status/2127475421830852976">Sam Altman (@sama)</source>
 <category>AI 治理</category>
 <category>超级智能</category>
 <category>对齐</category>
 <category>OpenAI</category>
 </item>
-<item><title>OpenAI Says Humanity Must Stay in Control of Superintelligence</title><link>https://openai.com/index/people-must-remain-in-control-of-the-future/</link><guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future/</guid>
+<item><title>OpenAI 发文阐述超级智能须由人类掌控</title><link>https://openai.com/index/people-must-remain-in-control-of-the-future/</link><guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future/</guid>
 <pubDate>Tue, 01 Dec 2026 02:49:06 +0800</pubDate>
-<description>&lt;p&gt;OpenAI published a company statement on November 30 authored by Sam Altman and Greg Brockman, arguing that AI should maximize human empowerment and framing superintelligence through commercial, national and human lenses. It says competition prevents concentration of power and commits to never building superintelligence in a way that surrenders humanity&amp;#x27;s control over its own future.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发文阐述超级智能须由人类掌控&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 OpenAI 最高层对超级智能治理与人类控制权的公开立场，属于前沿实验室路线表态，值得关注但缺乏具体技术参数。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 于 11 月 30 日发布由 Sam Altman、Greg Brockman 署名的公司声明，提出 AI 发展应最大化人类赋能，并从商业、国家与人类三个视角审视超级智能。文章强调竞争有助于防止权力集中，并承诺宁可永不构建超级智能，也不以让渡人类对自身未来控制权的方式构建它。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 OpenAI 最高层对超级智能治理与人类控制权的公开立场，属于前沿实验室路线表态，值得关注但缺乏具体技术参数。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://openai.com/index/people-must-remain-in-control-of-the-future/">Hacker News AI</source>
 <category>OpenAI</category>
 <category>超级智能</category>
@@ -242,23 +268,6 @@
 <category>模型预训练</category>
 <category>AI 监管</category>
 <category>Dario Amodei</category>
-</item>
-<item><title>RTX 5090 晶体管数超 1968 年全球总量</title><link>https://piyh.github.io/transistor-history-vs-flagship-devices/</link><guid isPermaLink="true">https://piyh.github.io/transistor-history-vs-flagship-devices/</guid>
-<pubDate>Tue, 01 Dec 2026 02:28:15 +0800</pubDate>
-<description>&lt;p&gt;一项可视化统计显示，单块 NVIDIA GeForce RTX 5090（GB202）含 922 亿逻辑晶体管、整卡约 3610 亿，已超过 1968 年全球晶体管存量；2026 年 iPhone 18 Pro 所用 A20 Pro 预计逻辑晶体管达 290 亿。该数据以逻辑与整器件两种口径对比历史累计产量，直观呈现半导体集成度的指数级跃迁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用直观量级对比揭示芯片集成度的长期跃迁，适合关注算力基础设施的读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://piyh.github.io/transistor-history-vs-flagship-devices/">Hacker News AI</source>
-<category>芯片算力</category>
-<category>半导体</category>
-<category>GPU</category>
-</item>
-<item><title>Claude 协助破解黎曼猜想 数学界迎来分水岭</title><link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</guid>
-<pubDate>Tue, 01 Dec 2026 02:19:07 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 数学家 Levent Alpöge 借助 Claude 破解了被视为数学第一难题的黎曼猜想，菲尔兹奖得主 Timothy Gowers 称这是数学史上的惊人时刻。Gowers 指出，随着这一顶级难题被攻克，大模型在数学领域的进阶路线或已走到尽头，而将此类能力迁移到医学等领域仍需缓慢谨慎的长期工作。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 首次攻克数学界公认的头号难题，是标志性节点事件，且引发对下一步方向的行业反思。&lt;/p&gt;&lt;p&gt;MIT Technology Review · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/">MIT Technology Review</source>
-<category>大模型</category>
-<category>数学推理</category>
-<category>Anthropic</category>
-<category>科学发现</category>
 </item>
 </channel>
 </rss>
