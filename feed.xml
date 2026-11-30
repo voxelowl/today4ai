@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 02:56:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 03:25:53 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Google Open-Sources GenFocal for Kilometer-Scale Climate Downscaling</title><link>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</link><guid isPermaLink="true">https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</guid>
+<pubDate>Tue, 01 Dec 2026 03:25:53 +0800</pubDate>
+<description>&lt;p&gt;Google Research released GenFocal, a probabilistic machine learning method that downscales coarse climate projections onto fine-scale weather data for regional risk assessment. Published in Nature Machine Intelligence and open-sourced on GitHub, it targets local extreme-event probabilities for infrastructure planning.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌开源 GenFocal 降尺度气候预测至公里级&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI for Science 的实质进展，兼具顶刊论文与开源代码，可直接用于气候风险评估。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/">Google Research</source>
+<category>AI for Science</category>
+<category>气候模型</category>
+<category>Google Research</category>
+<category>开源</category>
+</item>
+<item><title>OpenAI Countersues Apple Over Alleged Trade Secret Theft</title><link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</guid>
+<pubDate>Tue, 01 Dec 2026 03:14:07 +0800</pubDate>
+<description>&lt;p&gt;OpenAI has filed a countersuit against Apple in California federal court, alleging that Apple obtained confidential information through a former OpenAI employee and interfered with supplier relationships using threats and coercion. The filing marks the latest round in a legal back-and-forth that began when Apple sued OpenAI in July over trade secrets tied to its AI hardware plans; Apple&amp;#x27;s suit is still set for trial on July 19, 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 反诉苹果窃取商业机密&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两大科技巨头围绕 AI 硬件商业机密的诉讼升级，直接影响 OpenAI 硬件路线与双方生态关系。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">The Verge AI</source>
+<category>商业诉讼</category>
+<category>OpenAI</category>
+<category>Apple</category>
+<category>AI 硬件</category>
+</item>
 <item><title>Netflix Unveils GlowNet to Rebuild SDR Media into 4K HDR</title><link>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</link><guid isPermaLink="true">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</guid>
 <pubDate>Tue, 01 Dec 2026 02:56:37 +0800</pubDate>
 <description>&lt;p&gt;Netflix introduced GlowNet, an image and video enhancement model that reconstructs compressed, low-fidelity SDR media into an uncompressed, scene-referred high-fidelity representation. A single workflow removes compression artifacts, lifts 8-bit to 16-bit, expands dynamic range and color gamut, and upscales to 4K, and it is now part of Netflix&amp;#x27;s Media Production Suite tool library.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Netflix 推出 GlowNet 将 SDR 素材重建为 4K HDR&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;流媒体巨头将生成式增强模型落地到专业 HDR 后期管线，展示了 AI 视频修复在真实制作流程中的工程化路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
@@ -11,6 +29,15 @@
 <category>HDR</category>
 <category>Netflix</category>
 <category>影视制作</category>
+</item>
+<item><title>AWS SageMaker Adds Fine-Tuning FLOPs Meter for EU AI Act Compliance</title><link>https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/</guid>
+<pubDate>Tue, 01 Dec 2026 02:55:54 +0800</pubDate>
+<description>&lt;p&gt;AWS introduced a Fine-Tuning FLOPs Meter for Amazon SageMaker AI that tracks the floating-point operations consumed by LLM fine-tuning jobs. The tool maps training compute to the European Commission&amp;#x27;s indicative criterion under the EU AI Act for when a fine-tuner becomes a provider of the modified model, helping teams quantify their regulatory exposure.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SageMaker 推出微调算力计量工具应对欧盟 AI 法案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将欧盟 AI 法案的算力门槛转化为可操作的工程计量工具，对在云上做微调的团队有直接合规参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 52/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/">AWS Machine Learning Blog</source>
+<category>欧盟 AI 法案</category>
+<category>Amazon SageMaker</category>
+<category>模型微调</category>
+<category>合规</category>
 </item>
 <item><title>OpenAI Says Humanity Must Stay in Control of Superintelligence</title><link>https://openai.com/index/people-must-remain-in-control-of-the-future/</link><guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future/</guid>
 <pubDate>Tue, 01 Dec 2026 02:49:06 +0800</pubDate>
@@ -73,6 +100,15 @@
 <category>成本优化</category>
 <category>DoorDash</category>
 <category>检索增强</category>
+</item>
+<item><title>FujiKit Opens Fujifilm X-Series Protocol with Swift SDK and CLI</title><link>https://github.com/maam00/fujikit</link><guid isPermaLink="true">https://github.com/maam00/fujikit</guid>
+<pubDate>Tue, 01 Dec 2026 02:08:05 +0800</pubDate>
+<description>&lt;p&gt;FujiKit open-sources the USB PTP and Wi-Fi protocol reference for Fujifilm X-series cameras, alongside a pure Swift 6 SDK and macOS CLI. It lets developers back up and write C1-C7 film simulation slots, pull full-size photos over Wi-Fi, and drive the in-camera X-Processor for RAW conversion. Hardware safety relies on a read-only opcode allowlist, mandatory pre-write backups, and readback verification.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;FujiKit 开源富士 X 系列相机协议与 Swift SDK&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个系统公开富士相机私有通信协议的开源项目，为影像工具生态提供了可复用的底层能力。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/maam00/fujikit">Hacker News AI</source>
+<category>开源项目</category>
+<category>相机协议</category>
+<category>Swift</category>
+<category>影像工具</category>
 </item>
 <item><title>AgentCloak Launches Pre-Router to Cut AI Costs 80% Without Sending Real Data</title><link>https://x.com/rohanpaul_ai/status/2127462787198894267</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127462787198894267</guid>
 <pubDate>Tue, 01 Dec 2026 02:00:29 +0800</pubDate>
@@ -171,6 +207,15 @@
 <category>Anthropic</category>
 <category>OpenAI</category>
 </item>
+<item><title>Google Overtakes Anthropic in OpenRouter Model Spending</title><link>https://x.com/OpenRouter/status/2127441848339988867</link><guid isPermaLink="true">https://x.com/OpenRouter/status/2127441848339988867</guid>
+<pubDate>Tue, 01 Dec 2026 00:37:17 +0800</pubDate>
+<description>&lt;p&gt;OpenRouter reported that for the first time in 2026, users spent more on Google models than on Anthropic models in a single day, with Google also ranking as the top model maker by total platform spend. The post doubles as a promotion for trying Gemini 4 Neon. No dollar figures or methodology were disclosed, so the signal is directional rather than quantitative.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenRouter 平台谷歌模型支出首超 Anthropic&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部模型路由平台首次出现谷歌支出反超 Anthropic，是观察开发者模型选择迁移的早期信号。&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter) · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/OpenRouter/status/2127441848339988867">OpenRouter (@OpenRouter)</source>
+<category>模型路由</category>
+<category>谷歌</category>
+<category>Anthropic</category>
+<category>开发者生态</category>
+</item>
 <item><title>Belfort Launches Bel-0, First End-to-End Encrypted LLM</title><link>https://x.com/rohanpaul_ai/status/2127440705144631425</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127440705144631425</guid>
 <pubDate>Tue, 01 Dec 2026 00:32:44 +0800</pubDate>
 <description>&lt;p&gt;Belgian startup Belfort released Bel-0, a research preview billed as the first end-to-end encrypted LLM: prompts are encrypted on-device and the server runs inference directly on ciphertext via fully homomorphic encryption, so neither Belfort nor its cloud provider can read, log or train on user inputs. The trade-off is heavy compute overhead, yielding only 1.7 tokens per second on Nvidia B200 GPUs; Belfort plans a 20x faster version in 2027 and its own chip in 2028 to cut costs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Belfort 发布首个端到端加密大模型 Bel-0&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次将全同态加密端到端落地到大模型推理，为隐私敏感场景提供可验证的新路径，但性能与成本仍是明显瓶颈。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
@@ -180,94 +225,49 @@
 <category>全同态加密</category>
 <category>Belfort</category>
 </item>
-<item><title>Ai2 Releases Olmicro Open Small Hybrid Model Family</title><link>https://huggingface.co/blog/allenai/olmicro</link><guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
+<item><title>Ai2 开源 Olmicro 系列小模型 参数覆盖 2.75 亿至 27 亿</title><link>https://huggingface.co/blog/allenai/olmicro</link><guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
 <pubDate>Tue, 01 Dec 2026 00:17:39 +0800</pubDate>
-<description>&lt;p&gt;Ai2 released Olmicro, a suite of five fully open base language models spanning 275M to 2.7B parameters, aimed at research and experimentation. The release ships with a technical report, Hugging Face model weights and training code, letting researchers study and adapt modern LMs on modest compute.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Ai2 开源 Olmicro 系列小模型 参数覆盖 2.75 亿至 27 亿&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;完全开源的小模型家族连同训练代码一并放出，为算力有限的研究者提供了可复现的实验基座。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Ai2 发布 Olmicro 系列五款完全开源的基础语言模型，参数规模覆盖 2.75 亿至 27 亿，面向研究与实验场景。该系列以较低算力门槛提供可研究、可微调的现代语言模型，并同步公开技术报告、模型权重与训练代码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;完全开源的小模型家族连同训练代码一并放出，为算力有限的研究者提供了可复现的实验基座。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 62/100&lt;/p&gt;</description>
 <source url="https://huggingface.co/blog/allenai/olmicro">Hugging Face Blog</source>
 <category>开源模型</category>
 <category>Ai2</category>
 <category>小模型</category>
 </item>
-<item><title>Nvidia Tightens Chip Controls with Mandatory Fleet Tracking Software</title><link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</guid>
+<item><title>英伟达收紧芯片管控 强制海外客户部署追踪软件</title><link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</guid>
 <pubDate>Tue, 01 Dec 2026 00:15:45 +0800</pubDate>
-<description>&lt;p&gt;Nvidia is creating C-suite compliance and security roles and requiring all non-U.S. neocloud customers to run its open-source Fleet Intelligence software, which provides real-time GPU integrity and attestation data that can verify deployment location. The tool does not report directly to Nvidia but makes data more accessible to regulators, marking a shift from paper export rules to post-deployment technical tracking ahead of Jensen Huang&amp;#x27;s congressional testimony.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达收紧芯片管控 强制海外客户部署追踪软件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;出口管制从政策文本落到部署后技术追踪，直接影响海外算力客户的合规与运营成本。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达宣布设立首席合规官与首席安全官等高管职位，并要求所有非美国 neocloud 客户使用其开源监控软件 Fleet Intelligence，以实时核验 GPU 位置与完整性。该软件不直接向英伟达回传数据，而是让监管机构更易获取可验证信息，配合黄仁勋即将出席的国会听证，标志出口管制从纸面规则转向部署后技术追踪。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;出口管制从政策文本落到部署后技术追踪，直接影响海外算力客户的合规与运营成本。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 72/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">TechCrunch AI</source>
 <category>英伟达</category>
 <category>出口管制</category>
 <category>算力基础设施</category>
 <category>合规</category>
 </item>
-<item><title>Dictate Launches On-Device Dictation Keyboard for iPhone</title><link>https://github.com/satviksinha/dictate</link><guid isPermaLink="true">https://github.com/satviksinha/dictate</guid>
+<item><title>Dictate 推出 iPhone 端侧听写键盘 本地清理文本</title><link>https://github.com/satviksinha/dictate</link><guid isPermaLink="true">https://github.com/satviksinha/dictate</guid>
 <pubDate>Tue, 01 Dec 2026 00:04:30 +0800</pubDate>
-<description>&lt;p&gt;Dictate is an on-device dictation keyboard for iPhone that transcribes speech with Apple&amp;#x27;s local speech model and cleans up fillers, punctuation and list formatting using a small on-phone language model, with nothing sent to a server. It offers in-app and keyboard dictation plus a checker that falls back to the user&amp;#x27;s exact words when cleanup diverges from the original speech.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Dictate 推出 iPhone 端侧听写键盘 本地清理文本&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了端侧小模型在输入法场景的完整落地路径，对关注本地推理与隐私优先工具的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Dictate 是一款运行在 iPhone 本地的听写键盘，语音由苹果端侧语音模型转写，再由手机上的小型语言模型去除口头语、修正标点并整理列表格式，全程不向服务器发送数据。它提供应用内听写与键盘听写两种方式，并设有校验机制，在清理结果与原始语音不符时回退到用户原话。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了端侧小模型在输入法场景的完整落地路径，对关注本地推理与隐私优先工具的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/satviksinha/dictate">Hacker News AI</source>
 <category>端侧推理</category>
 <category>听写工具</category>
 <category>隐私计算</category>
 </item>
-<item><title>Anthropic Delays Next Model Pretraining by at Least Six Weeks</title><link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</guid>
+<item><title>Anthropic 推迟下一代模型预训练至少六周</title><link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</guid>
 <pubDate>Mon, 30 Nov 2026 23:59:45 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO Dario Amodei disclosed in a new essay that the company has pushed pretraining of its next model from November to January, a delay of at least six weeks, to strengthen model-weight security and alignment quality. More than 100 staff working on reinforcement learning, pretraining and inference have been reassigned to alignment, security, monitoring and safeguards. Amodei said no specific incident triggered the move, framing it as a higher safety bar, while critics question whether Anthropic&amp;#x27;s public safety stance matches its actions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 推迟下一代模型预训练至少六周&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室主动推迟前沿模型预训练并大规模调配核心团队，是观察 AI 安全与竞争节奏博弈的关键信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic CEO Dario Amodei 在最新长文中披露，公司已将下一代模型的预训练从 11 月推迟至次年 1 月，至少延后六周，以便加固模型权重安全与对齐质量。同时，超过 100 名从事强化学习、预训练与推理的前沿技术员工被调往对齐、安全、监控与防护项目。Amodei 强调此次推迟并非由具体安全事件触发，而是主动提高安全标准；但业内也出现质疑，认为其公开表态与实际行动可能不一致。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室主动推迟前沿模型预训练并大规模调配核心团队，是观察 AI 安全与竞争节奏博弈的关键信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch AI</source>
 <category>Anthropic</category>
 <category>AI 安全</category>
 <category>模型发布</category>
 <category>对齐</category>
 </item>
-<item><title>Anthropic Brings Claude Mythos to AWS GovCloud for US Public Sector Cyberdefense</title><link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link><guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+<item><title>Claude Mythos 首次进驻 AWS GovCloud 服务美国公共部门</title><link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link><guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
 <pubDate>Mon, 30 Nov 2026 23:52:05 +0800</pubDate>
-<description>&lt;p&gt;Anthropic has made Claude Mythos 5.2, its most advanced cybersecurity model, available in AWS GovCloud (US) for the first time, alongside Opus 5.5 and Sonnet 5.5, for verified U.S. public sector security teams. It is also the first region where approved customers can run Mythos on ITAR-regulated workloads, with access granted via Anthropic&amp;#x27;s Cyber Verification Program. Anthropic says the model can surface exploit chains that per-service code checks miss.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude Mythos 首次进驻 AWS GovCloud 服务美国公共部门&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿安全模型首次进入政府云并支持 ITAR 合规负载，是 AI 落地公共部门的关键合规节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 首次将网络安全专用模型 Claude Mythos 5.2 引入 AWS GovCloud（美国），并同步开放 Opus 5.5 与 Sonnet 5.5，供通过验证的美国公共部门安全团队用于网络防御。这是 Mythos 首次可在受 ITAR 约束的工作负载中使用，账户管理员需通过 Anthropic 的 Cyber Verification Program 申请访问权限。官方强调该模型可跨服务关联分析，发现单点检查难以暴露的漏洞链。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿安全模型首次进入政府云并支持 ITAR 合规负载，是 AI 落地公共部门的关键合规节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 72/100&lt;/p&gt;</description>
 <source url="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud">Hacker News AI</source>
 <category>Anthropic</category>
 <category>网络安全</category>
 <category>AWS GovCloud</category>
 <category>公共部门</category>
 <category>合规</category>
-</item>
-<item><title>技嘉称在华现身 Nvidia 服务器经马来西亚中转</title><link>https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/</link><guid isPermaLink="true">https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/</guid>
-<pubDate>Mon, 30 Nov 2026 23:45:19 +0800</pubDate>
-<description>&lt;p&gt;技嘉表示，出货记录显示，搭载 Nvidia GB300 的 AI 服务器于 2025 年底先交付给马来西亚客户，随后才出现在上海，公司并不清楚设备如何流入中国。技嘉称出货前已取得出口许可，并将自身视为该事件的受害者。此事凸显美国出口管制下高端算力硬件的转运合规风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 Nvidia 高端算力硬件的跨境流向与出口管制合规，是算力供应链的重要信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">TechCrunch AI</source>
-<category>算力基础设施</category>
-<category>出口管制</category>
-<category>Nvidia</category>
-<category>技嘉</category>
-</item>
-<item><title>Anthropic 将发布重大密码分析成果 论文标题疑泄露</title><link>https://twitter.com/justalexoki/status/2127397764250456277</link><guid isPermaLink="true">https://twitter.com/justalexoki/status/2127397764250456277</guid>
-<pubDate>Mon, 30 Nov 2026 23:41:36 +0800</pubDate>
-<description>&lt;p&gt;安全研究者 Nadim Kobeissi 称已获得 Anthropic 本周将发布的密码分析成果，确认结果“非常重要”，且据其观察该成果几乎完全由提示 Claude 得出，但不涉及 RSA。随后疑似论文标题在网上流传，指向针对二次幂分圆环上小秩整数格与模格的准多项式量子算法。Anthropic 尚未正式发布，具体结论与证据仍待核验。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;若属实，这将是 AI 辅助科学发现与密码学的标志性事件，值得持续关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://twitter.com/justalexoki/status/2127397764250456277">Hacker News AI</source>
-<category>Anthropic</category>
-<category>密码分析</category>
-<category>AI for Science</category>
-<category>Claude</category>
-</item>
-<item><title>Stack Overflow 估值缩水至 5000 万美元</title><link>https://twitter.com/refsrc/status/2127426272737612080</link><guid isPermaLink="true">https://twitter.com/refsrc/status/2127426272737612080</guid>
-<pubDate>Mon, 30 Nov 2026 23:36:53 +0800</pubDate>
-<description>&lt;p&gt;高盛对 Stack Overflow 的估值仅为 5000 万美元，较 Prosus 当年 18 亿美元的收购价缩水约 97%。分析人士以 Coursera 的估值倍数作参照，指出这一估值意味着 Stack Overflow 的资产价值已大幅蒸发。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名开发者社区估值暴跌 97%，是 AI 冲击传统技术内容平台的重要产业信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://twitter.com/refsrc/status/2127426272737612080">Hacker News AI</source>
-<category>Stack Overflow</category>
-<category>估值</category>
-<category>开发者社区</category>
-<category>AI 冲击</category>
-</item>
-<item><title>自我改进软件将成必然 智能体闭环生产信号</title><link>https://boristane.com/blog/self-improving-software-is-inevitable/</link><guid isPermaLink="true">https://boristane.com/blog/self-improving-software-is-inevitable/</guid>
-<pubDate>Mon, 30 Nov 2026 23:33:41 +0800</pubDate>
-<description>&lt;p&gt;作者指出当前智能体虽能快速编写并部署软件，但生产环境产生的日志、追踪、工单等信号仍需人工读取并手动回灌给智能体，形成单向断链。文章主张让应用读取自身信号并自动定位改进点、提交 PR，从而实现自我改进闭环，并借此推介其正在构建的 Polylane 平台。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出智能体生产信号回流的闭环思路，对关注 Agent 工程化与可观测性的读者有参考价值，但属观点性文章且带产品推广。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://boristane.com/blog/self-improving-software-is-inevitable/">Hacker News AI</source>
-<category>智能体</category>
-<category>可观测性</category>
-<category>软件工程</category>
-<category>自我改进</category>
-</item>
-<item><title>Nuvia 创始团队新公司 Nuvacore 融资超 2 亿美元</title><link>https://www.ithome.com/1/034/733.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/733.htm</guid>
-<pubDate>Mon, 30 Nov 2026 23:20:16 +0800</pubDate>
-<description>&lt;p&gt;由前苹果芯片架构负责人 Gerard Williams 创立的新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元，Coatue 领投、Arm 战略投资。公司计划两年内完成面向 AI 数据中心的 Arm 架构 CPU 设计与制造，并招聘约 200 名员工。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;明星芯片团队携大额融资切入 AI 数据中心 CPU 赛道，是算力基础设施格局的重要变量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/733.htm">IT之家 · 智能时代</source>
-<category>芯片算力</category>
-<category>融资</category>
-<category>Arm</category>
-<category>AI 数据中心</category>
 </item>
 </channel>
 </rss>
