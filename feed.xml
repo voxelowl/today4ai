@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 30 Nov 2026 20:45:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 30 Nov 2026 21:00:19 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Gemini 4 Writes 97% of Initial Weights, Cutting Model Perplexity</title><link>https://weights-as-code.pages.dev/</link><guid isPermaLink="true">https://weights-as-code.pages.dev/</guid>
+<pubDate>Mon, 30 Nov 2026 21:00:19 +0800</pubDate>
+<description>&lt;p&gt;A developer built a roughly 103M-parameter language model whose initial weights were 97% generated as code by Gemini 4 Neon rather than randomly initialized. With the same backbone and 10B training tokens, the frozen generated tables yield markedly lower word-level perplexity than the baseline and improve zero-shot accuracy across ten tasks, with the largest gains on tasks rewarding common word-event associations. The author also demonstrates an edit layer that applies 10,000 WikiBigEdit facts after pretraining without retraining, adding new facts while avoiding the forgetting seen in weight editing.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 4 生成 97% 初始权重 模型困惑度反降&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用大模型直接生成初始权重并验证其降低困惑度，是一条值得关注的非主流训练路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://weights-as-code.pages.dev/">Hacker News AI</source>
+<category>大模型</category>
+<category>权重生成</category>
+<category>Gemini</category>
+<category>知识编辑</category>
+</item>
+<item><title>tinygrad Creator Says AI Now Outperforms Him at Coding</title><link>https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</link><guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</guid>
+<pubDate>Mon, 30 Nov 2026 20:56:40 +0800</pubDate>
+<description>&lt;p&gt;tinygrad creator George Hotz offers first-hand evidence that AI has overtaken him at coding: Astra 6.2 passed all hidden tests in a 10-411 assignment with code one-third the length of Kimi, Opus or GLM; Gemini Neon is the first model to beat him at GPU kernel writing and is actively submitting tinygrad PRs; Fable 5.2 orchestrated multiple Opus instances to build a tinygrad-based server. His core claim is that the inflection he expected only after the GPT-5.4 / Opus 4.8 era has already arrived.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;tinygrad 作者称 AI 编程能力已超越自己&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线框架作者的亲历式能力评估，附具体任务与对比数据，是观察模型编程能力拐点的重要一手信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html">Hacker News AI</source>
+<category>大模型</category>
+<category>编程能力</category>
+<category>tinygrad</category>
+<category>多智能体</category>
+</item>
 <item><title>China Unveils Ethics Guidelines Requiring Human Control Over Intelligent Robots</title><link>https://www.ithome.com/1/034/712.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/712.htm</guid>
 <pubDate>Mon, 30 Nov 2026 20:45:20 +0800</pubDate>
 <description>&lt;p&gt;China&amp;#x27;s Ministry of Science and Technology released ethics guidelines for intelligent robot R&amp;amp;D, setting five principles: human-centered benefit, safety with human oversight, privacy and data minimization, fairness and inclusion, and traceability of responsibility. The rules require robots to disclose their non-human identity, keep humans able to intervene or halt operations, and impose extra scrutiny on systems serving vulnerable groups, emotional companionship, or high autonomy.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;科技部发布智能机器人研发伦理指引 明确人类最终控制权&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国内首个针对具身智能机器人的系统性伦理监管文件，直接影响人形机器人与陪伴类产品的研发合规路径。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
@@ -11,6 +29,33 @@
 <category>伦理监管</category>
 <category>机器人</category>
 <category>政策</category>
+</item>
+<item><title>Open-Source Rust Driver nvdriver Unlocks Nvidia GPU Hardware</title><link>https://github.com/QuixiAI/nvdriver</link><guid isPermaLink="true">https://github.com/QuixiAI/nvdriver</guid>
+<pubDate>Mon, 30 Nov 2026 20:24:47 +0800</pubDate>
+<description>&lt;p&gt;nvdriver is a clean-room, open-source no_std Rust Linux kernel driver positioned as a drop-in replacement for Nvidia&amp;#x27;s proprietary driver, working with unmodified CUDA, PyTorch, llama.cpp and stock companion modules. It removes software locks to enable PCIe/BAR1 P2P, GPUDirect RDMA and unlimited NVENC sessions, and raises V100 HBM2 clocks to 1107 MHz for a 26.2% bandwidth gain to 1041.7 GB/s per card.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源 Rust 驱动 nvdriver 解锁 Nvidia 显卡全部硬件能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 Rust 重写 Nvidia 内核驱动并解除闭源限制，对 GPU 算力自主可控与开源生态具有实质意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 71/100&lt;/p&gt;</description>
+<source url="https://github.com/QuixiAI/nvdriver">Hacker News AI</source>
+<category>开源驱动</category>
+<category>Rust</category>
+<category>Nvidia</category>
+<category>GPU 算力</category>
+</item>
+<item><title>Roc Programming Language Ships First Numbered Release After Eight Years</title><link>https://rtfeldman.com/roc-0.1.0</link><guid isPermaLink="true">https://rtfeldman.com/roc-0.1.0</guid>
+<pubDate>Mon, 30 Nov 2026 20:15:41 +0800</pubDate>
+<description>&lt;p&gt;The Roc programming language has shipped version 0.1.0, its first numbered release after eight years of development, marking the formal arrival of its foundational architecture. The release prioritizes fast development rebuild loops while improving program verification and cold/optimized build times. The author stresses that 0.1.0 is only the beginning for Roc.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Roc 语言历经八年发布 0.1.0 首个正式版本&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一个长期开发的小众编程语言迎来首个正式版本，对关注语言设计与开发者工具生态的读者具有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://rtfeldman.com/roc-0.1.0">Hacker News AI</source>
+<category>编程语言</category>
+<category>开发者工具</category>
+<category>开源</category>
+</item>
+<item><title>FieldForge Debuts Open-Source GPU EM Simulation for KiCad</title><link>https://github.com/0xSufi/fieldforge</link><guid isPermaLink="true">https://github.com/0xSufi/fieldforge</guid>
+<pubDate>Mon, 30 Nov 2026 20:05:44 +0800</pubDate>
+<description>&lt;p&gt;FieldForge released an open-source, GPU-first EM simulation and automated meshing toolchain that extracts net geometry and stackup directly from KiCad, auto-builds openEMS/Palace models and plots Touchstone S-parameters back in the plugin, eliminating Gerber round-trips and manual meshing. The project reports end-to-end board extraction, GPU FDTD and shielded-MoM S-parameters, with microstrip Z0 within −1.74% and stripline +1.21% of analytic values, and a diff-pair |ΔSDD21| p95 of 0.32 dB versus gerber2ems.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;FieldForge 开源 GPU 电磁仿真工具链直连 KiCad&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 PCB 信号完整性的开源 GPU 电磁仿真工具链，直接打通 KiCad 到 S 参数流程，对硬件与 EDA 工程师有实际可用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/0xSufi/fieldforge">Hacker News AI</source>
+<category>开源</category>
+<category>电磁仿真</category>
+<category>EDA</category>
+<category>KiCad</category>
+<category>GPU</category>
 </item>
 <item><title>Amazon AWS Launches Quick Office Suite Billed as AI Native</title><link>https://www.ithome.com/1/034/691.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/691.htm</guid>
 <pubDate>Mon, 30 Nov 2026 19:18:44 +0800</pubDate>
@@ -165,27 +210,27 @@
 <category>大模型</category>
 <category>限免</category>
 </item>
-<item><title>Samsung Forms CTO-Led Health AI Group to Advance Wearables</title><link>https://www.ithome.com/1/034/564.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/564.htm</guid>
+<item><title>三星新设直属 CTO 的健康 AI 研究小组</title><link>https://www.ithome.com/1/034/564.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/564.htm</guid>
 <pubDate>Mon, 30 Nov 2026 16:38:58 +0800</pubDate>
-<description>&lt;p&gt;Samsung Electronics has created a Health AI Group reporting directly to its CTO, focused on early-stage research into health analytics for wearables, while restructuring Samsung Research from labs into group-based units. The move maps to Samsung&amp;#x27;s three reform goals of deepening technical expertise, securing future growth engines and improving execution, alongside new heads for its Physical AI and Agentic AI groups.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星新设直属 CTO 的健康 AI 研究小组&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三星将健康 AI 提升至 CTO 直属层级并重构研究院体系，反映大厂在可穿戴健康与具身智能方向的路线布局。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;三星电子在定期组织调整中新设直属首席技术官的健康 AI 小组，聚焦可穿戴设备健康数据的先行研究，同时将三星研究院由实验室体系改为以 group 为中心的结构。此举对应其强化技术专业性、确保未来增长动力与提升执行力的三项改革方向，并同步任命 Physical AI 与 Agentic AI 两个小组负责人。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三星将健康 AI 提升至 CTO 直属层级并重构研究院体系，反映大厂在可穿戴健康与具身智能方向的路线布局。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/564.htm">IT之家 · 智能时代</source>
 <category>三星</category>
 <category>健康 AI</category>
 <category>可穿戴设备</category>
 <category>组织调整</category>
 </item>
-<item><title>Baichuan Medical LLM Powers Shandong Provincial AI Health Platform</title><link>https://www.qbitai.com/2026/11/513915.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/11/513915.html</guid>
+<item><title>百川医疗大模型接入山东省省级医疗 AI 平台</title><link>https://www.qbitai.com/2026/11/513915.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/11/513915.html</guid>
 <pubDate>Mon, 30 Nov 2026 16:37:57 +0800</pubDate>
-<description>&lt;p&gt;Baichuan Intelligence signed a strategic agreement with the National Supercomputing Center in Jinan to deploy its medical-enhanced model Baichuan-M4 as the evidence-based foundation model of Shandong&amp;#x27;s provincial health AI service platform. Running in a private, trusted supercomputing environment, the model gives hospitals across the province a unified entry point, with Baichuan&amp;#x27;s medical agents also plugging into clinical assistance, record quality control and grassroots triage workflows.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;百川医疗大模型接入山东省省级医疗 AI 平台&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;省级医疗 AI 公共平台引入循证底座模型并私有化部署，是医疗大模型从刷榜走向进系统入临床的典型规模化落地样本。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;百川智能与国家超级计算济南中心签署战略合作协议，其医疗增强大模型 Baichuan-M4 依托济南超算算力完成私有化部署，正式成为山东省医疗健康人工智能服务平台的循证底座模型。该平台由山东健康医疗大数据管理中心与济南超算牵头建设，面向全省医疗机构提供统一入口，百川的“百小医”智能体与医生端工作站也将同步接入临床辅助诊疗、病历质控与基层分级诊疗等场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;省级医疗 AI 公共平台引入循证底座模型并私有化部署，是医疗大模型从刷榜走向进系统入临床的典型规模化落地样本。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/11/513915.html">量子位官网</source>
 <category>医疗 AI</category>
 <category>大模型落地</category>
 <category>超算算力</category>
 <category>百川智能</category>
 </item>
-<item><title>Google Gemini 4 Neon Debuts Third as ByteDance Seedream 5.5 Enters Image Rank</title><link>https://www.ithome.com/1/034/506.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/506.htm</guid>
+<item><title>谷歌 Gemini 4 Neon 登综合榜第 3 字节 Seedream 5.5 首秀第 11</title><link>https://www.ithome.com/1/034/506.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/506.htm</guid>
 <pubDate>Mon, 30 Nov 2026 16:06:57 +0800</pubDate>
-<description>&lt;p&gt;Arena&amp;#x27;s week-48 leaderboard shows Google&amp;#x27;s Gemini 4 Neon (xHigh) debuting at No. 3 overall with 1512 points, tied with Muse Wonder (Max), while Gemini 4 Hydrogen (xHigh) entered at No. 17. ByteDance&amp;#x27;s Seedream 5.5 debuted at No. 11 on the image-generation board with an ELO of 1296, the highest placement for a Chinese model there. Rankings reflect blind user preference votes rather than absolute capability.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini 4 Neon 登综合榜第 3 字节 Seedream 5.5 首秀第 11&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;周榜汇总了多家厂商新模型的首秀位次，可作为观察模型竞争格局的参考，但属多事件打包且无单一焦点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Arena 第 48 周榜单显示，谷歌 Gemini 4 Neon (xHigh) 首次入榜即以 1512 分位列综合榜第 3，与 Muse Wonder (Max) 并列；Gemini 4 Hydrogen (xHigh) 位列第 17。字节跳动 Seedream 5.5 首次入榜即拿下 AI 生图榜第 11 名，ELO 1296 分，为国产模型在该榜最高位。榜单基于匿名盲测投票，反映用户主观偏好而非绝对能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;周榜汇总了多家厂商新模型的首秀位次，可作为观察模型竞争格局的参考，但属多事件打包且无单一焦点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/034/506.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>Arena 榜单</category>
@@ -227,52 +272,6 @@
 <category>集邦咨询</category>
 <category>智能硬件</category>
 <category>供应链</category>
-</item>
-<item><title>揖斐电投 1715 亿日元扩产 AI 芯片封装基板</title><link>https://www.ithome.com/1/034/442.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/442.htm</guid>
-<pubDate>Mon, 30 Nov 2026 15:19:01 +0800</pubDate>
-<description>&lt;p&gt;日本封装基板厂商 IBIDEN 宣布在岐阜县大野事业场投资 1715 亿日元（约 71.6 亿元人民币）扩产面向高性能 GPU 的 IC 封装基板，新产能预计 2030 财年起陆续量产。公司同时收购约 16.5 公顷土地，用于生产以 AI 应用为主的高性能封装基板。IBIDEN 是英伟达近期公布的多家供应链合作伙伴之一。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;封装基板是 AI 算力供应链的关键瓶颈环节，此次扩产反映上游产能布局与英伟达供应链动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/442.htm">IT之家 · IT业界</source>
-<category>封装基板</category>
-<category>算力供应链</category>
-<category>英伟达</category>
-<category>日本</category>
-</item>
-<item><title>火山引擎发布 Seed Audio 1.5 支持视频参考与音频分轨</title><link>https://www.ithome.com/1/034/440.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/440.htm</guid>
-<pubDate>Mon, 30 Nov 2026 15:15:38 +0800</pubDate>
-<description>&lt;p&gt;字节跳动火山引擎推出新一代音频创作模型 Seed Audio 1.5，首次将输入扩展到视频，模型可直接理解画面与叙事意图来生成音频。单次生成时长从约 2 分钟提升至 6 分钟，最多支持 6 个声音参考，并支持人声、音乐、音效分轨输出以对接专业混音流程。模型已登陆即梦、剪映等应用，API 将于本周上线火山方舟，同时支持 30 个语种的视频翻配。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全模态音频生成首次引入视频参考并支持分轨输出，直接改变视频创作与配音工作流。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 74/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/440.htm">IT之家 · 智能时代</source>
-<category>音频生成</category>
-<category>多模态</category>
-<category>火山引擎</category>
-<category>字节跳动</category>
-</item>
-<item><title>中国电信天翼云与无问芯穹合资成立翼芯智能</title><link>https://www.qbitai.com/2026/11/513872.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/11/513872.html</guid>
-<pubDate>Mon, 30 Nov 2026 15:03:30 +0800</pubDate>
-<description>&lt;p&gt;中国电信天翼云与无问芯穹合资设立的北京翼芯智能科技有限公司于 11 月 26 日正式揭牌，定位为推理技术服务提供商。新公司将围绕国产芯片适配、推理性能调优与标准化服务机制，把项目级优化经验沉淀为可复用的推理引擎能力，以提升国产算力在推理场景下的吞吐效率并降低大模型落地成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;运营商云与 AI 基础设施厂商以合资实体推进国产推理引擎落地，是国产算力生态机制化合作的重要信号。&lt;/p&gt;&lt;p&gt;量子位官网 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/11/513872.html">量子位官网</source>
-<category>算力基础设施</category>
-<category>国产芯片</category>
-<category>推理优化</category>
-<category>中国电信</category>
-<category>无问芯穹</category>
-</item>
-<item><title>阿申布伦纳押注 SK 海力士为强化学习时代英伟达</title><link>https://www.ithome.com/1/034/434.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/434.htm</guid>
-<pubDate>Mon, 30 Nov 2026 15:00:33 +0800</pubDate>
-<description>&lt;p&gt;前 OpenAI 研究员阿申布伦纳旗下对冲基金 Situational Awareness 将 SK 海力士列为成立之初最大持仓，认为强化学习与长时程智能体将推高存储器需求增速超过 AI 芯片，SK 海力士有望成长为比肩英伟达的半导体巨头。该基金 2024 年 11 月以约 18 万韩元建仓，股价一度涨至约 16 倍后回落约三分之二，其判断被部分分析人士认为过于乐观。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以知名 AI 多头视角给出存储器需求超过算力的投资逻辑，是观察 AI 基础设施瓶颈迁移的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/434.htm">IT之家 · 智能时代</source>
-<category>AI 投资</category>
-<category>存储器</category>
-<category>SK 海力士</category>
-<category>强化学习</category>
-<category>算力基础设施</category>
-</item>
-<item><title>韩国拟将互联网日志保存期延长至 1 年以打击 AI 作弊</title><link>https://www.ithome.com/1/034/432.htm</link><guid isPermaLink="true">https://www.ithome.com/1/034/432.htm</guid>
-<pubDate>Mon, 30 Nov 2026 14:57:30 +0800</pubDate>
-<description>&lt;p&gt;韩国科学技术情报通信部正研究修订《通信秘密保护法实施令》，拟将互联网日志与接入位置记录的保存期限从 3 个月延长至 1 年，以便在高考等考试后追查利用 AI 解题的作弊行为。该措施仍处于意见收集阶段，尚未确定推进，法律界质疑为防范 AI 作弊而留存全体国民一年上网记录并不合理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 应用引发的监管与隐私边界议题，涉及具体立法动向与法律争议，值得关注 AI 治理的读者了解。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/034/432.htm">IT之家 · IT业界</source>
-<category>AI 治理</category>
-<category>隐私监管</category>
-<category>韩国</category>
 </item>
 </channel>
 </rss>
