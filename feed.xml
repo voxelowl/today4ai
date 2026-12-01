@@ -1,8 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 01:34:13 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 02:19:21 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Google Reportedly Plans to Turn Search Into a Personal AI Agent</title><link>https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/</link><guid isPermaLink="true">https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/</guid>
+<pubDate>Wed, 02 Dec 2026 02:19:21 +0800</pubDate>
+<description>&lt;p&gt;According to Business Insider, Google Search head Liz Reid outlined an internal strategy to evolve Search from a retrieval engine into a personal AI agent for 2027 and beyond, capable of advising, planning, sending emails, shopping, and calling businesses, with Discover also AI-driven. Reaching that goal requires tightly linking Search, Gemini, Chrome, Android, Workspace, Drive, and Wallet plus far more consented personal context; Google declined to comment.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌拟将搜索升级为个人 AI 智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是谷歌搜索核心产品路线向智能体形态转向的重要信号，涉及 Gemini 生态与个人数据边界，值得持续关注。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/">The Decoder</source>
+<category>智能体</category>
+<category>谷歌搜索</category>
+<category>Gemini</category>
+<category>产品战略</category>
+</item>
+<item><title>ScaleDown Launches Task-Specific Constrained Decoding Models</title><link>https://x.com/rohanpaul_ai/status/2127826701321412762</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127826701321412762</guid>
+<pubDate>Wed, 02 Dec 2026 02:06:33 +0800</pubDate>
+<description>&lt;p&gt;ScaleDown launched a lineup of Constrained Decoding Models (CDMs), each trained for a single routine task such as classification or invoice reading, with the decoder restricted to emitting only task-legal outputs so downstream code can branch on the string directly. On its own benchmark against eight popular LLMs, its Classify model was 52x cheaper and 9% more accurate than the average. The company also announced a $5M pre-seed round led by Menlo Ventures.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ScaleDown 推出任务专用约束解码模型 成本降 52 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;任务专用小模型替代通用大模型做常规调用的路线，附带成本与准确率对比数据，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127826701321412762">Rohan Paul (@rohanpaul_ai)</source>
+<category>任务专用模型</category>
+<category>约束解码</category>
+<category>推理成本</category>
+<category>融资</category>
+</item>
+<item><title>Amazon Releases Ergo, Its First Open-Weight Model at 1.1T Parameters</title><link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</guid>
+<pubDate>Wed, 02 Dec 2026 01:52:57 +0800</pubDate>
+<description>&lt;p&gt;Amazon unveiled Ergo, its first internally developed open-weight model with 1.1 trillion parameters, purpose-built for long-horizon agentic tasks and servable via SGLang and vLLM. Tightly coupled to Amazon&amp;#x27;s own silicon, it delivers over 400 output tokens per second on Trainium3 via Bedrock, with a turbo mode reaching 2,200 tokens per second. The move aims to cut costs through model-hardware co-design, though ease of use outside AWS infrastructure remains unclear.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊发布首个开放权重模型 Ergo 1.1 万亿参数&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊首次入局开放权重模型，万亿参数加软硬协同的性能主张，对开源生态与算力格局均有实质影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Hacker News AI</source>
+<category>大模型</category>
+<category>开源权重</category>
+<category>亚马逊</category>
+<category>算力</category>
+</item>
+<item><title>Developer Shares AI-Assisted PR Review Workflow as 24 Pull Requests Pile Up</title><link>https://x.com/dotey/status/2127822161507459184</link><guid isPermaLink="true">https://x.com/dotey/status/2127822161507459184</guid>
+<pubDate>Wed, 02 Dec 2026 01:48:30 +0800</pubDate>
+<description>&lt;p&gt;Developer Bao Yu shared an AI-assisted workflow for handling GitHub PRs and Issues: first judge whether the problem is worth solving, then have the AI propose its own implementation, compare it against the PR&amp;#x27;s changes, and route the PR into one of three outcomes—merge directly, merge then follow up, or close and reimplement while crediting the author as co-author. After 24 new PRs arrived in a single night, even AI-assisted review proved unmanageable, so he temporarily disabled PRs and now implements most changes from Issues himself.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;一晚上 24 个 PR 涌来 开发者分享 AI 辅助审阅流程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一套可直接复用的 AI 辅助代码审阅与 PR 分流实践流程，对维护开源项目的开发者有参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 42/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2127822161507459184">宝玉 (@dotey)</source>
+<category>AI 编程</category>
+<category>代码审阅</category>
+<category>开源协作</category>
+<category>GitHub</category>
+</item>
+<item><title>Obvious Launches Autonomous Coding Platform with $1M Insured AI Code Approval</title><link>https://x.com/rohanpaul_ai/status/2127819052974498155</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127819052974498155</guid>
+<pubDate>Wed, 02 Dec 2026 01:36:09 +0800</pubDate>
+<description>&lt;p&gt;Obvious launched a software factory platform where AI agents write, test and approve code for release under user-defined rules, with no human reviewer, attaching recordings, test results and risk reports to each change. The approval mark, called the Obvious Seal, is backed by insurer Corgi with up to $1M in liability coverage, marking the first time AI-approved code has been insured this way.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Obvious 推出自主编程平台 代码由 AI 审批并获百万美元保险&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次有保险机构为 AI 自主审批的代码承保，是智能体接管软件交付链路的关键商业化信号。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2127819052974498155">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>AI 编程</category>
+<category>保险</category>
+<category>软件工程</category>
+</item>
 <item><title>Meta Launches $299 Muse Charm AI Wearable Gadget</title><link>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</link><guid isPermaLink="true">https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</guid>
 <pubDate>Wed, 02 Dec 2026 01:34:13 +0800</pubDate>
 <description>&lt;p&gt;Meta has unveiled the Muse Charm, a $299 AI gadget that can be ordered now via its Muse AI agent and hits Meta stores Thursday. The screen-equipped device with front and rear cameras lets users chat with the Muse AI agent without a phone, bundles 12 months of Verizon 5G, and offers up to 24 hours of battery life.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 推出 299 美元 Muse Charm AI 随身设备&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Meta 将 AI 智能体落地为独立硬件的具体产品发布，定价、渠道与联网方案均已明确，值得关注 AI 硬件形态演进。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -28,6 +73,25 @@
 <category>开源模型</category>
 <category>网络安全</category>
 <category>生态合作</category>
+</item>
+<item><title>DeepMind Open-Sources CellGemma to Predict Cellular Drug Responses</title><link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
+<pubDate>Wed, 02 Dec 2026 01:06:27 +0800</pubDate>
+<description>&lt;p&gt;Google DeepMind released CellGemma, an open foundation model that predicts how human cells respond to candidate treatments, enabling local virtual screening of thousands of drugs and gene targets. With academic partners, it identified candidate drugs that sensitize resistant tumor cells to CAR T immunotherapy, a finding verified in the lab.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 开源 CellGemma 预测细胞药物反应&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源细胞响应基础模型并完成 CAR T 耐药逆转的实验室验证，是 AI for Science 的实质进展。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Hacker News AI</source>
+<category>AI for Science</category>
+<category>开源模型</category>
+<category>药物发现</category>
+<category>CAR T</category>
+</item>
+<item><title>Astral Ships ty 1.0 With 24x Faster Python Type Checking</title><link>https://astral.sh/blog/ty-1.0</link><guid isPermaLink="true">https://astral.sh/blog/ty-1.0</guid>
+<pubDate>Wed, 02 Dec 2026 00:55:20 +0800</pubDate>
+<description>&lt;p&gt;Astral has released ty 1.0, a Rust-based Python type checker and language server positioned as a faster alternative to mypy, Pyright and Pyrefly. ty is now the default and most widely deployed type checker at OpenAI, covering millions of lines of critical Python, with a median 24x speedup and 73% lower peak memory after migration. Astral says it is ready for production use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Astral 发布 ty 1.0 类型检查提速 24 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Rust 重写的类型检查器进入 1.0 并在 OpenAI 大规模落地，性能与内存数据具体，对 Python 工程链路有直接替换价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
+<source url="https://astral.sh/blog/ty-1.0">Hacker News AI</source>
+<category>开发者工具</category>
+<category>Python</category>
+<category>类型检查</category>
+<category>Rust</category>
+<category>Astral</category>
 </item>
 <item><title>OpenAI and AWS Expand Partnership with Cyber Models on Bedrock</title><link>https://openai.com/index/openai-aws-reinvent-2026</link><guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
 <pubDate>Wed, 02 Dec 2026 00:30:00 +0800</pubDate>
@@ -155,27 +219,27 @@
 <category>AI 应用</category>
 <category>微生物组</category>
 </item>
-<item><title>AWS Brings Anthropic Claude On-Premises for the First Time</title><link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+<item><title>AWS 首次支持在企业本地部署 Claude</title><link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
 <pubDate>Tue, 01 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;At AWS re:Invent, AWS and Anthropic announced that enterprises can run Claude inside their own data centers for the first time via AI Factories and Bedrock, alongside a new Claude Managed Agents for Amazon Bedrock service. The offering relies on Nitro v7 workload isolation so that neither AWS nor Anthropic can access prompts, outputs, or uploaded files, addressing compliance needs in heavily regulated industries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 首次支持在企业本地部署 Claude&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次进入企业本地数据中心，直接改变强监管行业的部署与合规路径。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS 在 re:Invent 大会上宣布，企业客户首次可以通过 AI Factories 与 Bedrock 在自有数据中心运行 Claude，并同步推出 Claude Managed Agents for Amazon Bedrock。该方案依托 Nitro v7 实现工作负载隔离，使 AWS 与 Anthropic 均无法获取提示词、输出与上传文件等数据，从而满足强监管行业的合规要求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次进入企业本地数据中心，直接改变强监管行业的部署与合规路径。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch AI</source>
 <category>AWS</category>
 <category>Anthropic</category>
 <category>本地部署</category>
 <category>企业合规</category>
 </item>
-<item><title>Huawei HarmonyOS 7 AI Quick Bar Expands to Foldables and Tablets</title><link>https://www.ithome.com/1/035/336.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/336.htm</guid>
+<item><title>华为 HarmonyOS 7 AI 快捷栏适配折叠屏与平板</title><link>https://www.ithome.com/1/035/336.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/336.htm</guid>
 <pubDate>Tue, 01 Dec 2026 21:51:12 +0800</pubDate>
-<description>&lt;p&gt;Huawei&amp;#x27;s HarmonyOS 7 AI Quick Bar is set to roll out broadly this month across 8GB-memory phones, foldables and tablets. On wide-screen devices the bar defaults to the lower-right of the home screen without taking extra space, and users can reposition or disable it in Settings.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华为 HarmonyOS 7 AI 快捷栏适配折叠屏与平板&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;鸿蒙系统级 AI 入口向折叠屏与平板扩展，反映端侧 AI 交互形态的落地进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;华为 HarmonyOS 7 的 AI 快捷栏功能将于本月大规模推送，覆盖 8GB 内存手机、折叠屏与平板设备。折叠屏和平板上的快捷栏默认位于桌面底部区域右侧，不额外占用桌面空间，用户可在设置中调整位置或关闭。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;鸿蒙系统级 AI 入口向折叠屏与平板扩展，反映端侧 AI 交互形态的落地进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/035/336.htm">IT之家 · 智能时代</source>
 <category>华为</category>
 <category>HarmonyOS</category>
 <category>端侧 AI</category>
 <category>折叠屏</category>
 </item>
-<item><title>Fake Meta Ads Manager Apps Pass App Store Review and Land Apple&#x27;s Top Ad Slot</title><link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link><guid isPermaLink="true">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
+<item><title>仿冒 Meta 广告管理应用通过审核并登上苹果搜索广告位</title><link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link><guid isPermaLink="true">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
 <pubDate>Tue, 01 Dec 2026 21:36:15 +0800</pubDate>
-<description>&lt;p&gt;A security researcher found 19 fake Meta Ads Manager apps that passed App Store review within 12 days by posing as quote, ledger and map tools, then switched to a Meta-branded shell that opens Facebook&amp;#x27;s real login and harvests the session. Two of them held Apple&amp;#x27;s top paid search slot ahead of Meta&amp;#x27;s genuine app, and Apple had already received a detailed report on the same scheme in July 2025 but only removed apps one at a time.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;仿冒 Meta 广告管理应用通过审核并登上苹果搜索广告位&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 App Store 审核机制与搜索广告位被系统性滥用的真实案例，对平台安全与广告生态有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;安全研究者发现，19 款仿冒 Meta Ads Manager 的应用在 12 天内陆续上架 App Store，并以“报价工具”“店铺账本”等名义通过审核，打开后伪装成 Meta 官方应用，在应用内打开 Facebook 真实登录页并窃取登录会话。其中两款还占据苹果搜索广告首位，排在 Meta 正版应用之前；研究者早在 2025 年 7 月就提交过同类报告，苹果当时仅逐个下架，未做系统性处置。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 App Store 审核机制与搜索广告位被系统性滥用的真实案例，对平台安全与广告生态有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 72/100&lt;/p&gt;</description>
 <source url="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/">Hacker News AI</source>
 <category>应用商店安全</category>
 <category>钓鱼攻击</category>
@@ -183,97 +247,22 @@
 <category>Meta</category>
 <category>广告生态</category>
 </item>
-<item><title>Yingmou Hyper3D Adds Smart Low-Poly and Auto-Rigging Tools</title><link>https://www.qbitai.com/2026/12/514272.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/514272.html</guid>
+<item><title>影眸 Hyper3D 上线智能低模与自动绑定功能</title><link>https://www.qbitai.com/2026/12/514272.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/514272.html</guid>
 <pubDate>Tue, 01 Dec 2026 21:33:08 +0800</pubDate>
-<description>&lt;p&gt;Yingmou Hyper3D launched Low-Poly smart mesh decimation and Rigging auto-skeleton features, letting creators slim million-face models and auto-rig characters, with natural-language bone editing. The update closes the post-processing gap between AI-generated 3D assets and engine-ready game characters, cutting asset production costs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;影眸 Hyper3D 上线智能低模与自动绑定功能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 3D 工具链向绑定与拓扑等后处理环节延伸，对游戏与动画开发者有直接实用价值。&lt;/p&gt;&lt;p&gt;量子位官网 · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;影眸 Hyper3D 推出 Low-Poly 智能低模生成与 Rigging 智能绑定两项功能，可将百万面高模一键减面并自动绑骨，还支持用自然语言增删骨骼。这填补了 AI 生成 3D 资产到游戏引擎可用角色之间的后处理缺口，降低游戏与动画资产制作成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 3D 工具链向绑定与拓扑等后处理环节延伸，对游戏与动画开发者有直接实用价值。&lt;/p&gt;&lt;p&gt;量子位官网 · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/514272.html">量子位官网</source>
 <category>AI 3D</category>
 <category>影眸科技</category>
 <category>游戏开发</category>
 <category>智能绑定</category>
 </item>
-<item><title>OpenAI Struggles to Close $20 Billion Round as Investors Balk at Valuation</title><link>https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</link><guid isPermaLink="true">https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</guid>
+<item><title>OpenAI 200 亿美元融资遇阻 估值与 135 亿美元亏损引分歧</title><link>https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</link><guid isPermaLink="true">https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</guid>
 <pubDate>Tue, 01 Dec 2026 21:29:36 +0800</pubDate>
-<description>&lt;p&gt;OpenAI is struggling to close a $20 billion funding round as investors push back on its valuation and a $13.5 billion loss. The difficulty follows an earlier round in which it raised only $11 billion of a $30 billion target, signaling cooling appetite among large investors for AI assets and raising questions about the capital sustainability of leading model developers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 200 亿美元融资遇阻 估值与 135 亿美元亏损引分歧&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型公司融资受阻，直接反映 AI 资本周期与估值逻辑的变化。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 的 200 亿美元融资轮进展不顺，投资者对其估值水平与 135 亿美元亏损规模存在明显分歧，认购意愿不足。此前该公司的 300 亿美元目标仅募得 110 亿美元，显示大型投资机构对 AI 资产的热情正在降温。这一动向是观察头部大模型公司资本可持续性的关键信号。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型公司融资受阻，直接反映 AI 资本周期与估值逻辑的变化。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/">The Decoder</source>
 <category>融资</category>
 <category>OpenAI</category>
 <category>产业动向</category>
-</item>
-<item><title>France&#x27;s Quandela Raises €130M to Scale Quantum Chip Production</title><link>https://www.ithome.com/1/035/324.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/324.htm</guid>
-<pubDate>Tue, 01 Dec 2026 21:05:30 +0800</pubDate>
-<description>&lt;p&gt;French photonic quantum computing firm Quandela has raised €130 million, with new investors including LC Capital, Firgun Ventures and Equans joining existing backers such as Bpifrance. The funds will mainly scale industrial production of semiconductor components from thousands to hundreds of thousands per year and advance fault-tolerant quantum computer R&amp;amp;D. Quandela has deployed five quantum computers and plans a new cleanroom in Munich by mid-2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;法国 Quandela 融资 1.3 亿欧元扩产量子芯片&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;欧洲量子计算硬件赛道的重要融资，涉及明确的产能扩张与量产路线图。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/324.htm">IT之家 · IT业界</source>
-<category>量子计算</category>
-<category>融资</category>
-<category>光子量子</category>
-<category>欧洲</category>
-</item>
-<item><title>OceanBase Seeks Over $550M First Round to Build Global AI Data Infra</title><link>https://www.ithome.com/1/035/320.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/320.htm</guid>
-<pubDate>Tue, 01 Dec 2026 20:58:04 +0800</pubDate>
-<description>&lt;p&gt;OceanBase&amp;#x27;s first funding round is expected to exceed RMB 4 billion, potentially setting a record for China&amp;#x27;s database sector, with details to be disclosed in January. CEO Yang Bing told staff the company will evolve from a world-class database into a global AI Data Infra provider, guided by four principles: lake-warehouse integration, multi-model fusion, agent-friendliness and open source.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OceanBase 首轮融资超 40 亿元 剑指全球化 AI 数据基础设施&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产数据库龙头以超 40 亿元融资转向 AI 数据基础设施，是观察 AI 数据底座竞争格局的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/320.htm">IT之家 · 智能时代</source>
-<category>数据库</category>
-<category>融资</category>
-<category>AI 基础设施</category>
-<category>OceanBase</category>
-</item>
-<item><title>ByteDance&#x27;s Doubao Work Offers Free Six-Month Membership to Medical Staff</title><link>https://www.ithome.com/1/035/316.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/316.htm</guid>
-<pubDate>Tue, 01 Dec 2026 20:43:11 +0800</pubDate>
-<description>&lt;p&gt;Doubao Work launched a medical-staff program granting doctors and nurses nationwide a free six-month medical membership, alongside a dedicated doctor workspace covering evidence-based clinical queries, literature search, teaching and research, and patient education. The company says it is building authoritative medical databases with partners including the Chinese Medical Association Publishing House and People&amp;#x27;s Medical Publishing House.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;豆包工作向全国医护免费发放 6 个月会员&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生产力产品面向垂直专业人群的落地推广，附带专业数据库合作信息，但缺乏具体技术参数与可验证效果。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/316.htm">IT之家 · 智能时代</source>
-<category>豆包工作</category>
-<category>医疗 AI</category>
-<category>垂直落地</category>
-<category>字节跳动</category>
-</item>
-<item><title>DeepSeek 开源昇腾生产级推理代码 首字时延 277ms</title><link>https://www.ithome.com/1/035/314.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/314.htm</guid>
-<pubDate>Tue, 01 Dec 2026 20:35:48 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化了核心算子、通信与内存管理、推理流程与任务调度。官方称其在昇腾上达到全球第一梯队低延迟与经济性，并已在生产环境承接 DeepSeek V4.1 Flash 的大规模流量。实测在 98K 输入长度下 P50 首字时延 277ms、单流输出 138 Tokens/s，每卡每小时收入 118 元。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力上首个公开的生产级大模型推理开源实现，兼具技术增量与产业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 88/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/314.htm">IT之家 · 智能时代</source>
-<category>开源</category>
-<category>推理优化</category>
-<category>国产算力</category>
-<category>DeepSeek</category>
-<category>昇腾</category>
-</item>
-<item><title>Codex 新增浏览器与桌面控制 可自主构建并测试 Web 应用</title><link>https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</link><guid isPermaLink="true">https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</guid>
-<pubDate>Tue, 01 Dec 2026 20:28:12 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 为 Codex 加入浏览器与桌面控制能力，使其能在 Codex Cloud 的虚拟机内自主构建、运行并测试 Web 应用，任务在用户关闭笔记本后仍持续执行。用户可实时观看执行过程、通过私有预览链接试用成品，或直接 SSH 登录虚拟机；Pro 与 Business 用户还可在无仓库情况下创建标准环境。该能力并非适用于所有云端任务，且已扩展支持 GitLab 与 GitHub Enterprise Cloud 仓库。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;编码智能体从生成代码迈向自主运行与验证，是智能体工程闭环的关键一步。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/">The Decoder</source>
-<category>智能体</category>
-<category>OpenAI</category>
-<category>编程工具</category>
-<category>云端开发</category>
-</item>
-<item><title>Mistral 发布 Voxtral Transcribe 3 语音识别模型</title><link>https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/</link><guid isPermaLink="true">https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/</guid>
-<pubDate>Tue, 01 Dec 2026 20:00:23 +0800</pubDate>
-<description>&lt;p&gt;Mistral 发布 Voxtral Transcribe 3 与 Realtime 3 语音识别模型家族，在转录与说话人分离任务上取得领先成绩，覆盖 50 多种语言。文章披露了架构与训练方法，开源了多语言文本规范化器，并指出传统基于时间戳的分离评测指标存在缺陷，转而采用基于转录的评测口径。此外还给出关键词与自由文本上下文偏置以及面向智能体应用的轮次结束检测结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部开源模型厂商发布语音识别新模型并公开架构、评测方法与开源组件，对多语言 ASR 与智能体语音交互有直接参考价值。&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态 · llm · signal 74/100&lt;/p&gt;</description>
-<source url="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Mistral AI 官方动态</source>
-<category>语音识别</category>
-<category>Mistral</category>
-<category>多语言</category>
-<category>说话人分离</category>
-<category>开源</category>
-</item>
-<item><title>英伟达预告 Nemotron 4 Super 开源模型 吞吐量提升 5 倍</title><link>https://www.ithome.com/1/035/306.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/306.htm</guid>
-<pubDate>Tue, 01 Dec 2026 19:50:28 +0800</pubDate>
-<description>&lt;p&gt;英伟达在 GTC 大会上宣布扩展开源模型阵容，Nemotron 4 系列首款模型 Nemotron 4 Super 将于 2027 年初发布，主打长时间运行的编程与企业知识工作智能体，Token 吞吐量最高提升 5 倍并保持前沿级准确率。该系列由英伟达与 Mistral、Perplexity、Databricks 等 Nemotron Coalition 伙伴共同开发，后续还将推出 Ultra 与 Lightning 规格；同时公布的 80 亿参数 Nemotron 3.5 Decision 计划于 12 月中旬上线，用于多智能体工作流中的快速决策。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达开源模型路线图的关键节点，明确了面向智能体负载的规格划分与吞吐量目标，但发布时间在两年后且缺少具体参数。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/306.htm">IT之家 · 智能时代</source>
-<category>英伟达</category>
-<category>开源模型</category>
-<category>智能体</category>
-<category>GTC</category>
-</item>
-<item><title>Valve 因 AI 生成内容激增取消 2027 年 2 月 Steam Next Fest</title><link>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</link><guid isPermaLink="true">https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</guid>
-<pubDate>Tue, 01 Dec 2026 19:48:41 +0800</pubDate>
-<description>&lt;p&gt;Valve 宣布取消原定 2027 年 2 月举办的 Steam Next Fest，原因是游戏及相关内容提交量大幅增加，审核流程不堪重负。Valve 表示将集中精力改进构建审核与 Steam Direct 入驻流程，力争 2027 年 6 月的 Next Fest 如期顺利举行。此前已有独立开发者反映因审核延迟而错过既定发售日期。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 生成内容泛滥正实质冲击平台审核与独立游戏生态，是观察 AI 对内容平台治理影响的标志性事件。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">The Verge AI</source>
-<category>Steam</category>
-<category>Valve</category>
-<category>独立游戏</category>
-<category>AI 生成内容</category>
-<category>平台治理</category>
 </item>
 </channel>
 </rss>
