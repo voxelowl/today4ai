@@ -51,6 +51,14 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 
 该指数的推出为模型安全对齐提供了可追踪的第三方基准，有望推动行业在安全与效用之间寻求更透明的平衡，并对开发者选型与监管评估产生实质影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>百度开源文心 Unlimited SVG 模型 照片一键转可编辑矢量图</title><link>https://todayforai.com/en/story/story-aa6cc34c-6e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aa6cc34c-6e3</guid>
+<pubDate>Tue, 01 Dec 2026 17:25:58 +0800</pubDate>
+<description>&lt;p&gt;百度文心多模态团队近日开源了专用矢量图形模型 Unlimited SVG，能够将照片、截图、户型图、零件图等普通位图逐步还原为可编辑的 SVG 代码。该模型基于 DeepSeek-OCR 构建，采用 MoE 架构，总参数约 3B，但每词元仅激活约 0.5B，实现了极低的推理成本。通过 DeepEncoder 将 2048×2048 图像压缩为 1024 个视觉词元，模型在超 1 万词元的长序列下仍能实时生成，且输出为可拆解编辑的矢量元素，放大 32 倍仍保持线条清晰。
+
+模型以 MIT 许可证发布，权重与代码已上线 Hugging Face 和 GitHub，提供 Transformers 与 vLLM 两种推理方式，并支持本地部署。多个信源一致确认其覆盖梗图、论文插图、建筑与 CAD 工程图等复杂场景，显著降低了科研与设计场景的部署门槛。
+
+这一开源举措将图像转矢量这一专业能力下放至消费级硬件，有望大幅提升设计师、工程师和科研人员的工作效率，同时推动矢量图形生成领域的生态发展，为多模态模型在垂直场景的落地提供了新范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>英伟达发布 GeoNeMo 开源工具包加速地理空间智能体开发</title><link>https://todayforai.com/en/story/story-0ade5668-1ca</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0ade5668-1ca</guid>
 <pubDate>Tue, 01 Dec 2026 18:15:48 +0800</pubDate>
 <description>&lt;p&gt;英伟达在 GTC 华盛顿站发布开源工具包 GeoNeMo，帮助开发者构建地理空间基础模型与智能体，把卫星观测转化为可执行洞察的时间从数小时甚至数天大幅压缩。该工具包集成智能体技能与工具、cuGeo 与 cuRF 加速库、参考设计及模型微调工具，AWS、Esri、Cesium、Planet Labs 等厂商正探索基于 GPU 加速的部署与卫星数据工作流。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;NVIDIA Blog&lt;/p&gt;</description>
@@ -66,14 +74,6 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 技术层面，新版完全重写智能体窗口，响应速度提升 3 倍（官方称 3 至 10 倍），内存占用更低，长会话切换近乎即时。终端应用支持 Anthropic 与 Google 模型、并行 agent 工作流与动态记忆。新增多人协作项目、托管应用部署、智能体开发套件及本地/云端计算机使用能力。Slack 与 GitHub 中的 Cursor 用户需在 12 月 7 日起迁移至 Build。
 
 此次整合标志着 SpaceXSI 在 AI 编程赛道完成关键品牌统一，通过 Grok Build 构建从 IDE 到智能体优先的全栈开发平台。对开发者而言，工具链的连续性与多模型支持得以保留，但品牌迁移与功能整合将带来短期适应成本。长期看，此举可能加剧与 GitHub Copilot、Codex 等产品的竞争，推动 AI 编程工具向智能体协作与云端托管方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>字节 Seed Audio 1.5 发布 支持视频参考与六分钟音频生成</title><link>https://todayforai.com/en/story/story-37028cc1-b4e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37028cc1-b4e</guid>
-<pubDate>Tue, 01 Dec 2026 10:05:34 +0800</pubDate>
-<description>&lt;p&gt;字节跳动火山引擎正式发布新一代多模态音频生成模型 Seed Audio 1.5，首次将视频参考输入纳入模型能力，单次音频生成时长从约 2 分钟跃升至最长 6 分钟，并支持最多 6 个声音参考与多轨分离输出。该模型已登陆即梦、剪映等应用，API 将于本周上线火山方舟，同时支持 30 个语种的视频翻配。
-
-综合官方信源与媒体报道，Seed Audio 1.5 将文本、音频与视频参考统一到同一多模态架构中，可依据画面内容与叙事意图生成对白、音效及完整配乐，并支持单次请求最多六段音频输入，实现对声音编排与时间对齐的更精细控制。多轨分离能力允许人声、音乐、音效独立输出，直接对接专业混音流程，适配影视、广告、有声书与播客等制作场景。官方同时坦承，跨模态对齐一致性、长音频质量与多轨分离效果仍有待继续优化。
-
-此次发布标志着音频生成模型从纯文本驱动迈向视频驱动的多模态创作，显著降低了视频配乐与配音的制作门槛。6 分钟级生成时长与专业分轨输出直击后期制作痛点，有望重塑影视、广告及短视频内容生产流程，并进一步巩固字节在 AI 音频赛道的生态布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态, IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
