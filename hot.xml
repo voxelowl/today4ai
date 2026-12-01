@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 04:34:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 05:31:12 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
@@ -27,6 +27,14 @@ Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Pr
 
 Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
+<pubDate>Wed, 02 Dec 2026 05:27:03 +0800</pubDate>
+<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体编程场景设计。该模型允许商用与再分发，支持自托管、微调，并可通过 SGLang 和 vLLM 部署。在七项编程基准测试中，Ergo 位列美国开源权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Opus 5.5 与 GPT-6 Astra。
+
+Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精度权重，同时发布了 3B 的特征抽取模型 Ergo-dspark。该模型深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式可达 2200 token/秒，旨在通过软硬协同降低推理成本。不过，初期在非 AWS 基础设施上的易用性尚不明确。
+
+亚马逊此举标志着其正式加入超大开放权重模型竞争，以开放权重保护企业数据并回馈客户。Ergo 的发布可能改变开源模型格局，推动智能体编程与长程任务应用的发展，同时加剧与 OpenAI、Anthropic 等厂商的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>谷歌 Gemini 4 Neon 首秀综合榜第 3 字节 Seedream 5.5 生图第 11</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Tue, 01 Dec 2026 21:30:26 +0800</pubDate>
 <description>&lt;p&gt;本周 AI 竞技场（Arena）第 48 周榜单迎来两位重磅新秀：谷歌 Gemini 4 Neon 首次入榜便以 1512 分并列综合榜第 3，字节跳动 Seedream 5.5 则拿下 AI 生图榜第 11 名，成为国产模型在该榜的最高位。
@@ -42,14 +50,6 @@ Gemini 4 Neon 的强势表现不仅体现在综合排名，OpenRouter 数据显�
 为配合这一调整，Anthropic 将超过 100 名从事强化学习、预训练与推理的技术人员转岗至对齐、安全、监控与防护团队。公司还利用 AI 驱动的漏洞挖掘工具在内部系统中发现并修复了逾 1.8 万个安全问题，并以自研代码替换第三方依赖，以加固模型权重安全。Amodei 同时提出五项前沿 AI 监管原则，包括强制风险评估、独立测试审计、对递归自我改进设置 60 至 90 天的速度上限，以及实验性引入新模型 14 天等待期，禁止新模型立即用于辅助研发下一代模型。
 
 这一系列动作将前沿能力扩张与安全治理、政策游说深度绑定，是头部实验室在监管压力下主动调整发布节奏的明确信号。业内普遍认为，Anthropic 的主动降速可能波及行业整体进度，并推动更多企业将安全评估内置于模型开发流程。但也有质疑声音认为，其公开表态与实际行动可能存在不一致，需持续观察后续进展。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Ars Technica AI, TechCrunch AI, Rohan Paul (@rohanpaul_ai), The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
-<pubDate>Wed, 02 Dec 2026 04:34:41 +0800</pubDate>
-<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体编程场景设计。该模型允许商用与再分发，支持自托管、微调，并可通过 SGLang 和 vLLM 部署。在七项编程基准测试中，Ergo 位列美国开源权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Opus 5.5 与 GPT-6 Astra。
-
-Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精度权重，同时发布了 3B 的特征抽取模型 Ergo-dspark。该模型深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式可达 2200 token/秒，旨在通过软硬协同降低推理成本。不过，初期在非 AWS 基础设施上的易用性尚不明确。
-
-亚马逊此举标志着其正式加入超大开放权重模型竞争，以开放权重保护企业数据并回馈客户。Ergo 的发布可能改变开源模型格局，推动智能体编程与长程任务应用的发展，同时加剧与 OpenAI、Anthropic 等厂商的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>亚马逊 AWS 推出 AI 原生办公套件 Quick 叫板微软谷歌</title><link>https://todayforai.com/en/story/story-30d5fbb5-b30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-30d5fbb5-b30</guid>
 <pubDate>Tue, 01 Dec 2026 06:51:52 +0800</pubDate>
@@ -75,13 +75,13 @@ CellGemma 的核心能力在于模拟细胞对药物扰动的反应，从而帮�
 
 CellGemma 的开源将赋能全球研究机构，使其能够在本地运行虚拟筛选，减少对大规模实验的依赖。这不仅推动了肿瘤学及更广领域的药物发现，也标志着 AI 基础模型在生物医学研究中的落地迈出关键一步。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
 </item>
-<item><title>百度开源文心 Unlimited SVG 模型 照片一键转可编辑矢量图</title><link>https://todayforai.com/en/story/story-aa6cc34c-6e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aa6cc34c-6e3</guid>
-<pubDate>Tue, 01 Dec 2026 17:25:58 +0800</pubDate>
-<description>&lt;p&gt;百度文心多模态团队近日开源了专用矢量图形模型 Unlimited SVG，能够将照片、截图、户型图、零件图等普通位图逐步还原为可编辑的 SVG 代码。该模型基于 DeepSeek-OCR 构建，采用 MoE 架构，总参数约 3B，但每词元仅激活约 0.5B，实现了极低的推理成本。通过 DeepEncoder 将 2048×2048 图像压缩为 1024 个视觉词元，模型在超 1 万词元的长序列下仍能实时生成，且输出为可拆解编辑的矢量元素，放大 32 倍仍保持线条清晰。
+<item><title>英伟达联手 SpaceX 打造太空 AI 服务器 2027 年发射</title><link>https://todayforai.com/en/story/story-af4b3cb1-88d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-af4b3cb1-88d</guid>
+<pubDate>Wed, 02 Dec 2026 05:31:12 +0800</pubDate>
+<description>&lt;p&gt;英伟达与 SpaceX 联合发布太空 AI 服务器 Kyber Galaxy，计划 2027 年由 SpaceX 火箭送入近地轨道。该系统基于 Vera Rubin NVL72 平台，集成 72 颗 Rubin GPU 与 36 颗 Vera CPU，功耗约 220 kW，算力密度与地面服务器相当，体积仅为其三分之一。单套芯片成本约 400 万美元，低于地面 NVL72 的约 780 万美元。
 
-模型以 MIT 许可证发布，权重与代码已上线 Hugging Face 和 GitHub，提供 Transformers 与 vLLM 两种推理方式，并支持本地部署。多个信源一致确认其覆盖梗图、论文插图、建筑与 CAD 工程图等复杂场景，显著降低了科研与设计场景的部署门槛。
+Kyber Galaxy 采用无缆化、抗辐射、抗单粒子翻转设计，通过液冷回路与可展开辐射器在真空中散热，由太阳能供电。该系统将服务 SpaceX 的 Starmind 计划，后者拟部署最多 100 万颗 AI 数据中心卫星，并已获 FCC 批准。SpaceX 计划每年向轨道部署约 190 亿美元芯片，以支撑该星座的构建。
 
-这一开源举措将图像转矢量这一专业能力下放至消费级硬件，有望大幅提升设计师、工程师和科研人员的工作效率，同时推动矢量图形生成领域的生态发展，为多模态模型在垂直场景的落地提供了新范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
+这一合作标志着 AI 算力正式向太空延伸，为航天生态提供了轨道计算参考架构。太空数据中心有望利用太阳能与真空散热优势，降低长期运营成本，但芯片回收与融资风险仍是挑战。若计划顺利推进，将重塑未来天基计算与卫星互联网的竞争格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
