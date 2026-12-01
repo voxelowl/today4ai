@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 05:31:12 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 06:15:33 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
@@ -10,6 +10,14 @@
 由 21 位国际密码学家组成的独立评估小组 CIRG 指出，该攻击仅在单块格维度极大时才占优，对现行 256 维参数的实际密钥破解速度远慢于经典方法，破解最小档 ML-KEM-512 需超过 2 的 1000 次方步量子运算，完全不可行。研究同时未发现更有效的经典攻击，反而巩固了非结构化格密码的理论基础。专家联合声明建议加速后量子迁移、采用最高安全参数与混合加密，并保持密码敏捷性。
 
 此次事件标志着 AI 自主产出可验证数学成果的里程碑，凸显前沿 AI 能力向密码分析领域外溢的潜力，也引发对 AI 安全风险与负责任披露机制的讨论。尽管当前无现实威胁，但长期来看，AI 驱动的密码分析可能改变后量子密码标准的演进节奏，推动密码学界与 AI 实验室深化协作。&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;The Verge AI, 宝玉 (@dotey), The Decoder, MIT Technology Review, 量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
+</item>
+<item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
+<pubDate>Wed, 02 Dec 2026 05:27:03 +0800</pubDate>
+<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体编程场景设计。该模型允许商用与再分发，支持自托管、微调，并可通过 SGLang 和 vLLM 部署。在七项编程基准测试中，Ergo 位列美国开源权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Opus 5.5 与 GPT-6 Astra。
+
+Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精度权重，同时发布了 3B 的特征抽取模型 Ergo-dspark。该模型深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式可达 2200 token/秒，旨在通过软硬协同降低推理成本。不过，初期在非 AWS 基础设施上的易用性尚不明确。
+
+亚马逊此举标志着其正式加入超大开放权重模型竞争，以开放权重保护企业数据并回馈客户。Ergo 的发布可能改变开源模型格局，推动智能体编程与长程任务应用的发展，同时加剧与 OpenAI、Anthropic 等厂商的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, The Decoder, Rohan Paul (@rohanpaul_ai), Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 提议为超级智能设定人类能力上限</title><link>https://todayforai.com/en/story/story-569501b9-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-569501b9-c7c</guid>
 <pubDate>Tue, 01 Dec 2026 06:45:15 +0800</pubDate>
@@ -26,14 +34,6 @@
 Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
 
 Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
-<pubDate>Wed, 02 Dec 2026 05:27:03 +0800</pubDate>
-<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体编程场景设计。该模型允许商用与再分发，支持自托管、微调，并可通过 SGLang 和 vLLM 部署。在七项编程基准测试中，Ergo 位列美国开源权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Opus 5.5 与 GPT-6 Astra。
-
-Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精度权重，同时发布了 3B 的特征抽取模型 Ergo-dspark。该模型深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式可达 2200 token/秒，旨在通过软硬协同降低推理成本。不过，初期在非 AWS 基础设施上的易用性尚不明确。
-
-亚马逊此举标志着其正式加入超大开放权重模型竞争，以开放权重保护企业数据并回馈客户。Ergo 的发布可能改变开源模型格局，推动智能体编程与长程任务应用的发展，同时加剧与 OpenAI、Anthropic 等厂商的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 Gemini 4 Neon 首秀综合榜第 3 字节 Seedream 5.5 生图第 11</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Tue, 01 Dec 2026 21:30:26 +0800</pubDate>
@@ -59,6 +59,22 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 
 此举标志着亚马逊正式进军由微软和谷歌主导的办公生产力市场，凭借 AI 原生与智能体协同的差异化定位，有望重塑办公软件竞争格局，推动行业从工具集成 AI 向 AI 驱动工作流转型。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, IT之家 · 智能时代, Hacker News AI, TechCrunch AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>Mistral 开源 1.2B 多模态嵌入模型 Clipstral</title><link>https://todayforai.com/en/story/story-9fda8af6-3f7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9fda8af6-3f7</guid>
+<pubDate>Wed, 02 Dec 2026 05:12:55 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 正式开源其首个多模态嵌入模型 Mistral Multimodal Embed（内部代号 Clipstral），以 Apache 2.0 协议在 Hugging Face 开放权重与代码。该模型拥有 12.4 亿参数，能将图像、视频与多语言文本映射到统一的 1024 维向量空间，支持跨模态检索、去重与自由分类，并可在单张 H100/H200 上本地部署。
+
+据官方与多家媒体报道，Clipstral 采用三塔架构分别处理原生分辨率图像、16 帧视频与任意长度多语言文本，在 37 项基准测试中对标 14 个开源模型。其图像检索 R@1 达 80.2、视频检索达 64.0，小幅领先 Qwen3-VL-Embedding-2B，并在 35 种以上语言上表现与英文持平。不过，模型在细粒度视觉理解与文档 OCR 任务上存在明显短板，V* 基准仅 40.3%，接近随机水平。
+
+作为 Mistral 首个开源多模态嵌入模型，Clipstral 以较小参数量实现了与更大规模模型相当的检索性能，显著降低了多模态检索系统的部署门槛。其 Apache 2.0 许可和本地部署能力将吸引开发者构建跨模态搜索、内容去重与分类应用，进一步加剧嵌入模型赛道的竞争，并推动多模态 RAG 等场景的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>谷歌解耦搜索历史与 AI 训练权限</title><link>https://todayforai.com/en/story/story-dcd26c29-fd1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dcd26c29-fd1</guid>
+<pubDate>Wed, 02 Dec 2026 06:15:33 +0800</pubDate>
+<description>&lt;p&gt;谷歌宣布将搜索历史记录与生成式 AI 训练授权拆分为两个独立开关，用户无需再为了阻止数据被用于训练而关闭整个搜索历史。这一政策推翻了今年早些时候推出的争议性设置，当时用户必须在保留搜索历史与退出 AI 训练之间二选一，引发隐私倡导组织和消费者保护律所的强烈批评。
+
+新设置将覆盖谷歌搜索、地图、购物等搜索服务，用户可在搜索服务历史页面单独管理 AI 训练权限，同时保留搜索记录。该开关将在未来数月内全球逐步上线。此前政策要求用户全有或全无地关闭搜索历史才能退出训练，电子前沿基金会等机构批评其剥夺了用户的选择权，并面临隐私侵权调查与潜在诉讼风险。
+
+此次调整标志着谷歌在用户数据控制权上的回退与细化，回应了监管与公众压力。对行业而言，科技巨头在利用用户数据训练 AI 时面临越来越大的合规与声誉挑战，谷歌此举可能为其他公司树立参考范例，推动更透明的数据使用授权机制。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, IT之家 · IT业界, Hacker News AI, Google AI Blog&lt;/p&gt;</description>
+</item>
 <item><title>Artificial Analysis 推出 AI 模型安全指数</title><link>https://todayforai.com/en/story/story-8c551e62-3b7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8c551e62-3b7</guid>
 <pubDate>Tue, 01 Dec 2026 18:09:43 +0800</pubDate>
 <description>&lt;p&gt;独立评测机构 Artificial Analysis 正式发布 AI 模型安全指数，首次提供可横向比较的第三方安全基准。该指数旨在衡量模型拒绝有害请求与正常回答无害请求之间的平衡能力，首版聚焦网络攻击、CBRNE 武器、儿童安全与自残四类普遍谴责的危害。
@@ -66,22 +82,6 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 指数由四项公开评测与自研的 AA-Safety-Adversarial 对抗测试组合而成，并配套实时排行榜。首轮结果显示，Anthropic 与 Google 的最新模型包揽前五，Claude Fable 5.2 位列第一。分析同时指出，模型在拒答率与合规率之间存在权衡，且整体上更智能的模型通常更安全，因此需结合智能指数综合解读。
 
 该指数的推出为模型安全对齐提供了可追踪的第三方基准，有望推动行业在安全与效用之间寻求更透明的平衡，并对开发者选型与监管评估产生实质影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>DeepMind 开源 CellGemma 预测细胞药物反应</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
-<pubDate>Wed, 02 Dec 2026 01:06:27 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 正式开源基础模型 CellGemma，能够预测人体细胞对候选药物的响应，并支持在本地虚拟筛选数千种药物与基因靶点。这一模型有望大幅降低药物早期发现的实验成本，加速精准医疗研究。
-
-CellGemma 的核心能力在于模拟细胞对药物扰动的反应，从而帮助研究者优先排序实验靶点。在与学术伙伴的合作中，该模型成功识别出能让耐药肿瘤细胞对 CAR-T 免疫疗法重新敏感的候选药物，并已在实验室得到验证。这证明了模型预测的实用价值，也展示了 AI 在克服肿瘤耐药性方面的潜力。
-
-CellGemma 的开源将赋能全球研究机构，使其能够在本地运行虚拟筛选，减少对大规模实验的依赖。这不仅推动了肿瘤学及更广领域的药物发现，也标志着 AI 基础模型在生物医学研究中的落地迈出关键一步。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
-</item>
-<item><title>英伟达联手 SpaceX 打造太空 AI 服务器 2027 年发射</title><link>https://todayforai.com/en/story/story-af4b3cb1-88d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-af4b3cb1-88d</guid>
-<pubDate>Wed, 02 Dec 2026 05:31:12 +0800</pubDate>
-<description>&lt;p&gt;英伟达与 SpaceX 联合发布太空 AI 服务器 Kyber Galaxy，计划 2027 年由 SpaceX 火箭送入近地轨道。该系统基于 Vera Rubin NVL72 平台，集成 72 颗 Rubin GPU 与 36 颗 Vera CPU，功耗约 220 kW，算力密度与地面服务器相当，体积仅为其三分之一。单套芯片成本约 400 万美元，低于地面 NVL72 的约 780 万美元。
-
-Kyber Galaxy 采用无缆化、抗辐射、抗单粒子翻转设计，通过液冷回路与可展开辐射器在真空中散热，由太阳能供电。该系统将服务 SpaceX 的 Starmind 计划，后者拟部署最多 100 万颗 AI 数据中心卫星，并已获 FCC 批准。SpaceX 计划每年向轨道部署约 190 亿美元芯片，以支撑该星座的构建。
-
-这一合作标志着 AI 算力正式向太空延伸，为航天生态提供了轨道计算参考架构。太空数据中心有望利用太阳能与真空散热优势，降低长期运营成本，但芯片回收与融资风险仍是挑战。若计划顺利推进，将重塑未来天基计算与卫星互联网的竞争格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
