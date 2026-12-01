@@ -67,6 +67,15 @@
 <category>推理成本</category>
 <category>融资</category>
 </item>
+<item><title>NVIDIA Vera Rubin Platform Hits General Availability on AWS</title><link>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</guid>
+<pubDate>Wed, 02 Dec 2026 02:00:22 +0800</pubDate>
+<description>&lt;p&gt;NVIDIA and AWS announced general availability of Amazon EC2 P7 UltraServers and instances built on the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, giving AWS customers accelerated compute for model training, inference and agentic AI. The two companies are also advancing software integrations for inference, accelerated data processing, enterprise agents and robotics, and AWS is exploring deployment options for the GeoNeMo geospatial agent toolkit.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达 Vera Rubin 平台在 AWS 正式可用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新一代旗舰算力平台在主流云上正式商用，直接影响训练与推理成本与供给。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · compute · signal 72/100&lt;/p&gt;</description>
+<source url="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/">NVIDIA Blog</source>
+<category>算力基础设施</category>
+<category>英伟达</category>
+<category>AWS</category>
+<category>智能体</category>
+</item>
 <item><title>Amazon Releases Ergo Model Family Scaling Up to 1.1T Parameters</title><link>https://huggingface.co/collections/Amazon-FMR/amazon-ergo</link><guid isPermaLink="true">https://huggingface.co/collections/Amazon-FMR/amazon-ergo</guid>
 <pubDate>Wed, 02 Dec 2026 01:55:56 +0800</pubDate>
 <description>&lt;p&gt;Amazon published the Amazon-Ergo collection on Hugging Face, spanning a 598B text-generation model, 1.1T-parameter bf16 and mxfp8 variants, and a 3B feature-extraction model named Ergo-dspark. The release pairs extreme parameter scale with multiple precision formats, signaling an expansion of Amazon&amp;#x27;s in-house foundation model lineup.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊发布 Ergo 系列模型 最大规模达 1.1T&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊罕见地公开 1.1T 级超大模型权重，对关注前沿基座模型与开源生态的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
@@ -75,6 +84,15 @@
 <category>亚马逊</category>
 <category>开源权重</category>
 <category>Hugging Face</category>
+</item>
+<item><title>inclusionAI Open-Sources UBTree Parallel Tree Drafting for Speculative Decoding</title><link>https://github.com/inclusionAI/ubtree</link><guid isPermaLink="true">https://github.com/inclusionAI/ubtree</guid>
+<pubDate>Wed, 02 Dec 2026 01:55:18 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI has open-sourced UBTree, which pairs a parallel unigram proposer with a learned bigram selector to build candidate token trees for speculative decoding, verified by the target model. The repo ships SpecForge training, native SGLang inference, and ready-made serving profiles for Ling-3.0-tiny, Ling-3.0-flash, and Qwen3.8-27B.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;inclusionAI 开源 UBTree 并行树草稿加速推理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可复用的投机解码草稿模型与现成部署配置，对推理加速实践者有直接参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/inclusionAI/ubtree">蚂蚁 inclusionAI 官方仓库</source>
+<category>投机解码</category>
+<category>开源模型</category>
+<category>推理加速</category>
+<category>SGLang</category>
 </item>
 <item><title>Amazon Releases Ergo, Its First Open-Weight Model at 1.1T Parameters</title><link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</guid>
 <pubDate>Wed, 02 Dec 2026 01:52:57 +0800</pubDate>
@@ -202,18 +220,18 @@
 <category>IBM Research</category>
 <category>开源</category>
 </item>
-<item><title>AI Support Startup Suspended by Anthropic Without Warning</title><link>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</link><guid isPermaLink="true">https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</guid>
+<item><title>AI 客服创企遭 Anthropic 无预警封禁模型访问</title><link>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</link><guid isPermaLink="true">https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</guid>
 <pubDate>Tue, 01 Dec 2026 23:41:50 +0800</pubDate>
-<description>&lt;p&gt;Konvo AI, a startup building AI support agents for online stores, says its access to Claude Opus 5.5 was suspended without notice during its busiest week of the year, returning only an organization-suspended error. Its inference provider&amp;#x27;s Trust &amp;amp; Safety team had earlier flagged traffic as suspected distillation, which the company denies, and it is now publicly appealing for a review channel.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 客服创企遭 Anthropic 无预警封禁模型访问&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;事件揭示大模型厂商封禁 API 访问的透明度与申诉机制缺失，对依赖第三方模型的 AI 应用开发者具有直接警示意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一家为电商提供 AI 客服代理的初创公司 Konvo AI 称，其依赖的 Claude Opus 5.5 模型在黑色星期五后最繁忙的一周被 Anthropic 无预警封禁，仅返回“该组织已被暂停”的提示。此前其推理服务商的信任与安全团队曾指控其流量疑似用于蒸馏训练，公司否认自研模型并公开请求申诉渠道。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;事件揭示大模型厂商封禁 API 访问的透明度与申诉机制缺失，对依赖第三方模型的 AI 应用开发者具有直接警示意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">Hacker News AI</source>
 <category>Anthropic</category>
 <category>API 封禁</category>
 <category>AI 客服</category>
 <category>模型蒸馏</category>
 </item>
-<item><title>Huang Defends Limited China Chip Exports in Congressional Testimony</title><link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</guid>
+<item><title>黄仁勋国会作证 主张对华芯片有限出口</title><link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</guid>
 <pubDate>Tue, 01 Dec 2026 23:10:22 +0800</pubDate>
-<description>&lt;p&gt;Nvidia CEO Jensen Huang used a five-page congressional statement to argue that limited AI chip sales to China best preserve U.S. dominance, warning that blanket restrictions hand Huawei a protected home market. He also denied allegations that Megaspeed diverted restricted Nvidia chips to China, saying the company complied with all applicable export controls.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;黄仁勋国会作证 主张对华芯片有限出口&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 算力出口管制走向的关键政策信号，直接影响全球芯片供应链与中美 AI 竞争格局。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达 CEO 黄仁勋在国会闭门听证前提交五页证词，主张在设限前提下继续对华销售 AI 芯片，认为全面限制只会让华为等中国厂商获得受保护的国内市场并做大生态。他同时否认 Megaspeed 芯片转运指控，称英伟达遵守所有适用的出口管制规定。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 算力出口管制走向的关键政策信号，直接影响全球芯片供应链与中美 AI 竞争格局。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">TechCrunch AI</source>
 <category>出口管制</category>
 <category>英伟达</category>
@@ -246,24 +264,6 @@
 <category>AI 眼镜</category>
 <category>奔驰</category>
 <category>Meta</category>
-</item>
-<item><title>GoModel 开源 AI 网关发布 镜像体积仅 23 MB</title><link>https://gomodel.enterpilot.io/</link><guid isPermaLink="true">https://gomodel.enterpilot.io/</guid>
-<pubDate>Tue, 01 Dec 2026 22:24:52 +0800</pubDate>
-<description>&lt;p&gt;GoModel 是一款用 Go 编写、MIT 许可的开源 AI 网关，对外提供兼容 OpenAI 与 Anthropic 的统一端点，内置多供应商路由、模型别名、缓存、故障转移、预算与限流、审计日志和用量统计，并以单二进制加内嵌管理面板交付。作者称其相较 LiteLLM 镜像小 17 倍、网关 p50 延迟低 26 倍，支持 38 家供应商及 Ollama、vLLM、LM Studio 等本地模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向多模型接入的轻量开源网关，直接对标 LiteLLM 并给出体积与延迟对比数据，对自建 AI 基础设施的团队有实际参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://gomodel.enterpilot.io/">Hacker News AI</source>
-<category>开源</category>
-<category>AI 网关</category>
-<category>LiteLLM</category>
-<category>Go</category>
-</item>
-<item><title>纽约时报禁用 Photoshop 2027 担忧 AI 标记影响新闻真实性</title><link>https://www.ithome.com/1/035/345.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/345.htm</guid>
-<pubDate>Tue, 01 Dec 2026 22:18:58 +0800</pubDate>
-<description>&lt;p&gt;《纽约时报》向供稿摄影师发出内部提醒，要求在执行报社任务时避免使用 Adobe Photoshop 2027（28.0.0 及后续版本），原因是该版本部分工具会以用户难以察觉的方式调用生成式 AI，并可能在照片元数据中打上 AI 编辑标记。争议焦点在于自动选区等传统工具被归入 AI 工具范畴，导致标记混乱。这反映出新闻机构在生成式 AI 渗透编辑工具后对影像真实性的合规焦虑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流新闻机构首次因 AI 标记问题公开限制特定编辑软件版本，是新闻真实性与 AI 合规交叉的标志性事件。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/035/345.htm">IT之家 · 智能时代</source>
-<category>AI 合规</category>
-<category>新闻真实性</category>
-<category>Adobe</category>
-<category>生成式 AI</category>
 </item>
 </channel>
 </rss>
