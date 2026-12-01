@@ -3,6 +3,14 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:25:16 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic 用 Claude 发现新量子算法 动摇后量子加密信心</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Tue, 01 Dec 2026 18:25:16 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，核心成果是由其尚未发布的内部研究版 Claude 模型发现的一种量子算法，该算法能在准多项式时间内求解 ML-KEM 和 ML-DSA 所依赖的部分模格问题。全部 385 个定理均通过 Lean 形式化验证，标志着 AI 首次自主产出可机器核验的数学成果。但 21 位国际密码学家组成的审查组（CIRG）评估认为，该攻击仅在格维度极大时占优，对现行 256 维参数的实际密钥，所需量子操作超过 2^1000 次，远超现实算力，因此 NIST 后量子标准目前仍然安全。
+
+研究同时覆盖攻击与加固两个方向：另外三篇论文反而强化了非结构化格密码的理论安全基础，未发现更有效的经典攻击。Anthropic 还披露 Claude 将 CPU 版大数分解软件 CADO-NFS 移植到 GPU，调度 2048 张 GPU 运行 10 天，分解了 270 位的 RSA-896，展示了 AI 在遗留代码迁移与异构算力调度上的实用价值。
+
+尽管无现实威胁，该事件仍压缩了后量子密码的理论安全边际。密码学界联合声明呼吁加速后量子迁移、采用最高安全参数与混合加密方案，并准备非格后备路线。对 AI 行业而言，这既是前沿模型能力向密码分析等敏感领域外溢的警示，也凸显了负责任披露机制与跨学科协作的重要性。&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Yuchen Jin (@Yuchenj_UW), 量子位 (微信公众号)&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 提议为超级智能设定人类能力上限</title><link>https://todayforai.com/en/story/story-569501b9-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-569501b9-c7c</guid>
 <pubDate>Tue, 01 Dec 2026 06:45:15 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 于 11 月 30 日发布由 CEO 萨姆·奥尔特曼与总裁格雷格·布罗克曼署名的立场文章，正式提议为超级智能设定相对于人类的能力上限，并允许随安全信心提升逐步放宽。公司明确承诺：宁可永不构建超级智能，也不以放弃人类对自身未来控制权的方式构建，并呼吁所有前沿实验室作出同样承诺。
@@ -10,14 +18,6 @@
 该提案包含两项核心原则：对超级智能超越人类智能的程度设置可调节上限，且在突破特定能力阈值前必须证明具备充分安全防护。OpenAI 以“困惑度”作为模型能力阈值的主要近似指标，首个阈值将聚焦可监控性。然而，与 Anthropic 数小时前发布的立法方案不同，OpenAI 未提出任何政府参与或强制执行机制，仅停留在原则性表态；其首席科学家也承认困惑度指标难以跨实验室横向对比且外部无法核验。OpenAI 自述已于 9 月暂停最强模型训练以专注安全，但未说明具体事件。
 
 此举标志着前沿 AI 实验室在安全治理话语权上的竞争加剧。OpenAI 的倡议虽呼应了 Anthropic 的放缓呼吁，却缺乏可执行路径，可能引发外界对其承诺可信度的质疑。行业影响在于，若能力上限成为共识，将重塑超级智能研发的竞争节奏与监管框架，但执行机制的缺失仍是关键短板。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Sam Altman (@sama)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 格密码研究遭 21 位密码学家评估 暂无现实威胁</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Tue, 01 Dec 2026 13:47:01 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，其中一篇由未发布的内部 Claude 模型发现一种量子算法，理论上可攻击 NIST 后量子标准 ML-KEM 与 ML-DSA 所依赖的小秩模格问题。该算法在准多项式时间内求解特定模格问题，但仅当单块格维度极大时才优于已知方法，对现行 256 维参数的实际密钥攻击效率远低于传统手段。
-
-由 21 位国际密码学家组成的密码学事件审查小组（CIRG）独立评估后认定，该攻击对真实密钥规模需超过 2^1000 次量子操作，远超现有算力，短期内不构成现实威胁。研究未发现更有效的经典攻击，反而巩固了非结构化格密码的理论基础。主要定理已形式化为 Lean 代码可供机器核验，另三篇论文亦加强了其他格加密方案。此外，Claude 还将 CPU 版大数分解软件 CADO-NFS 移植至 GPU，调度 2048 张 GPU 运行约 10 天，成功分解 270 位的 RSA-896，展示 AI 在科学代码迁移与异构算力调度上的实用价值。
-
-尽管当前无实际风险，该事件仍压缩了后量子密码的理论安全边际，密码学界建议采用混合加密方案并准备非格后备路线。同时，前沿 AI 模型自主发现密码分析算法，凸显 AI 能力向敏感领域外溢的潜在风险，也推动 AI 实验室与密码分析社区以负责任披露方式深化协作。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;The Verge AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai), The Decoder, 量子位 (微信公众号), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://todayforai.com/en/story/story-7edfa282-beb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7edfa282-beb</guid>
 <pubDate>Tue, 01 Dec 2026 07:31:33 +0800</pubDate>
@@ -34,14 +34,6 @@
 Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
 
 Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 连发四篇格密码论文 用 Claude 发现新量子算法</title><link>https://todayforai.com/en/story/story-f8c1bf32-f3b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f8c1bf32-f3b</guid>
-<pubDate>Tue, 01 Dec 2026 18:25:16 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 30 日公开四篇格密码学论文，回应此前“前沿 AI 实验室破解 RSA-2048”的传言。研究实际聚焦后量子格密码，借助尚未发布的 Claude 模型，团队发现一种理论上更快求解 ML-KEM 与 ML-DSA 所依赖部分数学难题的新量子算法。但该算法所需算力远超实际参数下的已有攻击方法，不影响现实系统安全。
-
-论文细节显示，新量子算法仅在远超现实使用的超大密钥尺寸下成立，对真实密钥尺寸反而远慢于现有方法。另外三篇论文则反向加固了另一类格密码方案的理论安全基础。Cloudflare 确认该研究纯属理论，不影响已部署密码系统的安全性，目前其 73% 的人类流量已启用后量子加密。专家认为这是密码分析领域的重要进展，但尚需时间评估其实际影响。
-
-Anthropic 建议继续推进后量子密码迁移，采用混合与敏捷架构以便快速切换。研究界警告推迟向抗量子加密迁移会延长旧系统的暴露窗口。此次成果由尚未发布的 Claude 模型辅助产出，体现了 AI 参与数学与密码学研究的路径，对后量子加密标准的演进具有参考意义。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 机器之心 (微信公众号), Yuchen Jin (@Yuchenj_UW), MIT Technology Review&lt;/p&gt;</description>
 </item>
 <item><title>亚马逊 AWS 推出 AI 原生办公套件 Quick 叫板微软谷歌</title><link>https://todayforai.com/en/story/story-30d5fbb5-b30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-30d5fbb5-b30</guid>
 <pubDate>Tue, 01 Dec 2026 06:51:52 +0800</pubDate>
@@ -74,6 +66,14 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 综合官方信源与媒体报道，Seed Audio 1.5 将文本、音频与视频参考统一到同一多模态架构中，可依据画面内容与叙事意图生成对白、音效及完整配乐，并支持单次请求最多六段音频输入，实现对声音编排与时间对齐的更精细控制。多轨分离能力允许人声、音乐、音效独立输出，直接对接专业混音流程，适配影视、广告、有声书与播客等制作场景。官方同时坦承，跨模态对齐一致性、长音频质量与多轨分离效果仍有待继续优化。
 
 此次发布标志着音频生成模型从纯文本驱动迈向视频驱动的多模态创作，显著降低了视频配乐与配音的制作门槛。6 分钟级生成时长与专业分轨输出直击后期制作痛点，有望重塑影视、广告及短视频内容生产流程，并进一步巩固字节在 AI 音频赛道的生态布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态, IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Google 放宽 Antigravity 条款 允许被 Claude Code 调用</title><link>https://todayforai.com/en/story/story-3f8b81b5-2e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3f8b81b5-2e3</guid>
+<pubDate>Tue, 01 Dec 2026 14:42:38 +0800</pubDate>
+<description>&lt;p&gt;Google 近日更新了其 AI 编程工具 Antigravity 的服务条款，明确允许 Claude Code 等外部工具将 Antigravity 作为子智能体或工具进行调用，前提是使用未修改的原版并通过官方接口。这一政策转变旨在提升工具的集成灵活性，同时划定了合规边界。
+
+根据更新后的条款，开发者可以从其他 Harness 调用 AGY Harness，实现跨工具协作。但借用 OAuth 凭据桥接调用模型、绕过工具将其作为裸模型接口、以及共享订阅等行为仍被禁止。违规后果也从终止整个 Google 账号降为仅暂停 Antigravity 使用权，用户可通过申诉恢复，且不影响其他 Google 服务。
+
+此举反映了 AI 编程工具生态日益开放的趨勢，Google 在维护平台安全的同时，试图通过放宽限制来吸引更多开发者，促进工具间的互操作性。这可能会推动形成更加协同的 AI 开发工作流，但也对平台治理提出了新的平衡要求。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
