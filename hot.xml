@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 11:33:39 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 11:43:26 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 提议为超级智能设定人类能力上限</title><link>https://todayforai.com/en/story/story-569501b9-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-569501b9-c7c</guid>
 <pubDate>Tue, 01 Dec 2026 06:45:15 +0800</pubDate>
@@ -11,13 +11,13 @@
 
 此举标志着前沿 AI 实验室在安全治理话语权上的竞争加剧。OpenAI 的倡议虽呼应了 Anthropic 的放缓呼吁，却缺乏可执行路径，可能引发外界对其承诺可信度的质疑。行业影响在于，若能力上限成为共识，将重塑超级智能研发的竞争节奏与监管框架，但执行机制的缺失仍是关键短板。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Sam Altman (@sama)&lt;/p&gt;</description>
 </item>
-<item><title>Claude 发现量子算法 动摇 NIST 后量子标准安全余量</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Tue, 01 Dec 2026 07:43:20 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 内部未发布的 Claude 模型在格密码领域取得理论突破，发现一种针对小秩模格（包括某些版本的 Ring-LWE 与 Module-LWE）的量子准多项式时间算法，而这类结构正是 NIST 后量子标准 ML-KEM 与 ML-DSA 的核心。该结果若成立，可能压缩现有后量子加密方案的理论安全边际，但并非实际攻破。
+<item><title>Anthropic 内部 Claude 发现量子算法 动摇后量子加密安全信心</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Tue, 01 Dec 2026 11:43:26 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露，其未发布的内部 Claude 模型仅通过提示词交互，发现了一种针对小秩模格的准多项式时间量子算法，该算法理论上可攻击 NIST 推广的后量子加密标准 ML-KEM 与 ML-DSA 的底层结构。消息一度被误传为“攻破抗量子加密”，但随后由 21 位密码学家组成的密码事件审查组（CIRG）澄清，现有标准并未被实际攻破。
 
-由 21 位密码学家组成的密码事件审查组（CIRG）评估认为，在真实密钥规模下，攻击所需量子操作远超 2^1000 次，对现行 256 维参数的 ML-KEM/ML-DSA 不构成现实威胁，现有加密依然安全。Anthropic 同时公开了四篇论文，其中主要定理已形式化为 Lean 代码可供机器核验，另外三篇反而加强了其他格加密的理论基础。此外，Claude 还展示了工程能力：将 CPU 版大数分解软件 CADO-NFS 移植到 GPU，调度 2048 张 GPU 运行 10 天，成功分解 270 位的 RSA-896，但未突破 RSA 数学安全性。
+核心细节显示，该量子攻击仅在结构化格单块维度极大时才占优，对现行固定 256 维参数的实际密钥，其效率远低于传统方法。CIRG 估算，即使执行超过 2^1000 次量子操作，也不足以破解最小档 ML-KEM-512，短期内无现实威胁。Anthropic 同时公开了四篇格密码论文，其中主要定理已形式化为 Lean 代码可供机器核验，另外三篇反而加强了其他格加密的理论基础。值得注意的是，Claude 的贡献在于将原本面向 CPU 的大数分解软件 CADO-NFS 移植到 GPU，并调度最多 2048 张 GPU 运行约 10 天，成功分解 270 位的 RSA-896，展示了 AI 在遗留科学代码迁移与异构算力调度上的实用价值。
 
-事件凸显前沿 AI 能力向密码分析等敏感领域外溢的潜力，也引发对 AI 辅助科学发现的讨论。密码学界肯定负责任披露，同时建议采用混合加密方案并准备非格后备路线，以分散理论风险。Anthropic 推迟下一代模型发布以降低安全风险，进一步加剧外界对 AI 安全与能力平衡的关注。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 宝玉 (@dotey), 新智元 (微信公众号), 量子位 (微信公众号), IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+尽管当前无实际风险，但该事件压缩了后量子密码的理论安全边际，可能促使密码学界加速采用混合加密方案并准备非格后备路线。同时，它也凸显了前沿 AI 能力向密码分析等敏感领域外溢的潜在风险，引发对 AI 实验室负责任披露的讨论。Anthropic 推迟下一代模型发布以降低安全威胁，进一步反映了 AI 安全与能力平衡的挑战。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), The Decoder, 量子位 (微信公众号), IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://todayforai.com/en/story/story-7edfa282-beb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7edfa282-beb</guid>
 <pubDate>Tue, 01 Dec 2026 07:31:33 +0800</pubDate>
