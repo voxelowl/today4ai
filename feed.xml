@@ -58,6 +58,15 @@
 <category>编码智能体</category>
 <category>文稿编辑</category>
 </item>
+<item><title>DeepSeek Reportedly Recruits Embodied AI Talent in Small-Scale Push</title><link>https://www.ithome.com/1/035/296.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/296.htm</guid>
+<pubDate>Tue, 01 Dec 2026 19:18:07 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek is reportedly recruiting embodied AI talent on a small scale, with roles spanning both models and robot hardware, though no such positions have appeared on its official careers page. The move aligns with Liang Wenfeng&amp;#x27;s stated AGI roadmap ending in embodied intelligence, following DeepSeek&amp;#x27;s investments in Unitree&amp;#x27;s IPO and several embodied AI startups.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek 被曝小规模招聘具身智能人才&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepSeek 从语言模型向物理 AI 延伸的路线信号，叠加其巨额融资与投资布局，值得持续关注。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/035/296.htm">IT之家 · IT业界</source>
+<category>具身智能</category>
+<category>DeepSeek</category>
+<category>人才招聘</category>
+<category>物理 AI</category>
+</item>
 <item><title>Nvidia and Cerebras Form Multi-Year Alliance for Heterogeneous AI Inference</title><link>https://www.ithome.com/1/035/216.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/216.htm</guid>
 <pubDate>Tue, 01 Dec 2026 19:07:32 +0800</pubDate>
 <description>&lt;p&gt;Nvidia and Cerebras announced a multi-year strategic partnership that pairs their accelerators with Nvidia&amp;#x27;s open-source Dynamo inference framework, splitting inference work across the most suitable silicon. Cerebras&amp;#x27; wafer-scale chips, with large SRAM, handle decode (token generation), while Nvidia superchips take prefilling (prompt processing), with both deployed in a single interconnected cluster for faster end-to-end inference. The first systems combine GB300 NVL72 with Cerebras CS-3, expanding next year to Vera Rubin NVL72 plus CS-4/CS-5, while Cerebras explores Nvidia&amp;#x27;s NVLink Fusion and MGX rack architectures.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达与 Cerebras 达成多年合作 异构推理算力组合落地&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两大加速计算厂商罕见联手做异构推理分工，为推理基础设施架构提供了新的参考路径。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
@@ -221,9 +230,9 @@
 <category>Agent</category>
 <category>模型发布</category>
 </item>
-<item><title>UK Government Weighs Restrictions on Smart Glasses Sales</title><link>https://www.ithome.com/1/035/188.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/188.htm</guid>
+<item><title>英国政府考虑限制智能眼镜销售</title><link>https://www.ithome.com/1/035/188.htm</link><guid isPermaLink="true">https://www.ithome.com/1/035/188.htm</guid>
 <pubDate>Tue, 01 Dec 2026 17:37:37 +0800</pubDate>
-<description>&lt;p&gt;The UK government is studying restrictions on smart glasses, potentially covering healthcare and education settings and sales to specific groups, amid public concern over covert filming. The Liberal Democrats went further, calling for camera-equipped smart glasses to be sold only to blind or visually impaired users, with Meta Ray-Ban among the products at the center of the debate.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英国政府考虑限制智能眼镜销售&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 可穿戴设备隐私监管走向的早期政策信号，直接影响智能眼镜品类在英国的市场准入。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英国政府正研究对智能眼镜的使用与销售施加限制，可能覆盖医疗、教育场所及特定人群，起因是民众担忧这类设备被用于隐蔽偷拍。自由民主党进一步呼吁仅允许盲人或视障人士购买带摄像头的智能眼镜，Meta Ray-Ban 等产品成为争议焦点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 可穿戴设备隐私监管走向的早期政策信号，直接影响智能眼镜品类在英国的市场准入。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/035/188.htm">IT之家 · 智能时代</source>
 <category>智能眼镜</category>
 <category>隐私监管</category>
@@ -265,15 +274,6 @@
 <category>多模态</category>
 <category>百度</category>
 <category>SVG</category>
-</item>
-<item><title>多 Agent 编排器四层架构拆解</title><link>https://x.com/dotey/status/2127694846206861746</link><guid isPermaLink="true">https://x.com/dotey/status/2127694846206861746</guid>
-<pubDate>Tue, 01 Dec 2026 17:22:36 +0800</pubDate>
-<description>&lt;p&gt;宝玉基于 Erwin 对 T3 Code 与 Orca 的拆解，把多 Agent 编排器归纳为四层：模型如何发现并调用队友（MCP 或命令行加 Skill）、队友之间如何传递消息（函数调用或信箱）、崩溃后如何恢复（事务性发件箱与派单号）、换模型后如何避免失忆（总账加书签，只补缺失轮次）。每层都没有标准答案，只有工程取舍。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把多 Agent 编排器的核心工程取舍拆成四层，对自建编排系统的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2127694846206861746">宝玉 (@dotey)</source>
-<category>多 Agent 编排</category>
-<category>Claude Code</category>
-<category>Codex</category>
-<category>开源工具</category>
 </item>
 </channel>
 </rss>
