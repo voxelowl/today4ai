@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 01 Dec 2026 11:43:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 01 Dec 2026 14:10:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 提议为超级智能设定人类能力上限</title><link>https://todayforai.com/en/story/story-569501b9-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-569501b9-c7c</guid>
 <pubDate>Tue, 01 Dec 2026 06:45:15 +0800</pubDate>
@@ -11,13 +11,13 @@
 
 此举标志着前沿 AI 实验室在安全治理话语权上的竞争加剧。OpenAI 的倡议虽呼应了 Anthropic 的放缓呼吁，却缺乏可执行路径，可能引发外界对其承诺可信度的质疑。行业影响在于，若能力上限成为共识，将重塑超级智能研发的竞争节奏与监管框架，但执行机制的缺失仍是关键短板。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Sam Altman (@sama)&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 内部 Claude 发现量子算法 动摇后量子加密安全信心</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Tue, 01 Dec 2026 11:43:26 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露，其未发布的内部 Claude 模型仅通过提示词交互，发现了一种针对小秩模格的准多项式时间量子算法，该算法理论上可攻击 NIST 推广的后量子加密标准 ML-KEM 与 ML-DSA 的底层结构。消息一度被误传为“攻破抗量子加密”，但随后由 21 位密码学家组成的密码事件审查组（CIRG）澄清，现有标准并未被实际攻破。
+<item><title>Anthropic 格密码研究遭 21 位密码学家评估 暂无现实威胁</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Tue, 01 Dec 2026 13:47:01 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，其中一篇由未发布的内部 Claude 模型发现一种量子算法，理论上可攻击 NIST 后量子标准 ML-KEM 与 ML-DSA 所依赖的小秩模格问题。该算法在准多项式时间内求解特定模格问题，但仅当单块格维度极大时才优于已知方法，对现行 256 维参数的实际密钥攻击效率远低于传统手段。
 
-核心细节显示，该量子攻击仅在结构化格单块维度极大时才占优，对现行固定 256 维参数的实际密钥，其效率远低于传统方法。CIRG 估算，即使执行超过 2^1000 次量子操作，也不足以破解最小档 ML-KEM-512，短期内无现实威胁。Anthropic 同时公开了四篇格密码论文，其中主要定理已形式化为 Lean 代码可供机器核验，另外三篇反而加强了其他格加密的理论基础。值得注意的是，Claude 的贡献在于将原本面向 CPU 的大数分解软件 CADO-NFS 移植到 GPU，并调度最多 2048 张 GPU 运行约 10 天，成功分解 270 位的 RSA-896，展示了 AI 在遗留科学代码迁移与异构算力调度上的实用价值。
+由 21 位国际密码学家组成的密码学事件审查小组（CIRG）独立评估后认定，该攻击对真实密钥规模需超过 2^1000 次量子操作，远超现有算力，短期内不构成现实威胁。研究未发现更有效的经典攻击，反而巩固了非结构化格密码的理论基础。主要定理已形式化为 Lean 代码可供机器核验，另三篇论文亦加强了其他格加密方案。此外，Claude 还将 CPU 版大数分解软件 CADO-NFS 移植至 GPU，调度 2048 张 GPU 运行约 10 天，成功分解 270 位的 RSA-896，展示 AI 在科学代码迁移与异构算力调度上的实用价值。
 
-尽管当前无实际风险，但该事件压缩了后量子密码的理论安全边际，可能促使密码学界加速采用混合加密方案并准备非格后备路线。同时，它也凸显了前沿 AI 能力向密码分析等敏感领域外溢的潜在风险，引发对 AI 实验室负责任披露的讨论。Anthropic 推迟下一代模型发布以降低安全威胁，进一步反映了 AI 安全与能力平衡的挑战。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), The Decoder, 量子位 (微信公众号), IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey)&lt;/p&gt;</description>
+尽管当前无实际风险，该事件仍压缩了后量子密码的理论安全边际，密码学界建议采用混合加密方案并准备非格后备路线。同时，前沿 AI 模型自主发现密码分析算法，凸显 AI 能力向敏感领域外溢的潜在风险，也推动 AI 实验室与密码分析社区以负责任披露方式深化协作。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;The Verge AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai), The Decoder, 量子位 (微信公众号), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://todayforai.com/en/story/story-7edfa282-beb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7edfa282-beb</guid>
 <pubDate>Tue, 01 Dec 2026 07:31:33 +0800</pubDate>
@@ -35,6 +35,14 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 
 此举标志着亚马逊正式进军由微软和谷歌主导的办公生产力市场，凭借 AI 原生与智能体协同的差异化定位，有望重塑办公软件竞争格局，推动行业从工具集成 AI 向 AI 驱动工作流转型。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, IT之家 · 智能时代, Hacker News AI, TechCrunch AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>阶跃星辰发布 Step 5 旗舰模型 智能指数跃升至 40 分</title><link>https://todayforai.com/en/story/story-3c34a908-d07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34a908-d07</guid>
+<pubDate>Tue, 01 Dec 2026 14:10:04 +0800</pubDate>
+<description>&lt;p&gt;阶跃星辰正式发布新一代旗舰基座模型 Step 5，采用稀疏 MoE 架构，总参约 600B、激活约 27B，支持 100 万 Token 上下文，面向 AI 编程、软件工程与专业知识工作等智能体场景专项优化。官方数据显示，其 Artificial Analysis 综合智能指数从 Step 5 Preview 的 29 分跃升至 40 分，在已知参数低于万亿的参评模型中位列第一。
+
+Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
+
+Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>SpaceXSI 将 Cursor 并入 Grok Build 并停用原品牌</title><link>https://todayforai.com/en/story/story-17ef1b3e-5fb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-17ef1b3e-5fb</guid>
 <pubDate>Tue, 01 Dec 2026 06:48:20 +0800</pubDate>
 <description>&lt;p&gt;SpaceXSI 在完成对 AI 编程工具 Cursor 的 600 亿美元收购后，正式将其与自有编程产品合并为 Grok Build，Cursor 品牌退役。新版桌面应用由 Cursor 演变而来，原 Grok Build TUI 转为终端伴侣，形成覆盖桌面、终端、Bot、API 与智能体优先代码库的产品矩阵。
@@ -42,14 +50,6 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 技术层面，新版完全重写智能体窗口，响应速度提升 3 倍（官方称 3 至 10 倍），内存占用更低，长会话切换近乎即时。终端应用支持 Anthropic 与 Google 模型、并行 agent 工作流与动态记忆。新增多人协作项目、托管应用部署、智能体开发套件及本地/云端计算机使用能力。Slack 与 GitHub 中的 Cursor 用户需在 12 月 7 日起迁移至 Build。
 
 此次整合标志着 SpaceXSI 在 AI 编程赛道完成关键品牌统一，通过 Grok Build 构建从 IDE 到智能体优先的全栈开发平台。对开发者而言，工具链的连续性与多模型支持得以保留，但品牌迁移与功能整合将带来短期适应成本。长期看，此举可能加剧与 GitHub Copilot、Codex 等产品的竞争，推动 AI 编程工具向智能体协作与云端托管方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>阶跃星辰发布 Step 5 旗舰模型 智能指数跃升至 40 分</title><link>https://todayforai.com/en/story/story-3c34a908-d07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34a908-d07</guid>
-<pubDate>Tue, 01 Dec 2026 10:44:42 +0800</pubDate>
-<description>&lt;p&gt;阶跃星辰正式发布新一代旗舰基座模型 Step 5，面向 AI 编程、软件工程与专业知识工作等智能体场景。官方数据显示，其 Artificial Analysis 综合智能指数从 Step 5 Preview 的 29 分提升至 40 分，同时整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。
-
-此前匿名空降 Qoder 与 OpenCode 的神秘模型 HungerG 被确认即为 Step 5 的早期测试版。该版本以 100 万上下文、原生多模态和限时免费三项能力切入开发者平台，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，首周处理 9T tokens 并吸引 3.14 万用户。阶跃星辰通过预热视频宣布 Step 5 即将到来，但正式版发布时间尚未公布。
-
-Step 5 的发布标志着阶跃星辰在智能体赛道的重要进展，其智能指数大幅提升与成本显著下降，有望降低 AI 编程与知识工作的应用门槛。通过多平台开放与匿名测试策略，阶跃星辰正加速生态布局，与开发者建立更紧密联系，未来正式版的表现值得关注。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenCode (@opencode), 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>字节 Seed Audio 1.5 发布 支持视频参考与六分钟音频生成</title><link>https://todayforai.com/en/story/story-37028cc1-b4e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37028cc1-b4e</guid>
 <pubDate>Tue, 01 Dec 2026 10:05:34 +0800</pubDate>
@@ -67,17 +67,17 @@ Step 5 的发布标志着阶跃星辰在智能体赛道的重要进展，其智�
 
 这一调整对科技行业具有示范意义。在生成式 AI 竞赛中，科技巨头对用户数据的渴求与隐私保护之间的张力日益凸显。谷歌的让步可能促使其他公司重新审视数据授权策略，推动更透明的用户同意机制。对开发者而言，数据获取门槛可能提高，但用户信任的修复有助于 AI 产品的长期合规与可持续发展。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Google AI Blog, TechCrunch AI, IT之家 · IT业界, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>两部门对腿式机器人实施出口管制 12 月 29 日起施行</title><link>https://todayforai.com/en/story/story-61491d8b-b91</link><guid isPermaLink="true">https://todayforai.com/en/story/story-61491d8b-b91</guid>
+<pubDate>Tue, 01 Dec 2026 14:05:07 +0800</pubDate>
+<description>&lt;p&gt;中国商务部与海关总署发布 2026 年第 63 号公告，决定对部分腿式机器人相关物项实施出口管制，自 12 月 29 日起正式施行。管制范围覆盖足式与轮足机器人，以负载重量、极端温度工作能力、卫星通信、速度、续航及跳跃攀越高度等参数划定门槛，其中超过 65 公斤的足式与轮式机器人以及具备卫星通信、极端温度作业能力的型号被纳入限制，同时首次将机械臂与腿部所用的集成关节等核心零部件纳入管制清单。官方明确此类物项军民两用属性明显，可用于侦察、排爆等军事领域，出口需向商务主管部门申请两用物项许可，合规申请将获批准。
+
+从企业反应看，管制范围存在明确边界。优必选表示，管制仅覆盖高性能四足机器人及关键零部件、配套软件和技术，人形机器人整机与低性能娱乐服务类四足机器人不在本次管制范畴，对公司业务无直接影响；宇树科技则称尚在评估政策影响。多家信源交叉印证，此次管制并非全面禁止机器人出口，而是针对高性能、高负载及具备特殊环境适应能力的腿式机器人实施许可管理，核心零部件集成关节的纳入是新增变量。
+
+对行业而言，此举可能显著抬高美国企业获取中国机器人供应链的门槛，特斯拉 Optimus 人形机器人正大量依赖中国产零部件，其硬件供应或面临结构性收紧。同时，规则将加速中国机器人企业强化合规治理，并推动全球机器人供应链在核心关节、四足平台等环节的分化与重构。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Ars Technica AI, IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>牛津年度词 Slopaganda 揭示 AI 低质宣传泛滥</title><link>https://todayforai.com/en/story/story-31838d97-282</link><guid isPermaLink="true">https://todayforai.com/en/story/story-31838d97-282</guid>
 <pubDate>Tue, 01 Dec 2026 11:33:39 +0800</pubDate>
 <description>&lt;p&gt;牛津大学出版社将 Slopaganda（AI 低质宣传）选为 2026 年度词汇，指利用生成式 AI 批量制造并在社交媒体广泛传播的低质量宣传内容。该词过去 12 个月使用频率增长 1300%，与 2024 年的 brain rot、rage bait 共同勾勒数字时代注意力被操纵的焦虑。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>苹果与 20 余家新闻机构达成 Siri 内容授权合作</title><link>https://todayforai.com/en/story/story-369a87ca-435</link><guid isPermaLink="true">https://todayforai.com/en/story/story-369a87ca-435</guid>
-<pubDate>Tue, 01 Dec 2026 06:55:06 +0800</pubDate>
-<description>&lt;p&gt;苹果公司今日宣布，已与美联社、BBC、CNN、《华盛顿邮报》、康泰纳仕等 20 余家全球及地方新闻机构达成商业授权合作，将授权内容接入 Siri AI 的“广域世界知识”库。未来 Siri 在回答用户提问时，可引用过去与实时的新闻报道，并附上来源链接，从而显著提升回答的时效性与准确性。交易具体金额未披露，但据信源透露，出版商收入将按 Siri 实际引用其内容的次数分成，而非传统的一次性授权费。
-
-此次合作覆盖了从全球顶级媒体到美国地方报纸的广泛范围，是苹果在生成式 AI 领域追赶对手的关键一步。Siri AI 底层运行于谷歌 Gemini 模型，目前仍处于测试阶段并受每日服务端用量限制。与 Meta、Anthropic、OpenAI 等公司类似，苹果选择通过付费授权获取高质量新闻内容，以避免版权诉讼风险，同时为出版商开辟了基于实际使用量的新收入模式。
-
-这一举措标志着 AI 公司与新闻业版权合作模式的进一步成熟。苹果的按引用量分成模式将内容授权的商业风险从平台转移至出版商一侧，可能引发行业对内容价值评估标准的重新思考。对于开发者而言，Siri 回答质量的提升有望增强其作为智能助手的竞争力，但底层依赖 Gemini 模型也凸显了苹果在自研 AI 技术上的滞后。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
