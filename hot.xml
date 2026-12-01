@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 01:55:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 03:17:08 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>Anthropic 用 Claude 发现新量子算法 动摇后量子加密信心</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Tue, 01 Dec 2026 18:25:16 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，核心成果是由其尚未发布的内部研究版 Claude 模型发现的一种量子算法，该算法能在准多项式时间内求解 ML-KEM 和 ML-DSA 所依赖的部分模格问题。全部 385 个定理均通过 Lean 形式化验证，标志着 AI 首次自主产出可机器核验的数学成果。但 21 位国际密码学家组成的审查组（CIRG）评估认为，该攻击仅在格维度极大时占优，对现行 256 维参数的实际密钥，所需量子操作超过 2^1000 次，远超现实算力，因此 NIST 后量子标准目前仍然安全。
+<item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日公开一项格密码研究成果，其内部研究版 Claude 在无人类预设定理的情况下，自主发现一种针对特定结构化格难题的准多项式时间量子算法，全部 385 个定理均通过 Lean 形式化验证。该算法理论上可攻击 NIST 推广的 ML-KEM 与 ML-DSA 所依赖的模格问题，但并非针对 RSA 或 ECC，且所需算力远超现有量子计算机能力，现实威胁为零。
 
-研究同时覆盖攻击与加固两个方向：另外三篇论文反而强化了非结构化格密码的理论安全基础，未发现更有效的经典攻击。Anthropic 还披露 Claude 将 CPU 版大数分解软件 CADO-NFS 移植到 GPU，调度 2048 张 GPU 运行 10 天，分解了 270 位的 RSA-896，展示了 AI 在遗留代码迁移与异构算力调度上的实用价值。
+由 21 位国际密码学家组成的独立评估小组 CIRG 指出，该攻击仅在单块格维度极大时才占优，对现行 256 维参数的实际密钥破解速度远慢于经典方法，破解最小档 ML-KEM-512 需超过 2 的 1000 次方步量子运算，完全不可行。研究同时未发现更有效的经典攻击，反而巩固了非结构化格密码的理论基础。专家联合声明建议加速后量子迁移、采用最高安全参数与混合加密，并保持密码敏捷性。
 
-尽管无现实威胁，该事件仍压缩了后量子密码的理论安全边际。密码学界联合声明呼吁加速后量子迁移、采用最高安全参数与混合加密方案，并准备非格后备路线。对 AI 行业而言，这既是前沿模型能力向密码分析等敏感领域外溢的警示，也凸显了负责任披露机制与跨学科协作的重要性。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Yuchen Jin (@Yuchenj_UW), 量子位 (微信公众号)&lt;/p&gt;</description>
+此次事件标志着 AI 自主产出可验证数学成果的里程碑，凸显前沿 AI 能力向密码分析领域外溢的潜力，也引发对 AI 安全风险与负责任披露机制的讨论。尽管当前无现实威胁，但长期来看，AI 驱动的密码分析可能改变后量子密码标准的演进节奏，推动密码学界与 AI 实验室深化协作。&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;The Verge AI, 宝玉 (@dotey), The Decoder, MIT Technology Review, 量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 提议为超级智能设定人类能力上限</title><link>https://todayforai.com/en/story/story-569501b9-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-569501b9-c7c</guid>
 <pubDate>Tue, 01 Dec 2026 06:45:15 +0800</pubDate>
@@ -53,11 +53,11 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 </item>
 <item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
 <pubDate>Wed, 02 Dec 2026 01:55:56 +0800</pubDate>
-<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体场景设计。该模型可通过 SGLang 和 vLLM 部署，并深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式更可达 2200 token/秒。此举标志着亚马逊正式加入超大开放权重模型的竞争行列。
+<description>&lt;p&gt;亚马逊正式发布其首个自研开放权重模型 Ergo，参数规模高达 1.1 万亿，专为长程任务与智能体编程场景设计。该模型允许商用与再分发，支持自托管、微调，并可通过 SGLang 和 vLLM 部署。在七项编程基准测试中，Ergo 位列美国开源权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Opus 5.5 与 GPT-6 Astra。
 
-综合多个信源，Ergo 系列在 Hugging Face 上以 Amazon-FMR 组织名义上线，包含 598B 文本生成模型、1.1T 参数的 bf16 与 mxfp8 版本，以及 3B 的特征抽取模型 Ergo-dspark。模型主打长程任务与智能体应用，支持下载部署或通过 SGLang、vLLM 服务化运行。亚马逊强调通过软硬件协同设计降低推理成本，并借助开放权重保护企业数据，但初期在非 AWS 基础设施上的易用性尚不明确。
+Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精度权重，同时发布了 3B 的特征抽取模型 Ergo-dspark。该模型深度绑定亚马逊自研硬件，在 Trainium3 与 Bedrock 上实现每秒超 400 输出 token，turbo 模式可达 2200 token/秒，旨在通过软硬协同降低推理成本。不过，初期在非 AWS 基础设施上的易用性尚不明确。
 
-行业影响方面，Ergo 的发布凸显亚马逊以开放权重策略切入基础模型市场，依托自研芯片实现性能与成本优化，可能对现有开放模型生态（如 Llama 系列）形成竞争。同时，超大参数规模与多精度权重的组合，为开发者提供了更灵活的选择，但模型与 AWS 硬件的深度耦合也可能限制其跨平台应用，未来生态适配程度将决定其实际影响力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
+亚马逊此举标志着其正式加入超大开放权重模型竞争，以开放权重保护企业数据并回馈客户。Ergo 的发布可能改变开源模型格局，推动智能体编程与长程任务应用的发展，同时加剧与 OpenAI、Anthropic 等厂商的竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>百度开源文心 Unlimited SVG 模型 照片一键转可编辑矢量图</title><link>https://todayforai.com/en/story/story-aa6cc34c-6e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aa6cc34c-6e3</guid>
 <pubDate>Tue, 01 Dec 2026 17:25:58 +0800</pubDate>
