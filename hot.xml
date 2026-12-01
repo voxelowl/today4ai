@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 06:15:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 06:10:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
@@ -34,6 +34,14 @@ Ergo 系列覆盖 598B 与 1.1T 两个量级，提供 bf16 和 mxfp8 两种精�
 Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
 
 Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
+<item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
+<pubDate>Wed, 02 Dec 2026 06:10:03 +0800</pubDate>
+<description>&lt;p&gt;Google DeepMind 正式开源基础模型 CellGemma，能够预测人体细胞对候选药物的反应，并已在实验室中验证其指导发现逆转肿瘤耐药性的候选药物。该模型基于 Gemma 4 E4B 构建，以 Apache 2.0 协议在 HuggingFace 开放权重，标志着 AI 驱动的虚拟药物筛选向普惠化迈出关键一步。
+
+CellGemma 的核心突破在于极低的算力门槛与大规模筛选能力的结合。据披露，该模型在单张普通显卡上即可完成超 100 万次虚拟处理，覆盖近 2 万个人类基因与 1.5 万种药物。在与学术伙伴的合作中，模型成功筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物可使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞。多个信源一致确认了该模型的开源属性、本地运行能力以及实验验证结果，细节相互补充。
+
+这一发布对肿瘤学及更广泛的药物研发领域具有实质影响。研究者无需依赖大规模算力集群，即可在本地对数千种药物与基因靶点进行优先级排序，显著加速早期药物发现进程。开源策略有望降低 AI 制药的进入壁垒，推动全球科研机构协作，并进一步验证基础模型在生物医学中的通用潜力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 Gemini 4 Neon 首秀综合榜第 3 字节 Seedream 5.5 生图第 11</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Tue, 01 Dec 2026 21:30:26 +0800</pubDate>
@@ -74,14 +82,6 @@ Quick Docs 将于 12 月开启预览，Sheets 与 Slides 则推迟至 2027 年 1
 据官方与多家媒体报道，Clipstral 采用三塔架构分别处理原生分辨率图像、16 帧视频与任意长度多语言文本，在 37 项基准测试中对标 14 个开源模型。其图像检索 R@1 达 80.2、视频检索达 64.0，小幅领先 Qwen3-VL-Embedding-2B，并在 35 种以上语言上表现与英文持平。不过，模型在细粒度视觉理解与文档 OCR 任务上存在明显短板，V* 基准仅 40.3%，接近随机水平。
 
 作为 Mistral 首个开源多模态嵌入模型，Clipstral 以较小参数量实现了与更大规模模型相当的检索性能，显著降低了多模态检索系统的部署门槛。其 Apache 2.0 许可和本地部署能力将吸引开发者构建跨模态搜索、内容去重与分类应用，进一步加剧嵌入模型赛道的竞争，并推动多模态 RAG 等场景的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>谷歌解耦搜索历史与 AI 训练权限</title><link>https://todayforai.com/en/story/story-dcd26c29-fd1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dcd26c29-fd1</guid>
-<pubDate>Wed, 02 Dec 2026 06:15:33 +0800</pubDate>
-<description>&lt;p&gt;谷歌宣布将搜索历史记录与生成式 AI 训练授权拆分为两个独立开关，用户无需再为了阻止数据被用于训练而关闭整个搜索历史。这一政策推翻了今年早些时候推出的争议性设置，当时用户必须在保留搜索历史与退出 AI 训练之间二选一，引发隐私倡导组织和消费者保护律所的强烈批评。
-
-新设置将覆盖谷歌搜索、地图、购物等搜索服务，用户可在搜索服务历史页面单独管理 AI 训练权限，同时保留搜索记录。该开关将在未来数月内全球逐步上线。此前政策要求用户全有或全无地关闭搜索历史才能退出训练，电子前沿基金会等机构批评其剥夺了用户的选择权，并面临隐私侵权调查与潜在诉讼风险。
-
-此次调整标志着谷歌在用户数据控制权上的回退与细化，回应了监管与公众压力。对行业而言，科技巨头在利用用户数据训练 AI 时面临越来越大的合规与声誉挑战，谷歌此举可能为其他公司树立参考范例，推动更透明的数据使用授权机制。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, IT之家 · IT业界, Hacker News AI, Google AI Blog&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
