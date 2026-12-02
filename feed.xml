@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 11:49:59 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 11:58:22 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Wharton Paper Warns of Cognitive Surrender in AI Coding</title><link>https://addyosmani.com/blog/cognitive-surrender/</link><guid isPermaLink="true">https://addyosmani.com/blog/cognitive-surrender/</guid>
+<pubDate>Wed, 02 Dec 2026 11:58:22 +0800</pubDate>
+<description>&lt;p&gt;A Wharton paper by Steven Shaw and Gideon Nave introduces \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;沃顿论文警示 AI 编程中的认知投降风险&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以权威论文为据提出区分 AI 辅助与认知放弃的实用判据，对重度使用 AI 编程的工程师有直接反思价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://addyosmani.com/blog/cognitive-surrender/">Hacker News AI</source>
+<category>AI 编程</category>
+<category>认知科学</category>
+<category>学术研究</category>
+</item>
 <item><title>TinyGo 0.45.0 Ships for Microcontrollers and WebAssembly</title><link>https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</link><guid isPermaLink="true">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</guid>
 <pubDate>Wed, 02 Dec 2026 11:49:59 +0800</pubDate>
 <description>&lt;p&gt;TinyGo 0.45.0 has been released, an LLVM-based Go compiler targeting microcontrollers, WebAssembly and command-line tools. It reuses libraries from the Go toolchain to offer an alternative compilation path for Go in embedded environments.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;TinyGo 0.45.0 发布 面向微控制器与 WebAssembly&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向嵌入式与 WebAssembly 的 Go 编译器例行版本更新，对边缘 AI 与嵌入式开发者有一定参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
@@ -152,9 +160,9 @@
 <category>OpenAI</category>
 <category>AWS</category>
 </item>
-<item><title>OpenAI Python SDK v3.62.1 Adds X.509 Workload Identity Auth</title><link>https://github.com/openai/openai-python/releases/tag/v3.62.1</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.62.1</guid>
+<item><title>OpenAI Python SDK 发布 v3.62.1 支持 X.509 工作负载身份</title><link>https://github.com/openai/openai-python/releases/tag/v3.62.1</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.62.1</guid>
 <pubDate>Wed, 02 Dec 2026 09:22:18 +0800</pubDate>
-<description>&lt;p&gt;OpenAI released version 3.62.1 of its official Python library, adding X.509 workload identity authentication selectable via the OPENAI_AUTH_MODE environment variable alongside API keys. The feature currently covers HTTP APIs only, excluding Realtime and WebSockets, while the SDK continues to offer typed sync and async clients built on HTTPX2.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI Python SDK 发布 v3.62.1 支持 X.509 工作负载身份&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 的例行小版本更新，新增企业级认证方式，对使用 OpenAI 接口的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 官方 Python 库发布 v3.62.1，新增基于 X.509 的工作负载身份认证，可通过 OPENAI_AUTH_MODE 环境变量在 API Key 与 X.509 之间切换，目前仅覆盖 HTTP 接口，暂不含 Realtime 与 WebSocket。该版本同时基于 HTTPX2 提供同步与异步客户端，并保留完整的类型定义。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 的例行小版本更新，新增企业级认证方式，对使用 OpenAI 接口的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://github.com/openai/openai-python/releases/tag/v3.62.1">OpenAI Python SDK 发布</source>
 <category>开发者工具</category>
 <category>OpenAI</category>
@@ -258,15 +266,6 @@
 <category>开源模型</category>
 <category>智能体</category>
 <category>英伟达</category>
-</item>
-<item><title>亚马逊发布 1.1T 参数开源权重模型 Ergo</title><link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link><guid isPermaLink="true">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</guid>
-<pubDate>Wed, 02 Dec 2026 08:02:51 +0800</pubDate>
-<description>&lt;p&gt;亚马逊在 re:Invent 大会第四天意外发布 Ergo，这是一款总参数 1.1T、每 token 激活 55B、支持最高 100 万 token 上下文的开源权重模型。Artificial Analysis 智能指数给出 38 分，领先 Inkling 2 Small 七分，成为美国开源权重模型最高分，仅次于全球开源权重榜首 Kimi K3.1 Pro。其整体指数与 GPT-6.1 Terra 中等推理档持平，但单任务输出约 139K token，远高于后者的约 11K。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;美国开源权重阵营迎来首个万亿参数级旗舰，直接对标全球开源榜首，值得关注其能力与推理成本权衡。&lt;/p&gt;&lt;p&gt;Latent Space · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">Latent Space</source>
-<category>开源模型</category>
-<category>亚马逊</category>
-<category>混合专家</category>
-<category>模型评测</category>
 </item>
 </channel>
 </rss>
