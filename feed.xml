@@ -21,6 +21,15 @@
 <category>Perplexity</category>
 <category>开源框架</category>
 </item>
+<item><title>NSA Urges Immediate Transition to Post-Quantum Cryptography</title><link>https://words.filippo.io/nsa-advisory/</link><guid isPermaLink="true">https://words.filippo.io/nsa-advisory/</guid>
+<pubDate>Thu, 03 Dec 2026 03:24:41 +0800</pubDate>
+<description>&lt;p&gt;The NSA has issued an advisory calling for an immediate transition to post-quantum cryptography. The author reads it as a signal that 256-bit elliptic curves (P-256, Curve25519, Ed25519) may be broken or significantly weakened, that RSA and P-384 are only stopgaps, and that ML-DSA and ML-KEM should be adopted far sooner than planned. Practically, teams should prepare to rotate WebPKI certificates, update TLS/ACME stacks and OpenSSH 10.6, and move to ssh-mldsa44-ed25519 keys.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NSA 紧急建议全面迁移后量子密码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NSA 官方建议叠加密码学工程师的逐条解读，直接指向椭圆曲线安全性存疑与后量子迁移提速，对安全与基础设施团队有明确行动价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://words.filippo.io/nsa-advisory/">Hacker News AI</source>
+<category>后量子密码</category>
+<category>网络安全</category>
+<category>NSA</category>
+<category>密码学</category>
+</item>
 <item><title>Google Unveils Gemini 4 Live with 0.39-Second Voice Latency</title><link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</guid>
 <pubDate>Thu, 03 Dec 2026 03:21:36 +0800</pubDate>
 <description>&lt;p&gt;Google has announced Gemini 4 Live and Gemini 4 Live Translate, replacing Gemini 3.8 Live and Gemini 3.5 Live Translate across the Gemini app, Antigravity, and its upcoming smart glasses. The new live model cuts first-response latency to 0.39 seconds, more than three times faster than its predecessor, which Google says resolves the long-standing speed-versus-accuracy tradeoff for voice agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌新一代实时语音模型落地，延迟降至 0.39 秒并同步进入智能眼镜等硬件生态，是语音智能体体验升级的关键节点。&lt;/p&gt;&lt;p&gt;Ars Technica AI · llm · signal 78/100&lt;/p&gt;</description>
@@ -84,6 +93,14 @@
 <category>自博弈</category>
 <category>强化学习</category>
 </item>
+<item><title>Counterexample Claimed for Invariant Subspace Problem on ℓ²</title><link>https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample</link><guid isPermaLink="true">https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample</guid>
+<pubDate>Thu, 03 Dec 2026 02:35:01 +0800</pubDate>
+<description>&lt;p&gt;A manuscript claims to construct a bounded operator on the separable infinite-dimensional complex Hilbert space ℓ², with norm at most one, whose only closed invariant subspaces are zero and the whole space, thereby answering the long-open invariant subspace problem in the negative. The construction takes a norm limit of operators extending nilpotent finite-dimensional blocks, coupling copies gently so polynomials still act almost independently, with non-existence proved by contradiction. The result is an unreviewed manuscript claim; if the proof holds it would reshape operator theory&amp;#x27;s view of Hilbert-space structure.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ℓ² 上不变子空间问题或迎来反例证明&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是数学基础领域的重大未决问题，若成立将影响算子理论与泛函分析，值得 AI 理论读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample">Hacker News AI</source>
+<category>数学基础</category>
+<category>泛函分析</category>
+<category>算子理论</category>
+</item>
 <item><title>Baoyu Details Five-Step Subtitle Translation Pipeline Behind Baocut</title><link>https://x.com/dotey/status/2128196006265164000</link><guid isPermaLink="true">https://x.com/dotey/status/2128196006265164000</guid>
 <pubDate>Thu, 03 Dec 2026 02:34:02 +0800</pubDate>
 <description>&lt;p&gt;Developer Baoyu lays out the engineering pipeline behind his subtitle translation tool Baocut: word-level timestamp transcription as the foundation, LLM-based typo correction and re-segmentation, whole-document translation constrained by summaries and glossaries, then intra-sentence splitting and alignment plus human review. The core argument is that subtitle quality comes from pipeline design rather than any single model, with diff algorithms and flash-tier models keeping costs low.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;宝玉分享 Baocut 字幕翻译五步工程流水线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一份来自一线实践者的完整字幕翻译工程方法论，对做多语言内容流水线的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 58/100&lt;/p&gt;</description>
@@ -92,6 +109,15 @@
 <category>工程实践</category>
 <category>Whisper</category>
 <category>大模型应用</category>
+</item>
+<item><title>GitHub Detects Over 200 Million Vulnerabilities in 2026, Doubling Year Over Year</title><link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link><guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
+<pubDate>Thu, 03 Dec 2026 02:30:34 +0800</pubDate>
+<description>&lt;p&gt;GitHub reports detecting more than 200 million vulnerabilities across its platform from January to October 2026, a 100% year-over-year increase it ties directly to AI agents generating code at scale. The post argues for embedding automated security checks at coding time, before merge, and across the wider project to catch vulnerable code, exposed secrets, and hallucinated dependencies.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 2026 年检出超 2 亿漏洞 同比翻倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;GitHub 首次给出 AI 编码普及与漏洞检出量翻倍的量化关联，对评估 AI 生成代码的安全成本有参考价值。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/">GitHub Blog · AI &amp; ML</source>
+<category>AI 编程</category>
+<category>代码安全</category>
+<category>GitHub</category>
+<category>智能体</category>
 </item>
 <item><title>AI Adoption Success Hinges on Organizational Design</title><link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link><guid isPermaLink="true">https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</guid>
 <pubDate>Thu, 03 Dec 2026 02:22:32 +0800</pubDate>
@@ -198,27 +224,27 @@
 <category>谷歌</category>
 <category>实时翻译</category>
 </item>
-<item><title>Google Releases Gemini 4 Live with 0.39s Voice Latency</title><link>https://x.com/ArtificialAnlys/status/2128177998482588033</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2128177998482588033</guid>
+<item><title>谷歌发布 Gemini 4 Live 语音首响仅 0.39 秒</title><link>https://x.com/ArtificialAnlys/status/2128177998482588033</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2128177998482588033</guid>
 <pubDate>Thu, 03 Dec 2026 01:22:29 +0800</pubDate>
-<description>&lt;p&gt;Google released Gemini 4 Live, a real-time speech model scoring 79.6% on the 𝜏-Voice 2.0 agentic customer-service benchmark at its High thinking level, up sharply from 65.1% for Gemini 3.8 Live Extended Thinking. It reaches first audio in just 0.39s, faster than every higher-scoring model, and ranks #4 on the Artificial Analysis Speech-to-Speech Index at 83.4.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini 4 Live 语音首响仅 0.39 秒&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌新一代实时语音模型在智能体客服基准上大幅跃升，且首响延迟领先，是语音交互方向的重要节点。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌发布 Gemini 4 Live 实时语音模型，High 思考档在 𝜏-Voice 2.0 智能体客服场景取得 79.6%，较 Gemini 3.8 Live Extended Thinking 的 65.1% 大幅提升。其首字音频延迟仅 0.39 秒，快于所有得分更高的模型，在 Artificial Analysis 语音到语音指数中位列第 4（83.4）。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌新一代实时语音模型在智能体客服基准上大幅跃升，且首响延迟领先，是语音交互方向的重要节点。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://x.com/ArtificialAnlys/status/2128177998482588033">Artificial Analysis (@ArtificialAnlys)</source>
 <category>大模型</category>
 <category>语音交互</category>
 <category>谷歌</category>
 <category>基准评测</category>
 </item>
-<item><title>Google Launches Gemini 4 Live with 3x Lower Audio Latency</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
+<item><title>谷歌发布 Gemini 4 Live 实时语音延迟降低超 3 倍</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
 <pubDate>Thu, 03 Dec 2026 01:13:01 +0800</pubDate>
-<description>&lt;p&gt;Google introduced Gemini 4 Live and Gemini 4 Live Translate, real-time voice models that cut audio latency by more than 3x and add adjustable thinking levels for complex tasks. Live Translate covers 70+ languages with over 2,000 expressive voices plus proactive video and live translation, available now in the Gemini app, Google Translate and AI Studio, and coming to its smart eyewear on December 10.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini 4 Live 实时语音延迟降低超 3 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌旗舰实时语音模型代际更新，延迟与多语言翻译能力有明确量化提升，且同步落地多端产品。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌推出 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型，音频延迟降低超过 3 倍，并支持可调节的思考深度以应对复杂任务。Live Translate 覆盖 70 多种语言、提供 2000 多种表现力音色，并支持主动视频与实时翻译，即日起在 Gemini 应用、Google Translate 和 AI Studio 上线，12 月 10 日登陆其智能眼镜。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌旗舰实时语音模型代际更新，延迟与多语言翻译能力有明确量化提升，且同步落地多端产品。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Hacker News AI</source>
 <category>大模型</category>
 <category>实时语音</category>
 <category>多语言翻译</category>
 <category>谷歌</category>
 </item>
-<item><title>Zhipu GLM-5.4 Jumps 36 Points on Agent Arena Index</title><link>https://x.com/arena/status/2128175588615811489</link><guid isPermaLink="true">https://x.com/arena/status/2128175588615811489</guid>
+<item><title>智谱 GLM-5.4 智能体竞技场跃升 36 分</title><link>https://x.com/arena/status/2128175588615811489</link><guid isPermaLink="true">https://x.com/arena/status/2128175588615811489</guid>
 <pubDate>Thu, 03 Dec 2026 01:12:54 +0800</pubDate>
-<description>&lt;p&gt;Zhipu&amp;#x27;s GLM-5.4 (Max) climbed 36 points over GLM-5.3 (Max) on the Agent Arena Index, reaching 1134 points at #26 overall and #3 among open models. It scored 1183 on the Task Outcome Index (#21 overall, #1 open), after landing 1692 points on Code Arena WebDev. Open weights are promised soon.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;智谱 GLM-5.4 智能体竞技场跃升 36 分&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源模型在智能体与任务完成榜单上大幅跃升并承诺开放权重，是值得关注的模型能力进展。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;智谱 GLM-5.4 (Max) 在 Agent Arena Index 中较上一代 GLM-5.3 (Max) 提升 36 分，以 1134 分位列总榜第 26 名，若计入开源模型则排名第 3。在衡量任务完成能力的 Task Outcome Index 中，该模型以 1183 分位列总榜第 21，开源阵营第一；此前它在 Code Arena WebDev 榜单也已取得 1692 分。官方表示开放权重即将发布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源模型在智能体与任务完成榜单上大幅跃升并承诺开放权重，是值得关注的模型能力进展。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 72/100&lt;/p&gt;</description>
 <source url="https://x.com/arena/status/2128175588615811489">Arena.ai (@arena)</source>
 <category>大模型</category>
 <category>智谱</category>
@@ -243,33 +269,6 @@
 <category>模型发布</category>
 <category>基准评测</category>
 <category>Fish Audio</category>
-</item>
-<item><title>英伟达开源 Nemotron 科学智能体后训练方案</title><link>https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</guid>
-<pubDate>Thu, 03 Dec 2026 01:00:00 +0800</pubDate>
-<description>&lt;p&gt;英伟达发布 Nemotron for Science，整合模型、数据集、工具与后训练配方，用于构建高精度科学智能体。核心包括开源多模态模型 Nemotron 3.5 Super VL 与化学推理基准 Litmus-Bench V2.0，并配套 NeMo Gym、NeMo RL 环境，支持研究者针对自有科学任务做领域后训练与评测。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可直接复用的开源科学智能体后训练配方与基准，对 AI for Science 落地有实操价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/">NVIDIA Nemotron 技术博客</source>
-<category>AI for Science</category>
-<category>开源模型</category>
-<category>后训练</category>
-<category>智能体</category>
-</item>
-<item><title>黄仁勋闭门作证承认英伟达芯片流入中国</title><link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</guid>
-<pubDate>Thu, 03 Dec 2026 00:55:23 +0800</pubDate>
-<description>&lt;p&gt;英伟达 CEO 黄仁勋在众议院两个委员会闭门作证近 12 小时，一改 2025 年“无任何 AI 芯片转移证据”的说法，承认部分英伟达芯片被转运至中国，并回应了与所谓中国间谍 Alice Huang 的关系及自己近期复任 CEO 等质询。总法律顾问 Tim Teter 将于周三接受同一批议员闭门问询，黄仁勋本人周四还将在参议院银行委员会公开作证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达 CEO 在国会作证中改口承认芯片流入中国，直接牵动出口管制与 AI 算力供应链走向。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/">TechCrunch AI</source>
-<category>英伟达</category>
-<category>出口管制</category>
-<category>芯片</category>
-<category>国会听证</category>
-</item>
-<item><title>智谱 GLM-5.4 登顶开源模型代码竞技场</title><link>https://x.com/arena/status/2128166903113978057</link><guid isPermaLink="true">https://x.com/arena/status/2128166903113978057</guid>
-<pubDate>Thu, 03 Dec 2026 00:38:23 +0800</pubDate>
-<description>&lt;p&gt;智谱 GLM-5.4 (Max) 以 1692 分进入 Code Arena WebDev 榜单第 15 名，在开源模型中排名第一，较 GLM-5.3 提升 69 分、跃升 21 位。该模型与上代同为 750B 参数规模，单任务中位成本持平于 1.41 美元，并在 Agent Arena 任务完成度指数中位列开源模型第一。官方表示将开放权重。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源模型首次在代码竞技场逼近头部闭源梯队，且同参数规模下实现大幅跃升，值得关注。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://x.com/arena/status/2128166903113978057">Arena.ai (@arena)</source>
-<category>大模型</category>
-<category>智谱</category>
-<category>代码竞技场</category>
-<category>开源模型</category>
 </item>
 </channel>
 </rss>

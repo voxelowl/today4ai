@@ -19,6 +19,14 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 
 此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys), Ars Technica AI, The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>智谱 GLM-5.4 发布 750B 参数对标 2-3T 级模型</title><link>https://todayforai.com/en/story/story-ebd9d7db-41a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ebd9d7db-41a</guid>
+<pubDate>Thu, 03 Dec 2026 01:12:54 +0800</pubDate>
+<description>&lt;p&gt;智谱正式发布旗舰模型 GLM-5.4，这是其首款采用 Loop Transformer 架构的模型，官方称以 750B 参数实现了 2-3T 参数级模型的智能水平。模型支持 100 万 token 上下文与文本、图像、视频多模态输入，API 定价与上代持平，输入 8 元/百万 token、输出 28 元/百万 token，缓存命中低至 2 元/百万 token。发布首日即上线 OpenRouter、Databricks 和 Mistral Cloud，开发者可通过第三方平台直接调用。
+
+在权威评测中，GLM-5.4 (Max) 表现突出：Agent Arena Index 得分 1134，较上代提升 36 分，总榜第 26、开源第 3；Task Outcome Index 得分 1183，开源模型第一；Code Arena WebDev 得分 1692，总榜第 15、开源第一，较上代提升 69 分、跃升 21 位。值得注意的是，其参数规模与单任务中位成本（1.41 美元）均与上代持平，凸显架构效率提升。
+
+GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突破，以更小参数规模对标超大模型，大幅降低企业部署成本。多平台同步上线及即将开放的权重，将加速其在全球开发者生态中的采用，并推动开源模型在复杂工作流与泛 Coding 场景的竞争力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Yuchen Jin (@Yuchenj_UW), Arena.ai (@arena), Mistral AI 官方动态&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
@@ -34,14 +42,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>智谱 GLM-5.4 上线 百万上下文对标 2-3T 级模型</title><link>https://todayforai.com/en/story/story-ebd9d7db-41a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ebd9d7db-41a</guid>
-<pubDate>Wed, 02 Dec 2026 14:40:20 +0800</pubDate>
-<description>&lt;p&gt;智谱正式发布旗舰模型 GLM-5.4，这是其首款采用 Loop Transformer 架构的模型，官方称以 750B 参数实现了 2-3T 参数级模型的智能水平。模型支持 100 万 token 上下文窗口，并原生支持文本、图像、视频、文件等多模态输入，API 定价与上代持平，输入 8 元/百万 token、输出 28 元/百万 token，缓存命中低至 2 元/百万 token。
-
-发布首日，GLM-5.4 即同步上线 OpenRouter、Databricks 和 Mistral Cloud 等多个第三方平台，开发者可通过这些渠道直接调用。在 Mistral Cloud 上，其国际定价为输入 1.4 美元、输出 4.4 美元每百万 token，缓存输入低至 0.14 美元。官方强调该模型在视频创作、游戏开发、3D 建模等泛 Coding 场景以及复杂工作流自主规划方面有显著提升，Loop Transformer 架构是其实现高效长上下文处理的关键。
-
-GLM-5.4 的发布标志着智谱在模型架构创新与生态开放上迈出重要一步。通过保持价格不变并大幅提升上下文长度与多模态能力，智谱进一步降低了开发者使用前沿模型的门槛。同时，与多家国际平台的合作有助于其拓展全球市场，与 Mistral 等厂商的模型同台竞技，为企业用户提供更灵活的模型选择，可能加剧大模型 API 市场的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW), Mistral AI 官方动态, IT之家 · 智能时代, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 揭秘 Gemini 4 后训练 10 万工程师实战打磨</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Wed, 02 Dec 2026 16:04:58 +0800</pubDate>
