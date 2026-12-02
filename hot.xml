@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 16:04:58 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 16:41:23 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:22:10 +0800</pubDate>
@@ -35,6 +35,14 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 
 此举标志着前沿 AI 实验室在安全治理话语权上的竞争加剧。OpenAI 的倡议虽呼应了 Anthropic 的放缓呼吁，却缺乏可执行路径，可能引发外界对其承诺可信度的质疑。行业影响在于，若能力上限成为共识，将重塑超级智能研发的竞争节奏与监管框架，但执行机制的缺失仍是关键短板。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Sam Altman (@sama)&lt;/p&gt;</description>
 </item>
+<item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
+<pubDate>Wed, 02 Dec 2026 16:41:23 +0800</pubDate>
+<description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
+
+CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
+
+该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>英伟达联合 SpaceX 发布太空计算系统 Kyber Galaxy</title><link>https://todayforai.com/en/story/story-af4b3cb1-88d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-af4b3cb1-88d</guid>
 <pubDate>Wed, 02 Dec 2026 06:58:30 +0800</pubDate>
 <description>&lt;p&gt;英伟达与 SpaceX 联合发布面向太空环境的 Kyber Galaxy 计算系统，计划 2027 年由 SpaceX 火箭送入近地轨道。该系统基于 Vera Rubin NVL72 平台，集成 72 颗 Rubin GPU 与 36 颗 Vera CPU，功耗约 220 千瓦，算力密度与地面服务器相当而体积仅为其三分之一。这标志着英伟达正式将 AI 算力竞赛延伸至太空。
@@ -42,14 +50,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 多方信源交叉验证了系统的技术细节：采用无缆化、抗辐射、抗单粒子翻转设计，通过 NVLink 互联，并借助液冷回路与可展开辐射器在真空中散热。太空版芯片单套成本约 400 万美元，低于地面 NVL72 的约 780 万美元。该系统将服务 SpaceX 的 Starmind 计划，后者拟部署最多 100 万颗 AI 数据中心卫星，并已获 FCC 批准。按 SpaceX 每年新增 1GW 算力的目标，其每年约需发射 4500 颗算力卫星，芯片年投入约 190 亿美元。
 
 这一合作对 AI 与航天产业影响深远。一方面，它为轨道计算提供了参考架构，推动太空数据中心从概念走向工程化；另一方面，百万卫星规模的天基算力网络将重塑全球算力基础设施格局，并带动抗辐射芯片、太空散热、卫星制造等产业链发展。不过，融资方对抵押芯片无法回收的担忧也提示了太空资产的特殊风险。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;NVIDIA Blog, IT之家 · IT业界, TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
-<pubDate>Wed, 02 Dec 2026 10:08:00 +0800</pubDate>
-<description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
-
-CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
-
-该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>阶跃星辰发布 Step 5 旗舰模型 智能指数跃升至 40 分</title><link>https://todayforai.com/en/story/story-3c34a908-d07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34a908-d07</guid>
 <pubDate>Tue, 01 Dec 2026 17:39:13 +0800</pubDate>
