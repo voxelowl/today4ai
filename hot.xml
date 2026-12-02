@@ -43,6 +43,14 @@ Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Pr
 
 Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
+<pubDate>Wed, 02 Dec 2026 10:08:00 +0800</pubDate>
+<description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
+
+CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
+
+该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>谷歌 Gemini 4 系列能力提升提速 5 倍跃居第三</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Wed, 02 Dec 2026 01:24:16 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 的 Gemini 4 系列模型在近期展现出惊人的迭代速度。据 Artificial Analysis 数据，过去两个月其模型能力提升速度从每周约 0.8 分跃升至约 4.5 分，提速超过 5 倍，凭借 Gemini 4 系列四款模型（Argon、Carbon、Hydrogen、Neon）成功跻身进度指数第三名。其中 Gemini 4 Neon 得分 361，与 Anthropic Claude Fable 5.2 的 368 和 OpenAI GPT-6.2 Astra 的 365 差距已明显收窄，显示出谷歌在模型能力上的快速追赶。
@@ -50,14 +58,6 @@ Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优�
 多方数据交叉验证了 Gemini 4 Neon 的强劲表现。在 OpenRouter 平台上，该模型上线以来 77% 的 token 消耗集中在软件任务上，尤其是代码实现与调试，与早期 Gemini 模型的使用结构差异明显，反映开发者正将其作为主力编程模型使用。同时，Arena 第 48 周榜单显示，Gemini 4 Neon (xHigh) 首次入榜即以 1512 分位列综合榜第 3，与 Muse Wonder (Max) 并列；Gemini 4 Hydrogen (xHigh) 位列第 17。字节跳动 Seedream 5.5 首次入榜即拿下 AI 生图榜第 11 名，ELO 1296 分，为国产模型在该榜最高位。
 
 这一系列进展表明，谷歌在 AI 模型竞赛中正加速缩小与领先者的差距，其模型在开发者社区中的实际采用率显著提升，尤其在编程场景中表现突出。随着 Gemini 4 系列的持续迭代，头部模型之间的竞争将更加激烈…&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
-<pubDate>Wed, 02 Dec 2026 06:10:03 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 正式开源基础模型 CellGemma，能够预测人体细胞对候选药物的反应，并已在实验室中验证其指导发现逆转肿瘤耐药性的候选药物。该模型基于 Gemma 4 E4B 构建，以 Apache 2.0 协议在 HuggingFace 开放权重，标志着 AI 驱动的虚拟药物筛选向普惠化迈出关键一步。
-
-CellGemma 的核心突破在于极低的算力门槛与大规模筛选能力的结合。据披露，该模型在单张普通显卡上即可完成超 100 万次虚拟处理，覆盖近 2 万个人类基因与 1.5 万种药物。在与学术伙伴的合作中，模型成功筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物可使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞。多个信源一致确认了该模型的开源属性、本地运行能力以及实验验证结果，细节相互补充。
-
-这一发布对肿瘤学及更广泛的药物研发领域具有实质影响。研究者无需依赖大规模算力集群，即可在本地对数千种药物与基因靶点进行优先级排序，显著加速早期药物发现进程。开源策略有望降低 AI 制药的进入壁垒，推动全球科研机构协作，并进一步验证基础模型在生物医学中的通用潜力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 主动推迟下一代模型预训练至少六周</title><link>https://todayforai.com/en/story/story-7edfa282-beb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7edfa282-beb</guid>
 <pubDate>Tue, 01 Dec 2026 07:31:33 +0800</pubDate>
