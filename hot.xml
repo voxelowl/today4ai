@@ -4,12 +4,12 @@
 <language>en</language><lastBuildDate>Wed, 02 Dec 2026 14:40:20 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
-<pubDate>Wed, 02 Dec 2026 10:59:58 +0800</pubDate>
-<description>&lt;p&gt;亚马逊在 re:Invent 大会第四天意外发布其首个开放权重模型 Ergo，总参数 1.1 万亿、每 token 激活 550 亿，支持 100 万 token 上下文，权重已在 Hugging Face 免费开放商用。该模型主打编程与智能体任务，在亚马逊公布的七项编程基准中位列美国开放权重模型第一，但三次不敌中国月之暗面的 Kimi K3.1 Pro。
+<pubDate>Wed, 02 Dec 2026 14:22:10 +0800</pubDate>
+<description>&lt;p&gt;亚马逊云科技在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，总参数达 1.1 万亿，采用 MoE 架构，单 Token 激活 550 亿参数，上下文窗口高达 100 万 Token。该模型主打长周期智能体任务与软件开发场景，权重已在 Hugging Face 免费开放商用，并可通过 vLLM、SGLang 等框架自托管部署。
 
-综合多方信源，Ergo 采用稀疏 MoE 架构，64 层中 63 层为 MoE，每层 256 个专家并取 top-8 加 1 个共享专家；注意力采用 3:1 的滑动窗口与全局 NoPE 混合结构，词表 262K。Artificial Analysis 智能指数给出 38 分，领先美国同类开源模型 7 分，与闭源 GPT-6.1 Terra 中等推理档持平，但单任务输出约 139K token，推理成本偏高。Bedrock 定价为每百万 token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%，依托 Trainium3 实现每秒超 400 token 输出，Turbo 模式可达 2200 token/秒。vLLM 在发布首日即完成推理支持，并提供 MXFP4/MXFP8 预量化权重。
+综合多源信息，Ergo 在编程与智能体基准测试中表现突出：在 DeepSWE 上得分 74.2，位列参评模型第二，仅次于 Kimi K3.1 Pro 的 77.9；在七项编程测试中位列美国开放权重模型第一，但计入中国模型则三次落后于 Kimi K3.1 Pro。Artificial Analysis 智能指数给出 38 分，与美国其他开源模型拉开 7 分差距，并与闭源 GPT-6.1 Terra 中等推理档持平。其推理速度在 Trainium3 上超 400 Token/s，Turbo 模式可达 2200 Token/s，定价为每百万 Token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
 
-Ergo 的发布标志着亚马逊正式加入超大规模开源模型竞争，以软硬协同降低推理成本并回馈企业客户。其开源权重策略有助于保护数据隐私，但模型与 Trainium3 及 Bedrock 深度绑定，初期在非 AWS 基础设施上的易用性尚不明确。面对中国模型在参数规模与部分基准上的领先，Ergo 能否凭借成本优势与生…&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;Latent Space, Yuchen Jin (@Yuchenj_UW), 宝玉 (@dotey), TechCrunch AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代&lt;/p&gt;</description>
+Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;12 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
