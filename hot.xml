@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 22:59:52 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 23:52:27 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -11,6 +11,14 @@
 
 Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
+
+尽管消息最初被解读为“攻破 ML-KEM”，但由 21 名外部密码学家组成的密码学事件审查组（CIRG）迅速澄清：该攻击仅在格维度极大时才占优，对现行 256 维参数的实际密钥效率远低于传统方法，破解最小档 ML-KEM-512 需超过 2^1000 次量子操作，现实不可行。Anthropic 同时推迟了下一代模型发布以降低安全风险，并提前将草案提交国际密码学家评估。审查组建议加速后量子迁移、采用最高安全参数与混合加密，并准备非格后备方案。
+
+这一事件标志着前沿 AI 能力正从语言理解外溢至密码分析等敏感领域，引发对 AI 自主科研双刃剑效应的广泛讨论。密码学界肯定其负责任披露方式，同时呼吁 AI 实验室与密码分析社区深化协作，确保理论突破在可控框架内转化为实际安全增益。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review&lt;/p&gt;</description>
+</item>
 <item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
 <pubDate>Wed, 02 Dec 2026 20:59:04 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
@@ -18,14 +26,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日公开一项格密码研究成果，其内部研究版 Claude 在无人类预设定理的情况下，自主发现一种针对特定结构化格难题的准多项式时间量子算法，全部 385 个定理均通过 Lean 形式化验证。该算法理论上可攻击 NIST 推广的 ML-KEM 与 ML-DSA 所依赖的模格问题，但并非针对 RSA 或 ECC，且所需算力远超现有量子计算机能力，现实威胁为零。
-
-由 21 位国际密码学家组成的独立评估小组 CIRG 指出，该攻击仅在单块格维度极大时才占优，对现行 256 维参数的实际密钥破解速度远慢于经典方法，破解最小档 ML-KEM-512 需超过 2 的 1000 次方步量子运算，完全不可行。研究同时未发现更有效的经典攻击，反而巩固了非结构化格密码的理论基础。专家联合声明建议加速后量子迁移、采用最高安全参数与混合加密，并保持密码敏捷性。
-
-此次事件标志着 AI 自主产出可验证数学成果的里程碑，凸显前沿 AI 能力向密码分析领域外溢的潜力，也引发对 AI 安全风险与负责任披露机制的讨论。尽管当前无现实威胁，但长期来看，AI 驱动的密码分析可能改变后量子密码标准的演进节奏，推动密码学界与 AI 实验室深化协作。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;The Verge AI, 宝玉 (@dotey), The Decoder, MIT Technology Review, 量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 揭秘 Gemini 4 后训练 10 万工程师实战打磨</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Wed, 02 Dec 2026 16:04:58 +0800</pubDate>
@@ -67,14 +67,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 
 这一合作对 AI 与航天产业影响深远。一方面，它为轨道计算提供了参考架构，推动太空数据中心从概念走向工程化；另一方面，百万卫星规模的天基算力网络将重塑全球算力基础设施格局，并带动抗辐射芯片、太空散热、卫星制造等产业链发展。不过，融资方对抵押芯片无法回收的担忧也提示了太空资产的特殊风险。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;NVIDIA Blog, IT之家 · IT业界, TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>阶跃星辰发布 Step 5 旗舰模型 智能指数跃升至 40 分</title><link>https://todayforai.com/en/story/story-3c34a908-d07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34a908-d07</guid>
-<pubDate>Tue, 01 Dec 2026 17:39:13 +0800</pubDate>
-<description>&lt;p&gt;阶跃星辰正式发布新一代旗舰基座模型 Step 5，采用稀疏 MoE 架构，总参约 600B、激活约 27B，支持 100 万 Token 上下文，面向 AI 编程、软件工程与专业知识工作等智能体场景专项优化。官方数据显示，其 Artificial Analysis 综合智能指数从 Step 5 Preview 的 29 分跃升至 40 分，在已知参数低于万亿的参评模型中位列第一。
-
-Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
-
-Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
 <item><title>Meta 开售 299 美元 AI 挂件 Muse Charm</title><link>https://todayforai.com/en/story/story-fc75ab7a-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fc75ab7a-624</guid>
 <pubDate>Wed, 02 Dec 2026 20:43:38 +0800</pubDate>
 <description>&lt;p&gt;Meta 正式推出首款独立 AI 硬件 Muse Charm，售价 299 美元，本周四起在 Meta 门店及 Muse 应用内开售。该设备形似秒表，配备屏幕与前后摄像头，可脱离手机直接与 Muse AI 智能体语音对话，附赠 12 个月 Verizon 5G 服务，续航最长 24 小时，支持 IP54 防尘防水。
@@ -82,6 +74,14 @@ Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优�
 综合多家信源，Muse Charm 需与 Meta 今年夏季上线的消费级 AI 系统 Muse 配对使用，Muse 应用月活已突破 1000 万，为硬件提供了用户基础。设备率先面向美国市场发售，英国已覆盖，但欧盟用户需等待更久，延续了 AI 硬件在合规与供应链上的谨慎推进方式。
 
 这是 Meta 在 AI 眼镜之外首次推出独立 AI 终端，被视为对标智能手机的 AI 随身入口。将智能体能力从软件推向独立消费硬件，Meta 试图以低价硬件抢占 AI 交互入口，但实验性尝试能否成功仍需市场检验。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>阶跃星辰发布 Step 5 旗舰模型 智能指数跃升至 40 分</title><link>https://todayforai.com/en/story/story-3c34a908-d07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34a908-d07</guid>
+<pubDate>Tue, 01 Dec 2026 17:39:13 +0800</pubDate>
+<description>&lt;p&gt;阶跃星辰正式发布新一代旗舰基座模型 Step 5，采用稀疏 MoE 架构，总参约 600B、激活约 27B，支持 100 万 Token 上下文，面向 AI 编程、软件工程与专业知识工作等智能体场景专项优化。官方数据显示，其 Artificial Analysis 综合智能指数从 Step 5 Preview 的 29 分跃升至 40 分，在已知参数低于万亿的参评模型中位列第一。
+
+Step 5 在效率上实现显著突破：单任务加权平均输出 Token 较 Preview 减少 53%，整套评测输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。模型即日起通过阶跃星辰开放平台、阿里云百炼、OpenRouter、TRAE 等渠道开放使用。此前，其早期测试版以匿名模型 HungerG 空降 Qoder、OpenCode 等开发者平台，首周处理 9T tokens、吸引 3.14 万用户，在 OpenCode 近七日 token 用量榜以 7.7 万亿排名第三，为正式发布积累了热度与实测反馈。
+
+Step 5 的发布标志着阶跃星辰在高效稀疏架构与智能体场景优化上迈出关键一步，其以低于万亿的参数量实现领先的智能指数，并大幅降低 API 成本，有望降低开发者的使用门槛，加剧大模型在编程与知识工作领域的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, 量子位官网, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
