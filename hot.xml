@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 03:01:43 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 03:43:05 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -11,6 +11,14 @@
 
 Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
+<pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型，将首音频延迟从 1 秒以上压缩至 0.39 秒，速度提升 3 倍以上，成为当前响应最快的语音模型之一。
+
+据多方信源交叉验证，Gemini 4 Live 在高思考模式下 Tau Voice v2 智能体客服场景得分达 79.6%，较前代 65.1% 大幅提升；Live Translate 覆盖 70 多种语言，启动等待从 3 秒降至 2 秒以内，并新增自动回声消除。开发者侧开放 2000 多个预设生产级语音与 Tier 3 定制语音复刻，所有音频流均附带 SynthID 水印。此外，新模型还面向开发者开放“主动视频”能力，可实时分析摄像头或屏幕画面并主动提醒变化，已在 AI Studio 与 Gemini Live API 上线，视障辅助服务 Aira 正用于测试。
+
+此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys), Ars Technica AI, The Decoder&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
@@ -18,14 +26,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 尽管消息最初被解读为“攻破 ML-KEM”，但由 21 名外部密码学家组成的密码学事件审查组（CIRG）迅速澄清：该攻击仅在格维度极大时才占优，对现行 256 维参数的实际密钥效率远低于传统方法，破解最小档 ML-KEM-512 需超过 2^1000 次量子操作，现实不可行。Anthropic 同时推迟了下一代模型发布以降低安全风险，并提前将草案提交国际密码学家评估。审查组建议加速后量子迁移、采用最高安全参数与混合加密，并准备非格后备方案。
 
 这一事件标志着前沿 AI 能力正从语言理解外溢至密码分析等敏感领域，引发对 AI 自主科研双刃剑效应的广泛讨论。密码学界肯定其负责任披露方式，同时呼吁 AI 实验室与密码分析社区深化协作，确保理论突破在可控框架内转化为实际安全增益。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
-<pubDate>Thu, 03 Dec 2026 03:01:43 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型，将首音频延迟从 1 秒以上压缩至 0.39 秒，速度提升 3 倍以上，成为当前响应最快的语音模型之一。
-
-据多方信源交叉验证，Gemini 4 Live 在高思考模式下 Tau Voice v2 智能体客服场景得分达 79.6%，较前代 65.1% 大幅提升；Live Translate 覆盖 70 多种语言，启动等待从 3 秒降至 2 秒以内，并新增自动回声消除。开发者侧开放 2000 多个预设生产级语音与 Tier 3 定制语音复刻，所有音频流均附带 SynthID 水印。此外，新模型还面向开发者开放“主动视频”能力，可实时分析摄像头或屏幕画面并主动提醒变化，已在 AI Studio 与 Gemini Live API 上线，视障辅助服务 Aira 正用于测试。
-
-此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
 <pubDate>Wed, 02 Dec 2026 20:59:04 +0800</pubDate>
@@ -59,6 +59,10 @@ Dots 拥有独立虚拟计算机，可调用超 1 万个插件（包括 Slack、
 
 Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用，直接冲击传统个人助手与自动化工具市场。其主动监控与代为操作的能力重新定义了人机协作边界，同时对企业级工作流自动化赛道构成挑战。免费用户的上线时间尚未确定，但可以预见，随着智能体调用插件生态的扩张，OpenAI 正将 ChatGPT 打造为连接真实世界服务的超级入口。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, IT之家 · 智能时代, The Verge AI, TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 调查 2192 名用户 使用时长与幸福感无关联</title><link>https://todayforai.com/en/story/story-786f8b07-cad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-786f8b07-cad</guid>
+<pubDate>Thu, 03 Dec 2026 02:54:13 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 对 2192 名 Claude 用户开展调查，并在 6 个月后回访其中 624 人，结果显示使用时长与生活满意度、能力感、人际关系和自我认知四项指标均无关联。真正与幸福感相关的是使用意图：为特定任务主动使用 AI 的人四项得分更高，而 18 至 24 岁用户的技能信心下降 0.27 分，为平均降幅的三倍。研究属观察性设计，作者明确表示无法推断因果关系。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>英伟达联合 SpaceX 发布太空计算系统 Kyber Galaxy</title><link>https://todayforai.com/en/story/story-af4b3cb1-88d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-af4b3cb1-88d</guid>
 <pubDate>Wed, 02 Dec 2026 06:58:30 +0800</pubDate>
 <description>&lt;p&gt;英伟达与 SpaceX 联合发布面向太空环境的 Kyber Galaxy 计算系统，计划 2027 年由 SpaceX 火箭送入近地轨道。该系统基于 Vera Rubin NVL72 平台，集成 72 颗 Rubin GPU 与 36 颗 Vera CPU，功耗约 220 千瓦，算力密度与地面服务器相当而体积仅为其三分之一。这标志着英伟达正式将 AI 算力竞赛延伸至太空。
@@ -74,10 +78,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 综合多家信源，Muse Charm 需与 Meta 今年夏季上线的消费级 AI 系统 Muse 配对使用，Muse 应用月活已突破 1000 万，为硬件提供了用户基础。设备率先面向美国市场发售，英国已覆盖，但欧盟用户需等待更久，延续了 AI 硬件在合规与供应链上的谨慎推进方式。
 
 这是 Meta 在 AI 眼镜之外首次推出独立 AI 终端，被视为对标智能手机的 AI 随身入口。将智能体能力从软件推向独立消费硬件，Meta 试图以低价硬件抢占 AI 交互入口，但实验性尝试能否成功仍需市场检验。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>智谱 GLM-5.4 智能体竞技场跃升 36 分</title><link>https://todayforai.com/en/story/story-5e53a1b3-be7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e53a1b3-be7</guid>
-<pubDate>Thu, 03 Dec 2026 01:12:54 +0800</pubDate>
-<description>&lt;p&gt;智谱 GLM-5.4 (Max) 在 Agent Arena Index 中较上一代 GLM-5.3 (Max) 提升 36 分，以 1134 分位列总榜第 26 名，若计入开源模型则排名第 3。在衡量任务完成能力的 Task Outcome Index 中，该模型以 1183 分位列总榜第 21，开源阵营第一；此前它在 Code Arena WebDev 榜单也已取得 1692 分。官方表示开放权重即将发布。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
