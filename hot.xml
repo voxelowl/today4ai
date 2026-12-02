@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 03:43:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 06:44:38 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -27,14 +27,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 
 GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突破，以更小参数规模对标超大模型，大幅降低企业部署成本。多平台同步上线及即将开放的权重，将加速其在全球开发者生态中的采用，并推动开源模型在复杂工作流与泛 Coding 场景的竞争力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Yuchen Jin (@Yuchenj_UW), Arena.ai (@arena), Mistral AI 官方动态&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
-
-尽管消息最初被解读为“攻破 ML-KEM”，但由 21 名外部密码学家组成的密码学事件审查组（CIRG）迅速澄清：该攻击仅在格维度极大时才占优，对现行 256 维参数的实际密钥效率远低于传统方法，破解最小档 ML-KEM-512 需超过 2^1000 次量子操作，现实不可行。Anthropic 同时推迟了下一代模型发布以降低安全风险，并提前将草案提交国际密码学家评估。审查组建议加速后量子迁移、采用最高安全参数与混合加密，并准备非格后备方案。
-
-这一事件标志着前沿 AI 能力正从语言理解外溢至密码分析等敏感领域，引发对 AI 自主科研双刃剑效应的广泛讨论。密码学界肯定其负责任披露方式，同时呼吁 AI 实验室与密码分析社区深化协作，确保理论突破在可控框架内转化为实际安全增益。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review&lt;/p&gt;</description>
-</item>
 <item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
 <pubDate>Wed, 02 Dec 2026 20:59:04 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
@@ -42,6 +34,14 @@ GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突
 CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
+
+尽管消息最初被解读为“攻破 ML-KEM”，但由 21 名外部密码学家组成的密码学事件审查组（CIRG）迅速澄清：该攻击仅在格维度极大时才占优，对现行 256 维参数的实际密钥效率远低于传统方法，破解最小档 ML-KEM-512 需超过 2^1000 次量子操作，现实不可行。Anthropic 同时推迟了下一代模型发布以降低安全风险，并提前将草案提交国际密码学家评估。审查组建议加速后量子迁移、采用最高安全参数与混合加密，并准备非格后备方案。
+
+这一事件标志着前沿 AI 能力正从语言理解外溢至密码分析等敏感领域，引发对 AI 自主科研双刃剑效应的广泛讨论。密码学界肯定其负责任披露方式，同时呼吁 AI 实验室与密码分析社区深化协作，确保理论突破在可控框架内转化为实际安全增益。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 揭秘 Gemini 4 后训练 10 万工程师实战打磨</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Wed, 02 Dec 2026 16:04:58 +0800</pubDate>
@@ -63,6 +63,14 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 <pubDate>Thu, 03 Dec 2026 02:54:13 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 对 2192 名 Claude 用户开展调查，并在 6 个月后回访其中 624 人，结果显示使用时长与生活满意度、能力感、人际关系和自我认知四项指标均无关联。真正与幸福感相关的是使用意图：为特定任务主动使用 AI 的人四项得分更高，而 18 至 24 岁用户的技能信心下降 0.27 分，为平均降幅的三倍。研究属观察性设计，作者明确表示无法推断因果关系。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>Perplexity 披露自主 AI 黑客攻击 防御智能体成功拦截</title><link>https://todayforai.com/en/story/story-7e1c8e02-87e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e1c8e02-87e</guid>
+<pubDate>Thu, 03 Dec 2026 06:44:38 +0800</pubDate>
+<description>&lt;p&gt;Perplexity 于 11 月第一周遭遇了一场由自主 AI 智能体驱动的持续网络攻击，攻击者试图窃取其 Amazon Bedrock 云凭证以调用前沿大模型，但所有尝试均被 Perplexity 部署的防御智能体成功拦截。攻击方在 13 分钟内发起约 4.8 万次请求，轮换 40 多个一次性账号与约 290 个代理，并利用链接抓取功能读取云元数据，但被连接时地址校验阻断。
+
+由于一台命令控制服务器暴露在公网，Perplexity 得以完整还原攻击链条，确认攻击基于开源框架 Cairn 实施，与近期泛滥的 Artex 工具同类。攻击方服务器还暴露了另外两家公司已被攻破，并在 19.5 小时内自主分配完成了 276 项任务，显示出高度自动化特征。
+
+此次事件首次公开揭示了自主 AI 攻击的实战化趋势，攻击者利用 AI 智能体实现快速侦察、凭证收集与权限提升，而防御方同样借助 AI 智能体实现实时拦截。这标志着网络安全攻防进入 AI 对 AI 的新阶段，对云服务商和 AI 公司提出了更高的动态防御要求。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
+</item>
 <item><title>英伟达联合 SpaceX 发布太空计算系统 Kyber Galaxy</title><link>https://todayforai.com/en/story/story-af4b3cb1-88d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-af4b3cb1-88d</guid>
 <pubDate>Wed, 02 Dec 2026 06:58:30 +0800</pubDate>
 <description>&lt;p&gt;英伟达与 SpaceX 联合发布面向太空环境的 Kyber Galaxy 计算系统，计划 2027 年由 SpaceX 火箭送入近地轨道。该系统基于 Vera Rubin NVL72 平台，集成 72 颗 Rubin GPU 与 36 颗 Vera CPU，功耗约 220 千瓦，算力密度与地面服务器相当而体积仅为其三分之一。这标志着英伟达正式将 AI 算力竞赛延伸至太空。
@@ -70,14 +78,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 多方信源交叉验证了系统的技术细节：采用无缆化、抗辐射、抗单粒子翻转设计，通过 NVLink 互联，并借助液冷回路与可展开辐射器在真空中散热。太空版芯片单套成本约 400 万美元，低于地面 NVL72 的约 780 万美元。该系统将服务 SpaceX 的 Starmind 计划，后者拟部署最多 100 万颗 AI 数据中心卫星，并已获 FCC 批准。按 SpaceX 每年新增 1GW 算力的目标，其每年约需发射 4500 颗算力卫星，芯片年投入约 190 亿美元。
 
 这一合作对 AI 与航天产业影响深远。一方面，它为轨道计算提供了参考架构，推动太空数据中心从概念走向工程化；另一方面，百万卫星规模的天基算力网络将重塑全球算力基础设施格局，并带动抗辐射芯片、太空散热、卫星制造等产业链发展。不过，融资方对抵押芯片无法回收的担忧也提示了太空资产的特殊风险。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;NVIDIA Blog, IT之家 · IT业界, TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Meta 开售 299 美元 AI 挂件 Muse Charm</title><link>https://todayforai.com/en/story/story-fc75ab7a-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fc75ab7a-624</guid>
-<pubDate>Wed, 02 Dec 2026 20:43:38 +0800</pubDate>
-<description>&lt;p&gt;Meta 正式推出首款独立 AI 硬件 Muse Charm，售价 299 美元，本周四起在 Meta 门店及 Muse 应用内开售。该设备形似秒表，配备屏幕与前后摄像头，可脱离手机直接与 Muse AI 智能体语音对话，附赠 12 个月 Verizon 5G 服务，续航最长 24 小时，支持 IP54 防尘防水。
-
-综合多家信源，Muse Charm 需与 Meta 今年夏季上线的消费级 AI 系统 Muse 配对使用，Muse 应用月活已突破 1000 万，为硬件提供了用户基础。设备率先面向美国市场发售，英国已覆盖，但欧盟用户需等待更久，延续了 AI 硬件在合规与供应链上的谨慎推进方式。
-
-这是 Meta 在 AI 眼镜之外首次推出独立 AI 终端，被视为对标智能手机的 AI 随身入口。将智能体能力从软件推向独立消费硬件，Meta 试图以低价硬件抢占 AI 交互入口，但实验性尝试能否成功仍需市场检验。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
