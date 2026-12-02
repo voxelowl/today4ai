@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 02 Dec 2026 08:02:51 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 02 Dec 2026 09:42:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>亚马逊发布 1.1 万亿参数开放权重模型 Ergo</title><link>https://todayforai.com/en/story/story-334099b9-fe0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-334099b9-fe0</guid>
-<pubDate>Wed, 02 Dec 2026 08:02:51 +0800</pubDate>
-<description>&lt;p&gt;亚马逊在 re:Invent 大会第四天意外发布其首个自研开放权重模型 Ergo，总参数达 1.1 万亿，采用混合专家架构，每 token 仅激活 550 亿参数，支持高达 100 万 token 的上下文窗口，专为长周期智能体与软件工程任务设计。模型权重已在 Hugging Face 免费开放商用，同时上线 Amazon Bedrock，输入定价为每百万 token 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
+<item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
+<pubDate>Wed, 02 Dec 2026 09:42:34 +0800</pubDate>
+<description>&lt;p&gt;亚马逊在 re:Invent 大会第四天意外发布其首个开放权重模型 Ergo，总参数达 1.1 万亿，采用混合专家架构，每 token 激活 550 亿参数，支持 100 万 token 上下文，专为长周期智能体与软件工程任务设计。权重已在 Hugging Face 免费开放，允许商用、微调与再分发，并通过 Amazon Bedrock 提供服务，输入定价每百万 token 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
 
-在性能方面，Ergo 在亚马逊公布的七项编程基准中位列美国开放权重模型第一，DeepSWE 得分 74.2，仅次于月之暗面 Kimi K3.1 Pro 的 77.9；Artificial Analysis 智能指数得分 38，领先美国同类开源模型 7 分，与闭源 GPT-6.1 Terra 中等推理档持平。不过，其单任务输出 token 量高达约 139K，远高于后者的约 11K，推理成本偏高。此外，模型与亚马逊自研 Trainium3 芯片及 Bedrock 深度绑定，单卡输出超 400 token/秒，Turbo 模式可达 2200 token/秒，但初期在非 AWS 基础设施上的易用性尚不明确。许可方面，模型允许商用与再分发，但对营收超过 2000 万美元的转售商设有限制，并非完全开源。
+在多项编程基准中，Ergo 位列美国开放权重模型第一，DeepSWE 得分 74.2，仅次于月之暗面 Kimi K3.1 Pro 的 77.9，但领先 Opus 5.5 与 GPT-6 Astra。Artificial Analysis 智能指数给出 38 分，与美国其他开源模型拉开 7 分差距，并与闭源 GPT-6.1 Terra 中等推理档持平。不过，其单任务输出 token 量高达约 139K，远高于后者的约 11K，推理成本偏高。官方宣称的算力效率达 Kimi K2 Base 的 19.6 倍，但基于私有数据集，无法外部核验。模型与 Trainium3 芯片及 Bedrock 深度绑定，单卡输出超 400 token/秒，Turbo 模式可达 2200 token/秒。vLLM 在发布首日即完成推理支持，并提供 MXFP4/MXFP8 预量化权重。
 
-Ergo 的发布标志着亚马逊正式加入超大规模开源模型竞争，以软硬协同策略压低推理成本，并试图在开放权重赛道争夺话语权。其参数规模远超多数美国开源模型，直接对标中国头部模型，但能否在开发者生态中形成广泛影响力，仍需观察其跨平台部署的便利性与许可…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Latent Space, Rohan Paul (@rohanpaul_ai), Yuchen Jin (@Yuchenj_UW), 宝玉 (@dotey), TechCrunch AI, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+Ergo 的发布标志着亚马逊正式加入超大规模开源模型竞争，以软硬协同策略降低推理成本，并试图在智能体编程赛道挑战中国头部模型。其开放权重许可和极具竞争力的定价可能吸引企业开…&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, The Decoder, Hacker News AI, vLLM 官方博客, Latent Space&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 公布量子算法 后量子加密标准被指理论可破</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Wed, 02 Dec 2026 03:17:08 +0800</pubDate>
