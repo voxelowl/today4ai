@@ -35,6 +35,14 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
+<pubDate>Thu, 03 Dec 2026 11:58:00 +0800</pubDate>
+<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文于本周联合发表声明，支持美国政府推动组织尽快迁移至 NIST 后量子密码标准，并承诺协助各机构与政府在互联网范围内落实这一转变。声明本身未披露具体技术方案或时间表，但标志着主流云与 AI 厂商已将抗量子加密迁移列为共同优先事项。
+
+与此同时，OpenSSH 项目也在推进后量子密码的落地。自 9.0 版本起，OpenSSH 默认启用后量子密钥协商，10.0 版本将 mlkem768x25519-sha256 设为默认算法，而 10.1 版本将对使用非后量子密钥交换的连接默认弹出警告，提示可能面临“先存储、后解密”攻击。该混合算法设计保证即使后量子部分被攻破，安全性也不弱于原有经典算法。
+
+八家巨头的联合声明与 OpenSSH 的技术进展形成呼应，表明后量子密码迁移已从标准制定阶段进入产业协同实施阶段。随着量子计算威胁日益迫近，AI 与云基础设施的加密体系将进入后量子过渡期，推动全行业加速采用抗量子算法，以保障未来数据安全。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News, OpenAI 官方博客&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 撤销断供 恢复向 SpaceX 旗下 Grok Build 供应模型</title><link>https://todayforai.com/en/story/story-a67dd009-fe7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a67dd009-fe7</guid>
 <pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 与 SpaceX 达成新协议，撤销原定于 11 月 12 日终止的合同，继续向已被 SpaceX 以 600 亿美元收购并更名为 Grok Build 的编程工具（原 Cursor）供应包括 GPT-6 Astra 在内的模型。此前 OpenAI 曾以使用条款担忧为由通知终止合作，最终在期限到来时先延期、后宣布新协议，凸显前沿模型厂商与头部编程工具之间既竞争又依赖的复杂格局。
@@ -50,14 +58,6 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 多方信源交叉验证了该方法的有效性。OpenRouter 数据显示，Gemini 4 Neon 上线以来 77% 的 token 消耗集中于软件任务，表明开发者已将其作为主力编程模型。DeepMind 工程师在 AI Engineer CODE 活动中进一步拆解，后训练同时优化能力、行为与可用性三个维度，并像工程评审一样对模型评分，而非依赖单一基准跑分。团队还将置信度校准列为重点，避免模型过度自信或过度回避。开发者实测反馈称，新模型已强到可以删除项目里为防旧模型偷懒而写的 AGENTS.md 规则文件。
 
 这一后训练范式标志着大模型竞争从榜单刷分转向真实生产环境打磨，10 万工程师的集体反馈构成难以复制的数据壁垒。Gemini 4 Neon 在 Arena 榜单首秀即并列综合榜第三，进一步印证其用户偏好度。对开发者生态而言，模型可用性的提升意味着智能体工程中正确补丁仍可能无法通过可合并性测试等关键难题有望加速解决，推动 AI 编程助手从辅助工具向可靠生产力工具演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Artificial Analysis (@ArtificialAnlys), Latent Space, InfoQ 中文&lt;/p&gt;</description>
-</item>
-<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
-<pubDate>Thu, 03 Dec 2026 11:58:00 +0800</pubDate>
-<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文八家科技巨头发表联合声明，支持美国政府推动各组织尽快迁移至 NIST 后量子密码标准，并承诺协助全球互联网完成这一过渡。这是 AI 厂商与云基础设施巨头首次在密码学安全议题上形成统一阵线，标志着抗量子加密迁移已从技术储备上升为产业共同优先事项。
-
-声明本身未披露具体算法选型、迁移时间表或技术实施细节，但结合近期 OpenSSH 的进展可以窥见迁移路径。OpenSSH 自 9.0 起默认启用后量子密钥协商，10.0 将混合算法 mlkem768x25519-sha256 设为默认，10.1 更将对非后量子密钥交换默认弹出警告，提示“先存储、后解密”攻击风险。混合算法设计保证即使后量子部分被攻破，安全性也不弱于原有经典算法，为大规模迁移提供了可参考的技术范式。
-
-此次联合声明将加速全行业向后量子密码的过渡。对于依赖 AI 与云服务的开发者而言，加密体系升级意味着需要尽快评估现有系统的量子脆弱性，并规划迁移路线。随着头部厂商统一立场，后量子密码标准化与落地有望进入快车道，进而重塑互联网安全基础设施的长期格局。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic News, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 向 ChatGPT Plus 全面开放 Dots 智能体</title><link>https://todayforai.com/en/story/story-09138f3a-9e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-09138f3a-9e3</guid>
 <pubDate>Wed, 02 Dec 2026 22:59:52 +0800</pubDate>
