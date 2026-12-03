@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 03:59:55 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 04:30:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Study Finds AI Agent Teams Suffer Semantic Collapse When Feeding on Each Other&#x27;s Output</title><link>https://x.com/rohanpaul_ai/status/2128587812392059339</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128587812392059339</guid>
+<pubDate>Fri, 04 Dec 2026 04:30:56 +0800</pubDate>
+<description>&lt;p&gt;A new study across 10 different models finds that when AI agent teams interact using only each other&amp;#x27;s outputs, their ideas converge into a narrow band, a phenomenon the authors call semantic collapse. None of 13 intervention categories, spanning decoding, memory, prompts, mixed model families, agent counts, activation steering, RL, orchestration frameworks and injected noise, produced lasting, coherent diversification.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;研究发现多智能体互喂输出会引发语义坍缩&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究系统性地揭示了多智能体协作中普遍存在的多样性退化问题，对智能体系统设计具有直接警示价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2128587812392059339">Rohan Paul (@rohanpaul_ai)</source>
+<category>多智能体</category>
+<category>语义坍缩</category>
+<category>AI 研究</category>
+</item>
+<item><title>Hand-Written C Engine Hits 150 tok/s on a 2006 PlayStation 3</title><link>https://github.com/veniallc/cell-llm</link><guid isPermaLink="true">https://github.com/veniallc/cell-llm</guid>
+<pubDate>Fri, 04 Dec 2026 04:25:15 +0800</pubDate>
+<description>&lt;p&gt;A developer built cell-llm, a from-scratch LLM inference engine in pure C plus Cell SPU intrinsics, running SmolLM2-135M-Instruct (Q4) entirely on a 2006 PlayStation 3 at 150.72 tok/s peak decode, 137x faster than tuned llama.cpp on the same console. It uses no llama.cpp, CUDA, Python runtime or ML framework, keeps the model fully resident in 215 MiB XDR DRAM, ships 24.7 KiB of SPU code and compiles natively on the PS3 in about 2 seconds.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;纯 C 手写引擎让 2006 年 PS3 跑出 150 tok/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;极端硬件约束下的从零推理工程实践，展示了 Cell SPU 异构算力的手工优化上限，对底层推理优化有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://github.com/veniallc/cell-llm">Hacker News AI</source>
+<category>推理优化</category>
+<category>Cell 处理器</category>
+<category>边缘推理</category>
+<category>C 语言</category>
+</item>
+<item><title>OpenAI Faces UN Human Rights Complaint Over Data Center Climate Pollution</title><link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
+<pubDate>Fri, 04 Dec 2026 04:22:46 +0800</pubDate>
+<description>&lt;p&gt;ClientEarth and European think tank Leitmotiv have filed a complaint with the UN Human Rights Council accusing OpenAI of failing to prevent human rights harms caused by its energy-intensive AI data centers&amp;#x27; climate impact. The groups allege OpenAI&amp;#x27;s planned data center expansion through the end of the decade would generate annual climate pollution comparable to Ireland and Norway combined. The complaint is non-binding but could trigger a UN human rights inquiry and serve as groundwork for future litigation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 因数据中心气候污染在联合国遭人权投诉&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是首例针对 AI 算力气候外部性提交联合国人权机制的投诉，可能为行业能耗监管与诉讼开辟新路径。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate">The Verge AI</source>
+<category>OpenAI</category>
+<category>数据中心</category>
+<category>气候变化</category>
+<category>人权投诉</category>
+<category>AI 能耗</category>
+</item>
 <item><title>Nvidia Chip Smuggling Scandal Leaves GPU Rental Prices Steady</title><link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</guid>
 <pubDate>Fri, 04 Dec 2026 03:59:55 +0800</pubDate>
 <description>&lt;p&gt;Nvidia CEO Jensen Huang&amp;#x27;s ties to Megaspeed, a company alleged to have smuggled advanced AI chips into China, have raised fears of a bubble-popping moment for GPU economics. Yet spot GPU rental prices tracked by SemiAnalysis, SiliconData and Ornn remain fairly steady, showing little sign of demand drying up. Short-sellers estimate China-linked data center revenue at up to 20%, while investment bank researchers forecast the new rules could cut sales by as much as $66 billion next year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达芯片走私风波未撼动 GPU 租赁价格&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 GPU 租赁价格这一硬指标研判 AI 算力需求是否见顶，为关注算力经济与英伟达风险的读者提供可验证的市场信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 58/100&lt;/p&gt;</description>
@@ -187,27 +214,27 @@
 <category>校验器</category>
 <category>开源</category>
 </item>
-<item><title>Google Releases MedGemma 2 Open Medical Model with Native Tool Calling</title><link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link><guid isPermaLink="true">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
+<item><title>谷歌发布 MedGemma 2 开源医疗模型 支持原生工具调用</title><link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link><guid isPermaLink="true">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
 <pubDate>Fri, 04 Dec 2026 01:11:00 +0800</pubDate>
-<description>&lt;p&gt;Google has released MedGemma 2, its most capable open model for health AI developers, built on Gemma 4. It adds native medical tool calling and grounding capabilities and ships in two sizes, a 26B MoE for servers and an E4B variant for edge devices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 MedGemma 2 开源医疗模型 支持原生工具调用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌开源医疗专用模型并加入原生工具调用，对医疗 AI 开发者具备直接可用价值。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌发布 MedGemma 2，这是目前面向医疗 AI 开发者能力最强的开源模型，基于 Gemma 4 构建。该模型新增原生医疗工具调用与 grounding 能力，提供 26B MoE 与 E4B 两种规格，分别面向服务器与边缘设备。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌开源医疗专用模型并加入原生工具调用，对医疗 AI 开发者具备直接可用价值。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Google Research</source>
 <category>大模型</category>
 <category>开源模型</category>
 <category>医疗 AI</category>
 <category>谷歌</category>
 </item>
-<item><title>Nvidia Cut Off Megaspeed in June 2025, Huang Confirms</title><link>https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</guid>
+<item><title>黄仁勋证实英伟达 2025 年 6 月对 Megaspeed 断供</title><link>https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</guid>
 <pubDate>Fri, 04 Dec 2026 00:40:08 +0800</pubDate>
-<description>&lt;p&gt;Nvidia CEO Jensen Huang told the Senate Banking Committee that Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted equipment inspections amid concerns about chip smuggling to China. Huang said the decision was made by general counsel Tim Teter and that he learned of it afterward, promising to check whether Commerce was notified. Megaspeed sits at the center of a probe into whether Huang knew of chip diversion to China.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;黄仁勋证实英伟达 2025 年 6 月对 Megaspeed 断供&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达首次公开确认对涉走私调查客户的断供决定，是出口管制执行与 AI 算力供应链合规的重要信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达 CEO 黄仁勋在参议院银行委员会听证会上证实，公司于 2025 年 6 月停止向马来西亚数据中心运营商 Megaspeed 供应 AI 芯片，原因是该公司拒绝配合设备检查，引发芯片走私至中国的担忧。黄仁勋称该决定由总法律顾问 Tim Teter 主导，自己事后才知情，并承诺核查是否已通报美国商务部。Megaspeed 正处于一项调查的核心，该调查涉及黄仁勋是否知晓芯片流向中国。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达首次公开确认对涉走私调查客户的断供决定，是出口管制执行与 AI 算力供应链合规的重要信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/">TechCrunch AI</source>
 <category>英伟达</category>
 <category>出口管制</category>
 <category>芯片走私</category>
 <category>Megaspeed</category>
 </item>
-<item><title>MiniMax-M4 Reaches Pareto Frontier on Agent Arena Index</title><link>https://x.com/arena/status/2128529127036825702</link><guid isPermaLink="true">https://x.com/arena/status/2128529127036825702</guid>
+<item><title>MiniMax-M4 跻身 Agent Arena 帕累托前沿</title><link>https://x.com/arena/status/2128529127036825702</link><guid isPermaLink="true">https://x.com/arena/status/2128529127036825702</guid>
 <pubDate>Fri, 04 Dec 2026 00:37:44 +0800</pubDate>
-<description>&lt;p&gt;Arena.ai reports that MiniMax-M4 has reached the Pareto frontier of its Agent Arena Index, placing the model among the best current trade-offs between agent-task capability and cost. The public post offers only the leaderboard conclusion, with no benchmark scores, task details, or model specifications disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax-M4 跻身 Agent Arena 帕累托前沿&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产模型首次进入智能体竞技榜帕累托前沿，是观察 Agent 能力格局变化的信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Arena.ai 宣布 MiniMax-M4 进入 Agent Arena Index 的帕累托前沿，意味着该模型在智能体任务的能力与成本权衡上已处于当前最优梯队。目前公开信息仅为榜单结论，尚无具体评测分数、任务细节或模型参数披露。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产模型首次进入智能体竞技榜帕累托前沿，是观察 Agent 能力格局变化的信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/arena/status/2128529127036825702">Arena.ai (@arena)</source>
 <category>大模型</category>
 <category>智能体</category>
@@ -239,31 +266,6 @@
 <category>儿童保护</category>
 <category>亚马逊</category>
 <category>消费级 AI</category>
-</item>
-<item><title>开源权重模型落后闭源前沿约 2 至 6 个月</title><link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link><guid isPermaLink="true">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-<pubDate>Fri, 04 Dec 2026 00:22:57 +0800</pubDate>
-<description>&lt;p&gt;作者用 Artificial Analysis Progress Index v1 统一口径，量化了 2024 年 5 月至 2026 年 12 月主要开源权重模型发布时与闭源前沿的差距：Llama 3.1 405B 落后 71 天，DeepSeek-R1 落后 130 天，Kimi K3 落后 95 天，Amazon Ergo 落后 175 天。按此口径，中美开源阵营的领先者相差约 3 个月，作者也提示实验室可能更早就在私有模型中达到同等水平。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用统一指数把开源与闭源的追赶差距变成可比较的时间数字，为判断开源生态位置提供了少见的量化参照。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Hacker News AI</source>
-<category>开源模型</category>
-<category>模型评测</category>
-<category>中美对比</category>
-</item>
-<item><title>MiniMax-M4 在 Agent Arena 榜单提升 149 分</title><link>https://x.com/arena/status/2128523569936347634</link><guid isPermaLink="true">https://x.com/arena/status/2128523569936347634</guid>
-<pubDate>Fri, 04 Dec 2026 00:15:39 +0800</pubDate>
-<description>&lt;p&gt;Arena.ai 公布，MiniMax 新模型 MiniMax-M4 在 Agent Arena Index 上较前代 MiniMax-M3.1-Flash 提升 149 分，后者此前以 1045 分位列开源模型第 13 名。MiniMax 团队成员称 M4 只是追逐超级智能的起点，但原文未披露模型参数、架构或具体评测细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源模型在智能体评测榜单上大幅跃升，值得关注其后续技术细节披露。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/arena/status/2128523569936347634">Arena.ai (@arena)</source>
-<category>大模型</category>
-<category>智能体评测</category>
-<category>MiniMax</category>
-</item>
-<item><title>英伟达高管称医疗 AI 智能体将走向临床一线</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:33 +0800</pubDate>
-<description>&lt;p&gt;英伟达生命科学业务发展全球负责人 Rory Kelleher 在 GTC 华盛顿特区医疗专场上表示，面对 2030 年全球约 1100 万医护人员缺口，医疗行业需要面向假设生成、分子模拟等专业任务的“超级智能体”，而非通用智能体。他同时列举了 Parabricks 等英伟达加速工具，以及 Nesa 基于 Epic 电子病历系统生成病房活动摘要、使护理项目跌倒致伤减少 38% 的落地案例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是英伟达在 GTC 上对医疗智能体路线的公开定调，并给出具体工具与客户量化结果，但整体仍属厂商主导的行业宣讲。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/">NVIDIA Blog</source>
-<category>医疗 AI</category>
-<category>智能体</category>
-<category>英伟达</category>
-<category>GTC</category>
 </item>
 </channel>
 </rss>
