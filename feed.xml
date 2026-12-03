@@ -1,8 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 02:29:02 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 03:43:31 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>MagicX Releases Intent-1 to Predict Full User Requests in Real Time</title><link>https://x.com/rohanpaul_ai/status/2128575881274945888</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128575881274945888</guid>
+<pubDate>Fri, 04 Dec 2026 03:43:31 +0800</pubDate>
+<description>&lt;p&gt;MagicX released Intent-1, an intent model that predicts the full request while the user is still typing and proposes only actions the app can actually perform, grounded in the app&amp;#x27;s own data. The company claims 50-200 ms per keystroke and replaces multi-turn clarification chats with a single complete request, cutting token usage.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MagicX 发布 Intent-1 实时预测用户完整请求&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出以实时意图预测替代多轮澄清对话的新交互范式，并给出延迟与成本层面的具体主张。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2128575881274945888">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>意图预测</category>
+<category>实时助手</category>
+<category>MagicX</category>
+</item>
+<item><title>Google Open-Sources MedGemma 2 for Offline Medical AI on Phones</title><link>https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/</link><guid isPermaLink="true">https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/</guid>
+<pubDate>Fri, 04 Dec 2026 03:21:05 +0800</pubDate>
+<description>&lt;p&gt;Google released MedGemma 2, an open healthcare model that runs fully offline on phones and local computers, extending the open medical AI line that added 3D CT and MRI analysis in MedGemma 1.5. The release pushes medical AI capability from the cloud to edge devices, with direct value for privacy-sensitive and resource-constrained settings.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 开源 MedGemma 2 支持手机离线运行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源医疗模型实现端侧离线运行，是医疗 AI 落地路径上的实质进展。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 74/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/">The Decoder</source>
+<category>开源模型</category>
+<category>医疗 AI</category>
+<category>端侧推理</category>
+<category>Google</category>
+</item>
+<item><title>Tether Releases 850M Vision Model That Runs Offline on Phones</title><link>https://x.com/rohanpaul_ai/status/2128567653669474495</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128567653669474495</guid>
+<pubDate>Fri, 04 Dec 2026 03:10:50 +0800</pubDate>
+<description>&lt;p&gt;Tether&amp;#x27;s AI research unit QVAC released VisionPsy2 on HuggingFace under Apache 2.0, in 490M and 850M parameter sizes, built by distilling Qwen3.5-2B into Alibaba&amp;#x27;s Qwen3.5-0.8B and then applying RL. The 850M model posts the best 26-benchmark average among all tested sub-4B models and answers a full query in under 4 seconds using 1.2 GB of memory on a Galaxy S26+, 2.5x faster than the next most accurate model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Tether 开源 850M 端侧视觉模型 手机离线跑赢 5 倍参数模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;小参数端侧视觉模型以开源权重直接挑战 5 倍规模对手，并给出可复现的机型实测数据，对端侧 AI 开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2128567653669474495">Rohan Paul (@rohanpaul_ai)</source>
+<category>开源模型</category>
+<category>端侧 AI</category>
+<category>视觉语言模型</category>
+<category>QVAC</category>
+<category>Qwen</category>
+</item>
 <item><title>Tailscale v1.106 Ships Post-Quantum Hybrid Key Exchange</title><link>https://tailscale.com/blog/pqc-key-exchange</link><guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
 <pubDate>Fri, 04 Dec 2026 02:29:02 +0800</pubDate>
 <description>&lt;p&gt;Tailscale&amp;#x27;s v1.106 client release enables post-quantum hybrid handshakes, combining WireGuard with ML-KEM-768 so that an attacker must break both to recover recorded traffic keys. The move follows NSA guidance urging US national security systems to accelerate PQC migration, citing undisclosed cryptographic discoveries from frontier AI labs, and marks Tailscale&amp;#x27;s first concrete PQC step.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Tailscale v1.106 引入后量子混合密钥交换&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流组网工具首次落地后量子混合握手，且与 NSA 提及的 AI 相关密码学进展直接呼应，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
@@ -19,6 +47,15 @@
 <category>出口管制</category>
 <category>英伟达</category>
 <category>美国参议院</category>
+</item>
+<item><title>Gemini API Adds Mid-Conversation Instruction and Tool Updates</title><link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
+<pubDate>Fri, 04 Dec 2026 02:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google has launched a preview in the Gemini API&amp;#x27;s Interactions API that lets developers change system instructions or tools mid-conversation while keeping the prompt cache intact. This removes the need for long-running agents to re-read entire conversations or rebuild caches when rules, permissions and tools change, a workaround developers previously handled by stuffing new instructions into user messages.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini API 支持对话中途修改指令与工具&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向智能体长会话的缓存友好型指令更新，直接降低多轮运行成本，对构建生产级 Agent 的开发者有实际价值。&lt;/p&gt;&lt;p&gt;Google AI Blog · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Google AI Blog</source>
+<category>Gemini API</category>
+<category>智能体</category>
+<category>缓存优化</category>
+<category>Google</category>
 </item>
 <item><title>Google Launches Pillowfort AI Game-Making Tool</title><link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link><guid isPermaLink="true">https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</guid>
 <pubDate>Fri, 04 Dec 2026 02:00:00 +0800</pubDate>
@@ -107,6 +144,15 @@
 <category>终端</category>
 <category>Superlogical</category>
 </item>
+<item><title>ArkType 3.0 Ships Precompiled Validator 15x Faster Than Zod 4</title><link>https://arktype.io/docs/blog/3.0</link><guid isPermaLink="true">https://arktype.io/docs/blog/3.0</guid>
+<pubDate>Fri, 04 Dec 2026 01:15:40 +0800</pubDate>
+<description>&lt;p&gt;ArkType 3.0 is generally available, adding a precompilation step that turns each Type into a standalone validator at build time without changing definitions. Its benchmarks show precompiled ArkType beating Zod 4 in all 32 scenarios with a median 15x speedup, 63x faster startup and 21x smaller output. A one-command, one-prompt migration path from Zod is offered, with the team reporting agents usually complete the migration in one shot.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ArkType 3.0 发布 预编译校验提速 15 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;TypeScript 校验器赛道出现兼顾速度、体积与启动性能的新版本，并给出可验证基准与迁移方案，对工程选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://arktype.io/docs/blog/3.0">Hacker News AI</source>
+<category>开发者工具</category>
+<category>TypeScript</category>
+<category>校验器</category>
+<category>开源</category>
+</item>
 <item><title>Google Releases MedGemma 2 Open Medical Model with Native Tool Calling</title><link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link><guid isPermaLink="true">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
 <pubDate>Fri, 04 Dec 2026 01:11:00 +0800</pubDate>
 <description>&lt;p&gt;Google has released MedGemma 2, its most capable open model for health AI developers, built on Gemma 4. It adds native medical tool calling and grounding capabilities and ships in two sizes, a 26B MoE for servers and an E4B variant for edge devices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 MedGemma 2 开源医疗模型 支持原生工具调用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌开源医疗专用模型并加入原生工具调用，对医疗 AI 开发者具备直接可用价值。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 78/100&lt;/p&gt;</description>
@@ -168,44 +214,44 @@
 <category>模型评测</category>
 <category>中美对比</category>
 </item>
-<item><title>MiniMax-M4 Jumps 149 Points on Agent Arena Index</title><link>https://x.com/arena/status/2128523569936347634</link><guid isPermaLink="true">https://x.com/arena/status/2128523569936347634</guid>
+<item><title>MiniMax-M4 在 Agent Arena 榜单提升 149 分</title><link>https://x.com/arena/status/2128523569936347634</link><guid isPermaLink="true">https://x.com/arena/status/2128523569936347634</guid>
 <pubDate>Fri, 04 Dec 2026 00:15:39 +0800</pubDate>
-<description>&lt;p&gt;Arena.ai reports that MiniMax&amp;#x27;s new MiniMax-M4 improved by 149 points over its predecessor MiniMax-M3.1-Flash on the Agent Arena Index, which previously ranked 13th among open models at 1045 points. A MiniMax team member called M4 a starting point in the pursuit of superintelligence, but no parameters, architecture or detailed evaluation data were disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax-M4 在 Agent Arena 榜单提升 149 分&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源模型在智能体评测榜单上大幅跃升，值得关注其后续技术细节披露。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Arena.ai 公布，MiniMax 新模型 MiniMax-M4 在 Agent Arena Index 上较前代 MiniMax-M3.1-Flash 提升 149 分，后者此前以 1045 分位列开源模型第 13 名。MiniMax 团队成员称 M4 只是追逐超级智能的起点，但原文未披露模型参数、架构或具体评测细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产开源模型在智能体评测榜单上大幅跃升，值得关注其后续技术细节披露。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/arena/status/2128523569936347634">Arena.ai (@arena)</source>
 <category>大模型</category>
 <category>智能体评测</category>
 <category>MiniMax</category>
 </item>
-<item><title>NVIDIA Executive Says Healthcare AI Agents Head to Bedside and Bench</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</guid>
+<item><title>英伟达高管称医疗 AI 智能体将走向临床一线</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:33 +0800</pubDate>
-<description>&lt;p&gt;Speaking at the NVIDIA GTC Washington, D.C. healthcare spotlight, Rory Kelleher, NVIDIA&amp;#x27;s global head of business development for life sciences, said the industry needs specialized \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达高管称医疗 AI 智能体将走向临床一线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是英伟达在 GTC 上对医疗智能体路线的公开定调，并给出具体工具与客户量化结果，但整体仍属厂商主导的行业宣讲。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达生命科学业务发展全球负责人 Rory Kelleher 在 GTC 华盛顿特区医疗专场上表示，面对 2030 年全球约 1100 万医护人员缺口，医疗行业需要面向假设生成、分子模拟等专业任务的“超级智能体”，而非通用智能体。他同时列举了 Parabricks 等英伟达加速工具，以及 Nesa 基于 Epic 电子病历系统生成病房活动摘要、使护理项目跌倒致伤减少 38% 的落地案例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是英伟达在 GTC 上对医疗智能体路线的公开定调，并给出具体工具与客户量化结果，但整体仍属厂商主导的行业宣讲。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/">NVIDIA Blog</source>
 <category>医疗 AI</category>
 <category>智能体</category>
 <category>英伟达</category>
 <category>GTC</category>
 </item>
-<item><title>Ai2 Open-Sources Molmo 3 Vision-Language Model with 3D Grounding</title><link>https://huggingface.co/blog/allenai/molmo3</link><guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+<item><title>Ai2 开源 Molmo 3 视觉语言模型 首次支持 3D 理解与空间定位</title><link>https://huggingface.co/blog/allenai/molmo3</link><guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
 <pubDate>Thu, 03 Dec 2026 23:55:32 +0800</pubDate>
-<description>&lt;p&gt;Ai2 released Molmo 3, an open vision-language model that brings 3D spatial understanding and grounding into the open-weights ecosystem, shipping models, data, code and a technical report. It targets spatial reasoning and embodied use cases, with reproducible evaluation resources and plans to further integrate 3D perception with reasoning.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Ai2 开源 Molmo 3 视觉语言模型 首次支持 3D 理解与空间定位&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源视觉语言模型首次系统性地补齐 3D 理解与定位能力，对具身智能与空间推理研究者具有直接可用价值。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Ai2 发布开源视觉语言模型 Molmo 3，首次将 3D 空间理解与指代定位（grounding）能力引入开放权重体系，同步开放模型、数据、代码与技术报告。该模型面向空间推理与具身场景，提供可复现的评测资源，并计划进一步融合 3D 感知与推理能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源视觉语言模型首次系统性地补齐 3D 理解与定位能力，对具身智能与空间推理研究者具有直接可用价值。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://huggingface.co/blog/allenai/molmo3">Hugging Face Blog</source>
 <category>开源模型</category>
 <category>视觉语言模型</category>
 <category>3D 理解</category>
 <category>Ai2</category>
 </item>
-<item><title>MiniMax Unveils M4 Open-Weight 2.74T-Parameter Multimodal Model</title><link>https://github.com/MiniMax-AI/MiniMax-M4</link><guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
+<item><title>MiniMax M4 发布 2.74 万亿参数开源多模态模型</title><link>https://github.com/MiniMax-AI/MiniMax-M4</link><guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
 <pubDate>Thu, 03 Dec 2026 23:52:34 +0800</pubDate>
-<description>&lt;p&gt;MiniMax introduced M4, a natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active per token, and a 1M-token context window, with weights to be released soon. Key innovations include hardware-aware model-system co-design, MSA2 and MFlashKV for offloading KV caches to SSDs, and a scale-out-then-scale-in RL compute strategy, achieving higher throughput and lower latency on Ascend 950DT than smaller open-weight models on GB300.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax M4 发布 2.74 万亿参数开源多模态模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;超大参数开源多模态模型叠加硬件协同设计与国产加速器适配，是开源大模型格局的重要节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;MiniMax 发布原生多模态 MoE 模型 M4，总参数 2.74 万亿、每 token 激活 66B，支持 100 万 token 上下文，权重将随后开源。其核心创新包括硬件感知的模型-系统协同设计、将 KV 缓存卸载至 SSD 的 MSA2 与 MFlashKV，以及先扩后收的强化学习算力策略，并在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;超大参数开源多模态模型叠加硬件协同设计与国产加速器适配，是开源大模型格局的重要节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://github.com/MiniMax-AI/MiniMax-M4">Hacker News AI</source>
 <category>大模型</category>
 <category>开源</category>
 <category>多模态</category>
 <category>MiniMax</category>
 </item>
-<item><title>MiniMax-M4 Tops Open Agent Arena with 2.74T Parameters and 1M Context</title><link>https://x.com/arena/status/2128512601227452723</link><guid isPermaLink="true">https://x.com/arena/status/2128512601227452723</guid>
+<item><title>MiniMax-M4 登顶开源智能体榜 2.74T 参数 1M 上下文</title><link>https://x.com/arena/status/2128512601227452723</link><guid isPermaLink="true">https://x.com/arena/status/2128512601227452723</guid>
 <pubDate>Thu, 03 Dec 2026 23:32:04 +0800</pubDate>
-<description>&lt;p&gt;MiniMax released MiniMax-M4, which takes the #1 open-model spot on the Agent Arena Index at 1194 points and also ranks first among open models in Code Arena WebDev. The model packs 2.74T total parameters with 66B active and a 1M context window, built on a new architecture that reduces HBM dependence. At a $0.35 median cost per task it scores 48 points above Kimi K3.1 Pro while costing 73% less. Weights are promised to follow, with API pricing at $0.8/M input and $3.1/M output at 100 TPS.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax-M4 登顶开源智能体榜 2.74T 参数 1M 上下文&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重模型首次在智能体竞技场登顶并同时刷新性价比帕累托前沿，是开源生态的重要节点。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;MiniMax 发布 MiniMax-M4，以 1194 分登顶 Agent Arena Index 开源模型榜首，同时拿下 Code Arena WebDev 开源第一。模型总参数 2.74T、激活 66B、支持 1M 上下文，采用降低 HBM 依赖的新架构，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。官方称权重将随后开放，API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重模型首次在智能体竞技场登顶并同时刷新性价比帕累托前沿，是开源生态的重要节点。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://x.com/arena/status/2128512601227452723">Arena.ai (@arena)</source>
 <category>大模型</category>
 <category>开源模型</category>
@@ -221,49 +267,6 @@
 <category>XR 头显</category>
 <category>字节跳动</category>
 <category>歌尔股份</category>
-</item>
-<item><title>Dew 浏览器发布 内置 AI 智能体对标 Arc</title><link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</guid>
-<pubDate>Thu, 03 Dec 2026 23:17:42 +0800</pubDate>
-<description>&lt;p&gt;SigmaOS 创始人推出新浏览器 Dew，延续 Arc 的侧边栏、固定站点与工作区设计，并叠加 AI 智能体实现工作流自动化。该产品切入 Arc 于 12 月 22 日停服后留下的市场空档，但 AI 专用浏览器此前并未获得大规模用户。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Arc 停服窗口期出现的新浏览器产品，叠加智能体自动化，值得关注浏览器与 AI 结合方向。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">TechCrunch AI</source>
-<category>AI 浏览器</category>
-<category>智能体</category>
-<category>Arc</category>
-<category>Dew</category>
-</item>
-<item><title>AI 密码学风险预警引发比特币跌至两年低点</title><link>https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security</link><guid isPermaLink="true">https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security</guid>
-<pubDate>Thu, 03 Dec 2026 23:16:24 +0800</pubDate>
-<description>&lt;p&gt;亚马逊、Anthropic、苹果、谷歌、OpenAI、微软、Cloudflare 与甲骨文联合表态支持美国政府关于迁移至后量子密码学的指引，并称近期 AI 相关发现影响部分在用密码系统的安全性。消息公布后比特币一度跌至约 5.2 万美元，创 2024 年 9 月以来新低，币安则公开安抚称当前量子计算机尚不足以破解主流链的签名机制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 与云厂商集体就 AI 发现的密码学弱点表态，直接冲击加密资产市场，是 AI 安全外溢至金融基础设施的标志性事件。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security">The Verge AI</source>
-<category>AI 安全</category>
-<category>后量子密码</category>
-<category>比特币</category>
-<category>产业动向</category>
-</item>
-<item><title>Zocdoc CEO 押注智能体 重构医疗预约入口</title><link>https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</link><guid isPermaLink="true">https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</guid>
-<pubDate>Thu, 03 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;Zocdoc CEO Oliver Kharraz 公开表示全面拥抱 AI 智能体，发布《Welcome Agents》公开信，并着手让团队适应“网站可能消失”的未来。他认为 Zocdoc 的医生数据库与平台能力难以被智能体直接复制，因此把智能体视为新入口而非威胁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部医疗预约平台 CEO 公开表态拥抱智能体入口，是观察 agent 重塑垂直平台商业模式的典型样本。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps">The Verge AI</source>
-<category>智能体</category>
-<category>医疗健康</category>
-<category>平台经济</category>
-</item>
-<item><title>马克龙呼吁欧洲自主参与 AI 竞争</title><link>https://www.ithome.com/1/036/638.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/638.htm</guid>
-<pubDate>Thu, 03 Dec 2026 22:55:55 +0800</pubDate>
-<description>&lt;p&gt;法国总统马克龙在巴黎第二届 Adopt AI 峰会上表示，欧洲别无选择，必须参与 AI 竞争，否则只能沦为中美技术方案的消费者。峰会同时宣布由 Mistral AI、ASML、空客、宝马、SAP、西门子、爱立信和诺基亚等八家欧洲企业牵头多个合作项目，覆盖算力建设、芯片设计与工业 AI 应用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;欧洲最高层就 AI 主权明确表态，并落地八家巨头牵头的算力与工业 AI 合作项目，是观察欧洲 AI 产业路线的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/638.htm">IT之家 · 智能时代</source>
-<category>AI 政策</category>
-<category>欧洲 AI</category>
-<category>Mistral AI</category>
-<category>算力</category>
-</item>
-<item><title>Meta 推出 299 美元 Muse Charm AI 随身设备</title><link>https://www.ithome.com/1/036/635.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/635.htm</guid>
-<pubDate>Thu, 03 Dec 2026 22:49:30 +0800</pubDate>
-<description>&lt;p&gt;Meta 正式发布 Muse Charm，一款售价 299 美元、仅在美国发售的 AI 随身设备，可让用户的 AI 智能体随时待命。设备支持语音交互与自定义名称、外观和声音，具备会议笔记整理、日程提醒、商品降价追踪等 Agent 功能，内置 Verizon 5G 与 Wi-Fi、蓝牙，续航最长 24 小时，并配备指纹解锁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将 AI 智能体从手机延伸到独立随身硬件，是消费级 Agent 形态的重要产品化尝试。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/635.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>Meta</category>
-<category>AI 硬件</category>
 </item>
 </channel>
 </rss>

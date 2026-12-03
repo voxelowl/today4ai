@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:44 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 03:21:05 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
@@ -59,6 +59,14 @@ Crashtral 的核心突破在于用 AI 替代传统耗时漫长的碰撞仿真，
 
 对汽车行业而言，Crashtral 有望大幅加速新车安全设计与迭代流程，降低对物理碰撞测试和昂贵仿真的依赖。然而，模型权重延迟至 2027 年开放，可能影响其短期内的生态构建与开发者采纳。Mistral 借此进一步拓展其基础模型在工业仿真领域的版图，与通用大模型形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>谷歌开源 MedGemma 2 医疗模型 支持端侧离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
+<pubDate>Fri, 04 Dec 2026 03:21:05 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布开源医疗 AI 模型 MedGemma 2，这是目前面向医疗开发者能力最强的开源模型，基于 Gemma 4 构建，新增原生医疗工具调用与 grounding 能力，并首次实现手机与本地电脑的完全离线运行。
+
+MedGemma 2 提供 26B MoE 和 E4B 两种规格，分别面向服务器与边缘设备，覆盖 2D 影像、临床音频、文本与 FHIR 记录、智能体工具调用等场景。其端侧部署能力延续了 MedGemma 1.5 的 3D CT 与 MRI 分析路线，将医疗 AI 从云端下沉至设备端，显著降低隐私敏感场景的数据外传风险，对资源受限环境具有直接价值。
+
+此举标志着开源医疗模型竞争进入新阶段，谷歌通过端侧离线推理与原生工具调用，为开发者提供了更灵活、合规的医疗 AI 构建基座，有望加速个性化医疗与远程诊疗应用的落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google Research&lt;/p&gt;</description>
+</item>
 <item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
 <pubDate>Wed, 02 Dec 2026 20:59:04 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
@@ -70,14 +78,6 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 <item><title>MiniMax-M4 跻身 Agent Arena 帕累托前沿</title><link>https://todayforai.com/en/story/story-1d29952b-49a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d29952b-49a</guid>
 <pubDate>Fri, 04 Dec 2026 00:37:44 +0800</pubDate>
 <description>&lt;p&gt;Arena.ai 宣布 MiniMax-M4 进入 Agent Arena Index 的帕累托前沿，意味着该模型在智能体任务的能力与成本权衡上已处于当前最优梯队。目前公开信息仅为榜单结论，尚无具体评测分数、任务细节或模型参数披露。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 公开格密码论文 触发后量子加密迁移预警</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Thu, 03 Dec 2026 13:41:28 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，其中一篇由内部研究版 Claude 模型自主发现一种针对小秩模格问题的准多项式时间量子算法，全部 385 个定理均通过 Lean 形式化验证。该算法理论上可攻击 NIST 推广的后量子加密标准 ML-KEM 与 ML-DSA 所依赖的结构化格难题，但 21 位国际密码学家组成的密码学事件审查小组（CIRG）评估认为，在真实密钥规模下攻击需超过 2^1000 次量子操作，且依赖尚不存在的大规模量子计算机，当前不构成现实威胁。
-
-多方信源交叉验证显示，该攻击仅在单块格维度极大时才优于已知方法，对现行固定 256 维参数的实际密钥效率远低于传统攻击。研究未发现针对非结构化格密码的更强攻击，反而巩固了后量子方案的理论基础。Anthropic 提前将草案提交国际密码学家团队评估，CIRG 联合声明建议加速后量子迁移、采用最高安全参数与混合加密方案，并保持密码敏捷性以应对理论安全边际被压缩的风险。
-
-这一事件标志着 AI 自主产出可验证数学成果的里程碑，凸显前沿 AI 能力向密码分析等敏感领域外溢的潜在风险。尽管尚无现实威胁，但密码学界已呼吁前沿 AI 实验室以负责任披露方式参与协作，并准备非格后备路线以分散风险。Anthropic 同时推迟下一代模型发布以降低安全风险，反映出 AI 安全与国家安全交织下的新挑战。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), The Decoder, MIT Technology Review, 量子位 (微信公众号), 量子位官网, 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
