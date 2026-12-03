@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 10:10:36 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 11:54:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -63,14 +63,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 <pubDate>Thu, 03 Dec 2026 02:54:13 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 对 2192 名 Claude 用户开展调查，并在 6 个月后回访其中 624 人，结果显示使用时长与生活满意度、能力感、人际关系和自我认知四项指标均无关联。真正与幸福感相关的是使用意图：为特定任务主动使用 AI 的人四项得分更高，而 18 至 24 岁用户的技能信心下降 0.27 分，为平均降幅的三倍。研究属观察性设计，作者明确表示无法推断因果关系。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 公布量子算法 理论可破后量子加密标准</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Wed, 02 Dec 2026 23:52:27 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日向密码学界披露了一项由内部研究版 Claude 模型自主发现的量子算法，该算法能在准多项式时间内求解小秩模格问题，而这类格结构正是 NIST 后量子加密标准 ML-KEM 与 ML-DSA 的安全基础。全部 385 个定理已通过 Lean 形式化验证，意味着 AI 首次产出可机器核验的原创数学成果，直接触及后量子密码标准的理论安全边界。
-
-尽管消息最初被解读为“攻破 ML-KEM”，但由 21 名外部密码学家组成的密码学事件审查组（CIRG）迅速澄清：该攻击仅在格维度极大时才占优，对现行 256 维参数的实际密钥效率远低于传统方法，破解最小档 ML-KEM-512 需超过 2^1000 次量子操作，现实不可行。Anthropic 同时推迟了下一代模型发布以降低安全风险，并提前将草案提交国际密码学家评估。审查组建议加速后量子迁移、采用最高安全参数与混合加密，并准备非格后备方案。
-
-这一事件标志着前沿 AI 能力正从语言理解外溢至密码分析等敏感领域，引发对 AI 自主科研双刃剑效应的广泛讨论。密码学界肯定其负责任披露方式，同时呼吁 AI 实验室与密码分析社区深化协作，确保理论突破在可控框架内转化为实际安全增益。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review&lt;/p&gt;</description>
-</item>
 <item><title>AWS 首次支持在企业本地部署 Claude</title><link>https://todayforai.com/en/story/story-1fd17adf-e50</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1fd17adf-e50</guid>
 <pubDate>Thu, 03 Dec 2026 08:17:41 +0800</pubDate>
 <description>&lt;p&gt;AWS 在 re:Invent 大会上宣布，企业客户首次可以通过 AI Factories 与 Bedrock 在自有数据中心运行 Claude，并同步推出 Claude Managed Agents for Amazon Bedrock。该方案依托 Nitro v7 实现工作负载隔离，使 AWS 与 Anthropic 均无法获取提示词、输出与上传文件等数据，从而满足强监管行业的合规要求。
@@ -78,6 +70,10 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 综合多方信源，Claude 的 Opus、Sonnet、Haiku 三个系列均可在企业本地使用，接口与 Amazon Bedrock 保持一致，由 AWS 负责设施建设与日常运维。同步推出的 Claude Managed Agents 支持在用户自有 AWS 基础设施上运行长期自主智能体，可完成规划任务、编写并运行代码、调用工具等长链路多步骤工作，数据与权限完全留在用户环境内，复用现有身份认证与安全控制。该服务已在 14 个 AWS 区域上线，本身不额外收费，仅按模型与 AWS 资源用量计费。
 
 这一发布标志着顶级大模型首次实现企业本地部署，直击金融、芯片、政府等强监管行业的数据主权与合规痛点。AWS 通过 Nitro v7 隔离与全托管智能体，将模型能力嵌入企业私有基础设施，既拓展了 Claude 的分发渠道，也强化了 AWS 作为企业 AI 平台的安全壁垒，可能推动更多模型厂商跟进本地化部署方案。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
+<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
+<pubDate>Thu, 03 Dec 2026 11:54:11 +0800</pubDate>
+<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文发表联合声明，支持美国政府推动组织迁移至 NIST 后量子密码标准，并呼吁尽快加速这一进程。声明表示将协助各组织与政府在互联网范围内落实该迁移。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic News&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
