@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 16:32:13 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 17:12:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Instagram Cuts Reach for Unlabeled Realistic AI Content</title><link>https://www.ithome.com/1/036/439.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/439.htm</guid>
+<pubDate>Thu, 03 Dec 2026 17:12:11 +0800</pubDate>
+<description>&lt;p&gt;Instagram will stop recommending realistic AI-generated content that lacks an AI label, notifying creators whose reach is limited and requiring them to disclose AI use to regain distribution. The platform has moved beyond creator self-declaration and C2PA metadata to an automated detection system, with an appeals process and possible loss of profile recommendation eligibility for repeat offenders.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Instagram 限流未标注的逼真 AI 内容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流社交平台首次以自动检测加限流手段强制 AI 内容标注，直接影响 AI 内容创作者的传播策略。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/036/439.htm">IT之家 · 智能时代</source>
+<category>AI 内容标注</category>
+<category>平台治理</category>
+<category>Instagram</category>
+</item>
+<item><title>Joyson Electronics Unveils 21-DOF Industrial Dexterous Hand TeleHand Pro P21</title><link>https://www.ithome.com/1/036/436.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/436.htm</guid>
+<pubDate>Thu, 03 Dec 2026 17:11:32 +0800</pubDate>
+<description>&lt;p&gt;Joyson Electronics&amp;#x27; Joyson Lingxi unit released the TeleHand Pro P21, a next-generation industrial dexterous hand with 16 active and 5 passive degrees of freedom, shedding 30g to about 590g and shortening 6mm. It features hybrid in-palm actuation and 3D force tactile sensing, plus Python/C++ APIs, ROS 2 and multi-protocol support for industrial embodied-AI deployments.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;均胜电子发布 21 自由度工业灵巧手 TeleHand Pro P21&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产工业灵巧手在自由度、触觉感知与开发生态上的实质迭代，是具身智能硬件落地的可关注进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/036/436.htm">IT之家 · 智能时代</source>
+<category>具身智能</category>
+<category>灵巧手</category>
+<category>均胜电子</category>
+<category>工业机器人</category>
+</item>
 <item><title>Wallpaper Engine Hit by AI-Assisted Malware Attack on Steam Workshop</title><link>https://www.ithome.com/1/036/400.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/400.htm</guid>
 <pubDate>Thu, 03 Dec 2026 16:32:13 +0800</pubDate>
 <description>&lt;p&gt;Wallpaper Engine, a popular Steam dynamic wallpaper app, suffered an organized attack in which adversaries used AI to mass-produce disguised Workshop items, gamed reviews and votes for visibility, and exploited an application-wallpaper flaw to trick users into running executables. The developers shipped hotfixes 2.8.49 and 2.8.52, removed application-wallpaper code entirely, and plan to adopt Steam Workshop&amp;#x27;s review queue.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;壁纸引擎遭 AI 投毒 官方移除应用壁纸代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 被用于规模化投毒与操纵平台评价体系的真实安全事件，对依赖 UGC 分发的软件生态具有警示价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
@@ -29,6 +46,14 @@
 <category>香港</category>
 <category>法律法规</category>
 <category>AI 安全</category>
+</item>
+<item><title>Show HN: misa77 Decompresses Up to 3x Faster Than zstd</title><link>https://github.com/welcome-to-the-sunny-side/misa77/tree/main</link><guid isPermaLink="true">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</guid>
+<pubDate>Thu, 03 Dec 2026 16:07:51 +0800</pubDate>
+<description>&lt;p&gt;misa77 0.9.0 is an LZ-based compressor built for write-once, read-many workloads, prioritizing very high single-threaded in-memory decompression throughput. At LZ4- and zstd-class ratios it decodes roughly 2x faster than its counterparts, and up to 3x in some cases, trading slower compression for constant-memory encoding and safe handling of corrupt or malicious input.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;misa77 压缩器发布 解压速度达 zstd 三倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向读多写少场景的压缩新方案，解压吞吐显著领先主流编解码器，对存储与分发链路有实际参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/welcome-to-the-sunny-side/misa77/tree/main">Hacker News AI</source>
+<category>压缩算法</category>
+<category>开源项目</category>
+<category>基础设施</category>
 </item>
 <item><title>DNP to Invest 43 Billion Yen in TGV Glass Core Substrate Line</title><link>https://www.ithome.com/1/036/390.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/390.htm</guid>
 <pubDate>Thu, 03 Dec 2026 16:03:26 +0800</pubDate>
@@ -139,25 +164,25 @@
 <category>供应链本土化</category>
 <category>日产化学</category>
 </item>
-<item><title>Damodaran Says Anthropic at $3T Revenue Would Reshape New York Banking</title><link>https://x.com/rohanpaul_ai/status/2128370195018424798</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128370195018424798</guid>
+<item><title>Damodaran 称 Anthropic 若达 3 万亿美元营收将冲击纽约银行业</title><link>https://x.com/rohanpaul_ai/status/2128370195018424798</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128370195018424798</guid>
 <pubDate>Thu, 03 Dec 2026 14:06:12 +0800</pubDate>
-<description>&lt;p&gt;NYU Stern professor Aswath Damodaran told Yahoo Finance that $3T in Anthropic revenue would imply roughly half of New York&amp;#x27;s bankers losing their jobs. He also conceded that AI&amp;#x27;s reach and breadth have far exceeded what he expected four years ago. The remark is a qualitative take on AI&amp;#x27;s labor impact, offered without methodology or supporting data.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Damodaran 称 Anthropic 若达 3 万亿美元营收将冲击纽约银行业&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名估值学者对 AI 冲击金融就业的量级判断，属观点性表态，可作为产业情绪参考但缺乏实证。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;纽约大学斯特恩商学院教授 Aswath Damodaran 在 Yahoo Finance 访谈中表示，若 Anthropic 营收达到 3 万亿美元，将意味着纽约约半数银行从业者失业。他同时承认，AI 的覆盖广度与渗透速度远超四年前的预期。该表态属于对 AI 产业冲击的定性判断，未给出测算方法或数据支撑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名估值学者对 AI 冲击金融就业的量级判断，属观点性表态，可作为产业情绪参考但缺乏实证。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2128370195018424798">Rohan Paul (@rohanpaul_ai)</source>
 <category>产业观察</category>
 <category>Anthropic</category>
 <category>AI 就业冲击</category>
 </item>
-<item><title>NSA and Frontier Labs Urge Immediate Move to Post-Quantum Cryptography</title><link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link><guid isPermaLink="true">https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</guid>
+<item><title>NSA 与前沿实验室呼吁立即迁移后量子密码</title><link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link><guid isPermaLink="true">https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</guid>
 <pubDate>Thu, 03 Dec 2026 14:03:43 +0800</pubDate>
-<description>&lt;p&gt;The NSA has told owners and vendors of US national security systems to accelerate their migration to post-quantum cryptography \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NSA 与前沿实验室呼吁立即迁移后量子密码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NSA 官方要求立即迁移后量子密码，直接牵动 AI 安全与基础设施选型。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;美国国家安全局向美国国家安全系统的所有者与供应商发出警告，要求“立即”加速向后量子密码迁移，并援引前沿 AI 实验室的相关发现作为依据。这一动向表明，AI 算力与算法能力正被纳入密码学风险的核心变量，安全迁移已从长期规划转为紧迫行动。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NSA 官方要求立即迁移后量子密码，直接牵动 AI 安全与基础设施选型。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">Latent Space</source>
 <category>后量子密码</category>
 <category>AI 安全</category>
 <category>NSA</category>
 </item>
-<item><title>ByteDance Scholarship Expands to 24 Winners with $28K Each</title><link>https://www.ithome.com/1/036/244.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/244.htm</guid>
+<item><title>字节跳动奖学金增至 24 人 每人 20 万元</title><link>https://www.ithome.com/1/036/244.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/244.htm</guid>
 <pubDate>Thu, 03 Dec 2026 13:46:36 +0800</pubDate>
-<description>&lt;p&gt;ByteDance announced its 2026 scholarship winners, expanding the cohort from 20 to 24 and opening applications globally for the first time, with an undergraduate selected for the first time. Winners average 25 years old and work across foundation models, embodied AI, AI for Science and chips, each receiving RMB 200,000 plus RMB 100,000 for their advisors.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;字节跳动奖学金增至 24 人 每人 20 万元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映头部大厂对 AI 青年科研人才的全球争夺与资助力度，属产业人才生态动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;字节跳动公布 2026 年奖学金名单，获奖人数由 20 位增至 24 位，首次面向全球开放申请并首次有本科生入选。获奖者平均年龄 25 岁，研究方向覆盖基础大模型、具身智能、AI for Science 与芯片等前沿领域，每人获 20 万元、导师获 10 万元科研奖金。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映头部大厂对 AI 青年科研人才的全球争夺与资助力度，属产业人才生态动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/036/244.htm">IT之家 · IT业界</source>
 <category>字节跳动</category>
 <category>人才奖学金</category>
@@ -243,31 +268,6 @@
 <category>AI 对齐</category>
 <category>基准评测</category>
 <category>苏黎世联邦理工</category>
-</item>
-<item><title>Registreasy 发布单容器自托管 Docker 镜像仓库</title><link>https://github.com/dellarb/registreasy</link><guid isPermaLink="true">https://github.com/dellarb/registreasy</guid>
-<pubDate>Thu, 03 Dec 2026 12:53:34 +0800</pubDate>
-<description>&lt;p&gt;Registreasy 是一个基于 CNCF Distribution 与 Nginx 的自托管 Docker 镜像仓库，整个服务打包为单个容器、单个端口和单个数据目录，备份 ./data 即可完成迁移。它只提供 push 与 pull 两个账号，pull 账号可设为免密匿名拉取，并附带网页查看镜像标签与删除预览。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向小团队与家庭实验室的轻量镜像仓库方案，用极简权限模型替代复杂的 RBAC 配置。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://github.com/dellarb/registreasy">Hacker News AI</source>
-<category>自托管</category>
-<category>Docker 镜像仓库</category>
-<category>开源工具</category>
-</item>
-<item><title>开发者开源 Orca 设计文档增强插件</title><link>https://x.com/dotey/status/2128349624515670442</link><guid isPermaLink="true">https://x.com/dotey/status/2128349624515670442</guid>
-<pubDate>Thu, 03 Dec 2026 12:44:27 +0800</pubDate>
-<description>&lt;p&gt;开发者宝玉为 Orca 平台发布开源插件 open-artifact，用于在 Orca 内更顺畅地完成设计与文档撰写。该插件以 GitHub 仓库形式公开，属于个人开发者面向特定平台的工具扩展，目前尚无性能数据或采用规模披露。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Orca 平台的开源插件，对使用该平台的开发者有直接工具价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 42/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2128349624515670442">宝玉 (@dotey)</source>
-<category>开源</category>
-<category>开发者工具</category>
-<category>Orca</category>
-</item>
-<item><title>Jeff Dean 新公司 Discovery Loop 获 12 亿美元种子轮融资</title><link>https://www.discoveryloop.com/blog/our-seed-round/</link><guid isPermaLink="true">https://www.discoveryloop.com/blog/our-seed-round/</guid>
-<pubDate>Thu, 03 Dec 2026 12:29:02 +0800</pubDate>
-<description>&lt;p&gt;Jeff Dean 与 Sanjay Ghemawat、Oriol Vinyals、Quoc Le 联合创立的公益公司 Discovery Loop 宣布完成 12 亿美元超额认购种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Alphabet、Lightspeed、Kleiner Perkins 等跟投，Geoffrey Hinton、Yann LeCun、Fei-Fei Li 等 200 余位个人投资者参与。公司目标是构建能加速机器学习、科学与工程重大问题的 AI 系统，资金将主要用于组建团队。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;顶级 AI 研究者集体创业并拿下罕见规模的种子轮，是观察前沿实验室人才流向与资本押注方向的重要信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.discoveryloop.com/blog/our-seed-round/">Hacker News AI</source>
-<category>融资</category>
-<category>Jeff Dean</category>
-<category>AI 实验室</category>
-<category>种子轮</category>
 </item>
 </channel>
 </rss>
