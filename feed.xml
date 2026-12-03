@@ -11,6 +11,15 @@
 <category>语义坍缩</category>
 <category>AI 研究</category>
 </item>
+<item><title>748B DeepSeek-V4.1-Flash Runs on a Single RTX 4090</title><link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link><guid isPermaLink="true">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</guid>
+<pubDate>Fri, 04 Dec 2026 04:30:54 +0800</pubDate>
+<description>&lt;p&gt;A team ran the unmodified 748B-parameter DeepSeek-V4.1-Flash on a single 24GB RTX 4090 using official FP8+MXFP4 weights with no re-quantization, measuring about 78.76 tokens/s decode and a 4.5-second time to first token. The result shows a viable path to preserving full model fidelity on consumer-grade single-GPU hardware and provides a measured baseline for further system design.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;748B 参数 DeepSeek-V4.1-Flash 单卡 RTX 4090 跑通&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单卡消费级 GPU 原样跑通 748B 大模型并给出可复现的吞吐与显存实测数据，对本地推理与算力优化读者价值明确。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">Hacker News AI</source>
+<category>大模型</category>
+<category>本地推理</category>
+<category>DeepSeek</category>
+<category>算力</category>
+</item>
 <item><title>Hand-Written C Engine Hits 150 tok/s on a 2006 PlayStation 3</title><link>https://github.com/veniallc/cell-llm</link><guid isPermaLink="true">https://github.com/veniallc/cell-llm</guid>
 <pubDate>Fri, 04 Dec 2026 04:25:15 +0800</pubDate>
 <description>&lt;p&gt;A developer built cell-llm, a from-scratch LLM inference engine in pure C plus Cell SPU intrinsics, running SmolLM2-135M-Instruct (Q4) entirely on a 2006 PlayStation 3 at 150.72 tok/s peak decode, 137x faster than tuned llama.cpp on the same console. It uses no llama.cpp, CUDA, Python runtime or ML framework, keeps the model fully resident in 215 MiB XDR DRAM, ships 24.7 KiB of SPU code and compiles natively on the PS3 in about 2 seconds.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;纯 C 手写引擎让 2006 年 PS3 跑出 150 tok/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;极端硬件约束下的从零推理工程实践，展示了 Cell SPU 异构算力的手工优化上限，对底层推理优化有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 78/100&lt;/p&gt;</description>
@@ -29,6 +38,14 @@
 <category>气候变化</category>
 <category>人权投诉</category>
 <category>AI 能耗</category>
+</item>
+<item><title>Vitalik Proposes Ethereum Hard Fork Recovery Plan for Quantum Emergencies</title><link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link><guid isPermaLink="true">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
+<pubDate>Fri, 04 Dec 2026 04:15:19 +0800</pubDate>
+<description>&lt;p&gt;Vitalik Buterin argued on the Ethereum research forum that if quantum computers suddenly became usable and attackers could already drain wallets, the community could still preserve most funds through a relatively simple recovery hard fork plus new wallet software. The plan hinges on addresses being derived from elliptic-curve public keys, which quantum machines could invert, and discussion also touched on Lamport-signature wallets and the impact of Verkle tries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Vitalik 提出量子紧急状态下的以太坊硬分叉恢复方案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是以太坊核心研究者针对量子威胁给出的具体应急分叉思路，对关注密码学与区块链安全的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">Hacker News AI</source>
+<category>量子计算</category>
+<category>以太坊</category>
+<category>区块链安全</category>
 </item>
 <item><title>Nvidia Chip Smuggling Scandal Leaves GPU Rental Prices Steady</title><link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</guid>
 <pubDate>Fri, 04 Dec 2026 03:59:55 +0800</pubDate>
@@ -73,6 +90,15 @@
 <category>医疗 AI</category>
 <category>端侧推理</category>
 <category>Google</category>
+</item>
+<item><title>LangChain Adds Goal-Driven Agent Optimization to LangSmith Engine</title><link>https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</link><guid isPermaLink="true">https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</guid>
+<pubDate>Fri, 04 Dec 2026 03:11:41 +0800</pubDate>
+<description>&lt;p&gt;LangChain launched Goals for LangSmith Engine, letting users state a business objective such as resolving more tickets on first try or merging more PRs, and Engine then scopes its trace investigations, defines progress metrics, and tracks improvement over time. Positioned as a persistent agent, Engine continuously recommends changes as the agent evolves, and is free for new LangSmith Plus users through year-end.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 推出 LangSmith Engine Goals 目标驱动智能体优化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体可观测与持续优化工具链的一次方向性升级，把排查从人工看轨迹转向目标驱动的自动闭环，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine">LangChain Blog</source>
+<category>智能体</category>
+<category>LangSmith</category>
+<category>LangChain</category>
+<category>可观测性</category>
 </item>
 <item><title>Tether Releases 850M Vision Model That Runs Offline on Phones</title><link>https://x.com/rohanpaul_ai/status/2128567653669474495</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128567653669474495</guid>
 <pubDate>Fri, 04 Dec 2026 03:10:50 +0800</pubDate>
@@ -197,17 +223,17 @@
 <category>亚马逊</category>
 <category>基准评测</category>
 </item>
-<item><title>Superlogical Opens Rex Terminal to All, Drops Waitlist</title><link>https://www.superlogical.com/updates/rex-available-to-everyone</link><guid isPermaLink="true">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
+<item><title>Superlogical 终端工具 Rex 全面开放 取消邀请制</title><link>https://www.superlogical.com/updates/rex-available-to-everyone</link><guid isPermaLink="true">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
 <pubDate>Fri, 04 Dec 2026 01:20:53 +0800</pubDate>
-<description>&lt;p&gt;Superlogical has opened its Rex terminal to everyone, removing the waitlist and account requirement. Rex pairs a terminal frontend with a multiplexer backend; during two months of public beta it invited nearly 140,000 sign-ups and now serves tens of thousands of daily users. The team plans a broader release in early 2027 and a native Linux client.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Superlogical 终端工具 Rex 全面开放 取消邀请制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的终端多路复用工具正式开放，具备明确的产品形态与用户规模数据。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Superlogical 宣布其终端工具 Rex 向所有人开放，无需邀请或账号即可下载。Rex 将终端前端与多路复用后端结合，公测两个月已向近 14 万申请者发放邀请，目前日活达数万人。团队计划 2027 年初推出公测版并开发原生 Linux 客户端。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的终端多路复用工具正式开放，具备明确的产品形态与用户规模数据。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.superlogical.com/updates/rex-available-to-everyone">Hacker News AI</source>
 <category>开发者工具</category>
 <category>终端</category>
 <category>Superlogical</category>
 </item>
-<item><title>ArkType 3.0 Ships Precompiled Validator 15x Faster Than Zod 4</title><link>https://arktype.io/docs/blog/3.0</link><guid isPermaLink="true">https://arktype.io/docs/blog/3.0</guid>
+<item><title>ArkType 3.0 发布 预编译校验提速 15 倍</title><link>https://arktype.io/docs/blog/3.0</link><guid isPermaLink="true">https://arktype.io/docs/blog/3.0</guid>
 <pubDate>Fri, 04 Dec 2026 01:15:40 +0800</pubDate>
-<description>&lt;p&gt;ArkType 3.0 is generally available, adding a precompilation step that turns each Type into a standalone validator at build time without changing definitions. Its benchmarks show precompiled ArkType beating Zod 4 in all 32 scenarios with a median 15x speedup, 63x faster startup and 21x smaller output. A one-command, one-prompt migration path from Zod is offered, with the team reporting agents usually complete the migration in one shot.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ArkType 3.0 发布 预编译校验提速 15 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;TypeScript 校验器赛道出现兼顾速度、体积与启动性能的新版本，并给出可验证基准与迁移方案，对工程选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;ArkType 3.0 正式发布，核心变化是引入预编译机制：构建时通过插件把每个 Type 编译为独立校验器，定义写法不变。官方基准显示，预编译后的 ArkType 在全部 32 个场景中快于 Zod 4，中位提速 15 倍，启动速度提升 63 倍，体积缩小 21 倍。项目同时提供一条命令加一次提示的 Zod 迁移路径，并称智能体通常能一次完成迁移。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;TypeScript 校验器赛道出现兼顾速度、体积与启动性能的新版本，并给出可验证基准与迁移方案，对工程选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
 <source url="https://arktype.io/docs/blog/3.0">Hacker News AI</source>
 <category>开发者工具</category>
 <category>TypeScript</category>
@@ -240,32 +266,6 @@
 <category>智能体</category>
 <category>MiniMax</category>
 <category>基准评测</category>
-</item>
-<item><title>Aikido 融资 3.7 亿美元 估值翻四倍至 40 亿</title><link>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</guid>
-<pubDate>Fri, 04 Dec 2026 00:27:49 +0800</pubDate>
-<description>&lt;p&gt;比利时 AI 安全初创公司 Aikido 完成 3.7 亿美元 C 轮融资，估值从年初的 10 亿美元翻四倍至 40 亿美元，成为欧洲估值最高的网络安全公司。本轮由 PSG Equity 领投，阿布扎比投资局子公司、Teachers&amp;#x27; Venture Growth 等新投资方参投，公司累计融资达 4.55 亿美元。资金将用于扩展企业云、终端与员工安全产品，并将团队从 400 余人扩充至 700 人以上。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;欧洲网络安全赛道最大估值跃升，反映 AI 安全工具在企业市场的资本热度。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/">TechCrunch AI</source>
-<category>网络安全</category>
-<category>融资</category>
-<category>AI 安全</category>
-<category>欧洲创投</category>
-</item>
-<item><title>Neon 与 Argon 在数据抽取任务上超越 Claude</title><link>https://x.com/OpenRouter/status/2128525919627391365</link><guid isPermaLink="true">https://x.com/OpenRouter/status/2128525919627391365</guid>
-<pubDate>Fri, 04 Dec 2026 00:24:59 +0800</pubDate>
-<description>&lt;p&gt;OpenRouter 称，Neon 与 Argon 在摘要和基于上下文的问答等数据抽取任务上已超过 Claude。该说法未给出具体基准、评测方法或量化数据，属于平台侧的能力对比结论，实际表现仍需独立验证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及模型在数据抽取任务上的能力对比，对选型有参考价值，但缺少可验证数据。&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter) · llm · signal 38/100&lt;/p&gt;</description>
-<source url="https://x.com/OpenRouter/status/2128525919627391365">OpenRouter (@OpenRouter)</source>
-<category>模型评测</category>
-<category>数据抽取</category>
-<category>OpenRouter</category>
-</item>
-<item><title>亚马逊下架多款缺乏安全护栏的 AI 儿童玩具</title><link>https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</link><guid isPermaLink="true">https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</guid>
-<pubDate>Fri, 04 Dec 2026 00:24:27 +0800</pubDate>
-<description>&lt;p&gt;在多家机构测试发现 AI 儿童玩具缺乏必要安全护栏、会输出不当内容后，亚马逊要求 AI 玩具卖家上架前必须主动获得平台审批，并已开始大规模下架未经批准的儿童聊天机器人玩具。此举是消费级 AI 硬件在未成年人保护压力下的一次平台级合规收紧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;平台首次对 AI 儿童玩具设立强制审批门槛，是消费级 AI 合规与安全治理的重要信号。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns">The Verge AI</source>
-<category>AI 安全</category>
-<category>儿童保护</category>
-<category>亚马逊</category>
-<category>消费级 AI</category>
 </item>
 </channel>
 </rss>
