@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 06:05:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 06:59:14 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
@@ -59,6 +59,14 @@ Dots 智能体拥有独立虚拟计算机，可调用超过 1 万个插件（包
 
 Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场，直接冲击传统个人助手与自动化工具赛道。通过降低使用门槛并扩展至企业客户，OpenAI 进一步巩固其在消费级 AI 市场的主导地位，同时为开发者生态带来新的插件集成机会与竞争压力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Sam Altman (@sama), IT之家 · 智能时代, The Verge AI, TechCrunch AI, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 公开格密码研究 后量子加密迁移预警拉响</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Fri, 04 Dec 2026 06:59:14 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，核心成果是由尚未发布的内部 Claude 模型发现的一种针对小秩模格问题的准多项式时间量子算法，该算法理论上可攻击 ML-KEM 与 ML-DSA 所依赖的部分数学结构。全部 385 个定理均通过 Lean 形式化验证，标志着 AI 首次自主产出可机器核验的密码学理论成果。
+
+由 21 位国际密码学家组成的密码学事件审查小组（CIRG）评估认为，该攻击仅在格维度极大时占优，对现行 256 维参数的实际密钥破解需超过 2^1000 次量子操作，远超现实算力，因此 NIST 后量子标准目前仍然安全。但专家联合声明呼吁加速后量子迁移、采用最高安全参数与混合加密方案，并优先扶正非结构化格等后备路线。研究同时覆盖攻击与加固两个方向，另三篇论文反而强化了其他格密码方案的理论安全基础。
+
+此次事件凸显前沿 AI 能力向密码分析领域外溢的潜在风险，也展示了 AI 在数学发现与形式化验证中的实用价值。尽管未构成现实威胁，但理论安全边际被压缩已促使密码学界重新审视后量子标准的长期信心，并推动更敏捷的密码迁移策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Hacker News AI, Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
+</item>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
 <description>&lt;p&gt;亚马逊云科技在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，总参数达 1.1 万亿，采用 MoE 架构，单 Token 激活 550 亿参数，上下文窗口高达 100 万 Token。该模型主打长周期智能体任务与软件开发场景，权重已在 Hugging Face 免费开放商用，并可通过 vLLM、SGLang 等框架自托管部署。
@@ -74,14 +82,6 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 新协议不仅恢复了模型供应，还扩大了 Astra 模型对更多开发者与企业的开放，同时强化了模型及其输出的使用保护条款，明确限制模型及输出用途，直指马斯克此前描述的“训练捷径”。多方信源一致确认，双方在技术上取得重要进展，使模型能继续在开发者日常工具中可用，但协议收紧了对模型使用的限制，以防范潜在滥用。
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
-<pubDate>Thu, 03 Dec 2026 22:02:25 +0800</pubDate>
-<description>&lt;p&gt;Mistral AI 正式发布物理基础模型 Mistral Crash Dynamics（Crashtral），该模型能在数秒内预测车身结构在正面碰撞中的形变，并具备跨车型泛化碰撞物理规律的能力。作为 Mistral 专业化 Forged models 系列的新成员，Crashtral 目前以早期预览形式开放，权重计划于 2027 年 1 月发布。
-
-Crashtral 的核心突破在于用 AI 替代传统耗时漫长的碰撞仿真，将预测时间从数小时甚至数天缩短至数秒，同时保持对多种车型的泛化能力。这得益于其对碰撞物理规律的深度学习，而非简单的数据拟合。尽管官方未披露具体架构细节，但强调该模型属于面向垂直领域的专业化基础模型，旨在为汽车安全工程提供高效工具。
-
-对汽车行业而言，Crashtral 有望大幅加速新车安全设计与迭代流程，降低对物理碰撞测试和昂贵仿真的依赖。然而，模型权重延迟至 2027 年开放，可能影响其短期内的生态构建与开发者采纳。Mistral 借此进一步拓展其基础模型在工业仿真领域的版图，与通用大模型形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
