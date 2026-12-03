@@ -128,6 +128,15 @@
 <category>NSA</category>
 <category>AI 安全</category>
 </item>
+<item><title>OpenAI Python SDK v3.63.0 Adds X.509 Workload Identity Auth</title><link>https://github.com/openai/openai-python/releases/tag/v3.63.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.63.0</guid>
+<pubDate>Thu, 03 Dec 2026 13:40:40 +0800</pubDate>
+<description>&lt;p&gt;OpenAI released Python SDK v3.63.0, adding X.509 workload identity authentication selectable via the application-owned OPENAI_AUTH_MODE environment variable alongside API keys. The feature currently covers HTTP APIs only, excluding Realtime and WebSockets. The library remains generated from the OpenAPI spec with sync and async clients.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI Python SDK 发布 v3.63.0 支持 X.509 工作负载身份&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 引入企业级 X.509 身份认证，对生产环境密钥治理有实际参考价值。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://github.com/openai/openai-python/releases/tag/v3.63.0">OpenAI Python SDK 发布</source>
+<category>OpenAI</category>
+<category>SDK</category>
+<category>身份认证</category>
+<category>开发者工具</category>
+</item>
 <item><title>Eight US Tech Giants Urge Rapid Shift to Post-Quantum Cryptography</title><link>https://www.ithome.com/1/036/243.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/243.htm</guid>
 <pubDate>Thu, 03 Dec 2026 13:39:22 +0800</pubDate>
 <description>&lt;p&gt;Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing US guidance that urges organizations to adopt NIST post-quantum cryptography standards and migrate quickly. The NSA issued a same-day advisory telling national security system operators to move immediately, warning that delays risk data leaks and higher costs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国八巨头联合呼吁尽快迁移后量子密码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;八大科技巨头罕见联合表态，标志后量子密码迁移从标准制定进入产业落地阶段。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
@@ -172,9 +181,9 @@
 <category>视觉语言模型</category>
 <category>Tether AI</category>
 </item>
-<item><title>Student Team Trains 266B-Parameter Open Base Model from Scratch in Under Six Months</title><link>https://www.qbitai.com/2026/12/514531.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/514531.html</guid>
+<item><title>上海创智学院学生团队半年从零训出 2660 亿参数开源基模</title><link>https://www.qbitai.com/2026/12/514531.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/514531.html</guid>
 <pubDate>Thu, 03 Dec 2026 12:59:37 +0800</pubDate>
-<description>&lt;p&gt;Shanghai Innovation Institute released Nex N3-266B-Base, a base model with 266B total and 13B activated parameters, trained on 15.8T tokens with 1M-token context support, built end-to-end from scratch in under six months by a student-led team. The team used a Recursive Self-Improvement (RSI) paradigm, trading compute for agent-driven data curation, and plans to open-source weights, data and evaluation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;上海创智学院学生团队半年从零训出 2660 亿参数开源基模&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;学生团队在半年内跑通千亿级 MoE 基模从零预训练全链路并承诺全面开源，是开源基座生态与人才培养范式的双重信号。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;上海创智学院发布 Nex N3-266B-Base，总参数 2660 亿、激活参数 130 亿，训练数据 15.8 万亿 Token，支持 100 万 Token 上下文，由以学生为绝对主力的师生团队在不到半年内完成从零预训练全链路。团队采用递归自我改进（RSI）范式，以 Agent 按标准批量清洗校验数据来换取算力，并计划陆续开源权重、数据与评估体系。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;学生团队在半年内跑通千亿级 MoE 基模从零预训练全链路并承诺全面开源，是开源基座生态与人才培养范式的双重信号。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/514531.html">量子位官网</source>
 <category>开源基模</category>
 <category>MoE</category>
@@ -259,15 +268,6 @@
 <category>后量子密码</category>
 <category>网络安全</category>
 <category>行业联合声明</category>
-</item>
-<item><title>智能体框架需要自己的 eBPF 可观测层</title><link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link><guid isPermaLink="true">https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</guid>
-<pubDate>Thu, 03 Dec 2026 11:55:54 +0800</pubDate>
-<description>&lt;p&gt;文章指出，用编码智能体合成整套系统已变得廉价可行，但信任与维护这些代码仍是难题。智能体框架本身涵盖沙箱、权限、工具集成与执行循环，复杂且审计成本高。作者主张借鉴 eBPF 思路，为智能体框架引入可观测与可干预的内核级机制，并讨论让智能体自我修改框架代码的自演化方向。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出智能体框架可观测性与自演化治理的新架构视角，对构建生产级 Agent 系统的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Hacker News AI</source>
-<category>智能体框架</category>
-<category>可观测性</category>
-<category>eBPF</category>
-<category>自演化系统</category>
 </item>
 </channel>
 </rss>
