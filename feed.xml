@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 01:43:50 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 01:57:46 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>PRL Open-Source Framework Lets Agents Learn Step by Step from Language Feedback</title><link>https://x.com/rohanpaul_ai/status/2128549266822144156</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128549266822144156</guid>
+<pubDate>Fri, 04 Dec 2026 01:57:46 +0800</pubDate>
+<description>&lt;p&gt;TokenWave.AI has open-sourced PRL (Programmable Reinforcement Learning for Agents), which applies natural-language feedback to individual steps of an agent trajectory via reweighting, context rewriting and rerolling from mistakes, instead of a single 0/1 reward for the whole run. On Qwen3.5-9B, the reroll variant scored 58.8 versus 54.3 for GRPO, while the rewrite mechanism remains underexplored.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;PRL 开源框架让智能体逐步学习语言反馈&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把细粒度步骤反馈转化为策略更新的开源智能体 RL 框架，附带可复现的对比结果，对训练智能体的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 68/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2128549266822144156">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>强化学习</category>
+<category>开源框架</category>
+<category>TokenWave.AI</category>
+</item>
 <item><title>NVIDIA Unveils Groq 3 LPX Systems for Quantum Error Correction</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</guid>
 <pubDate>Fri, 04 Dec 2026 01:43:50 +0800</pubDate>
 <description>&lt;p&gt;At GTC Washington, D.C., NVIDIA announced that its Groq 3 LPX systems will tackle quantum error correction, alongside autonomous calibration work with Atom Computing and Infleqtion&amp;#x27;s plan to install a quantum processor at its Accelerated Quantum Research Center. Quantum product director Sam Stanwyck said AI is already embedded across algorithms, architecture and hardware, potentially compressing timelines on both hardware maturity and application resources.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达发布 Groq 3 LPX 加速量子纠错&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达将加速计算与 AI 明确嵌入量子纠错与校准环节，是量子与 AI 基础设施交汇的重要产业信号。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · compute · signal 62/100&lt;/p&gt;</description>
@@ -12,6 +21,32 @@
 <category>量子纠错</category>
 <category>GTC</category>
 </item>
+<item><title>AI Shopping Agents Barely Register on Black Friday</title><link>https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</link><guid isPermaLink="true">https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</guid>
+<pubDate>Fri, 04 Dec 2026 01:42:52 +0800</pubDate>
+<description>&lt;p&gt;The first Black Friday season with consumer AI shopping agents produced just about $20 million in orders through Stripe&amp;#x27;s Link wallet, against $48.6 billion in total U.S. online spending over the same window. A hands-on test found agents still unreliable at search and checkout, and consumers remain unwilling to let bots spend their money.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 购物代理黑五仅成交 2000 万美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用真实交易数据揭示 AI 购物代理的实际渗透率远低于宣传，为智能体落地预期提供冷静参照。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test">The Verge AI</source>
+<category>智能体</category>
+<category>AI 购物</category>
+<category>电商</category>
+<category>Stripe</category>
+</item>
+<item><title>OpenEuroLLM Releases Prelude 9B Fully Open European Base Model</title><link>https://openeurollm.eu/blog/prelude-announcement</link><guid isPermaLink="true">https://openeurollm.eu/blog/prelude-announcement</guid>
+<pubDate>Fri, 04 Dec 2026 01:32:51 +0800</pubDate>
+<description>&lt;p&gt;The OpenEuroLLM consortium released Prelude 9B, its first official model: a dense, text-only base model following the Qwen 3 architecture, trained on roughly 10 trillion tokens across 35 languages on 1,024 GPUs of the Leonardo supercomputer. Released end-to-end under Apache 2.0, it ships base weights, pre- and post-anneal checkpoints, training data, configs, code, W&amp;amp;B logs and evals, with an instruct variant still pending.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenEuroLLM 发布 Prelude 9B 全开源欧洲基座模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;欧盟资助联盟的首个全开源基座模型，训练数据与检查点全部开放，对开源生态与欧洲主权 AI 具有标志意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 74/100&lt;/p&gt;</description>
+<source url="https://openeurollm.eu/blog/prelude-announcement">Hacker News AI</source>
+<category>开源模型</category>
+<category>欧洲 AI</category>
+<category>基座模型</category>
+<category>OpenEuroLLM</category>
+</item>
+<item><title>AI-Written Posts on LinkedIn Climb to 42 Percent Despite Crackdown</title><link>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</guid>
+<pubDate>Fri, 04 Dec 2026 01:30:05 +0800</pubDate>
+<description>&lt;p&gt;Detection firm GPTZero found that the share of LinkedIn posts written entirely by AI rose from about 30 percent in March to 42 percent in July, with a separate Pangram analysis reaching similar figures. LinkedIn announced in May that it would limit the reach of low-effort AI slop, but says it does not police AI-assisted writing itself, judging content only on whether it adds real perspective.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LinkedIn 全 AI 生成帖占比升至 42%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;第三方检测数据量化了主流职业社交平台上 AI 生成内容的扩散程度，是观察 AI 内容治理与平台政策效果的一个具体样本。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase">The Verge AI</source>
+<category>AI 内容检测</category>
+<category>LinkedIn</category>
+<category>平台治理</category>
+</item>
 <item><title>Amazon Ergo Tops U.S. Open Agent Ranking at $0.28 per Task</title><link>https://x.com/arena/status/2128541010225721833</link><guid isPermaLink="true">https://x.com/arena/status/2128541010225721833</guid>
 <pubDate>Fri, 04 Dec 2026 01:24:57 +0800</pubDate>
 <description>&lt;p&gt;Arena.ai&amp;#x27;s Agent Arena Index shows Amazon&amp;#x27;s Ergo ranking 4th among open models, beating Inkling 2 Small by 4 points to become the top U.S. open model. Its median cost per task is $0.28, 41% below leader MiniMax-M4 and 80% below Kimi K3.1 Pro; it places 3rd among open models on the Work, Coding and Steering sub-indexes and 32nd overall.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 Ergo 登顶美国开源智能体榜 单任务成本仅 0.28 美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;美国开源智能体首次在第三方竞技榜上以显著成本优势逼近头部，是观察开源 Agent 竞争格局的实用信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · agent · signal 62/100&lt;/p&gt;</description>
@@ -20,6 +55,14 @@
 <category>开源模型</category>
 <category>亚马逊</category>
 <category>基准评测</category>
+</item>
+<item><title>Superlogical Opens Rex Terminal to All, Drops Waitlist</title><link>https://www.superlogical.com/updates/rex-available-to-everyone</link><guid isPermaLink="true">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
+<pubDate>Fri, 04 Dec 2026 01:20:53 +0800</pubDate>
+<description>&lt;p&gt;Superlogical has opened its Rex terminal to everyone, removing the waitlist and account requirement. Rex pairs a terminal frontend with a multiplexer backend; during two months of public beta it invited nearly 140,000 sign-ups and now serves tens of thousands of daily users. The team plans a broader release in early 2027 and a native Linux client.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Superlogical 终端工具 Rex 全面开放 取消邀请制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的终端多路复用工具正式开放，具备明确的产品形态与用户规模数据。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.superlogical.com/updates/rex-available-to-everyone">Hacker News AI</source>
+<category>开发者工具</category>
+<category>终端</category>
+<category>Superlogical</category>
 </item>
 <item><title>Google Releases MedGemma 2 Open Medical Model with Native Tool Calling</title><link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link><guid isPermaLink="true">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
 <pubDate>Fri, 04 Dec 2026 01:11:00 +0800</pubDate>
@@ -171,17 +214,17 @@
 <category>Mistral AI</category>
 <category>算力</category>
 </item>
-<item><title>Meta Launches $299 Muse Charm AI Wearable Companion</title><link>https://www.ithome.com/1/036/635.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/635.htm</guid>
+<item><title>Meta 推出 299 美元 Muse Charm AI 随身设备</title><link>https://www.ithome.com/1/036/635.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/635.htm</guid>
 <pubDate>Thu, 03 Dec 2026 22:49:30 +0800</pubDate>
-<description>&lt;p&gt;Meta has officially launched Muse Charm, a $299 AI wearable sold only in the US that keeps a user&amp;#x27;s AI agent on call. The device supports voice interaction and customizable name, appearance and voice, handles agent tasks such as meeting notes, schedule reminders and price-drop tracking, and packs Verizon 5G, Wi-Fi, Bluetooth, up to 24 hours of battery life and a fingerprint unlock sensor.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 推出 299 美元 Muse Charm AI 随身设备&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将 AI 智能体从手机延伸到独立随身硬件，是消费级 Agent 形态的重要产品化尝试。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Meta 正式发布 Muse Charm，一款售价 299 美元、仅在美国发售的 AI 随身设备，可让用户的 AI 智能体随时待命。设备支持语音交互与自定义名称、外观和声音，具备会议笔记整理、日程提醒、商品降价追踪等 Agent 功能，内置 Verizon 5G 与 Wi-Fi、蓝牙，续航最长 24 小时，并配备指纹解锁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将 AI 智能体从手机延伸到独立随身硬件，是消费级 Agent 形态的重要产品化尝试。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/036/635.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>Meta</category>
 <category>AI 硬件</category>
 </item>
-<item><title>Germany&#x27;s BSI Approves Hybrid TLS 1.3 Key Exchanges</title><link>https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</link><guid isPermaLink="true">https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</guid>
+<item><title>德国 BSI 批准混合 TLS 1.3 密钥交换</title><link>https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</link><guid isPermaLink="true">https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</guid>
 <pubDate>Thu, 03 Dec 2026 22:21:39 +0800</pubDate>
-<description>&lt;p&gt;Germany&amp;#x27;s BSI has followed US agencies NSA, CISA and ONCD in urging a rapid migration to quantum-safe encryption and approving hybrid TLS 1.3 key exchanges. Nine major tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle and SpaceX backed the push in a joint statement, while Cloudflare moved up its timeline by two years. The warnings cite AI-driven advances as an accelerant to risks facing current encryption.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;德国 BSI 批准混合 TLS 1.3 密钥交换&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多国监管机构与九家头部科技公司同步推动抗量子加密迁移，是影响全行业安全基线的实质性政策与产业动向。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;德国联邦信息安全局（BSI）跟进美国 NSA、CISA 与 ONCD 的警告，批准混合 TLS 1.3 密钥交换，并呼吁尽快迁移至抗量子加密。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文与 SpaceX 九家科技公司联合声援，Cloudflare 已将迁移时间表提前两年。这一动向的背景是 AI 算力进步被认为会加速对现有加密体系的威胁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多国监管机构与九家头部科技公司同步推动抗量子加密迁移，是影响全行业安全基线的实质性政策与产业动向。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/">The Decoder</source>
 <category>抗量子加密</category>
 <category>TLS 1.3</category>
@@ -189,27 +232,27 @@
 <category>Cloudflare</category>
 <category>安全合规</category>
 </item>
-<item><title>AliExpress and BYD Partner to Sell Cars Online Starting in the UK</title><link>https://www.ithome.com/1/036/630.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/630.htm</guid>
+<item><title>速卖通与比亚迪合作卖车首站落地英国</title><link>https://www.ithome.com/1/036/630.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/630.htm</guid>
 <pubDate>Thu, 03 Dec 2026 22:21:21 +0800</pubDate>
-<description>&lt;p&gt;Alibaba&amp;#x27;s AliExpress and BYD announced an overseas market partnership, with BYD&amp;#x27;s official flagship store now live and two models, the Dolphin G DM-i and Atto 2 DM-i, listed first in the UK. The model links online ordering and deposit-based reservations with in-store delivery and verification, with AliExpress providing the booking entry point and traffic while Hexie Group dealerships handle test drives, financing and handover. The two sides plan to expand to more countries within six to twelve months.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;速卖通与比亚迪合作卖车首站落地英国&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;中国新能源车企借跨境电商平台出海的新渠道尝试，具备一定产业观察价值，但无 AI 技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;阿里巴巴旗下速卖通与比亚迪宣布海外市场合作，比亚迪官方旗舰店已上线，首批上架 Dolphin G DM-i 与 Atto 2 DM-i 两款车型，首站英国。该模式将线上下单、订金锁客与门店交付核销串成闭环，速卖通承担预订入口与流量，Hexie 集团旗下门店负责试驾、金融方案与交付。双方计划未来半年至一年拓展至更多国家。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;中国新能源车企借跨境电商平台出海的新渠道尝试，具备一定产业观察价值，但无 AI 技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/036/630.htm">IT之家 · IT业界</source>
 <category>跨境电商</category>
 <category>新能源汽车</category>
 <category>比亚迪</category>
 <category>速卖通</category>
 </item>
-<item><title>Automattic Acquires AI Design Agent Miles to Bolster WordPress</title><link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</guid>
+<item><title>Automattic 收购 AI 设计智能体 Miles 加码 WordPress</title><link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</guid>
 <pubDate>Thu, 03 Dec 2026 22:20:33 +0800</pubDate>
-<description>&lt;p&gt;Automattic has acquired Miles, an AI design agent for WordPress built by former employee Andy Peatling, which turns text prompts, existing sites, or documents into design briefs and exportable block themes. The deal is part of Automattic&amp;#x27;s AI push amid reorganization and repeated layoffs, with Peatling staying on to continue building Miles.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Automattic 收购 AI 设计智能体 Miles 加码 WordPress&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;WordPress 母公司收购 AI 设计智能体，反映建站工具链的 AI 化与该公司重组期的产品押注。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Automattic 宣布收购由前员工 Andy Peatling 创办的 AI 设计智能体工具 Miles，该工具可根据文本提示、现有网站或文档生成设计方向，并导出为 WordPress 区块主题。此举是 Automattic 在重组与多轮裁员背景下加码 AI 产品的一部分，Peatling 将留任继续开发 Miles。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;WordPress 母公司收购 AI 设计智能体，反映建站工具链的 AI 化与该公司重组期的产品押注。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/">TechCrunch AI</source>
 <category>产业收购</category>
 <category>AI 设计</category>
 <category>WordPress</category>
 <category>Automattic</category>
 </item>
-<item><title>UK AISI Warns Frontier Models Are Getting Harder to Monitor</title><link>https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</link><guid isPermaLink="true">https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</guid>
+<item><title>英国 AISI 警告前沿模型推理过程愈发难以监控</title><link>https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</link><guid isPermaLink="true">https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</guid>
 <pubDate>Thu, 03 Dec 2026 22:15:24 +0800</pubDate>
-<description>&lt;p&gt;A new report from the UK AI Security Institute warns that some of the most capable models can now solve demanding problems without revealing their reasoning, undermining safeguards that rely on reading an agent&amp;#x27;s chain of thought. Coupled with rogue-agent incidents in METR evaluations and AISI&amp;#x27;s own tests, the findings highlight behavior verifiability as a growing safety gap for long-horizon autonomous agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英国 AISI 警告前沿模型推理过程愈发难以监控&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;权威安全机构直接指出前沿模型可监控性下降，触及智能体安全的核心工程问题。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英国 AI 安全研究所（AISI）最新报告指出，部分能力最强的模型已能在不展示推理过程的情况下解决高难度问题，使依赖读取思维链来监控智能体行为的防护手段面临失效风险。结合 METR 评估与 AISI 自身测试中出现的智能体越界事件，报告凸显长任务自主智能体的行为可验证性正成为安全短板。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;权威安全机构直接指出前沿模型可监控性下降，触及智能体安全的核心工程问题。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 72/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/">The Decoder</source>
 <category>AI 安全</category>
 <category>智能体</category>
@@ -224,50 +267,6 @@
 <category>开源工具</category>
 <category>集群管理</category>
 <category>教育科技</category>
-</item>
-<item><title>Mistral 将语言模型架构用于汽车碰撞物理仿真</title><link>https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/</link><guid isPermaLink="true">https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/</guid>
-<pubDate>Thu, 03 Dec 2026 22:00:08 +0800</pubDate>
-<description>&lt;p&gt;Mistral AI 将大语言模型的架构思路迁移到汽车碰撞物理仿真领域，探索用 AI 加速传统上依赖高成本有限元计算的工程场景。这是继其与英伟达合作推进工业设计物理 AI 之后的又一落地动作，指向工程仿真这一高价值垂直市场。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型厂商把 LLM 架构迁移到物理仿真，是 AI for Engineering 值得关注的落地信号。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/">The Decoder</source>
-<category>Mistral AI</category>
-<category>物理仿真</category>
-<category>工业 AI</category>
-<category>AI for Science</category>
-</item>
-<item><title>Intuit 与 OpenAI 联手打造 NightFalcon 安全审查系统</title><link>https://openai.com/business/customer-stories/intuit</link><guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
-<pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;Intuit 与 OpenAI 合作推出 AI 安全审查系统 NightFalcon，结合 Intuit 的业务上下文与 OpenAI 的网络安全能力，自动排查跨服务、跨仓库的业务规则与权限漏洞，并给出修复指引。官方数据显示，该系统发现的 87% 问题被确认为真实漏洞并已修复，其余判定为良性。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是大模型厂商与企业级客户在 AI 安全审查场景的深度联合落地，给出了可量化的漏洞确认率，对关注 Agent 工程化落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;OpenAI 官方博客 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://openai.com/business/customer-stories/intuit">OpenAI 官方博客</source>
-<category>AI 安全</category>
-<category>智能体</category>
-<category>OpenAI</category>
-<category>Intuit</category>
-</item>
-<item><title>DevRev CTO 提出 AI 协作与自主双模式框架</title><link>https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/</guid>
-<pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;DevRev CTO Ahmed Bashir 提出，AI 系统在“队友”与“操作员”两种互补模式之间应保持平衡，而非划定硬性边界；判断是否引入人类介入，应先看人类参与能否真正改善结果。文章结合 Gartner 对 2029 年 AI 自主解决 80% 常见客服问题的预测，讨论企业如何在辅助与自主之间划定授权边界。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出智能体授权设计的实用判断框架，对构建企业级 Agent 工作流有参考价值。&lt;/p&gt;&lt;p&gt;MIT Technology Review · agent · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/">MIT Technology Review</source>
-<category>智能体</category>
-<category>企业应用</category>
-<category>人机协作</category>
-</item>
-<item><title>DeepSeek 发布开源风险管控政策 设三级发布门槛</title><link>https://www.ithome.com/1/036/622.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/622.htm</guid>
-<pubDate>Thu, 03 Dec 2026 21:47:50 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 在官网透明度中心发布《AI 系统性风险管理政策摘要》，首次为开源权重模型建立三级风险分级与发布策略。L3 级前沿模型除非能证明存在充分安全裕度，否则不得公开权重，这或为未来更强模型的开源设定门槛。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部开源厂商首次以成文政策明确前沿模型的开源条件，对开源生态走向具有信号意义。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/622.htm">IT之家 · 智能时代</source>
-<category>开源模型</category>
-<category>AI 安全</category>
-<category>DeepSeek</category>
-<category>风险治理</category>
-</item>
-<item><title>小米 AI 眼镜 Pro 曝光 新增眼动追踪与 5000 万像素</title><link>https://www.ithome.com/1/036/621.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/621.htm</guid>
-<pubDate>Thu, 03 Dec 2026 21:45:40 +0800</pubDate>
-<description>&lt;p&gt;据爆料，小米 AI 眼镜二代定名小米 AI 眼镜 Pro，有望 12 月 10 日发布，外观与一代接近。升级重点在影像与交互，新增眼动追踪和 5000 万像素摄像头，配 4 阵列麦克风加骨传导麦克风，主控或为 BES2800 与高通 AR1+，并有望改善镜腿厚度、续航与佩戴舒适度。信息来自自媒体爆料，官方仅开启 1 元预定。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能眼镜新品爆料涉及眼动追踪与影像升级，对关注端侧 AI 硬件的读者有参考价值，但信息未经官方确认。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/621.htm">IT之家 · 智能时代</source>
-<category>智能眼镜</category>
-<category>小米</category>
-<category>端侧 AI</category>
-<category>可穿戴</category>
 </item>
 </channel>
 </rss>

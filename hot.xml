@@ -51,6 +51,14 @@ Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场�
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
+<pubDate>Thu, 03 Dec 2026 22:02:25 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 正式发布物理基础模型 Mistral Crash Dynamics（Crashtral），该模型能在数秒内预测车身结构在正面碰撞中的形变，并具备跨车型泛化碰撞物理规律的能力。作为 Mistral 专业化 Forged models 系列的新成员，Crashtral 目前以早期预览形式开放，权重计划于 2027 年 1 月发布。
+
+Crashtral 的核心突破在于用 AI 替代传统耗时漫长的碰撞仿真，将预测时间从数小时甚至数天缩短至数秒，同时保持对多种车型的泛化能力。这得益于其对碰撞物理规律的深度学习，而非简单的数据拟合。尽管官方未披露具体架构细节，但强调该模型属于面向垂直领域的专业化基础模型，旨在为汽车安全工程提供高效工具。
+
+对汽车行业而言，Crashtral 有望大幅加速新车安全设计与迭代流程，降低对物理碰撞测试和昂贵仿真的依赖。然而，模型权重延迟至 2027 年开放，可能影响其短期内的生态构建与开发者采纳。Mistral 借此进一步拓展其基础模型在工业仿真领域的版图，与通用大模型形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>DeepMind 开源 CellGemma 单卡虚拟筛选百万药物</title><link>https://todayforai.com/en/story/story-56e3b8ed-d6b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56e3b8ed-d6b</guid>
 <pubDate>Wed, 02 Dec 2026 20:59:04 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式开源细胞反应预测基础模型 CellGemma，以 Apache 2.0 协议在 HuggingFace 开放权重。该模型基于 Gemma 4 E4B 架构，参数量仅为前代 2700 亿参数模型的六分之一，却在全部 32 项基准测试中优于群体均值基线，并能在单张普通显卡上完成超 100 万次虚拟药物筛选，覆盖近 2 万个人类基因与 1.5 万种药物。
@@ -70,14 +78,6 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 多方信源交叉验证显示，该攻击仅在单块格维度极大时才优于已知方法，对现行固定 256 维参数的实际密钥效率远低于传统攻击。研究未发现针对非结构化格密码的更强攻击，反而巩固了后量子方案的理论基础。Anthropic 提前将草案提交国际密码学家团队评估，CIRG 联合声明建议加速后量子迁移、采用最高安全参数与混合加密方案，并保持密码敏捷性以应对理论安全边际被压缩的风险。
 
 这一事件标志着 AI 自主产出可验证数学成果的里程碑，凸显前沿 AI 能力向密码分析等敏感领域外溢的潜在风险。尽管尚无现实威胁，但密码学界已呼吁前沿 AI 实验室以负责任披露方式参与协作，并准备非格后备路线以分散风险。Anthropic 同时推迟下一代模型发布以降低安全风险，反映出 AI 安全与国家安全交织下的新挑战。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), The Decoder, MIT Technology Review, 量子位 (微信公众号), 量子位官网, 机器之心 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax 开源 2.74 万亿参数 M4 模型 支持百万级上下文</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
-<pubDate>Thu, 03 Dec 2026 23:52:34 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布新一代旗舰多模态模型 M4，总参数规模达 2.74 万亿，采用 MoE 架构，每 token 激活 66B，并支持高达 100 万 token 的上下文窗口。该模型权重即将开源，标志着超大规模模型在开放生态中的重要突破。
-
-技术层面，M4 引入硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 技术将运行时 KV 缓存卸载至 SSD，在不牺牲延迟的前提下大幅降低显存占用。其强化学习采用先扩后收的算力策略，在昇腾 950DT 上实现了优于 GB300 小模型的吞吐与延迟表现。官方强调，M4 经大规模强化学习后，在长程编码任务中可连续数小时推进复杂工程，并已原生适配 MiniMax Code 平台，优化 Token 效率。此外，MiniMax 提出 Coding to Everything 方向，覆盖高保真网页还原、动态影像与 3D 游戏生成。
-
-行业影响方面，M4 以近 3T 参数的开源姿态入场，直接挑战闭源巨头在长上下文与多模态领域的领先地位。其系统级创新为超大规模模型的部署效率提供了新范式，而 Coding to Everything 的拓展则预示着 AI 编程能力向通用内容生成的全面渗透，可能重塑开发者工具链与创意生产流程。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
