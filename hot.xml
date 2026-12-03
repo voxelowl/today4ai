@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 11:58:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 14:03:43 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -10,6 +10,14 @@
 综合多源信息，Ergo 在编程与智能体基准测试中表现突出：在 DeepSWE 上得分 74.2，位列参评模型第二，仅次于 Kimi K3.1 Pro 的 77.9；在七项编程测试中位列美国开放权重模型第一，但计入中国模型则三次落后于 Kimi K3.1 Pro。Artificial Analysis 智能指数给出 38 分，与美国其他开源模型拉开 7 分差距，并与闭源 GPT-6.1 Terra 中等推理档持平。其推理速度在 Trainium3 上超 400 Token/s，Turbo 模式可达 2200 Token/s，定价为每百万 Token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
 
 Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;13 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
+</item>
+<item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
+<pubDate>Thu, 03 Dec 2026 14:03:43 +0800</pubDate>
+<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文于同日发表联合声明，支持美国安全机构发布的后量子密码迁移指引，呼吁各组织尽快转向 NIST 后量子算法标准。此举标志着 AI 与云基础设施巨头在抗量子威胁上形成统一阵线，将密码迁移从长期规划提升为紧迫行动。
+
+综合多源信息，该声明源于美国 AI 公司披露的可削弱现有部分加密的研究发现，NSA 同日也建议国家安全系统立即迁移，警告延迟将导致敏感信息泄露与成本上升。Cloudflare CEO 称已听取简报并强调事态紧急，但声明未披露具体技术方案或时间表。与此同时，OpenSSH 10.1 将默认对非后量子密钥交换发出警告，提示“先存储、后解密”攻击风险，其混合算法设计确保后量子部分被攻破时仍不弱于经典算法。
+
+行业影响方面，八巨头的联合表态意味着后量子密码迁移已从学术讨论进入产业实施阶段，AI 算力与算法能力被纳入密码学风险核心变量。开发者需将 PQC 迁移纳入近期路线图，云服务与安全产品将加速集成 NIST 标准算法，全球互联网加密体系正式进入后量子过渡期。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · IT业界, Simon Willison 博客, Latent Space&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
 <pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
@@ -35,14 +43,6 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
-<pubDate>Thu, 03 Dec 2026 11:58:00 +0800</pubDate>
-<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文于本周联合发表声明，支持美国政府推动组织尽快迁移至 NIST 后量子密码标准，并承诺协助各机构与政府在互联网范围内落实这一转变。声明本身未披露具体技术方案或时间表，但标志着主流云与 AI 厂商已将抗量子加密迁移列为共同优先事项。
-
-与此同时，OpenSSH 项目也在推进后量子密码的落地。自 9.0 版本起，OpenSSH 默认启用后量子密钥协商，10.0 版本将 mlkem768x25519-sha256 设为默认算法，而 10.1 版本将对使用非后量子密钥交换的连接默认弹出警告，提示可能面临“先存储、后解密”攻击。该混合算法设计保证即使后量子部分被攻破，安全性也不弱于原有经典算法。
-
-八家巨头的联合声明与 OpenSSH 的技术进展形成呼应，表明后量子密码迁移已从标准制定阶段进入产业协同实施阶段。随着量子计算威胁日益迫近，AI 与云基础设施的加密体系将进入后量子过渡期，推动全行业加速采用抗量子算法，以保障未来数据安全。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News, OpenAI 官方博客&lt;/p&gt;</description>
-</item>
 <item><title>OpenAI 撤销断供 恢复向 SpaceX 旗下 Grok Build 供应模型</title><link>https://todayforai.com/en/story/story-a67dd009-fe7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a67dd009-fe7</guid>
 <pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 与 SpaceX 达成新协议，撤销原定于 11 月 12 日终止的合同，继续向已被 SpaceX 以 600 亿美元收购并更名为 Grok Build 的编程工具（原 Cursor）供应包括 GPT-6 Astra 在内的模型。此前 OpenAI 曾以使用条款担忧为由通知终止合作，最终在期限到来时先延期、后宣布新协议，凸显前沿模型厂商与头部编程工具之间既竞争又依赖的复杂格局。
@@ -50,6 +50,10 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 新协议不仅恢复了模型供应，还扩大了 Astra 模型对更多开发者与企业的开放，同时强化了模型及其输出的使用保护条款，明确限制模型及输出用途，直指马斯克此前描述的“训练捷径”。多方信源一致确认，双方在技术上取得重要进展，使模型能继续在开发者日常工具中可用，但协议收紧了对模型使用的限制，以防范潜在滥用。
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 四篇格密码论文触发 NSA 加密迁移预警</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Thu, 03 Dec 2026 13:41:28 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 发布四篇格密码学论文，其中一篇给出针对 ML-KEM 与 ML-DSA 所依赖的 Ring-LWE、Module-LWE 问题的准多项式时间量子算法。NSA 据此建议国家安全系统运营方加速迁移至抗量子加密，并采用多种数学方案组合以降低单一算法被攻破的风险。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Verge AI, Ars Technica AI, Rohan Paul (@rohanpaul_ai), 量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 揭秘 Gemini 4 后训练 10 万工程师实战打磨</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
 <pubDate>Wed, 02 Dec 2026 16:04:58 +0800</pubDate>
@@ -70,14 +74,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 <item><title>Anthropic 调查 2192 名用户 使用时长与幸福感无关联</title><link>https://todayforai.com/en/story/story-786f8b07-cad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-786f8b07-cad</guid>
 <pubDate>Thu, 03 Dec 2026 02:54:13 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 对 2192 名 Claude 用户开展调查，并在 6 个月后回访其中 624 人，结果显示使用时长与生活满意度、能力感、人际关系和自我认知四项指标均无关联。真正与幸福感相关的是使用意图：为特定任务主动使用 AI 的人四项得分更高，而 18 至 24 岁用户的技能信心下降 0.27 分，为平均降幅的三倍。研究属观察性设计，作者明确表示无法推断因果关系。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>AWS 首次支持在企业本地部署 Claude</title><link>https://todayforai.com/en/story/story-1fd17adf-e50</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1fd17adf-e50</guid>
-<pubDate>Thu, 03 Dec 2026 08:17:41 +0800</pubDate>
-<description>&lt;p&gt;AWS 在 re:Invent 大会上宣布，企业客户首次可以通过 AI Factories 与 Bedrock 在自有数据中心运行 Claude，并同步推出 Claude Managed Agents for Amazon Bedrock。该方案依托 Nitro v7 实现工作负载隔离，使 AWS 与 Anthropic 均无法获取提示词、输出与上传文件等数据，从而满足强监管行业的合规要求。
-
-综合多方信源，Claude 的 Opus、Sonnet、Haiku 三个系列均可在企业本地使用，接口与 Amazon Bedrock 保持一致，由 AWS 负责设施建设与日常运维。同步推出的 Claude Managed Agents 支持在用户自有 AWS 基础设施上运行长期自主智能体，可完成规划任务、编写并运行代码、调用工具等长链路多步骤工作，数据与权限完全留在用户环境内，复用现有身份认证与安全控制。该服务已在 14 个 AWS 区域上线，本身不额外收费，仅按模型与 AWS 资源用量计费。
-
-这一发布标志着顶级大模型首次实现企业本地部署，直击金融、芯片、政府等强监管行业的数据主权与合规痛点。AWS 通过 Nitro v7 隔离与全托管智能体，将模型能力嵌入企业私有基础设施，既拓展了 Claude 的分发渠道，也强化了 AWS 作为企业 AI 平台的安全壁垒，可能推动更多模型厂商跟进本地化部署方案。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
