@@ -59,14 +59,6 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>DeepMind 揭秘 Gemini 4 后训练 10 万工程师实战打磨</title><link>https://todayforai.com/en/story/story-3c34b68d-74e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c34b68d-74e</guid>
-<pubDate>Wed, 02 Dec 2026 16:04:58 +0800</pubDate>
-<description>&lt;p&gt;谷歌 DeepMind 首次系统披露 Gemini 4 系列的后训练方法论，核心突破在于放弃追逐短期榜单，转而将收购的 Antigravity 开发工具作为训练环境，让超过 10 万名内部工程师高强度实战打磨，形成大规模真实任务反馈闭环。这一策略直接推动模型能力提升速度较此前加快逾 5 倍，Gemini 4 Neon 在 Artificial Analysis 进度指数上以 361 分跻身第三，与 Claude Fable 5.2 和 GPT-6.2 Astra 的差距显著收窄。
-
-多方信源交叉验证了该方法的有效性。OpenRouter 数据显示，Gemini 4 Neon 上线以来 77% 的 token 消耗集中于软件任务，表明开发者已将其作为主力编程模型。DeepMind 工程师在 AI Engineer CODE 活动中进一步拆解，后训练同时优化能力、行为与可用性三个维度，并像工程评审一样对模型评分，而非依赖单一基准跑分。团队还将置信度校准列为重点，避免模型过度自信或过度回避。开发者实测反馈称，新模型已强到可以删除项目里为防旧模型偷懒而写的 AGENTS.md 规则文件。
-
-这一后训练范式标志着大模型竞争从榜单刷分转向真实生产环境打磨，10 万工程师的集体反馈构成难以复制的数据壁垒。Gemini 4 Neon 在 Arena 榜单首秀即并列综合榜第三，进一步印证其用户偏好度。对开发者生态而言，模型可用性的提升意味着智能体工程中正确补丁仍可能无法通过可合并性测试等关键难题有望加速解决，推动 AI 编程助手从辅助工具向可靠生产力工具演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Artificial Analysis (@ArtificialAnlys), Latent Space, InfoQ 中文&lt;/p&gt;</description>
-</item>
 <item><title>Anthropic 公开格密码论文 触发后量子加密迁移预警</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
 <pubDate>Thu, 03 Dec 2026 13:41:28 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，其中一篇由内部研究版 Claude 模型自主发现一种针对小秩模格问题的准多项式时间量子算法，全部 385 个定理均通过 Lean 形式化验证。该算法理论上可攻击 NIST 推广的后量子加密标准 ML-KEM 与 ML-DSA 所依赖的结构化格难题，但 21 位国际密码学家组成的密码学事件审查小组（CIRG）评估认为，在真实密钥规模下攻击需超过 2^1000 次量子操作，且依赖尚不存在的大规模量子计算机，当前不构成现实威胁。
@@ -82,6 +74,10 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 同时，AWS 联合 Anthropic 推出 Claude Managed Agents for Amazon Bedrock 全托管服务，开发者可在自有 AWS 环境内构建长期运行的自主智能体，完成规划、编码、调用工具等长链路任务，数据与权限体系完全保留在用户既有环境。该服务已在 14 个 AWS 区域上线，不额外收费，仅按模型与资源用量计费。接口与 Amazon Bedrock 保持一致，降低了企业迁移成本。
 
 此举直击金融、芯片、政府等强监管行业的数据主权与合规痛点，使企业能在满足本地化要求的同时获得前沿模型能力。AWS 通过托管模式将自身定位为模型与客户之间的中立基础设施层，既拓展了 Bedrock 的部署边界，也加剧了与 Azure、Google Cloud 在私有化 AI 市场的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 调查 2192 名用户 使用时长与幸福感无关联</title><link>https://todayforai.com/en/story/story-786f8b07-cad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-786f8b07-cad</guid>
+<pubDate>Thu, 03 Dec 2026 02:54:13 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 对 2192 名 Claude 用户开展调查，并在 6 个月后回访其中 624 人，结果显示使用时长与生活满意度、能力感、人际关系和自我认知四项指标均无关联。真正与幸福感相关的是使用意图：为特定任务主动使用 AI 的人四项得分更高，而 18 至 24 岁用户的技能信心下降 0.27 分，为平均降幅的三倍。研究属观察性设计，作者明确表示无法推断因果关系。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
