@@ -11,13 +11,21 @@
 
 此次联合声明反映了 AI 与云基础设施巨头在密码学安全议题上形成统一阵线，将抗量子迁移列为共同优先事项。尽管当前威胁尚不明确，但“先存储、后解密”的攻击模式意味着敏感数据可能已被收集，等待未来量子计算机解密。迁移宜早不宜迟，否则将导致信息泄露与成本上升。这一事件标志着后量子密码学从学术研究走向产业落地，全球互联网加密体系将进入后量子过渡期。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), Hacker News AI, The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax 开源 2.74 万亿参数原生多模态模型 M4</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
+<pubDate>Fri, 04 Dec 2026 01:16:23 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 正式发布原生多模态大模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文，并宣布权重将随后开源。在 Agent Arena Index 上，M4 以 1194 分登顶开源模型榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一。
+
+M4 的核心创新在于硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 技术将运行时 KV 缓存卸载至 SSD，显著降低 HBM 依赖而不牺牲延迟，使其在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。官方还采用先扩后收的强化学习算力策略，在算力受限下持续扩展 RL 训练。成本方面，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分，API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
+
+M4 在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，并推动 Coding to Everything 方向，覆盖高保真网页还原、动态影像与 3D 游戏生成。尽管官方承认与海外最强模型仍有明显差距，但 M4 以极致性价比和开源策略，为智能体应用与多模态开发提供了新的基座选择，有望加速 AI 在垂直行业的落地。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
 <description>&lt;p&gt;亚马逊云科技在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，总参数达 1.1 万亿，采用 MoE 架构，单 Token 激活 550 亿参数，上下文窗口高达 100 万 Token。该模型主打长周期智能体任务与软件开发场景，权重已在 Hugging Face 免费开放商用，并可通过 vLLM、SGLang 等框架自托管部署。
 
 综合多源信息，Ergo 在编程与智能体基准测试中表现突出：在 DeepSWE 上得分 74.2，位列参评模型第二，仅次于 Kimi K3.1 Pro 的 77.9；在七项编程测试中位列美国开放权重模型第一，但计入中国模型则三次落后于 Kimi K3.1 Pro。Artificial Analysis 智能指数给出 38 分，与美国其他开源模型拉开 7 分差距，并与闭源 GPT-6.1 Terra 中等推理档持平。其推理速度在 Trainium3 上超 400 Token/s，Turbo 模式可达 2200 Token/s，定价为每百万 Token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
 
-Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
+Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
 <pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
@@ -74,10 +82,6 @@ MedGemma 2 提供 26B MoE 和 E4B 两种规格，分别面向服务器与边缘�
 CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、细胞因子、CRISPR 基因干预及临床治疗四类干预的反应。在合作实验中，模型筛选出能提升 GPNMB 表面标记的化合物，经实验室验证，这些药物使 CAR-T 疗法成功清除耐药性人甲状腺癌细胞，展示了从虚拟筛选到实验验证的完整闭环。
 
 该模型大幅降低了药物发现的计算门槛，使学术机构和小型实验室也能在本地进行大规模虚拟筛选，有望加速肿瘤学及更广领域的药物靶点优先排序，推动 AI 驱动的精准医疗研究。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), Google DeepMind, IT之家 · 智能时代, Marktechpost (@Marktechpost), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax-M4 跻身 Agent Arena 帕累托前沿</title><link>https://todayforai.com/en/story/story-1d29952b-49a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d29952b-49a</guid>
-<pubDate>Fri, 04 Dec 2026 00:37:44 +0800</pubDate>
-<description>&lt;p&gt;Arena.ai 宣布 MiniMax-M4 进入 Agent Arena Index 的帕累托前沿，意味着该模型在智能体任务的能力与成本权衡上已处于当前最优梯队。目前公开信息仅为榜单结论，尚无具体评测分数、任务细节或模型参数披露。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
