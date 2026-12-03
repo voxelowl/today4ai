@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 03 Dec 2026 11:54:11 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 03 Dec 2026 11:58:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
@@ -51,6 +51,14 @@ CellGemma 在超 5.64 亿细胞状态上训练，可预测单细胞对药物、�
 
 这一后训练范式标志着大模型竞争从榜单刷分转向真实生产环境打磨，10 万工程师的集体反馈构成难以复制的数据壁垒。Gemini 4 Neon 在 Arena 榜单首秀即并列综合榜第三，进一步印证其用户偏好度。对开发者生态而言，模型可用性的提升意味着智能体工程中正确补丁仍可能无法通过可合并性测试等关键难题有望加速解决，推动 AI 编程助手从辅助工具向可靠生产力工具演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Artificial Analysis (@ArtificialAnlys), Latent Space, InfoQ 中文&lt;/p&gt;</description>
 </item>
+<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
+<pubDate>Thu, 03 Dec 2026 11:58:00 +0800</pubDate>
+<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文八家科技巨头发表联合声明，支持美国政府推动各组织尽快迁移至 NIST 后量子密码标准，并承诺协助全球互联网完成这一过渡。这是 AI 厂商与云基础设施巨头首次在密码学安全议题上形成统一阵线，标志着抗量子加密迁移已从技术储备上升为产业共同优先事项。
+
+声明本身未披露具体算法选型、迁移时间表或技术实施细节，但结合近期 OpenSSH 的进展可以窥见迁移路径。OpenSSH 自 9.0 起默认启用后量子密钥协商，10.0 将混合算法 mlkem768x25519-sha256 设为默认，10.1 更将对非后量子密钥交换默认弹出警告，提示“先存储、后解密”攻击风险。混合算法设计保证即使后量子部分被攻破，安全性也不弱于原有经典算法，为大规模迁移提供了可参考的技术范式。
+
+此次联合声明将加速全行业向后量子密码的过渡。对于依赖 AI 与云服务的开发者而言，加密体系升级意味着需要尽快评估现有系统的量子脆弱性，并规划迁移路线。随着头部厂商统一立场，后量子密码标准化与落地有望进入快车道，进而重塑互联网安全基础设施的长期格局。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic News, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 向 ChatGPT Plus 全面开放 Dots 智能体</title><link>https://todayforai.com/en/story/story-09138f3a-9e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-09138f3a-9e3</guid>
 <pubDate>Wed, 02 Dec 2026 22:59:52 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 宣布将 Dots 智能体从早期测试扩展至 ChatGPT Plus 全体订阅用户，并首次覆盖欧洲经济区、英国与瑞士市场，同时向 Pro、Business 及 Enterprise 套餐开放。此举标志着 ChatGPT 从被动问答工具向具备持续责任能力的主动式个人助手演进，用户门槛从每月 100 美元起的 Pro 档大幅降至 20 美元的 Plus 档。
@@ -70,10 +78,6 @@ Dots 的全面开放意味着 AI 智能体从实验阶段迈入大规模商用�
 综合多方信源，Claude 的 Opus、Sonnet、Haiku 三个系列均可在企业本地使用，接口与 Amazon Bedrock 保持一致，由 AWS 负责设施建设与日常运维。同步推出的 Claude Managed Agents 支持在用户自有 AWS 基础设施上运行长期自主智能体，可完成规划任务、编写并运行代码、调用工具等长链路多步骤工作，数据与权限完全留在用户环境内，复用现有身份认证与安全控制。该服务已在 14 个 AWS 区域上线，本身不额外收费，仅按模型与 AWS 资源用量计费。
 
 这一发布标志着顶级大模型首次实现企业本地部署，直击金融、芯片、政府等强监管行业的数据主权与合规痛点。AWS 通过 Nitro v7 隔离与全托管智能体，将模型能力嵌入企业私有基础设施，既拓展了 Claude 的分发渠道，也强化了 AWS 作为企业 AI 平台的安全壁垒，可能推动更多模型厂商跟进本地化部署方案。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>八家科技巨头联合声明加速向后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
-<pubDate>Thu, 03 Dec 2026 11:54:11 +0800</pubDate>
-<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文发表联合声明，支持美国政府推动组织迁移至 NIST 后量子密码标准，并呼吁尽快加速这一进程。声明表示将协助各组织与政府在互联网范围内落实该迁移。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic News&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
