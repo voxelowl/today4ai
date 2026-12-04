@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 05 Dec 2026 01:56:52 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 05 Dec 2026 02:30:12 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
-<pubDate>Fri, 04 Dec 2026 18:55:40 +0800</pubDate>
-<description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，领先同尺寸竞品 5 分，成为激活参数低于 5B 的最强模型。
+<pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
+<description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
 
-技术细节上，模型创新性地采用混合层堆栈：每 4 层中 3 层为 Gated DeltaNet 线性注意力，第 4 层为 Qwen Sparse Attention（每查询最多读取 2048 token），并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，总参数达 57B。稀疏注意力与 NVFP4 KV 缓存使单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 显存，远低于全注意力 BF16 的 80 GiB。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU，FP8 权重下单请求生成速度达 514 tokens/s。4-bit 量化版本仅需约 20.5 至 24.7 GB 显存，单张 24 GB 显卡或 Mac 即可运行。官方称单任务运行成本约 0.55 美元，较前代便宜约 6 倍，阿里云定价为每百万输入/输出 token 0.06/0.36 美元。
+技术细节上，模型创新性地采用混合层堆栈：每 4 层中 3 层为 Gated DeltaNet 线性注意力，第 4 层为 Qwen Sparse Attention（每查询最多读取 2048 token），并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，总参数达 57B。稀疏注意力与 NVFP4 KV 缓存使单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 显存，远低于全注意力 BF16 的 80 GiB。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU，FP8 权重下单请求生成速度达 514 tokens/s。4-bit 量化版本仅需 20.5-24.7 GB 显存，单张 24 GB 显卡或 Mac 即可运行。
 
-该模型面向…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost), Arena.ai (@arena), Hugging Face Blog, Hacker News AI, The Decoder, vLLM 官方博客&lt;/p&gt;</description>
+行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>MiniMax M4 发布 2.74 万亿参数 MoE 模型</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
 <pubDate>Fri, 04 Dec 2026 13:35:30 +0800</pubDate>
