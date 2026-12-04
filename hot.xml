@@ -67,14 +67,6 @@ Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场�
 
 此次事件凸显前沿 AI 能力向密码分析领域外溢的潜在风险，也展示了 AI 在数学发现与形式化验证中的实用价值。尽管未构成现实威胁，但理论安全边际被压缩已促使密码学界重新审视后量子标准的长期信心，并推动更敏捷的密码迁移策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Hacker News AI, Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
 </item>
-<item><title>亚马逊开源 1.1 万亿参数模型 Ergo 叫板中国头部 AI</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
-<pubDate>Wed, 02 Dec 2026 14:29:33 +0800</pubDate>
-<description>&lt;p&gt;亚马逊云科技在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，总参数达 1.1 万亿，采用 MoE 架构，单 Token 激活 550 亿参数，上下文窗口高达 100 万 Token。该模型主打长周期智能体任务与软件开发场景，权重已在 Hugging Face 免费开放商用，并可通过 vLLM、SGLang 等框架自托管部署。
-
-综合多源信息，Ergo 在编程与智能体基准测试中表现突出：在 DeepSWE 上得分 74.2，位列参评模型第二，仅次于 Kimi K3.1 Pro 的 77.9；在七项编程测试中位列美国开放权重模型第一，但计入中国模型则三次落后于 Kimi K3.1 Pro。Artificial Analysis 智能指数给出 38 分，与美国其他开源模型拉开 7 分差距，并与闭源 GPT-6.1 Terra 中等推理档持平。其推理速度在 Trainium3 上超 400 Token/s，Turbo 模式可达 2200 Token/s，定价为每百万 Token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%。
-
-Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软硬件协同设计（与 Trainium3 深度绑定）压低推理成本，试图在智能体编程赛道建立差异化优势。然而，其算力效率对比数据基于私有数据集不可复核，且模型与 AWS 生态强耦合，初期在非 AWS 基础设施上的易用性尚不明确。此举或将加剧美国开源模型与中国头部模型（如 Kimi K3.1 Pro）的竞争，并推动企业级智能体应用的成本…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, InfoQ 中文, vLLM 官方博客, TechCrunch AI&lt;/p&gt;</description>
-</item>
 <item><title>OpenAI 撤销断供 恢复向 SpaceX 旗下 Grok Build 供应模型</title><link>https://todayforai.com/en/story/story-a67dd009-fe7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a67dd009-fe7</guid>
 <pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 与 SpaceX 达成新协议，撤销原定于 11 月 12 日终止的合同，继续向已被 SpaceX 以 600 亿美元收购并更名为 Grok Build 的编程工具（原 Cursor）供应包括 GPT-6 Astra 在内的模型。此前 OpenAI 曾以使用条款担忧为由通知终止合作，最终在期限到来时先延期、后宣布新协议，凸显前沿模型厂商与头部编程工具之间既竞争又依赖的复杂格局。
@@ -82,6 +74,14 @@ Ergo 的发布标志着亚马逊正式加入开源大模型竞争，并借助软
 新协议不仅恢复了模型供应，还扩大了 Astra 模型对更多开发者与企业的开放，同时强化了模型及其输出的使用保护条款，明确限制模型及输出用途，直指马斯克此前描述的“训练捷径”。多方信源一致确认，双方在技术上取得重要进展，使模型能继续在开发者日常工具中可用，但协议收紧了对模型使用的限制，以防范潜在滥用。
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
+<pubDate>Thu, 03 Dec 2026 22:02:25 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 正式发布物理基础模型 Mistral Crash Dynamics（Crashtral），该模型能在数秒内预测车身结构在正面碰撞中的形变，并具备跨车型泛化碰撞物理规律的能力。作为 Mistral 专业化 Forged models 系列的新成员，Crashtral 目前以早期预览形式开放，权重计划于 2027 年 1 月发布。
+
+Crashtral 的核心突破在于用 AI 替代传统耗时漫长的碰撞仿真，将预测时间从数小时甚至数天缩短至数秒，同时保持对多种车型的泛化能力。这得益于其对碰撞物理规律的深度学习，而非简单的数据拟合。尽管官方未披露具体架构细节，但强调该模型属于面向垂直领域的专业化基础模型，旨在为汽车安全工程提供高效工具。
+
+对汽车行业而言，Crashtral 有望大幅加速新车安全设计与迭代流程，降低对物理碰撞测试和昂贵仿真的依赖。然而，模型权重延迟至 2027 年开放，可能影响其短期内的生态构建与开发者采纳。Mistral 借此进一步拓展其基础模型在工业仿真领域的版图，与通用大模型形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
