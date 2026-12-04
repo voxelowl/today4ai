@@ -35,14 +35,6 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 
 该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
-<item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
-<pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型，将首音频延迟从 1 秒以上压缩至 0.39 秒，速度提升 3 倍以上，成为当前响应最快的语音模型之一。
-
-据多方信源交叉验证，Gemini 4 Live 在高思考模式下 Tau Voice v2 智能体客服场景得分达 79.6%，较前代 65.1% 大幅提升；Live Translate 覆盖 70 多种语言，启动等待从 3 秒降至 2 秒以内，并新增自动回声消除。开发者侧开放 2000 多个预设生产级语音与 Tier 3 定制语音复刻，所有音频流均附带 SynthID 水印。此外，新模型还面向开发者开放“主动视频”能力，可实时分析摄像头或屏幕画面并主动提醒变化，已在 AI Studio 与 Gemini Live API 上线，视障辅助服务 Aira 正用于测试。
-
-此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys), Ars Technica AI, The Decoder&lt;/p&gt;</description>
-</item>
 <item><title>特斯拉擎天柱明年交付 目标年产百万台</title><link>https://todayforai.com/en/story/story-b3ef4791-cf3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b3ef4791-cf3</guid>
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;特斯拉股东大会宣布，人形机器人擎天柱（Optimus）计划约一年后交付，并于明年第四季度进入规模化量产，弗里蒙特工厂已启动年产 100 万台的产线建设。马斯克同时宣布砍掉 Cybertruck，将工程资源转向 Cybercab、FSD V15 及自建 Terafab 晶圆厂与 100GW 太阳能产能，并坦言灵巧手与谐波减速器等供应链是量产最大瓶颈。
@@ -78,6 +70,14 @@ FLUX 3.1 的发布标志着图像生成模型在速度与成本效益上迈入�
 <item><title>微软发布 MAI Transcribe 2.5 一小时音频 6 秒转完</title><link>https://todayforai.com/en/story/story-0e6e00ab-25b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0e6e00ab-25b</guid>
 <pubDate>Fri, 04 Dec 2026 14:59:21 +0800</pubDate>
 <description>&lt;p&gt;微软推出新一代语音识别模型 MAI Transcribe 2.5，将词错误率较上一代降低 23%，词级说话人错误率降低 66%，并支持 65 种语言与最多 1 万个自定义关键词。该模型转录 1 小时音频不足 6 秒，速度较 Scribe v3 快 7.5 倍，已在 Microsoft Foundry、OpenRouter 等平台上线，定价每小时音频 0.10 美元。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>面壁智能开源 MiniCPM5 端侧模型 15B 总参仅激活 2.5B</title><link>https://todayforai.com/en/story/story-c95b11d1-4a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c95b11d1-4a5</guid>
+<pubDate>Fri, 04 Dec 2026 14:27:40 +0800</pubDate>
+<description>&lt;p&gt;面壁智能联合清华 NLP 实验室创立的 OpenBMB 正式发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B。该模型采用 15B 总参数、每 token 仅激活约 2.77B 参数的稀疏 MoE 架构，在 Artificial Analysis 智能指数上取得 11 分，成为激活参数低于 4B 的开源权重模型中最高分，并位列 20B 以下模型第一。
+
+在硬核指标上，MiniCPM5 以仅约九分之一的激活参数超越 Meta Muse Glimmer 30B 的 6 分，同时在惩罚幻觉的 AA-Omniscience 评测中以 -2 分领先 Qwen3.8 27B（-6 分）与 K2 Horizon MoVA 36B A4B（-11 分），知识问答成为其相对强项。模型可直接接入 Claude Code、Codex、Opencode 等主流智能体框架，在 iPhone 18 Pro Max 上实测解码速度达 52 tokens/s，日常运行内存占用仅约 3 GB。官方还宣称其在 CMO 2026 决赛获官方金牌认定（123/126），IMO 2026 自测 32 分，为首个达到 IMO 金牌水准的端侧模型。
+
+这一发布标志着端侧 AI 从“能跑”向“能推理、能智能体协作”的关键跃迁。极低的激活参数与内存占用，使得复杂推理与智能体任务得以在手机等边缘设备上流畅运行，大幅降低对云端算力的依赖。对于开发者而言，直接兼容主流智能体框架意味着可以快速构建本地化、低延迟的 AI 应用；对于行业格局，面壁智能在稀疏架构上的持续深耕，正推动端侧模型进入与云端大模型同台竞技的新阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
