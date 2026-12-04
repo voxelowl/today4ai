@@ -11,6 +11,14 @@
 
 该模型以约三分之一体量追平千亿参数级 Qwen3.8-Flash-Next，显著降低了高性能多模态大模型的部署门槛。其 Apache 2.0 开源协议与单卡运行能力将加速智能体应用在端侧与边缘场景的落地，并对同尺寸开源模型形成…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, vLLM 官方博客, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax 开源 2.74T 参数 M4 模型 支持 1M 上下文</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
+<pubDate>Fri, 04 Dec 2026 02:14:46 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 正式发布旗舰开源多模态模型 M4，总参数达 2.74 万亿、每 token 激活 66B，支持 100 万 token 超长上下文，并宣布权重将随后开放。该模型在 Agent Arena Index 以 1194 分登顶开源榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。
+
+技术层面，M4 采用硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 将运行时 KV 缓存卸载至 SSD 而不牺牲延迟，显著降低 HBM 依赖，并在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。训练上采用先扩后收的强化学习算力策略，在算力受限下持续扩展 RL。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但坦承与海外最强模型仍有明显差距。API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
+
+M4 已同步上线 OpenRouter、OpenCode Go 等第三方平台，为开发者提供长上下文编码与智能体任务的新选项。其超大规模稀疏架构与成本优势可能重塑开源模型竞争格局，推动智能体应用在复杂软件工程、长程自主任务等场景的落地，同时也标志着国产模型在算力受限条件下通过架构与系统创新实现前沿追赶的路径逐渐清晰。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, OpenRouter (@OpenRouter), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
 <description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文于 12 月 3 日发表联合声明，支持美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）及白宫国家网络总监办公室发布的后量子密码迁移指引，呼吁各组织尽快迁移至 NIST 后量子算法标准。此举紧随 NSA 就一项未公开的“近期发现”发出警告，称其可能削弱现有部分加密系统，但官方评估认为尚不构成立即、广泛的威胁。
@@ -18,14 +26,6 @@
 联合声明未披露具体技术方案、时间表或投入规模，但承诺协助各组织与政府在互联网范围内落实迁移。联邦指引要求高价值系统在 2030 年底前完成密钥交换迁移、2031 年底前完成签名迁移。Cloudflare  CEO  Matthew Prince 称已听取简报，强调事态紧急，并透露经其网络的真人流量已有 73% 使用后量子加密。OpenSSH 10.1 也将默认对非后量子密钥交换发出警告，提示“先存储、后解密”攻击风险。
 
 此次联合声明反映了 AI 与云基础设施巨头在密码学安全议题上形成统一阵线，将抗量子迁移列为共同优先事项。尽管当前威胁尚不明确，但“先存储、后解密”的攻击模式意味着敏感数据可能已被收集，等待未来量子计算机解密。迁移宜早不宜迟，否则将导致信息泄露与成本上升。这一事件标志着后量子密码学从学术研究走向产业落地，全球互联网加密体系将进入后量子过渡期。&lt;/p&gt;&lt;p&gt;9 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), Hacker News AI, The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax M4 开源 2.74T 参数模型 支持 1M 上下文</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
-<pubDate>Fri, 04 Dec 2026 02:14:46 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布并开源旗舰多模态推理模型 M4，总参数达 2.74 万亿、每 token 激活 66B，支持 100 万 token 上下文，原生支持文本、图像与视频输入。该模型以 1194 分登顶 Agent Arena Index 开源榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一。
-
-技术层面，M4 采用硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 将运行时 KV 缓存卸载至 SSD，显著降低 HBM 依赖，从而适配昇腾 950DT 等多元硬件，并在该平台实现优于 GB300 小模型的吞吐与延迟。强化学习方面采用先扩后收的算力策略，在算力受限下持续扩展。成本优势突出：单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
-
-M4 的发布标志着开源模型在智能体任务上首次逼近闭源前沿，其能力-成本帕累托前沿位置为开发者提供了高性价比选择。官方提出 Coding to Everything 方向，覆盖高保真网页还原、动态影像与 3D 游戏生成，并在 MiniMax Code 平台完成原生适配。尽管官方承认与海外最强模型仍有明显差距，但 M4 在编程、芯片设计、金融商业、电脑操作等专业场景已处于中外开源模型智能前沿，有望加速智能体应用的规模化落地。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), IT之家 · 智能时代, Hacker News AI, Arena.ai (@arena), MiniMax 官方发布&lt;/p&gt;</description>
 </item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
 <pubDate>Fri, 04 Dec 2026 07:57:56 +0800</pubDate>
@@ -42,6 +42,14 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 据多方信源交叉验证，Gemini 4 Live 在高思考模式下 Tau Voice v2 智能体客服场景得分达 79.6%，较前代 65.1% 大幅提升；Live Translate 覆盖 70 多种语言，启动等待从 3 秒降至 2 秒以内，并新增自动回声消除。开发者侧开放 2000 多个预设生产级语音与 Tier 3 定制语音复刻，所有音频流均附带 SynthID 水印。此外，新模型还面向开发者开放“主动视频”能力，可实时分析摄像头或屏幕画面并主动提醒变化，已在 AI Studio 与 Gemini Live API 上线，视障辅助服务 Aira 正用于测试。
 
 此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys), Ars Technica AI, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>特斯拉擎天柱明年交付 目标年产百万台</title><link>https://todayforai.com/en/story/story-b3ef4791-cf3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b3ef4791-cf3</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+<description>&lt;p&gt;特斯拉股东大会宣布，人形机器人擎天柱（Optimus）计划约一年后交付，并于明年第四季度进入规模化量产，弗里蒙特工厂已启动年产 100 万台的产线建设。马斯克同时宣布砍掉 Cybertruck，将工程资源转向 Cybercab、FSD V15 及自建 Terafab 晶圆厂与 100GW 太阳能产能，并坦言灵巧手与谐波减速器等供应链是量产最大瓶颈。
+
+多方信源交叉验证显示，擎天柱的硬件升级依赖明年二季度量产的 AI5 芯片，而年产百万台的目标需要 1400 万个谐波减速器，约为当前全球总产量的 6 倍，供应链自建或扶持成为关键。马斯克将擎天柱定位为特斯拉未来 80% 的营收来源，Cybercab 占 15%，现有乘用车与储能业务仅剩 5%，并称量产难度是样机的 10 到 100 倍。
+
+这一激进转型意味着特斯拉正从汽车制造商向实体智能机器人公司全面押注。若量产目标兑现，将重塑人形机器人产业格局，并带动减速器、灵巧手等核心零部件供应链的爆发式增长；但供应链瓶颈与工程可靠性挑战，也让百万台目标充满不确定性。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位 (微信公众号), 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
 <pubDate>Fri, 04 Dec 2026 14:04:56 +0800</pubDate>
@@ -70,14 +78,6 @@ FLUX 3.1 的发布标志着图像生成模型在速度与成本效益上迈入�
 在硬核指标上，MiniCPM5 以仅约九分之一的激活参数超越 Meta Muse Glimmer 30B 的 6 分，同时在惩罚幻觉的 AA-Omniscience 评测中以 -2 分领先 Qwen3.8 27B（-6 分）与 K2 Horizon MoVA 36B A4B（-11 分），知识问答成为其相对强项。模型可直接接入 Claude Code、Codex、Opencode 等主流智能体框架，在 iPhone 18 Pro Max 上实测解码速度达 52 tokens/s，日常运行内存占用仅约 3 GB。官方还宣称其在 CMO 2026 决赛获官方金牌认定（123/126），IMO 2026 自测 32 分，为首个达到 IMO 金牌水准的端侧模型。
 
 这一发布标志着端侧 AI 从“能跑”向“能推理、能智能体协作”的关键跃迁。极低的激活参数与内存占用，使得复杂推理与智能体任务得以在手机等边缘设备上流畅运行，大幅降低对云端算力的依赖。对于开发者而言，直接兼容主流智能体框架意味着可以快速构建本地化、低延迟的 AI 应用；对于行业格局，面壁智能在稀疏架构上的持续深耕，正推动端侧模型进入与云端大模型同台竞技的新阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
-</item>
-<item><title>Cognition 融资 30 亿美元 估值飙升至 780 亿</title><link>https://todayforai.com/en/story/story-5e6a45c4-e85</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e6a45c4-e85</guid>
-<pubDate>Fri, 04 Dec 2026 12:47:10 +0800</pubDate>
-<description>&lt;p&gt;AI 编程智能体公司 Cognition 在 2026 年完成第三轮融资，募资超过 30 亿美元，估值从 5 月的 260 亿美元、9 月的 480 亿美元跃升至 780 亿美元，年内估值翻了三倍。与此同时，公司年化收入从 4.92 亿美元增长至逾 14 亿美元，估值约为收入的 56 倍，显示出资本市场对 AI 编程赛道的强烈信心。
-
-Cognition 的核心产品 Devin 正从单任务交付工具升级为 Devin Bots，能够负责整块软件领域的智能体。花旗银行已在 1.4 万名工程师中部署该产品，验证了其企业级规模化能力。同日，推理基础设施厂商 Baseten 也以 300 亿美元估值融资 30 亿美元，客户包括 Canva、Coinbase、Datadog 等，两笔巨额融资共同凸显资本对智能体与推理算力双主线的加速押注。
-
-此次融资不仅巩固了 Cognition 在 AI 编程智能体领域的头部地位，也反映出企业软件自动化需求正从辅助编码转向端到端任务承接。随着估值与收入同步飙升，Cognition 的案例表明，AI 智能体已从实验性工具演变为可规模化创收的核心生产力，或将推动更多企业加速部署自主智能体，并引发对软件工程岗位重构的进一步讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Latent Space&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
