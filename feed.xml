@@ -92,6 +92,15 @@
 <category>FLUX</category>
 <category>模型发布</category>
 </item>
+<item><title>NVIDIA NIM Auto-Tuning Doubles Throughput for Open Models</title><link>https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/</guid>
+<pubDate>Sat, 05 Dec 2026 01:49:23 +0800</pubDate>
+<description>&lt;p&gt;NVIDIA details how NIM microservices use an agentic, measurement-gated tuning workflow to generate validated serving configurations for open models. Holding weights, precision, GPU type and context length constant, the pipeline auto-searches runtime parameters such as KV cache, batch sizes, CUDA graphs, kernels and speculative decoding, roughly doubling throughput on production-style traffic.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NVIDIA NIM 自动调优让开源模型吞吐翻倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为部署开源模型的团队提供了可复用的自动调优方法论与实测吞吐收益，具备直接工程参考价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/">NVIDIA Nemotron 技术博客</source>
+<category>推理优化</category>
+<category>NVIDIA NIM</category>
+<category>开源模型</category>
+<category>吞吐调优</category>
+</item>
 <item><title>VoiceArena Benchmarks Seven AI Notetakers on Zoom Calls</title><link>https://x.com/rohanpaul_ai/status/2128908166377423290</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128908166377423290</guid>
 <pubDate>Sat, 05 Dec 2026 01:43:54 +0800</pubDate>
 <description>&lt;p&gt;VoiceArena released Notetaker Bench, evaluating seven AI notetakers on the same 15 Zoom meetings, roughly five hours of audio and 59,729 human-verified words. Zoom&amp;#x27;s own AI Companion leads at 9.6% ORC-WER and 10.1% cpWER, yet even the best tool still misrecognizes about one word in ten. The benchmark openly notes Zoom&amp;#x27;s home-field advantage and flags near-ties.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;VoiceArena 实测 7 款 AI 会议记录工具&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个公开的 AI 会议记录工具横向基准，给出可复现的转写与说话人分离错误率，对选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · tools · signal 58/100&lt;/p&gt;</description>
@@ -214,9 +223,9 @@
 <category>智能电视</category>
 <category>去广告</category>
 </item>
-<item><title>AI Companion Robots Go Physical as Market Set to Hit $13.4B by 2033</title><link>https://www.ithome.com/1/037/311.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/311.htm</guid>
+<item><title>AI 陪伴机器人实体化 全球市场 2033 年将达 134 亿美元</title><link>https://www.ithome.com/1/037/311.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/311.htm</guid>
 <pubDate>Fri, 04 Dec 2026 23:37:55 +0800</pubDate>
-<description>&lt;p&gt;Bloomberg reports that factories in China&amp;#x27;s Pearl River Delta are embedding AI voice, bionic and sensor tech into physical dolls, evolving them from adult products into emotional companion robots. Grand View Research expects the market to nearly double to $13.4B by 2033, with North America at 34% and Europe growing fastest. User interviews reveal genuine emotional attachment alongside ethical concerns over empathy erosion.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 陪伴机器人实体化 全球市场 2033 年将达 134 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能在情感陪伴细分市场的真实落地与规模数据，兼具产业增量与社会争议视角。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;彭博社报道显示，中国珠三角工厂正将 AI 语音、仿生与传感器技术嵌入实体人偶，推动其从成人用品向“情感陪伴机器人”演进。Grand View Research 预计该市场到 2033 年将接近翻倍至 134 亿美元，北美占 34%，欧洲增长最快。用户访谈揭示了真实的情感依赖，也带出共情侵蚀与伦理争议。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能在情感陪伴细分市场的真实落地与规模数据，兼具产业增量与社会争议视角。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/311.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>情感陪伴</category>
@@ -258,15 +267,6 @@
 <category>人形机器人</category>
 <category>特斯拉</category>
 <category>制造业</category>
-</item>
-<item><title>谷歌 Gemini API 支持会话中动态更新指令</title><link>https://www.ithome.com/1/037/286.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/286.htm</guid>
-<pubDate>Fri, 04 Dec 2026 22:08:20 +0800</pubDate>
-<description>&lt;p&gt;谷歌在 Gemini Interactions API 中推出预览功能，允许开发者在智能体运行中途追加系统指令并动态增删函数工具，无需重处理历史对话。新机制通过独立的 system_input 步骤与 added_tools/removed_tools 字段保留提示缓存有效性，降低长会话调用成本与延迟。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向长时运行智能体的实用 API 机制更新，直接关系到提示缓存成本与指令优先级设计。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/286.htm">IT之家 · 智能时代</source>
-<category>Gemini</category>
-<category>API</category>
-<category>智能体</category>
-<category>提示缓存</category>
 </item>
 </channel>
 </rss>
