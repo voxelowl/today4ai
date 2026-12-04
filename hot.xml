@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 10:48:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 11:32:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
@@ -11,21 +11,21 @@
 
 此次联合声明反映了 AI 与云基础设施巨头在密码学安全议题上形成统一阵线，将抗量子迁移列为共同优先事项。尽管当前威胁尚不明确，但“先存储、后解密”的攻击模式意味着敏感数据可能已被收集，等待未来量子计算机解密。迁移宜早不宜迟，否则将导致信息泄露与成本上升。这一事件标志着后量子密码学从学术研究走向产业落地，全球互联网加密体系将进入后量子过渡期。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), Hacker News AI, The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
-<item><title>阿里开源 Qwen4-35B-A3B 激活 3B 媲美千亿模型</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
-<pubDate>Fri, 04 Dec 2026 10:48:56 +0800</pubDate>
-<description>&lt;p&gt;阿里千问团队正式开源新一代原生多模态混合专家模型 Qwen4-35B-A3B，总参数 35B，每次推理仅激活 3B 参数，部分能力可媲美千亿参数的 Qwen3.8-Flash。模型以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重，量化版本可单卡运行，面向长文档分析、高并发线上服务与端侧部署。
+<item><title>阿里开源 Qwen4 35B A3B 登顶智能指数榜首</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
+<pubDate>Fri, 04 Dec 2026 10:55:06 +0800</pubDate>
+<description>&lt;p&gt;阿里千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家架构，总参数 35B、激活参数仅 3B，并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，实际总参数达 57B。模型以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重，量化版本可单卡运行，原生支持 100 万 token 上下文。
 
-该模型采用 Qwen4 高效推理架构，配备 20B N-gram 嵌入与 2B MTP 模块，原生支持 100 万 token 上下文。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及阿里平头哥真武 PPU。借助稀疏注意力与 NVFP4 KV 缓存，单张 B300 即可承载完整 100 万 token 上下文，每 100 万 token 上下文 KV 缓存仅约 8 GiB，远低于全注意力 BF16 的 80 GiB；FP8 权重下单请求生成速度达 514 tokens/s。权重兼容 Transformers、vLLM、SGLang、TokenSpeed 等主流推理栈，Hugging Face 同步提供推理与技能调用示例。
+在 Artificial Analysis 智能指数上，该模型以 25 分在 625 个模型中排名第一，领先同尺寸竞品 5 分，成为激活参数低于 5B 的最强模型，提升主要来自智能体与科学评测。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU；借助稀疏注意力与 NVFP4 KV 缓存，单张 B300 即可承载完整百万上下文，FP8 权重下单请求生成速度达 514 tokens/s。输出速度 238 tok/s，定价为每百万 token 输入 0.06 美元、输出 0.36 美元，缓存折扣 95%，但首个答案 token 延迟高达 13.66 秒。
 
-Qwen4-35B-A3B 的发布标志着稀疏 MoE 架构在开源社区进一步成熟，以极低激活成本实现接近千亿模型的能力，大幅降低本地部署门槛。其百万上下文与多模态特性为智能体、长文档处理等场景提供新可能，而 Day-0 推理适配与广泛硬件支持将加速生态落地。Qwen Cloud 托管 API 已预告但尚未上线，未来商业化服务值得关注。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, vLLM 官方博客, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+该模型以极小激活参数实现媲美千亿模型的能力，大幅降低长文档分析、高并发服务与端侧部署的门槛，并推动稀疏架构与多模态智能体在开源生态中的普及。阿里云同步预告托管 API 但尚未上线，开发者可立即本地部署。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, vLLM 官方博客, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
-<item><title>MiniMax 开源 2.74 万亿参数原生多模态模型 M4</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
-<pubDate>Fri, 04 Dec 2026 01:16:23 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布原生多模态大模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文，并宣布权重将随后开源。在 Agent Arena Index 上，M4 以 1194 分登顶开源模型榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一。
+<item><title>MiniMax M4 开源 2.74T 参数模型 支持 1M 上下文</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
+<pubDate>Fri, 04 Dec 2026 02:14:46 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 正式发布并开源旗舰多模态推理模型 M4，总参数达 2.74 万亿、每 token 激活 66B，支持 100 万 token 上下文，原生支持文本、图像与视频输入。该模型以 1194 分登顶 Agent Arena Index 开源榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一。
 
-M4 的核心创新在于硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 技术将运行时 KV 缓存卸载至 SSD，显著降低 HBM 依赖而不牺牲延迟，使其在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。官方还采用先扩后收的强化学习算力策略，在算力受限下持续扩展 RL 训练。成本方面，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分，API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
+技术层面，M4 采用硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 将运行时 KV 缓存卸载至 SSD，显著降低 HBM 依赖，从而适配昇腾 950DT 等多元硬件，并在该平台实现优于 GB300 小模型的吞吐与延迟。强化学习方面采用先扩后收的算力策略，在算力受限下持续扩展。成本优势突出：单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
 
-M4 在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，并推动 Coding to Everything 方向，覆盖高保真网页还原、动态影像与 3D 游戏生成。尽管官方承认与海外最强模型仍有明显差距，但 M4 以极致性价比和开源策略，为智能体应用与多模态开发提供了新的基座选择，有望加速 AI 在垂直行业的落地。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+M4 的发布标志着开源模型在智能体任务上首次逼近闭源前沿，其能力-成本帕累托前沿位置为开发者提供了高性价比选择。官方提出 Coding to Everything 方向，覆盖高保真网页还原、动态影像与 3D 游戏生成，并在 MiniMax Code 平台完成原生适配。尽管官方承认与海外最强模型仍有明显差距，但 M4 在编程、芯片设计、金融商业、电脑操作等专业场景已处于中外开源模型智能前沿，有望加速智能体应用的规模化落地。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), IT之家 · 智能时代, Hacker News AI, Arena.ai (@arena), MiniMax 官方发布&lt;/p&gt;</description>
 </item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
 <pubDate>Fri, 04 Dec 2026 07:57:56 +0800</pubDate>
@@ -43,14 +43,6 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 
 此次发布紧邻 12 月 10 日谷歌智能眼镜上市，凸显其将低延迟语音交互作为下一代计算平台核心入口的战略意图。0.39 秒的延迟已接近人类对话的自然停顿，有望推动实时翻译、智能客服、无障碍辅助等场景的体验质变，同时 SynthID 水印的全面覆盖也为 AI 生成音频的治理提供了行业参照。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Hacker News AI, Artificial Analysis (@ArtificialAnlys), Ars Technica AI, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>智谱 GLM-5.4 发布 750B 参数对标 2-3T 级模型</title><link>https://todayforai.com/en/story/story-ebd9d7db-41a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ebd9d7db-41a</guid>
-<pubDate>Thu, 03 Dec 2026 01:12:54 +0800</pubDate>
-<description>&lt;p&gt;智谱正式发布旗舰模型 GLM-5.4，这是其首款采用 Loop Transformer 架构的模型，官方称以 750B 参数实现了 2-3T 参数级模型的智能水平。模型支持 100 万 token 上下文与文本、图像、视频多模态输入，API 定价与上代持平，输入 8 元/百万 token、输出 28 元/百万 token，缓存命中低至 2 元/百万 token。发布首日即上线 OpenRouter、Databricks 和 Mistral Cloud，开发者可通过第三方平台直接调用。
-
-在权威评测中，GLM-5.4 (Max) 表现突出：Agent Arena Index 得分 1134，较上代提升 36 分，总榜第 26、开源第 3；Task Outcome Index 得分 1183，开源模型第一；Code Arena WebDev 得分 1692，总榜第 15、开源第一，较上代提升 69 分、跃升 21 位。值得注意的是，其参数规模与单任务中位成本（1.41 美元）均与上代持平，凸显架构效率提升。
-
-GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突破，以更小参数规模对标超大模型，大幅降低企业部署成本。多平台同步上线及即将开放的权重，将加速其在全球开发者生态中的采用，并推动开源模型在复杂工作流与泛 Coding 场景的竞争力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Yuchen Jin (@Yuchenj_UW), Arena.ai (@arena), Mistral AI 官方动态&lt;/p&gt;</description>
-</item>
 <item><title>Black Forest Labs 发布 FLUX 3.1 图像模型 3 秒生成</title><link>https://todayforai.com/en/story/story-bb6bfd77-5a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb6bfd77-5a8</guid>
 <pubDate>Fri, 04 Dec 2026 04:19:15 +0800</pubDate>
 <description>&lt;p&gt;Black Forest Labs 正式发布 FLUX 3.1 Image 模型，主打约 3 秒完成图像生成与编辑的近实时速度，官方称其为全球最快的前沿图像模型。该模型在画质上宣称领先 Nano Banana 2.1，并强化了多参考图一致性与像素级精准编辑能力，直接面向电商、零售等需要大批量创意生产的场景。即日起，用户可通过 Image Studio 和 BFL API 使用该模型。
@@ -58,6 +50,14 @@ GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突
 据 Artificial Analysis 评测，FLUX 3.1 提供 Quality 与 Fast 两种模式，在文生图和图像编辑榜单上均跃升 14 位，分别位列第 7 和第 8。价格方面，Quality 模式每千张 30 美元，Fast 模式每千张 15 美元，整体价格最高下调 69%。Fast 模式以一半价格达到接近 Quality 的表现，成为 OpenAI 与微软之外排名最高的图像模型，在编辑场景中超越了 Seedream 5.5 与 Nano Banana 2.1。
 
 FLUX 3.1 的发布标志着图像生成模型在速度与成本效益上迈入新阶段。其近实时生成能力与大幅降价策略，有望显著降低创意生产的门槛，尤其对电商、广告等高频图像需求行业产生实质影响。同时，该模型在权威榜单上的快速攀升，也进一步加剧了图像生成领域的竞争，挑战了 OpenAI 等头部厂商的主导地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>智谱 GLM-5.4 发布 750B 参数对标 2-3T 级模型</title><link>https://todayforai.com/en/story/story-ebd9d7db-41a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ebd9d7db-41a</guid>
+<pubDate>Thu, 03 Dec 2026 01:12:54 +0800</pubDate>
+<description>&lt;p&gt;智谱正式发布旗舰模型 GLM-5.4，这是其首款采用 Loop Transformer 架构的模型，官方称以 750B 参数实现了 2-3T 参数级模型的智能水平。模型支持 100 万 token 上下文与文本、图像、视频多模态输入，API 定价与上代持平，输入 8 元/百万 token、输出 28 元/百万 token，缓存命中低至 2 元/百万 token。发布首日即上线 OpenRouter、Databricks 和 Mistral Cloud，开发者可通过第三方平台直接调用。
+
+在权威评测中，GLM-5.4 (Max) 表现突出：Agent Arena Index 得分 1134，较上代提升 36 分，总榜第 26、开源第 3；Task Outcome Index 得分 1183，开源模型第一；Code Arena WebDev 得分 1692，总榜第 15、开源第一，较上代提升 69 分、跃升 21 位。值得注意的是，其参数规模与单任务中位成本（1.41 美元）均与上代持平，凸显架构效率提升。
+
+GLM-5.4 的发布标志着智谱在高效架构与智能体能力上的重大突破，以更小参数规模对标超大模型，大幅降低企业部署成本。多平台同步上线及即将开放的权重，将加速其在全球开发者生态中的采用，并推动开源模型在复杂工作流与泛 Coding 场景的竞争力。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenRouter (@OpenRouter), Yuchen Jin (@Yuchenj_UW), Arena.ai (@arena), Mistral AI 官方动态&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 向 ChatGPT Plus 全面开放 Dots 智能体</title><link>https://todayforai.com/en/story/story-09138f3a-9e3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-09138f3a-9e3</guid>
 <pubDate>Thu, 03 Dec 2026 06:03:41 +0800</pubDate>
@@ -75,13 +75,9 @@ Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场�
 
 此次事件凸显前沿 AI 能力向密码分析领域外溢的潜在风险，也展示了 AI 在数学发现与形式化验证中的实用价值。尽管未构成现实威胁，但理论安全边际被压缩已促使密码学界重新审视后量子标准的长期信心，并推动更敏捷的密码迁移策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Hacker News AI, Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 撤销断供 恢复向 SpaceX 旗下 Grok Build 供应模型</title><link>https://todayforai.com/en/story/story-a67dd009-fe7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a67dd009-fe7</guid>
-<pubDate>Thu, 03 Dec 2026 10:10:36 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 SpaceX 达成新协议，撤销原定于 11 月 12 日终止的合同，继续向已被 SpaceX 以 600 亿美元收购并更名为 Grok Build 的编程工具（原 Cursor）供应包括 GPT-6 Astra 在内的模型。此前 OpenAI 曾以使用条款担忧为由通知终止合作，最终在期限到来时先延期、后宣布新协议，凸显前沿模型厂商与头部编程工具之间既竞争又依赖的复杂格局。
-
-新协议不仅恢复了模型供应，还扩大了 Astra 模型对更多开发者与企业的开放，同时强化了模型及其输出的使用保护条款，明确限制模型及输出用途，直指马斯克此前描述的“训练捷径”。多方信源一致确认，双方在技术上取得重要进展，使模型能继续在开发者日常工具中可用，但协议收紧了对模型使用的限制，以防范潜在滥用。
-
-这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+<item><title>马斯克立誓加速走向极度富足 Optimus 将占特斯拉营收八成</title><link>https://todayforai.com/en/story/story-b3ef4791-cf3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b3ef4791-cf3</guid>
+<pubDate>Fri, 04 Dec 2026 11:32:03 +0800</pubDate>
+<description>&lt;p&gt;马斯克在得州股东大会上提出“加速走向极度富足（AAA）”新口号，主张以超级智能与实体机器人合流化解美国每年 2 万亿美元财政赤字。特斯拉正为这一终局做减法：Cybertruck 逼近停产，Optimus 被定位为未来 80% 营收来源，Cybercab 占 15%，现有乘用车与储能业务仅剩 5%。他同时披露量产瓶颈，年产百万台机器人需 1400 万个谐波减速器，约为当前全球总产量的 6 倍，并计划自建晶圆厂 TeraFab 与 100 吉瓦光伏基地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
