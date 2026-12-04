@@ -11,6 +11,14 @@
 
 该模型以约三分之一体量追平千亿参数级 Qwen3.8-Flash-Next，显著降低了高性能多模态大模型的部署门槛。其 Apache 2.0 开源协议与单卡运行能力将加速智能体应用在端侧与边缘场景的落地，并对同尺寸开源模型形成…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, vLLM 官方博客, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
+<item><title>美三大安全机构警告 AI 威胁现有加密体系</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
+<pubDate>Thu, 03 Dec 2026 23:16:24 +0800</pubDate>
+<description>&lt;p&gt;美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与白宫国家网络总监办公室（ONCD）联合发布警告，称前沿 AI 模型对现有加密体系构成新型安全风险，已有企业报告其系统可破解支撑密码学的复杂数学问题。尽管机构评估认为目前尚无迫在眉睫的广泛威胁，但强调迁移至后量子密码（PQC）宜早不宜迟。次日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文八大科技巨头联合声援，承诺协助全球互联网向后量子加密过渡。
+
+综合多方信源，此次警告源于 AI 公司在破解部分加密算法上的未公开发现，但具体细节、受影响算法及涉事公司均未披露。NSA 同时将更长的 RSA 密钥列为过渡方案，联邦指引要求高价值系统在 2030 年底前完成密钥交换迁移、2031 年底前完成签名迁移。产业界已迅速行动：Cloudflare 将抗量子迁移时间表提前两年，并称经其网络的真人流量已有 73% 使用后量子加密；OpenSSH 10.1 将对非后量子密钥交换默认告警；德国联邦信息安全局（BSI）也批准了混合 TLS 1.3 密钥交换。
+
+这一事件标志着 AI 安全风险已从理论探讨进入现实威胁阶段，对全球加密基础设施、区块链与金融系统产生直接冲击。比特币价格一度跌至约 5.2 万美元，创 2024 年 9 月以来新低，尽管币安安抚称当前量子算力尚不足以破解主流链签名。八大巨头的联合表态凸显产业界对“先存储、后解密”攻击模式的担忧，后量子密码迁移已从技术议题升级为紧迫的全球性行动，预计将加速 NIST PQC 标准的落地与生态重构。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;The Decoder, Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), Simon Willison 博客, Latent Space, Anthropic News&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 开源 2.74T 参数 M4 模型 支持 1M 上下文</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
 <pubDate>Fri, 04 Dec 2026 02:14:46 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 正式发布旗舰开源多模态模型 M4，总参数达 2.74 万亿、每 token 激活 66B，支持 100 万 token 超长上下文，并宣布权重将随后开放。该模型在 Agent Arena Index 以 1194 分登顶开源榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。
@@ -18,14 +26,6 @@
 技术层面，M4 采用硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 将运行时 KV 缓存卸载至 SSD 而不牺牲延迟，显著降低 HBM 依赖，并在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。训练上采用先扩后收的强化学习算力策略，在算力受限下持续扩展 RL。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但坦承与海外最强模型仍有明显差距。API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
 
 M4 已同步上线 OpenRouter、OpenCode Go 等第三方平台，为开发者提供长上下文编码与智能体任务的新选项。其超大规模稀疏架构与成本优势可能重塑开源模型竞争格局，推动智能体应用在复杂软件工程、长程自主任务等场景的落地，同时也标志着国产模型在算力受限条件下通过架构与系统创新实现前沿追赶的路径逐渐清晰。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, OpenRouter (@OpenRouter), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
-<pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
-<description>&lt;p&gt;亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文于 12 月 3 日发表联合声明，支持美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）及白宫国家网络总监办公室发布的后量子密码迁移指引，呼吁各组织尽快迁移至 NIST 后量子算法标准。此举紧随 NSA 就一项未公开的“近期发现”发出警告，称其可能削弱现有部分加密系统，但官方评估认为尚不构成立即、广泛的威胁。
-
-联合声明未披露具体技术方案、时间表或投入规模，但承诺协助各组织与政府在互联网范围内落实迁移。联邦指引要求高价值系统在 2030 年底前完成密钥交换迁移、2031 年底前完成签名迁移。Cloudflare  CEO  Matthew Prince 称已听取简报，强调事态紧急，并透露经其网络的真人流量已有 73% 使用后量子加密。OpenSSH 10.1 也将默认对非后量子密钥交换发出警告，提示“先存储、后解密”攻击风险。
-
-此次联合声明反映了 AI 与云基础设施巨头在密码学安全议题上形成统一阵线，将抗量子迁移列为共同优先事项。尽管当前威胁尚不明确，但“先存储、后解密”的攻击模式意味着敏感数据可能已被收集，等待未来量子计算机解密。迁移宜早不宜迟，否则将导致信息泄露与成本上升。这一事件标志着后量子密码学从学术研究走向产业落地，全球互联网加密体系将进入后量子过渡期。&lt;/p&gt;&lt;p&gt;9 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), Hacker News AI, The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
 <pubDate>Fri, 04 Dec 2026 07:57:56 +0800</pubDate>
