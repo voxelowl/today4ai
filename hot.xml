@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 19:23:35 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 21:52:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Fri, 04 Dec 2026 18:55:40 +0800</pubDate>
@@ -11,6 +11,10 @@
 
 该模型面向…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost), Arena.ai (@arena), Hugging Face Blog, Hacker News AI, The Decoder, vLLM 官方博客&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax M4 发布 2.74 万亿参数 MoE 模型</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
+<pubDate>Fri, 04 Dec 2026 13:35:30 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 发布 2.74 万亿参数 MoE 模型 M4，激活参数 66B，支持 100 万 token 上下文。其核心创新 MSA2 稀疏注意力通过提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD，仅按需调入 HBM，从而大幅降低显存需求，在华为昇腾 950DT 上单芯片可达 1589 tokens/s。API 已上线，定价为每百万 token 输入 0.80 美元、输出 3.10 美元，权重承诺数周内开放。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI, Arena.ai (@arena), MiniMax 官方发布&lt;/p&gt;</description>
+</item>
 <item><title>美三大安全机构警告 AI 威胁现有加密体系</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 23:16:24 +0800</pubDate>
 <description>&lt;p&gt;美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与白宫国家网络总监办公室（ONCD）联合发布警告，称前沿 AI 模型对现有加密体系构成新型安全风险，已有企业报告其系统可破解支撑密码学的复杂数学问题。尽管机构评估认为目前尚无迫在眉睫的广泛威胁，但强调迁移至后量子密码（PQC）宜早不宜迟。次日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文八大科技巨头联合声援，承诺协助全球互联网向后量子加密过渡。
@@ -18,14 +22,6 @@
 综合多方信源，此次警告源于 AI 公司在破解部分加密算法上的未公开发现，但具体细节、受影响算法及涉事公司均未披露。NSA 同时将更长的 RSA 密钥列为过渡方案，联邦指引要求高价值系统在 2030 年底前完成密钥交换迁移、2031 年底前完成签名迁移。产业界已迅速行动：Cloudflare 将抗量子迁移时间表提前两年，并称经其网络的真人流量已有 73% 使用后量子加密；OpenSSH 10.1 将对非后量子密钥交换默认告警；德国联邦信息安全局（BSI）也批准了混合 TLS 1.3 密钥交换。
 
 这一事件标志着 AI 安全风险已从理论探讨进入现实威胁阶段，对全球加密基础设施、区块链与金融系统产生直接冲击。比特币价格一度跌至约 5.2 万美元，创 2024 年 9 月以来新低，尽管币安安抚称当前量子算力尚不足以破解主流链签名。八大巨头的联合表态凸显产业界对“先存储、后解密”攻击模式的担忧，后量子密码迁移已从技术议题升级为紧迫的全球性行动，预计将加速 NIST PQC 标准的落地与生态重构。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;The Decoder, Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), Simon Willison 博客, Latent Space, Anthropic News&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax 开源 2.74T 参数 M4 模型 支持 1M 上下文</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
-<pubDate>Fri, 04 Dec 2026 02:14:46 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布旗舰开源多模态模型 M4，总参数达 2.74 万亿、每 token 激活 66B，支持 100 万 token 超长上下文，并宣布权重将随后开放。该模型在 Agent Arena Index 以 1194 分登顶开源榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73% 却高出 48 分。
-
-技术层面，M4 采用硬件感知的模型-系统协同设计，通过 MSA2 与 MFlashKV 将运行时 KV 缓存卸载至 SSD 而不牺牲延迟，显著降低 HBM 依赖，并在昇腾 950DT 上实现优于 GB300 小模型的吞吐与延迟。训练上采用先扩后收的强化学习算力策略，在算力受限下持续扩展 RL。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但坦承与海外最强模型仍有明显差距。API 定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token，吞吐 100 TPS。
-
-M4 已同步上线 OpenRouter、OpenCode Go 等第三方平台，为开发者提供长上下文编码与智能体任务的新选项。其超大规模稀疏架构与成本优势可能重塑开源模型竞争格局，推动智能体应用在复杂软件工程、长程自主任务等场景的落地，同时也标志着国产模型在算力受限条件下通过架构与系统创新实现前沿追赶的路径逐渐清晰。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, OpenRouter (@OpenRouter), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
 <pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
@@ -35,6 +31,14 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 
 该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 年化营收停滞 500 亿美元 未达内部目标引发科技股抛售</title><link>https://todayforai.com/en/story/story-77a6383a-98a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-77a6383a-98a</guid>
+<pubDate>Fri, 04 Dec 2026 21:52:04 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 第四季度营收增长陷入停滞，年化营收截至 11 月底约为 500 亿美元，较两个月前基本持平，且低于内部季度预期近 20%。这一疲软表现主要归因于新一代模型 GPT-6.2 发布后市场反响平淡，未能复现 9 月 GPT-6 发布后的销售激增。尽管第三季度营收首次突破 100 亿美元、环比增长近 50%，调整后营业利润率从 -150% 收窄至 -109%，但增长动能放缓加大了其在潜在 IPO 前改善财务状况的压力。
+
+多家信源交叉验证了同一事实：OpenAI 的营收预警已直接引发科技股抛售，并放大了市场对其商业化能力的担忧。投资者同时关注其亏损规模高于 Anthropic 以及约 7500 亿美元的算力承诺，认为这些因素叠加营收增长停滞，为其上市前景和行业竞争增添了不确定性。
+
+此次事件标志着 OpenAI 在高速增长阶段后遭遇首个显著瓶颈，若不能通过后续模型迭代或商业策略调整重振增长，其估值逻辑与行业领导地位或将面临重估。对整个人工智能赛道而言，这也提示市场对 AI 商业化的耐心正在经受考验。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>特斯拉擎天柱明年交付 目标年产百万台</title><link>https://todayforai.com/en/story/story-b3ef4791-cf3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b3ef4791-cf3</guid>
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
 <description>&lt;p&gt;特斯拉股东大会宣布，人形机器人擎天柱（Optimus）计划约一年后交付，并于明年第四季度进入规模化量产，弗里蒙特工厂已启动年产 100 万台的产线建设。马斯克同时宣布砍掉 Cybertruck，将工程资源转向 Cybercab、FSD V15 及自建 Terafab 晶圆厂与 100GW 太阳能产能，并坦言灵巧手与谐波减速器等供应链是量产最大瓶颈。
@@ -42,14 +46,6 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 多方信源交叉验证显示，擎天柱的硬件升级依赖明年二季度量产的 AI5 芯片，而年产百万台的目标需要 1400 万个谐波减速器，约为当前全球总产量的 6 倍，供应链自建或扶持成为关键。马斯克将擎天柱定位为特斯拉未来 80% 的营收来源，Cybercab 占 15%，现有乘用车与储能业务仅剩 5%，并称量产难度是样机的 10 到 100 倍。
 
 这一激进转型意味着特斯拉正从汽车制造商向实体智能机器人公司全面押注。若量产目标兑现，将重塑人形机器人产业格局，并带动减速器、灵巧手等核心零部件供应链的爆发式增长；但供应链瓶颈与工程可靠性挑战，也让百万台目标充满不确定性。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位 (微信公众号), 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 年化收入停滞 500 亿美元 GPT-6.2 反响平淡拖累营收</title><link>https://todayforai.com/en/story/story-77a6383a-98a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-77a6383a-98a</guid>
-<pubDate>Fri, 04 Dec 2026 19:23:35 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 的年化营收在截至 11 月底约为 500 亿美元，较两个月前几乎零增长，且低于内部第四季度预期近 20%。这一增长断档主要归因于 9 月发布的 GPT-6.2 市场反响平淡，未能复现上一代 GPT-6 带来的销售激增。尽管第三季度营收首次突破 100 亿美元、环比增长近 50%，调整后营业利润率从 -150% 收窄至 -109%，但增长动能骤然放缓，令其上市前改善财务状况的压力陡增。
-
-多家信源交叉验证了同一组核心数据：年化营收停滞在 500 亿美元附近，内部预期落空近五分之一。报道一致将矛头指向 GPT-6.2 的产品表现，认为其未能延续 GPT-6 的用户好评与商业转化。与此同时，投资者对 OpenAI 亏损规模高于 Anthropic、以及约 7500 亿美元算力承诺的担忧正在上升，此前融资未达目标更增添了不确定性。
-
-这一局面为 OpenAI 的潜在 IPO 蒙上阴影，也使其在追赶 Anthropic 的竞赛中处于更被动的位置。收入引擎熄火暴露出大模型迭代边际效益递减的风险，若下一代产品无法重新点燃付费意愿，高昂的算力投入与亏损压力将形成更尖锐的矛盾，整个 AI 行业的估值逻辑也可能面临重估。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
 <pubDate>Fri, 04 Dec 2026 14:04:56 +0800</pubDate>
@@ -71,13 +67,13 @@ FLUX 3.1 的发布标志着图像生成模型在速度与成本效益上迈入�
 <pubDate>Fri, 04 Dec 2026 14:59:21 +0800</pubDate>
 <description>&lt;p&gt;微软推出新一代语音识别模型 MAI Transcribe 2.5，将词错误率较上一代降低 23%，词级说话人错误率降低 66%，并支持 65 种语言与最多 1 万个自定义关键词。该模型转录 1 小时音频不足 6 秒，速度较 Scribe v3 快 7.5 倍，已在 Microsoft Foundry、OpenRouter 等平台上线，定价每小时音频 0.10 美元。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>面壁智能开源 MiniCPM5 端侧模型 15B 总参仅激活 2.5B</title><link>https://todayforai.com/en/story/story-c95b11d1-4a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c95b11d1-4a5</guid>
-<pubDate>Fri, 04 Dec 2026 14:27:40 +0800</pubDate>
-<description>&lt;p&gt;面壁智能联合清华 NLP 实验室创立的 OpenBMB 正式发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B。该模型采用 15B 总参数、每 token 仅激活约 2.77B 参数的稀疏 MoE 架构，在 Artificial Analysis 智能指数上取得 11 分，成为激活参数低于 4B 的开源权重模型中最高分，并位列 20B 以下模型第一。
+<item><title>Anthropic 用 Claude 发现量子算法 动摇后量子加密信心</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
+<pubDate>Fri, 04 Dec 2026 19:27:36 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，其中由尚未发布的内部 Claude 模型辅助发现的一种量子算法，可在准多项式时间内求解 ML-KEM 与 ML-DSA 所依赖的部分模格难题。该成果全部 385 个定理通过 Lean 形式化验证，被视为 AI 自主产出可验证数学成果的标志性节点。但 21 位国际密码学家组成的独立评估小组指出，该攻击所需算力远超已知方法，且依赖尚不存在的超大规模量子计算机，对现行 256 维参数下的 ML-KEM/ML-DSA 不构成现实威胁。
 
-在硬核指标上，MiniCPM5 以仅约九分之一的激活参数超越 Meta Muse Glimmer 30B 的 6 分，同时在惩罚幻觉的 AA-Omniscience 评测中以 -2 分领先 Qwen3.8 27B（-6 分）与 K2 Horizon MoVA 36B A4B（-11 分），知识问答成为其相对强项。模型可直接接入 Claude Code、Codex、Opencode 等主流智能体框架，在 iPhone 18 Pro Max 上实测解码速度达 52 tokens/s，日常运行内存占用仅约 3 GB。官方还宣称其在 CMO 2026 决赛获官方金牌认定（123/126），IMO 2026 自测 32 分，为首个达到 IMO 金牌水准的端侧模型。
+多方信源交叉验证显示，该量子算法仅对特定结构化格在单块维度极大时具有理论加速优势，实际破解最小档 ML-KEM-512 需远超 2 的 1000 次方步量子运算。研究同时覆盖攻击与加固两个方向，另外三篇论文反而强化了非结构化格密码的理论安全基础。Anthropic 提前将草案提交国际密码学界评估，体现了负责任披露原则。此外，Claude 还将 CPU 版大数分解软件 CADO-NFS 移植到 GPU，调度 2048 张 GPU 运行 10 天分解 270 位 RSA-896，展示了 AI 在科学代码迁移与异构算力调度上的工程价值。
 
-这一发布标志着端侧 AI 从“能跑”向“能推理、能智能体协作”的关键跃迁。极低的激活参数与内存占用，使得复杂推理与智能体任务得以在手机等边缘设备上流畅运行，大幅降低对云端算力的依赖。对于开发者而言，直接兼容主流智能体框架意味着可以快速构建本地化、低延迟的 AI 应用；对于行业格局，面壁智能在稀疏架构上的持续深耕，正推动端侧模型进入与云端大模型同台竞技的新阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
+尽管当前无现实威胁，但该事件已促使美国机构与科技公司发出加密警告，认为 AI 可能比预期更早威胁现有加密标准，从而推动向后量子密码学迁移。密码学界联合声明呼吁加速后量子迁移、采用最高安全参数与混合加密并保持密码敏捷性。这标志着 AI 能力首次被官方视为密码学安全的现实变量，前沿 AI 实验室与密码分析社区的协作将日趋紧密。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, Hacker News AI, The Verge AI, 新智元 (微信公众号), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
