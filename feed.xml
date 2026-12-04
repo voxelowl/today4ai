@@ -73,6 +73,16 @@
 <category>开发者工具</category>
 <category>开放平台</category>
 </item>
+<item><title>Alibaba Qwen Team Open-Sources Qwen4-35B-A3B Multimodal MoE</title><link>https://x.com/Marktechpost/status/2128805431267221848</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2128805431267221848</guid>
+<pubDate>Fri, 04 Dec 2026 18:55:40 +0800</pubDate>
+<description>&lt;p&gt;Alibaba&amp;#x27;s Qwen team released Qwen4-35B-A3B, a 1M-context multimodal Mixture-of-Experts model activating roughly 3B parameters per token. Its key design is a hybrid layer stack: three of every four layers use Gated DeltaNet, a fixed-memory linear attention, while the fourth uses Qwen Sparse Attention reading at most 2,048 tokens per query, plus a 20.5B n-gram table that adds memory without per-token compute. Weights are Apache 2.0 on Hugging Face and ModelScope, and 4-bit builds need only 20.5-24.7 GB, so a single 24 GB GPU or Mac can run it.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;阿里 Qwen4-35B-A3B 开源 支持百万上下文多模态&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源百万上下文多模态 MoE 并给出可复现的混合注意力架构与单卡可跑量化方案，对关注长上下文与端侧部署的读者价值明确。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/Marktechpost/status/2128805431267221848">Marktechpost (@Marktechpost)</source>
+<category>大模型</category>
+<category>开源模型</category>
+<category>混合专家</category>
+<category>长上下文</category>
+<category>阿里 Qwen</category>
+</item>
 <item><title>Alibaba Open-Sources Qwen4-35B-A3B at $0.55 per Task</title><link>https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/</link><guid isPermaLink="true">https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/</guid>
 <pubDate>Fri, 04 Dec 2026 18:17:36 +0800</pubDate>
 <description>&lt;p&gt;Alibaba&amp;#x27;s Qwen team released Qwen4-35B-A3B, an open model that shares its architecture with the flagship Qwen4-Max but activates only 3B of its 35B parameters. It handles up to 1M-token inputs, allows staged or disabled reasoning effort, and is claimed to run tasks at about $0.55 each, roughly 6x cheaper than its predecessor, while beating Qwen3.8-Flash-Next and other comparators on benchmarks such as DeepSWE v1.1 and AutomationBench-AA.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;阿里开源 Qwen4-35B-A3B 单任务成本仅 0.55 美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源稀疏 MoE 模型以约 6 倍降本切入长程智能体任务，直接影响开发者的模型选型与推理成本。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 78/100&lt;/p&gt;</description>
@@ -185,9 +195,9 @@
 <category>Token 计费</category>
 <category>IDC</category>
 </item>
-<item><title>Tencent Opens Hy4 Math Reasoning Traces and HyProver Multi-Agent System</title><link>https://www.ithome.com/1/037/073.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/073.htm</guid>
+<item><title>腾讯开源 HyProver 数学多智能体系统并公开 Hy4 原始思维链</title><link>https://www.ithome.com/1/037/073.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/073.htm</guid>
 <pubDate>Fri, 04 Dec 2026 16:29:37 +0800</pubDate>
-<description>&lt;p&gt;Tencent Hunyuan has released the raw chain-of-thought traces of its Hy4 model on mathematical research tasks and open-sourced HyProver, a multi-agent proof system, alongside full reasoning for 52 solved problems. On 140 unsolved open math problems, Hy4 achieved a 26.4% single-pass rate at $4.81 per problem with only 9.5% hallucination among claimed solutions, and cracked a 65-year-old geometry tomography problem.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;腾讯开源 HyProver 数学多智能体系统并公开 Hy4 原始思维链&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放原始思维链与开源证明智能体系统，为数学 AI 研究提供了罕见的可复现推理数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;腾讯混元团队开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源多智能体证明系统 HyProver，同时公开 52 道已解题目的完整推理过程。在 140 道未解决数学开放问题评测中，Hy4 单次通过率 26.4%、平均每题成本 4.81 美元，声称解出的答案幻觉率仅 9.5%，并在一个 65 年历史的几何断层学问题上取得突破。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放原始思维链与开源证明智能体系统，为数学 AI 研究提供了罕见的可复现推理数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/073.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>腾讯混元</category>
@@ -203,6 +213,16 @@
 <category>比尔·盖茨</category>
 <category>美国国会</category>
 <category>AI 安全</category>
+</item>
+<item><title>谷歌开源医疗模型 MedGemma 2 支持临床工具调用</title><link>https://x.com/Marktechpost/status/2128766109717581920</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2128766109717581920</guid>
+<pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
+<description>&lt;p&gt;谷歌发布开源医疗模型 MedGemma 2，核心创新是“智能体式溯源”，可经 FHIR 查询病历、编写指南评分代码并引用 PubMed 或院内规程原文。26B MoE 在 MedAgentBench 上得分 86.3，高于 Gemma 4 26B 基座的 81.3；E4B 在 MedQA 上得分 82.3，高于 MedGemma 1.5 4B 的 69.1，但罕见病例与复杂推理仍是短板，且所有分数均为自报。权重已按 HAI-DEF 条款上线 Hugging Face，并支持 Ollama、llama.cpp、MLX 与 Model Garden。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源医疗模型首次把可核查的临床工具调用作为核心能力，并给出完整参数与基准数据，对医疗 AI 落地有直接参考价值。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/Marktechpost/status/2128766109717581920">Marktechpost (@Marktechpost)</source>
+<category>开源模型</category>
+<category>医疗 AI</category>
+<category>Google</category>
+<category>智能体</category>
+<category>MoE</category>
 </item>
 <item><title>思科联手泰雷兹建造欧洲首个轨道数据中心</title><link>https://www.ithome.com/1/037/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/038.htm</guid>
 <pubDate>Fri, 04 Dec 2026 16:05:41 +0800</pubDate>
@@ -248,24 +268,6 @@
 <category>中国电信</category>
 <category>国产芯片</category>
 <category>昇腾</category>
-</item>
-<item><title>微软发布 MAI Transcribe 2.5 一小时音频 6 秒转完</title><link>https://www.ithome.com/1/036/925.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/925.htm</guid>
-<pubDate>Fri, 04 Dec 2026 14:59:21 +0800</pubDate>
-<description>&lt;p&gt;微软推出新一代语音识别模型 MAI Transcribe 2.5，将词错误率较上一代降低 23%，词级说话人错误率降低 66%，并支持 65 种语言与最多 1 万个自定义关键词。该模型转录 1 小时音频不足 6 秒，速度较 Scribe v3 快 7.5 倍，已在 Microsoft Foundry、OpenRouter 等平台上线，定价每小时音频 0.10 美元。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软在语音识别赛道给出准确率、说话人区分与速度三项硬指标升级，并已开放商用定价，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/925.htm">IT之家 · 智能时代</source>
-<category>语音识别</category>
-<category>微软</category>
-<category>多语言</category>
-<category>模型发布</category>
-</item>
-<item><title>字节 Seed 明确拒绝模型蒸馏坚持自研</title><link>https://www.ithome.com/1/036/917.htm</link><guid isPermaLink="true">https://www.ithome.com/1/036/917.htm</guid>
-<pubDate>Fri, 04 Dec 2026 14:41:02 +0800</pubDate>
-<description>&lt;p&gt;字节跳动 Seed 管理层朱文佳回应为何不蒸馏：蒸馏难以持续、价值递减，且团队无法积累连贯完整的方法论与经验，难以做出创新。他承认字节与 OpenAI、Anthropic 等前沿实验室仍有明显差距，但认为 AGI 仍在序幕阶段，走捷径难以接近智能上限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型团队公开阐述技术路线取舍，是观察字节 AGI 战略的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/036/917.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>模型蒸馏</category>
-<category>字节跳动</category>
-<category>AGI</category>
 </item>
 </channel>
 </rss>

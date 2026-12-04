@@ -4,12 +4,12 @@
 <language>en</language><lastBuildDate>Fri, 04 Dec 2026 19:23:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
-<pubDate>Fri, 04 Dec 2026 18:17:36 +0800</pubDate>
-<description>&lt;p&gt;阿里千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
+<pubDate>Fri, 04 Dec 2026 18:55:40 +0800</pubDate>
+<description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，领先同尺寸竞品 5 分，成为激活参数低于 5B 的最强模型。
 
-技术细节上，模型叠加 20B n-gram 嵌入与 2B 多 token 预测（MTP）模块，总参数达 57B。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU。借助稀疏注意力与 NVFP4 KV 缓存，单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 缓存，远低于全注意力 BF16 的 80 GiB。FP8 权重下单请求生成速度达 514 tokens/s，输出速度 238 tok/s，但首个答案 token 延迟高达 13.66 秒。定价方面，阿里云每百万输入/输出 token 收费 0.06/0.36 美元，单任务成本约 0.55 美元，较前代降低约 6 倍。
+技术细节上，模型创新性地采用混合层堆栈：每 4 层中 3 层为 Gated DeltaNet 线性注意力，第 4 层为 Qwen Sparse Attention（每查询最多读取 2048 token），并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，总参数达 57B。稀疏注意力与 NVFP4 KV 缓存使单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 显存，远低于全注意力 BF16 的 80 GiB。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU，FP8 权重下单请求生成速度达 514 tokens/s。4-bit 量化版本仅需约 20.5 至 24.7 GB 显存，单张 24 GB 显卡或 Mac 即可运行。官方称单任务运行成本约 0.55 美元，较前代便宜约 6 倍，阿里云定价为每百万输入/输出 token 0.06/0.36 美元。
 
-行业影响上，该模型以极小激活参数量实现高效推理，量化版本可单卡运行，显著降低长文档分析、企业知识库与边缘部署等场景的门槛。其开源策略与极致性价比可能重塑中等规模模型竞争格局，推动智能体应用普及…&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Arena.ai (@arena), Hugging Face Blog, Hacker News AI, The Decoder&lt;/p&gt;</description>
+该模型面向…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost), Arena.ai (@arena), Hugging Face Blog, Hacker News AI, The Decoder, vLLM 官方博客&lt;/p&gt;</description>
 </item>
 <item><title>美三大安全机构警告 AI 威胁现有加密体系</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 23:16:24 +0800</pubDate>
@@ -28,12 +28,12 @@
 M4 已同步上线 OpenRouter、OpenCode Go 等第三方平台，为开发者提供长上下文编码与智能体任务的新选项。其超大规模稀疏架构与成本优势可能重塑开源模型竞争格局，推动智能体应用在复杂软件工程、长程自主任务等场景的落地，同时也标志着国产模型在算力受限条件下通过架构与系统创新实现前沿追赶的路径逐渐清晰。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), MiniMax 官方发布, OpenRouter (@OpenRouter), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
-<pubDate>Fri, 04 Dec 2026 07:57:56 +0800</pubDate>
+<pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
 <description>&lt;p&gt;谷歌正式发布开源医疗模型 MedGemma 2，基于 Gemma 4 构建，提供 26B MoE 和 E4B 两个版本，其中 E4B 版本可在手机、平板和笔记本上完全离线运行。该模型面向病历检索、临床评分计算和指南引用等场景，强调输出需在临床监督下使用，不替代医生诊断。谷歌透露，MedGemma 系列累计下载已超 1000 万次，衍生模型与应用逾 1000 个。
 
 MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
 
-该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder&lt;/p&gt;</description>
+该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
 <pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
