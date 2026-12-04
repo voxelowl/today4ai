@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 07:57:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 10:22:49 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
@@ -26,6 +26,14 @@ M4 在编程、芯片设计、金融商业、3D 建模与电脑操作等任务�
 MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
 
 该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>阿里开源 Qwen4-35B-A3B 激活 3B 媲美千亿模型</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
+<pubDate>Fri, 04 Dec 2026 10:22:49 +0800</pubDate>
+<description>&lt;p&gt;阿里千问团队正式开源新一代原生多模态混合专家模型 Qwen4-35B-A3B，总参数 35B，每次推理仅激活 3B 参数，部分能力可媲美千亿参数的 Qwen3.8-Flash。模型以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重，量化版本支持单卡运行，面向长文档分析、高并发线上服务与端侧部署。
+
+该模型采用 Qwen4 高效推理架构，支持百万级上下文，兼容 Transformers、vLLM、SGLang、TokenSpeed 等主流推理栈，Hugging Face 同步提供推理与技能调用示例。稀疏设计大幅降低计算开销，同时保持高质量输出，为本地部署的中等规模模型树立新标杆。
+
+此次开源是 Qwen3.8-Flash-Next 架构预览后的正式生产级发布，有望推动智能体与专业知识场景的普及。官方预告 Qwen Cloud 将提供托管 API 与内置工具，但服务尚未上线。业界认为，该模型将加剧开源大模型在高效推理赛道的竞争，并为开发者提供更灵活的部署选择。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
 <pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
@@ -74,14 +82,6 @@ Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场�
 新协议不仅恢复了模型供应，还扩大了 Astra 模型对更多开发者与企业的开放，同时强化了模型及其输出的使用保护条款，明确限制模型及输出用途，直指马斯克此前描述的“训练捷径”。多方信源一致确认，双方在技术上取得重要进展，使模型能继续在开发者日常工具中可用，但协议收紧了对模型使用的限制，以防范潜在滥用。
 
 这一反转对行业生态具有实质影响：SpaceX 在自家编程应用中保留了竞争对手最强模型，OpenAI 则维持了在直接竞品工具中的分发渠道，体现了模型厂商与工具平台之间既博弈又共生的关系。协议对输出用途的明确约束可能成为未来类似合作的范本，同时也为开发者与企业提供了更稳定的模型访问预期。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Mistral 发布碰撞物理模型 Crashtral 数秒预测车身形变</title><link>https://todayforai.com/en/story/story-9c723d85-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9c723d85-724</guid>
-<pubDate>Thu, 03 Dec 2026 22:02:25 +0800</pubDate>
-<description>&lt;p&gt;Mistral AI 正式发布物理基础模型 Mistral Crash Dynamics（Crashtral），该模型能在数秒内预测车身结构在正面碰撞中的形变，并具备跨车型泛化碰撞物理规律的能力。作为 Mistral 专业化 Forged models 系列的新成员，Crashtral 目前以早期预览形式开放，权重计划于 2027 年 1 月发布。
-
-Crashtral 的核心突破在于用 AI 替代传统耗时漫长的碰撞仿真，将预测时间从数小时甚至数天缩短至数秒，同时保持对多种车型的泛化能力。这得益于其对碰撞物理规律的深度学习，而非简单的数据拟合。尽管官方未披露具体架构细节，但强调该模型属于面向垂直领域的专业化基础模型，旨在为汽车安全工程提供高效工具。
-
-对汽车行业而言，Crashtral 有望大幅加速新车安全设计与迭代流程，降低对物理碰撞测试和昂贵仿真的依赖。然而，模型权重延迟至 2027 年开放，可能影响其短期内的生态构建与开发者采纳。Mistral 借此进一步拓展其基础模型在工业仿真领域的版图，与通用大模型形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
