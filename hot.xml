@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 04 Dec 2026 14:04:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 04 Dec 2026 14:27:40 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>八家科技巨头联合声明加速后量子密码迁移</title><link>https://todayforai.com/en/story/story-0b725a14-a34</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b725a14-a34</guid>
 <pubDate>Thu, 03 Dec 2026 18:28:30 +0800</pubDate>
@@ -59,6 +59,14 @@ Crashtral 基于覆盖 8 种车型的 4 万次全车碰撞有限元仿真数据�
 
 FLUX 3.1 的发布标志着图像生成模型在速度与成本效益上迈入新阶段。其近实时生成能力与大幅降价策略，有望显著降低创意生产的门槛，尤其对电商、广告等高频图像需求行业产生实质影响。同时，该模型在权威榜单上的快速攀升，也进一步加剧了图像生成领域的竞争，挑战了 OpenAI 等头部厂商的主导地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>面壁智能开源 MiniCPM5 端侧模型 15B 总参仅激活 2.5B</title><link>https://todayforai.com/en/story/story-c95b11d1-4a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c95b11d1-4a5</guid>
+<pubDate>Fri, 04 Dec 2026 14:27:40 +0800</pubDate>
+<description>&lt;p&gt;面壁智能联合清华 NLP 实验室创立的 OpenBMB 正式发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B。该模型采用 15B 总参数、每 token 仅激活约 2.77B 参数的稀疏 MoE 架构，在 Artificial Analysis 智能指数上取得 11 分，成为激活参数低于 4B 的开源权重模型中最高分，并位列 20B 以下模型第一。
+
+在硬核指标上，MiniCPM5 以仅约九分之一的激活参数超越 Meta Muse Glimmer 30B 的 6 分，同时在惩罚幻觉的 AA-Omniscience 评测中以 -2 分领先 Qwen3.8 27B（-6 分）与 K2 Horizon MoVA 36B A4B（-11 分），知识问答成为其相对强项。模型可直接接入 Claude Code、Codex、Opencode 等主流智能体框架，在 iPhone 18 Pro Max 上实测解码速度达 52 tokens/s，日常运行内存占用仅约 3 GB。官方还宣称其在 CMO 2026 决赛获官方金牌认定（123/126），IMO 2026 自测 32 分，为首个达到 IMO 金牌水准的端侧模型。
+
+这一发布标志着端侧 AI 从“能跑”向“能推理、能智能体协作”的关键跃迁。极低的激活参数与内存占用，使得复杂推理与智能体任务得以在手机等边缘设备上流畅运行，大幅降低对云端算力的依赖。对于开发者而言，直接兼容主流智能体框架意味着可以快速构建本地化、低延迟的 AI 应用；对于行业格局，面壁智能在稀疏架构上的持续深耕，正推动端侧模型进入与云端大模型同台竞技的新阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
+</item>
 <item><title>Cognition 融资 30 亿美元 估值飙升至 780 亿</title><link>https://todayforai.com/en/story/story-5e6a45c4-e85</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e6a45c4-e85</guid>
 <pubDate>Fri, 04 Dec 2026 12:47:10 +0800</pubDate>
 <description>&lt;p&gt;AI 编程智能体公司 Cognition 在 2026 年完成第三轮融资，募资超过 30 亿美元，估值从 5 月的 260 亿美元、9 月的 480 亿美元跃升至 780 亿美元，年内估值翻了三倍。与此同时，公司年化收入从 4.92 亿美元增长至逾 14 亿美元，估值约为收入的 56 倍，显示出资本市场对 AI 编程赛道的强烈信心。
@@ -74,14 +82,6 @@ Cognition 的核心产品 Devin 正从单任务交付工具升级为 Devin Bots�
 Dots 智能体拥有独立虚拟计算机，可调用超过 1 万个插件（包括 Slack、Google Drive、Gmail、OpenTable 等），执行订餐、购物、起草邮件、监控账单涨价与商品降价等真实任务，并能代为发起退款或比价。ChatGPT 移动端将新增 Dots 专属标签页与活动监控视图，用户可随时中止任务。OpenAI 还计划为每个智能体分配独立邮箱并支持接入线上会议。同期披露的数据显示，ChatGPT 周活跃用户已达 12 亿，付费订阅超过 1 亿。
 
 Dots 的全面开放意味着 AI 智能体从实验性功能走向大众市场，直接冲击传统个人助手与自动化工具赛道。通过降低使用门槛并扩展至企业客户，OpenAI 进一步巩固其在消费级 AI 市场的主导地位，同时为开发者生态带来新的插件集成机会与竞争压力。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Sam Altman (@sama), IT之家 · 智能时代, The Verge AI, TechCrunch AI, OpenAI 官方博客&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 公开格密码研究 后量子加密迁移预警拉响</title><link>https://todayforai.com/en/story/story-07921e0c-a07</link><guid isPermaLink="true">https://todayforai.com/en/story/story-07921e0c-a07</guid>
-<pubDate>Fri, 04 Dec 2026 06:59:14 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 于 11 月 16 日公开四篇格密码学论文，核心成果是由尚未发布的内部 Claude 模型发现的一种针对小秩模格问题的准多项式时间量子算法，该算法理论上可攻击 ML-KEM 与 ML-DSA 所依赖的部分数学结构。全部 385 个定理均通过 Lean 形式化验证，标志着 AI 首次自主产出可机器核验的密码学理论成果。
-
-由 21 位国际密码学家组成的密码学事件审查小组（CIRG）评估认为，该攻击仅在格维度极大时占优，对现行 256 维参数的实际密钥破解需超过 2^1000 次量子操作，远超现实算力，因此 NIST 后量子标准目前仍然安全。但专家联合声明呼吁加速后量子迁移、采用最高安全参数与混合加密方案，并优先扶正非结构化格等后备路线。研究同时覆盖攻击与加固两个方向，另三篇论文反而强化了其他格密码方案的理论安全基础。
-
-此次事件凸显前沿 AI 能力向密码分析领域外溢的潜在风险，也展示了 AI 在数学发现与形式化验证中的实用价值。尽管未构成现实威胁，但理论安全边际被压缩已促使密码学界重新审视后量子标准的长期信心，并推动更敏捷的密码迁移策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, MIT Technology Review, 机器之心 (微信公众号), Hacker News AI, Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
