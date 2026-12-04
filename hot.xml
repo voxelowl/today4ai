@@ -11,6 +11,14 @@
 
 此次联合声明反映了 AI 与云基础设施巨头在密码学安全议题上形成统一阵线，将抗量子迁移列为共同优先事项。尽管当前威胁尚不明确，但“先存储、后解密”的攻击模式意味着敏感数据可能已被收集，等待未来量子计算机解密。迁移宜早不宜迟，否则将导致信息泄露与成本上升。这一事件标志着后量子密码学从学术研究走向产业落地，全球互联网加密体系将进入后量子过渡期。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), Hacker News AI, The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
+<item><title>阿里开源 Qwen4-35B-A3B 激活 3B 媲美千亿模型</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
+<pubDate>Fri, 04 Dec 2026 10:22:49 +0800</pubDate>
+<description>&lt;p&gt;阿里千问团队正式开源新一代原生多模态混合专家模型 Qwen4-35B-A3B，总参数 35B，每次推理仅激活 3B 参数，部分能力可媲美千亿参数的 Qwen3.8-Flash。模型以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重，量化版本可单卡运行，面向长文档分析、高并发线上服务与端侧部署。
+
+该模型采用 Qwen4 高效推理架构，配备 20B N-gram 嵌入与 2B MTP 模块，原生支持 100 万 token 上下文。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及阿里平头哥真武 PPU。借助稀疏注意力与 NVFP4 KV 缓存，单张 B300 即可承载完整 100 万 token 上下文，每 100 万 token 上下文 KV 缓存仅约 8 GiB，远低于全注意力 BF16 的 80 GiB；FP8 权重下单请求生成速度达 514 tokens/s。权重兼容 Transformers、vLLM、SGLang、TokenSpeed 等主流推理栈，Hugging Face 同步提供推理与技能调用示例。
+
+Qwen4-35B-A3B 的发布标志着稀疏 MoE 架构在开源社区进一步成熟，以极低激活成本实现接近千亿模型的能力，大幅降低本地部署门槛。其百万上下文与多模态特性为智能体、长文档处理等场景提供新可能，而 Day-0 推理适配与广泛硬件支持将加速生态落地。Qwen Cloud 托管 API 已预告但尚未上线，未来商业化服务值得关注。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, vLLM 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 开源 2.74 万亿参数原生多模态模型 M4</title><link>https://todayforai.com/en/story/story-56bd27b7-230</link><guid isPermaLink="true">https://todayforai.com/en/story/story-56bd27b7-230</guid>
 <pubDate>Fri, 04 Dec 2026 01:16:23 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 正式发布原生多模态大模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文，并宣布权重将随后开源。在 Agent Arena Index 上，M4 以 1194 分登顶开源模型榜首，较前代 M3.1-Flash 提升 149 分，同时拿下 Code Arena WebDev 开源第一。
@@ -26,14 +34,6 @@ M4 在编程、芯片设计、金融商业、3D 建模与电脑操作等任务�
 MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
 
 该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>阿里开源 Qwen4-35B-A3B 激活 3B 媲美千亿模型</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
-<pubDate>Fri, 04 Dec 2026 10:22:49 +0800</pubDate>
-<description>&lt;p&gt;阿里千问团队正式开源新一代原生多模态混合专家模型 Qwen4-35B-A3B，总参数 35B，每次推理仅激活 3B 参数，部分能力可媲美千亿参数的 Qwen3.8-Flash。模型以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重，量化版本支持单卡运行，面向长文档分析、高并发线上服务与端侧部署。
-
-该模型采用 Qwen4 高效推理架构，支持百万级上下文，兼容 Transformers、vLLM、SGLang、TokenSpeed 等主流推理栈，Hugging Face 同步提供推理与技能调用示例。稀疏设计大幅降低计算开销，同时保持高质量输出，为本地部署的中等规模模型树立新标杆。
-
-此次开源是 Qwen3.8-Flash-Next 架构预览后的正式生产级发布，有望推动智能体与专业知识场景的普及。官方预告 Qwen Cloud 将提供托管 API 与内置工具，但服务尚未上线。业界认为，该模型将加剧开源大模型在高效推理赛道的竞争，并为开发者提供更灵活的部署选择。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini 4 Live 语音延迟降至 0.39 秒</title><link>https://todayforai.com/en/story/story-37ad69c6-d19</link><guid isPermaLink="true">https://todayforai.com/en/story/story-37ad69c6-d19</guid>
 <pubDate>Thu, 03 Dec 2026 03:43:05 +0800</pubDate>
