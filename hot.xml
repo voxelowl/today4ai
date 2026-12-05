@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:59:58 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 06:44:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 与 Anthropic 联合披露模型发现加密算法底层数学缺陷</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
 <pubDate>Sun, 06 Dec 2026 04:04:56 +0800</pubDate>
@@ -43,6 +43,14 @@ M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏�
 
 M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
 </item>
+<item><title>YouTube 将纯 AI 歌曲移出订阅分成并上线声音仿冒检测</title><link>https://todayforai.com/en/story/story-18e76c03-cef</link><guid isPermaLink="true">https://todayforai.com/en/story/story-18e76c03-cef</guid>
+<pubDate>Sun, 06 Dec 2026 06:44:56 +0800</pubDate>
+<description>&lt;p&gt;YouTube 本周宣布两项针对 AI 生成音乐的重要政策调整：一是将“完全由 AI 生成”的歌曲排除在音乐订阅收入分成之外，把收益更多导向真人音乐人；二是上线自动声音仿冒检测工具，可扫描并识别模仿参与计划艺人演唱声线的 AI 内容。此前该检测仅覆盖人脸，现在扩展至声音领域，艺人在发现匹配后可选择下架视频或保留。
+
+政策细节显示，YouTube 还将降低低质量 AI 曲目在 YouTube 和 YouTube Music 推荐中的权重，并为 AI 生成内容加注标识。环球音乐对此表示欢迎，但“完全 AI”的界定标准仍模糊，执行尺度存在争议。与 Tidal 上月全面下架 AI 曲目的做法不同，YouTube 的限制集中在收益端而非下架，且未涉及广告分成，力度相对温和。
+
+这一举措反映了平台在生成式音乐涌入背景下对版权与创作者收益分配机制的实质性收紧。通过经济手段和检测工具双管齐下，YouTube 试图在鼓励 AI 创新与保护真人艺术家权益之间取得平衡，但具体执行效果仍有待观察。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
+</item>
 <item><title>英伟达延迟提交季报 自曝调查黄仁勋涉华关系</title><link>https://todayforai.com/en/story/story-6c14898c-190</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c14898c-190</guid>
 <pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
 <description>&lt;p&gt;英伟达未能在截止日前提交第三财季 10-Q 季报，并向 SEC 申请五个工作日延期，预计 12 月 9 日前完成申报。公司同时首次承认财务报告内部控制存在重大缺陷，并撤回此前关于内控有效的结论。消息公布后，英伟达股价大跌逾 9%，费城半导体指数单日下跌 7.03%，AMD、博通、英特尔等芯片股同步重挫。
@@ -70,14 +78,6 @@ M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Aren
 技术细节上，Ergo 支持 100 万 token 上下文与 128K 输出，采用 3:1 滑动窗口与全局 NoPE 混合注意力，每层 256 个专家取 top-8 加 1 个共享专家。权重以 MXFP4、MXFP8、BF16 三种格式在 Hugging Face 开放，允许商用与再分发，首日即获 vLLM 与 SGLang 支持。Bedrock 定价为每百万 token 输入 1 美元、输出 3 美元，缓存输入低至 0.03 美元，约为 Claude Opus 5.5 的 15%。依托 Trainium3，标准模式输出超 400 token/s，Turbo 模式可达 2200 token/s。不过，其单任务输出 token 消耗较高（约 139K），且算力效率对比数据基于私有数据集，外部难以核验。
 
 行业影响方面，Ergo 是亚马逊首次以开放权重形式进军前沿模型赛道，直接挑战美国开源生态格局，并以极致性价比与深度绑定 Bedrock 和 Tra…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, Rohan Paul (@rohanpaul_ai), Marktechpost (@Marktechpost), TechCrunch AI, The Decoder, 机器之心 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>台积电亚利桑那第五厂动工 追加千亿美元投资</title><link>https://todayforai.com/en/story/story-57d9eff1-16b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57d9eff1-16b</guid>
-<pubDate>Sat, 05 Dec 2026 10:55:52 +0800</pubDate>
-<description>&lt;p&gt;台积电在亚利桑那州凤凰城正式启动第五座晶圆厂建设，并宣布追加 1000 亿美元投资，使其在美国的总投资规模达到 2650 亿美元。这一投资规模较 2020 年初始的 120 亿美元大幅增长，标志着台积电在美扩张进入新阶段。
-
-亚利桑那园区规划共五座晶圆厂，并配套至少两座先进封装厂，以补足美国本土制造后的封装环节。首座工厂已于 2024 年量产美国境内最先进的 AI 芯片。台积电 CEO 魏哲家表示，AI 芯片需求持续紧张，晶圆产能已无法再向客户追加分配。苹果、AMD、博通、高通等主要客户高管到场支持，但英伟达 CEO 黄仁勋缺席。
-
-值得注意的是，特朗普在动工典礼上称台积电在美总投资将达到 3650 亿美元，并称其为美国史上最大工业投资。但台积电发言人随后澄清，美国投资总额仍为 2650 亿美元，即今年 7 月追加 1000 亿美元后的水平，官方口径与政治表述出现明显分歧。此次动工实质是重申既有扩产计划，涵盖先进制程晶圆厂与先进封装布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
