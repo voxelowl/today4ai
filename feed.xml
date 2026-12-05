@@ -12,6 +12,15 @@
 <category>YouTube</category>
 <category>平台政策</category>
 </item>
+<item><title>Ibex Debuts C++ Engine as Drop-in Polars Execution Backend</title><link>https://ibexlang.org/polars.html</link><guid isPermaLink="true">https://ibexlang.org/polars.html</guid>
+<pubDate>Sun, 06 Dec 2026 02:37:56 +0800</pubDate>
+<description>&lt;p&gt;Ibex released ibex-polars, an experimental execution engine that lets Polars build and optimize query plans while a C++ engine runs them and returns a Polars DataFrame, switched by a single argument to collect. Ibex reports about 0.45x Polars streaming time on the h2o groupby suite on one core and full support for 22 PDS-H queries, though the adapter reads Polars&amp;#x27; internal plan format and is pinned to Polars 2.2.0.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Ibex 推出 C++ 引擎 可替代 Polars 执行查询&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 Polars 提供可插拔的 C++ 执行后端，并给出可复现的基准与兼容性数据，对数据工程读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://ibexlang.org/polars.html">Hacker News AI</source>
+<category>Polars</category>
+<category>查询引擎</category>
+<category>C++</category>
+<category>开源</category>
+</item>
 <item><title>OpenAI and Anthropic Urge Faster Shift to Post-Quantum Cryptography</title><link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</guid>
 <pubDate>Sun, 06 Dec 2026 02:13:53 +0800</pubDate>
 <description>&lt;p&gt;While testing unreleased models, OpenAI and Anthropic researchers separately found weaknesses in the underlying mathematics of some internet cryptography. The flaws are long-standing, do not affect NIST post-quantum standards and pose no immediate public threat. Both firms back government calls to accelerate migration to post-quantum cryptography and stress the findings are unrelated to Anthropic&amp;#x27;s recent lattice cryptography papers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 联合呼吁加速后量子密码迁移&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两大前沿实验室罕见联合发声，将 AI 模型能力与密码学安全直接关联，具有行业信号意义。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · industry · signal 74/100&lt;/p&gt;</description>
@@ -21,6 +30,15 @@
 <category>AI 安全</category>
 <category>OpenAI</category>
 <category>Anthropic</category>
+</item>
+<item><title>P-256 Elliptic Curve Security May Be Significantly Weakened</title><link>https://www.int08h.com/post/how-cooked-are-your-keys/</link><guid isPermaLink="true">https://www.int08h.com/post/how-cooked-are-your-keys/</guid>
+<pubDate>Sun, 06 Dec 2026 01:37:21 +0800</pubDate>
+<description>&lt;p&gt;A flurry of developments this week has led to a rough consensus that P-256 may offer significantly less than the assumed 128 bits of security, though no public paper yet spells out the attack and evidence remains hints and secondhand reports. The author compiles a timeline, flags open questions for other curves and ECC constructions such as FROST, VOPRFs, VRFs, BLS signatures and pairings, and promises a follow-up modeling the impact under several scenarios.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;P-256 椭圆曲线安全性或遭大幅削弱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;密码学基础假设可能被撼动，直接关系 AI 系统与云基础设施的密钥安全，值得持续关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.int08h.com/post/how-cooked-are-your-keys/">Hacker News AI</source>
+<category>密码学</category>
+<category>椭圆曲线</category>
+<category>P-256</category>
+<category>后量子安全</category>
 </item>
 <item><title>OpenAI and Anthropic Disclose Math Flaws in Internet Cryptography</title><link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link><guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
 <pubDate>Sun, 06 Dec 2026 01:24:50 +0800</pubDate>
@@ -198,18 +216,18 @@
 <category>Gemini</category>
 <category>AI 编程</category>
 </item>
-<item><title>Douyin Life Services Bans AI-Faked Store Queues and Hype</title><link>https://www.ithome.com/1/037/527.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/527.htm</guid>
+<item><title>抖音生活服务新规严禁 AI 虚构门店排队抢购</title><link>https://www.ithome.com/1/037/527.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/527.htm</guid>
 <pubDate>Sat, 05 Dec 2026 19:28:59 +0800</pubDate>
-<description>&lt;p&gt;Douyin Life Services updated its AIGC content rules, requiring prominent AI-generated labels and banning fabricated store queues, crowding, or hype, as well as virtual avatars replacing real in-store reviews. The rules impose real-footage and authenticity requirements on food, lodging, travel, and medical-aesthetics marketing, with penalties including traffic limits and credit-score deductions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;抖音生活服务新规严禁 AI 虚构门店排队抢购&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部内容平台首次针对本地生活场景细化 AIGC 真实性红线，直接影响 AI 营销内容生产与合规实践。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;抖音生活服务更新 AIGC 创作规范，要求 AI 生成内容显著标注标识，并严禁用 AI 虚构门店排队、拥挤、抢购等火爆假象及虚拟人代替真人探店。规范对餐饮、住宿、游玩、医美等带货场景提出实拍与真实性要求，违规将面临限流、组件自见、扣信用分等处置。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部内容平台首次针对本地生活场景细化 AIGC 真实性红线，直接影响 AI 营销内容生产与合规实践。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/527.htm">IT之家 · 智能时代</source>
 <category>AIGC 合规</category>
 <category>抖音</category>
 <category>内容标识</category>
 <category>本地生活</category>
 </item>
-<item><title>Used 5G Router Ships with Tailscale Backdoor and Passwordless Root</title><link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link><guid isPermaLink="true">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
+<item><title>二手 5G 路由器暗藏 Tailscale 后门与免密 root</title><link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link><guid isPermaLink="true">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
 <pubDate>Sat, 05 Dec 2026 18:43:18 +0800</pubDate>
-<description>&lt;p&gt;A used Telstra 5G Modem 2 (Arcadyan AW1000 Ultra, MediaTek T750) bought on a Czech classifieds site arrived already joined to the seller&amp;#x27;s Tailscale network, acting as an exit node and advertising the buyer&amp;#x27;s home LAN as a subnet route with key expiry disabled. The firmware also exposes a passwordless root shell reachable over the network; the author documents the findings and is porting Linux 6.12 plus OpenWrt 25.12 to replace the stock firmware.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;二手 5G 路由器暗藏 Tailscale 后门与免密 root&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实案例揭示二手网络设备的供应链安全风险，对采购与固件审计有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;作者在捷克二手平台购入一台 Telstra 5G Modem 2（Arcadyan AW1000 Ultra，联发科 T750 平台），开机即发现设备已加入卖家控制的 Tailscale 网络，被设为出口节点并把作者家庭局域网作为子网路由对外通告，且密钥永不过期。固件中还留有可远程访问的免密 root shell，作者随后记录了漏洞细节并着手移植 Linux 6.12 与 OpenWrt 25.12 替换原厂固件。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实案例揭示二手网络设备的供应链安全风险，对采购与固件审计有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://blog.euhe.eu/posts/second-hand-router-backdoor/">Hacker News AI</source>
 <category>网络安全</category>
 <category>固件安全</category>
@@ -249,23 +267,6 @@
 <category>AI 安全</category>
 <category>Anthropic</category>
 <category>监管合规</category>
-</item>
-<item><title>千问 AI 眼镜 N1 推送 1.8.0 版 OTA 新增通话录音</title><link>https://www.ithome.com/1/037/503.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/503.htm</guid>
-<pubDate>Sat, 05 Dec 2026 17:51:17 +0800</pubDate>
-<description>&lt;p&gt;千问 AI 眼镜 N1 系列推送 OTA 1.8.0，重点升级影像与办公能力：联合高通定制视频超级夜景算法，抓拍响应提升 28%，并新增通话与媒体录音、纪要模板及 AI 疗愈功能。健康类新功能仅面向 N1 Pro，官方称后续将持续通过 OTA 迭代。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能眼镜的例行 OTA 更新，含具体影像算法与录音功能，具备一定产品参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 32/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/503.htm">IT之家 · 智能时代</source>
-<category>智能硬件</category>
-<category>AI 眼镜</category>
-<category>阿里</category>
-<category>OTA 更新</category>
-</item>
-<item><title>特斯拉 Terafab 芯片厂 2028 年底量产</title><link>https://www.ithome.com/1/037/499.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/499.htm</guid>
-<pubDate>Sat, 05 Dec 2026 17:32:53 +0800</pubDate>
-<description>&lt;p&gt;特斯拉披露 Terafab 芯片超级工厂时间表：奥斯汀工厂 2027 年上半年设备调试、同年 6 月产出首颗测试芯片，2028 年底规模化生产，2032 年后目标月产 100 万片晶圆。全面建成后面积约 929 万平方米，有望成为地球上最大建筑，为 AI 与机器人业务提供算力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;特斯拉自建超大规模 AI 芯片产能，时间表与产能目标直接影响未来算力供给格局。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/499.htm">IT之家 · IT业界</source>
-<category>芯片制造</category>
-<category>特斯拉</category>
-<category>算力基础设施</category>
 </item>
 </channel>
 </rss>
