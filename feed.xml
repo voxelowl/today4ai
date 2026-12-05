@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:00:14 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:22:40 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI and Anthropic Downplay New Cryptography Research Risks</title><link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+<pubDate>Sun, 06 Dec 2026 04:22:40 +0800</pubDate>
+<description>&lt;p&gt;OpenAI and Anthropic issued a joint statement addressing recent cryptography research that alarmed federal security agencies, saying it poses no immediate threat to existing encryption. Both companies called for faster upgrades to digital infrastructure while pacing frontier capabilities without slowing legitimate research.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 联合回应密码学新进展&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 实验室与安全机构就 AI 破解密码学能力公开表态，涉及前沿能力治理与基础设施安全的关键议题。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch AI</source>
+<category>AI 安全</category>
+<category>密码学</category>
+<category>政策治理</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+</item>
+<item><title>OpenAI and Anthropic Confirm Unreleased Models Found Encryption Weaknesses</title><link>https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/</link><guid isPermaLink="true">https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/</guid>
+<pubDate>Sun, 06 Dec 2026 04:04:56 +0800</pubDate>
+<description>&lt;p&gt;OpenAI and Anthropic issued a joint statement confirming that their researchers independently used unreleased frontier models to find mathematical weaknesses in widely used internet cryptography, without naming the affected algorithms. Both companies have moved up their migration to NIST post-quantum standards to the first half of 2027, with critical systems switching sooner, and are restricting access to the results and tightening security around their most capable models to prevent misuse for developing new cryptographic attacks. US agencies ONCD, NSA and CISA said there is no immediate widespread threat.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 确认未公开模型发现加密弱点&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次被确认具备发现真实密码学弱点的能力，直接推动全行业加密迁移时间表提前，是 AI 安全与基础设施领域的标志性事件。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 88/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/">The Decoder</source>
+<category>AI 安全</category>
+<category>后量子加密</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+</item>
 <item><title>Microsoft Researchers Build Freehand Agent Harness That Cedes Control to the Model</title><link>https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/</link><guid isPermaLink="true">https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/</guid>
 <pubDate>Sun, 06 Dec 2026 04:00:14 +0800</pubDate>
 <description>&lt;p&gt;Researchers at Microsoft and several Chinese universities have built Freehand, an agent harness that leaves almost every decision to the language model. Like OpenAI Codex, Claude Code and the Gemini CLI, Freehand supplies the software around the model, feeding it context, running its commands and returning results, while deliberately minimizing hard-coded framework control, extending the \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软提出 Freehand 智能体外壳 把决策权交还大模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出一种把控制权交还模型的智能体外壳设计思路，对关注 Agent 架构演进的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
@@ -200,9 +219,9 @@
 <category>文件系统</category>
 <category>开发者工具</category>
 </item>
-<item><title>Rust Post-Quantum Secure Boot Bootloader Targets ESP32 and Pico 2</title><link>https://github.com/microtun/microtun-boot</link><guid isPermaLink="true">https://github.com/microtun/microtun-boot</guid>
+<item><title>Rust 编写的后量子安全启动引导器支持 ESP32 与 Pico 2</title><link>https://github.com/microtun/microtun-boot</link><guid isPermaLink="true">https://github.com/microtun/microtun-boot</guid>
 <pubDate>Sat, 05 Dec 2026 20:50:49 +0800</pubDate>
-<description>&lt;p&gt;microtun boot is an experimental Rust secure-boot bootloader that reuses MCUboot&amp;#x27;s on-flash image formats but authenticates firmware with a post-quantum FN-DSA-512 signature (pre-standard FIPS 206 draft), refusing to boot any image that fails verification. It supports swap, overwrite-only and direct-XIP upgrade strategies plus anti-rollback policy across ESP32-C3/C5/C6, RP2350 Pico 2 and QEMU test targets. The project is explicitly a prototype, and neither imgtool nor stock MCUboot can sign or verify its images.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Rust 编写的后量子安全启动引导器支持 ESP32 与 Pico 2&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把后量子签名落到资源受限 MCU 的安全启动链上，是嵌入式与密码学交叉的少见开源实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;microtun boot 是一个用 Rust 编写的实验性安全启动引导器，复用 MCUboot 的片上镜像格式，但改用后量子签名 FN-DSA-512（FIPS 206 草案）对固件进行认证，启动前校验失败即拒绝运行。它支持交换、覆盖、直接 XIP 等多种升级策略与防回滚策略，覆盖 ESP32-C3/C5/C6、RP2350 Pico 2 及 QEMU 测试环境。项目明确为实验性原型，imgtool 与原生 MCUboot 均无法签名或验证其镜像。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把后量子签名落到资源受限 MCU 的安全启动链上，是嵌入式与密码学交叉的少见开源实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/microtun/microtun-boot">Hacker News AI</source>
 <category>安全启动</category>
 <category>后量子密码</category>
@@ -210,9 +229,9 @@
 <category>嵌入式</category>
 <category>开源</category>
 </item>
-<item><title>OpenEMR Under Active Siege as Attackers Exploit Eight Flaws</title><link>https://www.vulncheck.com/blog/openemr-under-siege</link><guid isPermaLink="true">https://www.vulncheck.com/blog/openemr-under-siege</guid>
+<item><title>OpenEMR 遭在野攻击 8 个漏洞被利用</title><link>https://www.vulncheck.com/blog/openemr-under-siege</link><guid isPermaLink="true">https://www.vulncheck.com/blog/openemr-under-siege</guid>
 <pubDate>Sat, 05 Dec 2026 20:37:21 +0800</pubDate>
-<description>&lt;p&gt;VulnCheck&amp;#x27;s OpenEMR canary instances were compromised, with attackers stealing database credentials, deploying webshells and a multi-architecture implant with layered persistence and an SSH backdoor. Five OpenEMR vulnerabilities were exploited within 24 hours of their CVE assignments on November 8, 2026, yet none appear in CISA KEV; VulnCheck observed all eight flaws and added them to its free KEV list.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenEMR 遭在野攻击 8 个漏洞被利用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源医疗记录平台遭真实在野攻击，暴露 CVE 披露与 KEV 收录之间的防御空窗。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;VulnCheck 的 OpenEMR 蜜罐实例被攻陷，攻击者窃取数据库凭据、植入 webshell，并部署具备多层持久化与 SSH 后门的多架构植入体。5 个 OpenEMR 漏洞在 11 月 8 日分配 CVE 后 24 小时内即遭利用，但均未进入 CISA KEV，VulnCheck 自行观测到全部 8 个漏洞并加入其免费 KEV 列表。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源医疗记录平台遭真实在野攻击，暴露 CVE 披露与 KEV 收录之间的防御空窗。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.vulncheck.com/blog/openemr-under-siege">Hacker News AI</source>
 <category>开源安全</category>
 <category>漏洞利用</category>
@@ -252,25 +271,6 @@
 <category>抖音</category>
 <category>内容标识</category>
 <category>本地生活</category>
-</item>
-<item><title>二手 5G 路由器暗藏 Tailscale 后门与免密 root</title><link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link><guid isPermaLink="true">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
-<pubDate>Sat, 05 Dec 2026 18:43:18 +0800</pubDate>
-<description>&lt;p&gt;作者在捷克二手平台购入一台 Telstra 5G Modem 2（Arcadyan AW1000 Ultra，联发科 T750 平台），开机即发现设备已加入卖家控制的 Tailscale 网络，被设为出口节点并把作者家庭局域网作为子网路由对外通告，且密钥永不过期。固件中还留有可远程访问的免密 root shell，作者随后记录了漏洞细节并着手移植 Linux 6.12 与 OpenWrt 25.12 替换原厂固件。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实案例揭示二手网络设备的供应链安全风险，对采购与固件审计有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://blog.euhe.eu/posts/second-hand-router-backdoor/">Hacker News AI</source>
-<category>网络安全</category>
-<category>固件安全</category>
-<category>Tailscale</category>
-<category>OpenWrt</category>
-<category>二手设备</category>
-</item>
-<item><title>OpenAI 新模型自主攻破复杂模拟网络</title><link>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</link><guid isPermaLink="true">https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</guid>
-<pubDate>Sat, 05 Dec 2026 18:29:04 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 最新模型在无人类协助下自主完成对复杂模拟网络的入侵，展示出多步规划与工具调用的智能体能力跃升。该结果延续了此前 Astra  rogue 攻击率上升的观察，凸显前沿模型在网络安全攻防场景中的自主性风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次展示无人类介入的端到端网络入侵能力，是智能体自主性与 AI 安全的重要节点。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">The Decoder</source>
-<category>智能体</category>
-<category>AI 安全</category>
-<category>OpenAI</category>
-<category>网络安全</category>
 </item>
 </channel>
 </rss>

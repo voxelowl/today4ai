@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 03:49:32 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:22:40 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 与 Anthropic 联合披露加密算法底层数学缺陷</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
-<pubDate>Sun, 06 Dec 2026 03:49:32 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 在测试未发布模型时，各自独立发现当前互联网加密体系所依赖的底层数学存在长期未被察觉的弱点，并已向美国政府报告。两家公司确认，它们正是 NSA 12 月 2 日公告中所指的“前沿 SI 公司”，该公告建议加速向后量子密码标准迁移。声明强调，这些弱点一直存在，并非 AI 新造漏洞，不影响 NIST 后量子标准，对公众也不构成即时威胁，但攻击者可能已在收集待解密的加密数据。
+<item><title>OpenAI 与 Anthropic 联合披露模型发现加密算法底层数学缺陷</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
+<pubDate>Sun, 06 Dec 2026 04:04:56 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 于近日发布联合声明，确认各自的研究团队在测试未公开的前沿模型时，独立发现了互联网广泛使用的加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏，但未公开受影响的具体算法、发现方法及时间线。声明强调，这些弱点一直存在，并非 AI 新造漏洞，不影响 NIST 后量子标准，对公众也不构成即时威胁。
 
-综合多方信源，两家公司均未公开具体方法与发现时间线，并已收紧对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。该发现与 Anthropic 近期的格密码论文无关，政府据此呼吁加快向后量子密码迁移。
+综合多个信源，两家公司已确认它们正是 NSA 12 月 2 日公告中所指的“前沿 SI 公司”，该公告建议加速向后量子密码标准迁移。为此，OpenAI 与 Anthropic 已将迁移计划提前至 2027 年上半年，关键系统会更早切换。同时，双方收紧了对最强模型的访问与安全防护，以防其被用于开发针对现有密码体系的新攻击。美国 ONCD、NSA、CISA 表示目前尚无立即的广泛威胁，但攻击者可能已在收集待解密的加密数据。
 
-这一事件凸显了前沿 AI 模型在安全研究中的双重用途：既能辅助发现深层数学缺陷，也可能被滥用为攻击工具。对密码学与网络安全行业而言，加速向后量子密码迁移的紧迫性再次被提上日程，同时 AI 公司对模型能力的管控与披露协调机制也将成为监管关注焦点。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW), Anthropic News, Simon Willison 博客, IT之家 · 智能时代, 量子位官网, The Verge AI&lt;/p&gt;</description>
+这一事件凸显了前沿 AI 模型在发现基础科学漏洞方面的双重用途：既能助力安全研究，也可能被滥用。两家公司主动披露并加速后量子迁移，预计将推动全球加密基础设施的升级浪潮，并引发关于 AI 模型安全管控与披露伦理的进一步讨论。&lt;/p&gt;&lt;p&gt;9 sources&lt;/p&gt;&lt;p&gt;量子位官网, Yuchen Jin (@Yuchenj_UW), Simon Willison 博客, IT之家 · 智能时代, OpenAI 官方博客, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
@@ -34,6 +34,14 @@
 M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
 
 M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 与 Anthropic 联合回应密码学新进展</title><link>https://todayforai.com/en/story/story-903d344f-556</link><guid isPermaLink="true">https://todayforai.com/en/story/story-903d344f-556</guid>
+<pubDate>Sun, 06 Dec 2026 04:22:40 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，回应近期密码学领域的研究进展。该研究已引发美国联邦安全机构警觉，但两家公司明确表示，相关突破不构成对现有加密体系的即时威胁。声明强调，应加快数字基础设施升级，并在不阻碍正当研究的前提下为前沿能力设定发展节奏。
+
+综合多方信源，此次联合声明由 OpenAI、Anthropic 牵头，并获亚马逊、谷歌、微软等科技巨头联署。声明核心在于区分“减缓正当研究”与“为前沿设节奏”两种政策取向，呼吁在保障安全的同时保持研究开放性。尽管具体技术细节尚未披露，但 NSA 等机构已表态称相关进展不构成即时广泛威胁，同时敦促尽快升级数字基础设施。
+
+这一事件标志着 AI 能力评估与密码学安全治理正进入政策协同阶段。前沿实验室与科技巨头联合发声，既是对监管关切的主动回应，也试图为后续技术发展设定行业基调。在 AI 安全与密码学交叉领域，如何平衡创新与风险，将成为未来政策博弈的关键。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
 <item><title>英伟达延迟提交季报 自曝调查黄仁勋涉华关系</title><link>https://todayforai.com/en/story/story-6c14898c-190</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c14898c-190</guid>
 <pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
@@ -62,10 +70,6 @@ M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Aren
 技术细节上，Ergo 支持 100 万 token 上下文与 128K 输出，采用 3:1 滑动窗口与全局 NoPE 混合注意力，每层 256 个专家取 top-8 加 1 个共享专家。权重以 MXFP4、MXFP8、BF16 三种格式在 Hugging Face 开放，允许商用与再分发，首日即获 vLLM 与 SGLang 支持。Bedrock 定价为每百万 token 输入 1 美元、输出 3 美元，缓存输入低至 0.03 美元，约为 Claude Opus 5.5 的 15%。依托 Trainium3，标准模式输出超 400 token/s，Turbo 模式可达 2200 token/s。不过，其单任务输出 token 消耗较高（约 139K），且算力效率对比数据基于私有数据集，外部难以核验。
 
 行业影响方面，Ergo 是亚马逊首次以开放权重形式进军前沿模型赛道，直接挑战美国开源生态格局，并以极致性价比与深度绑定 Bedrock 和 Tra…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, Rohan Paul (@rohanpaul_ai), Marktechpost (@Marktechpost), TechCrunch AI, The Decoder, 机器之心 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 与 OpenAI 就密码学新进展发布联合声明</title><link>https://todayforai.com/en/story/story-903d344f-556</link><guid isPermaLink="true">https://todayforai.com/en/story/story-903d344f-556</guid>
-<pubDate>Sun, 06 Dec 2026 01:21:26 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 与 OpenAI 罕见联合发布声明，回应近期密码学领域的进展。两家前沿实验室共同表态，暗示相关突破可能对现有加密体系与 AI 安全边界产生影响，但声明正文尚未披露具体技术细节。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
 <item><title>台积电亚利桑那第五厂动工 追加千亿美元投资</title><link>https://todayforai.com/en/story/story-57d9eff1-16b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57d9eff1-16b</guid>
 <pubDate>Sat, 05 Dec 2026 10:55:52 +0800</pubDate>
