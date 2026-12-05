@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 05 Dec 2026 13:02:02 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 05 Dec 2026 13:43:42 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Perplexity Disables Pipedream Connectors After Security Incident</title><link>https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</link><guid isPermaLink="true">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</guid>
+<pubDate>Sat, 05 Dec 2026 13:43:42 +0800</pubDate>
+<description>&lt;p&gt;Perplexity disclosed a cybersecurity incident at Pipedream, the third-party provider behind some of its connectors, after detecting malicious activity from static API keys stored on Pipedream&amp;#x27;s platform. Perplexity disabled all Pipedream-powered connectors as a precaution, saying its own stored user data and credentials were not compromised, while urging affected users to rotate static API keys immediately.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Perplexity 因 Pipedream 安全事件停用连接器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 工具链第三方依赖引发的真实供应链安全事件，对使用连接器与静态密钥的开发者具有直接操作价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">Hacker News AI</source>
+<category>供应链安全</category>
+<category>Perplexity</category>
+<category>连接器</category>
+<category>API 密钥</category>
+</item>
 <item><title>Anthropic Engineer Shares Five-Step AI Writing Workflow</title><link>https://x.com/dotey/status/2129078824780378514</link><guid isPermaLink="true">https://x.com/dotey/status/2129078824780378514</guid>
 <pubDate>Sat, 05 Dec 2026 13:02:02 +0800</pubDate>
 <description>&lt;p&gt;Anthropic engineer Felix Rieseberg argues that AI writing feels flat because human raters reward safe, familiar prose, training models toward cliche. He recommends treating AI as a thinking partner and editor rather than an author, outlining a five-step workflow from voice-dumping ideas and generating multiple outlines to writing a rough draft yourself and having AI critique it.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 工程师分享 AI 写作五步法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线 AI 公司工程师的实操写作方法论，对日常使用大模型有直接借鉴价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 58/100&lt;/p&gt;</description>
@@ -10,6 +19,14 @@
 <category>AI 写作</category>
 <category>Anthropic</category>
 <category>提示词工程</category>
+</item>
+<item><title>BetterSPICE Launches 1.0 Open-Source SPICE Circuit Simulator</title><link>https://bspicesim.com/</link><guid isPermaLink="true">https://bspicesim.com/</guid>
+<pubDate>Sat, 05 Dec 2026 12:52:49 +0800</pubDate>
+<description>&lt;p&gt;BetterSPICE has released version 1.0.0, a free and open-source SPICE circuit simulator available on Windows, macOS, Linux and the browser. It visualizes voltage as wire colours and animates current while editing, runs microcontroller programs against real pin voltages, and offers full transient, AC and DC analysis.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;BetterSPICE 开源电路仿真器发布 1.0 版本&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向工程师的开源电路仿真工具正式发布 1.0，具备实时可视化与微控制器联调能力，对硬件与嵌入式开发者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://bspicesim.com/">Hacker News AI</source>
+<category>开源工具</category>
+<category>电路仿真</category>
+<category>EDA</category>
 </item>
 <item><title>DeepMind Paper Urges System Design Over Alien Metaphor in AI Safety</title><link>https://x.com/rohanpaul_ai/status/2129055935163408858</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129055935163408858</guid>
 <pubDate>Sat, 05 Dec 2026 11:31:05 +0800</pubDate>
@@ -110,6 +127,15 @@
 <category>先进封装</category>
 <category>算力基础设施</category>
 </item>
+<item><title>OpenRouter Debuts Stealth/tinsel-alpha Stealth Small Model</title><link>https://x.com/OpenRouter/status/2129023077044670466</link><guid isPermaLink="true">https://x.com/OpenRouter/status/2129023077044670466</guid>
+<pubDate>Sat, 05 Dec 2026 09:20:31 +0800</pubDate>
+<description>&lt;p&gt;OpenRouter has listed a stealth model codenamed stealth/tinsel-alpha, targeting high-volume coding and tool-use workloads with a 1M-token context window and free access. The listing says it is tuned for focused code edits, tool calls and key-detail extraction from documents, but discloses no parameter count, training details or official releasing lab.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenRouter 上线 stealth/tinsel-alpha 隐身小模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新模型上架且免费开放 100 万上下文，对开发者有即时试用价值，但信息有限需谨慎看待。&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/OpenRouter/status/2129023077044670466">OpenRouter (@OpenRouter)</source>
+<category>大模型</category>
+<category>OpenRouter</category>
+<category>隐身模型</category>
+<category>工具调用</category>
+</item>
 <item><title>DeepMind Paper Finds Top LLMs Hit Only 85.8% Reliability on Simple Tasks</title><link>https://x.com/rohanpaul_ai/status/2129022082822594598</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129022082822594598</guid>
 <pubDate>Sat, 05 Dec 2026 09:16:34 +0800</pubDate>
 <description>&lt;p&gt;A new Google DeepMind paper argues LLM evaluations should measure the reliability floor on simple tasks rather than only the capability ceiling on hard ones. Its Humanity&amp;#x27;s First Exam benchmark uses 544 simple prompts in 136 families, where a family passes only if all 16 attempts succeed; the top five of 18 models averaged just 85.8%, and the weakest scored 18.6%. About half the reliability shortfall stems from flaky runs, visual tasks caused 73% of wrong answers, and extra thinking helped far less than on text tasks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 新论文揭示大模型简单任务可靠性仅 85.8%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出以可靠性下限替代能力上限的评测视角，并给出可复现的量化证据，对产品落地有直接指导意义。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
@@ -172,26 +198,26 @@
 <category>欧盟</category>
 <category>AI 安全</category>
 </item>
-<item><title>Open-Weight Models Close Gap in Agent Arena Rankings</title><link>https://x.com/arena/status/2129006551189049395</link><guid isPermaLink="true">https://x.com/arena/status/2129006551189049395</guid>
+<item><title>开源权重模型在 Agent 竞技场加速逼近闭源</title><link>https://x.com/arena/status/2129006551189049395</link><guid isPermaLink="true">https://x.com/arena/status/2129006551189049395</guid>
 <pubDate>Sat, 05 Dec 2026 08:14:51 +0800</pubDate>
-<description>&lt;p&gt;Arena.ai&amp;#x27;s weekly leaderboard shows open-weight models continuing to close the gap on the Agent Arena Index: MiniMax-M4 leads open models at 1194 points (No. 17 overall), Amazon&amp;#x27;s Ergo debuts at No. 4 among open models, and GLM-5.4 gains 36 points over its predecessor with open weights promised soon. Arena also launched a Safety Leaderboard preview measuring agent safety through real-world usage.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源权重模型在 Agent 竞技场加速逼近闭源&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;集中呈现开源权重模型在智能体竞技场的最新位次变化，是观察开源与闭源差距的可用信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Arena.ai 本周榜单显示开源权重模型在 Agent Arena Index 上持续逼近：MiniMax-M4 以 1194 分成为开源第一、总榜第 17，亚马逊 Ergo 首秀即列开源第 4，GLM-5.4 较上代提升 36 分并预告将开放权重。同期 Arena 上线安全排行榜预览，用真实使用场景衡量智能体安全性。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;集中呈现开源权重模型在智能体竞技场的最新位次变化，是观察开源与闭源差距的可用信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/arena/status/2129006551189049395">Arena.ai (@arena)</source>
 <category>开源模型</category>
 <category>智能体</category>
 <category>模型评测</category>
 </item>
-<item><title>OpenAI Annualized Revenue Stalls Near $50B as Growth Misses Targets</title><link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+<item><title>OpenAI 年化收入约 500 亿美元增长不及预期</title><link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
 <pubDate>Sat, 05 Dec 2026 08:14:47 +0800</pubDate>
-<description>&lt;p&gt;OpenAI&amp;#x27;s annualized revenue stood at roughly $50 billion by the end of November, essentially flat versus two months earlier and short of quarterly projections, according to people cited by the Wall Street Journal. The November 17 launch of GPT-6.2 Astra and Sol produced no visible revenue bump, and a launch billing error that undercharged usage was corrected by speeding up subscriber limit consumption by 40% and 25% respectively. The company is reportedly raising around $20 billion at a $1.25 trillion valuation ahead of a potential IPO.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 年化收入约 500 亿美元增长不及预期&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司收入增速放缓与巨额融资、IPO 进程交织，是判断行业景气度的关键信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;据《华尔街日报》援引知情人士消息，OpenAI 截至 11 月底的年化收入约为 500 亿美元，与两个月前基本持平，季度增长未达内部预期。11 月 17 日发布的 GPT-6.2 Astra 与 Sol 未带来明显收入提振，且上线时因计费错误导致用量被错误折扣，修复后订阅用户额度消耗速度分别加快 40% 和 25%。与此同时，公司据报正推进规模约 200 亿美元的融资，估值约 1.25 万亿美元，为 IPO 铺路。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司收入增速放缓与巨额融资、IPO 进程交织，是判断行业景气度的关键信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">TechCrunch AI</source>
 <category>OpenAI</category>
 <category>商业化</category>
 <category>融资</category>
 <category>大模型</category>
 </item>
-<item><title>YouTube Bars AI-Generated Music from Premium Revenue Sharing</title><link>https://www.ithome.com/1/037/340.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/340.htm</guid>
+<item><title>YouTube 新规 AI 生成音乐不参与 Premium 分成</title><link>https://www.ithome.com/1/037/340.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/340.htm</guid>
 <pubDate>Sat, 05 Dec 2026 08:08:32 +0800</pubDate>
-<description>&lt;p&gt;YouTube said fully AI-generated music will no longer earn a share of Premium subscription revenue, though uploaders may still collect ad revenue if they meet other monetization rules. The platform is also expanding its AI voice-cloning detection so artists can request removal or allow content mimicking their voices, while keeping mandatory AI-content labeling.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;YouTube 新规 AI 生成音乐不参与 Premium 分成&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是平台对 AI 生成内容商业化边界的实质性规则调整，直接影响音乐创作者与版权方收益。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;YouTube 宣布完全由 AI 生成的音乐无法获得 Premium 订阅收入分成，上传者仍可能通过广告分成获利，但须符合平台营利政策。平台同时扩大 AI 仿声识别能力，允许艺人要求删除或保留模仿其声音的内容，并持续要求 AI 内容明确标注。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是平台对 AI 生成内容商业化边界的实质性规则调整，直接影响音乐创作者与版权方收益。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/340.htm">IT之家 · 智能时代</source>
 <category>YouTube</category>
 <category>AI 音乐</category>
@@ -243,33 +269,6 @@
 <category>模型可靠性</category>
 <category>企业应用</category>
 <category>Claude</category>
-</item>
-<item><title>OpenAI 上市前转向营收优先 年化营收 500 亿美元未达标</title><link>https://www.ithome.com/1/037/328.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/328.htm</guid>
-<pubDate>Sat, 05 Dec 2026 07:11:04 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 总裁布罗克曼在内部备忘录中宣布，公司将在 IPO 前调整重心，不再以用户数量为最重要指标，转而将“时间折现收入”作为北极星指标，要求员工启动项目前先核算收入贡献。此前 WSJ 报道称 OpenAI 截至 11 月底年化营收 500 亿美元，比内部季度目标低约 20%，引发全球 AI 股下跌。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 核心管理层明确转向营收优先，叠加营收未达标与巨额现金消耗，是观察头部 AI 公司商业化压力的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/328.htm">IT之家 · 智能时代</source>
-<category>OpenAI</category>
-<category>商业化</category>
-<category>IPO</category>
-<category>营收</category>
-</item>
-<item><title>微软新论文揭示高准确率大模型难以识别自身错误</title><link>https://x.com/rohanpaul_ai/status/2128988306277048767</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2128988306277048767</guid>
-<pubDate>Sat, 05 Dec 2026 07:02:21 +0800</pubDate>
-<description>&lt;p&gt;微软一项新研究发现，高准确率大模型往往无法判断自己哪些答案是错的，在难题上尤其明显。研究团队向 GPT-5.6 Sol、Qwen3.8-27B、Gemini 3.8 Flash 和 Grok 4.6 询问了 15 个基准共 38,238 道题的置信度，发现 GPT-5.6 Sol 在 MATH-500 上解出 96.8% 的题目，却对 16 个错误答案中的 14 个给出了满分信心。难题集中了各模型 47% 至 77% 的错误，而在这些题上，置信度区分对错的能力仅略高于随机水平。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用大规模基准数据量化了大模型自评置信度的失效，对智能体自主执行与外部校验设计有直接指导意义。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2128988306277048767">Rohan Paul (@rohanpaul_ai)</source>
-<category>大模型</category>
-<category>置信度校准</category>
-<category>智能体</category>
-<category>微软</category>
-</item>
-<item><title>亚马逊 Ergo 登顶美国开源权重模型榜首</title><link>https://x.com/arena/status/2128982392966881671</link><guid isPermaLink="true">https://x.com/arena/status/2128982392966881671</guid>
-<pubDate>Sat, 05 Dec 2026 06:38:51 +0800</pubDate>
-<description>&lt;p&gt;亚马逊本周发布的开源权重模型 Ergo 在 Agent Arena 综合指数上以 1108 分超越 Thinky Machines 的 Inkling 2 Small（1104 分），成为美国开源权重模型新榜首。两者总分接近但优势领域分化：Ergo 在编程（1187 对 1130）与工作场景（1156 对 1108）明显领先，Inkling 2 Small 则在日常对话（1075 对 1008）占优。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;美国开源权重模型榜首易主，且分项指数清晰揭示两款模型在编程、工作与对话场景的能力分化，对模型选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://x.com/arena/status/2128982392966881671">Arena.ai (@arena)</source>
-<category>开源模型</category>
-<category>亚马逊</category>
-<category>模型评测</category>
-<category>Agent Arena</category>
 </item>
 </channel>
 </rss>
