@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 05 Dec 2026 18:43:18 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 05 Dec 2026 19:28:59 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Douyin Life Services Bans AI-Faked Store Queues and Hype</title><link>https://www.ithome.com/1/037/527.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/527.htm</guid>
+<pubDate>Sat, 05 Dec 2026 19:28:59 +0800</pubDate>
+<description>&lt;p&gt;Douyin Life Services updated its AIGC content rules, requiring prominent AI-generated labels and banning fabricated store queues, crowding, or hype, as well as virtual avatars replacing real in-store reviews. The rules impose real-footage and authenticity requirements on food, lodging, travel, and medical-aesthetics marketing, with penalties including traffic limits and credit-score deductions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;抖音生活服务新规严禁 AI 虚构门店排队抢购&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部内容平台首次针对本地生活场景细化 AIGC 真实性红线，直接影响 AI 营销内容生产与合规实践。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/037/527.htm">IT之家 · 智能时代</source>
+<category>AIGC 合规</category>
+<category>抖音</category>
+<category>内容标识</category>
+<category>本地生活</category>
+</item>
 <item><title>Used 5G Router Ships with Tailscale Backdoor and Passwordless Root</title><link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link><guid isPermaLink="true">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
 <pubDate>Sat, 05 Dec 2026 18:43:18 +0800</pubDate>
 <description>&lt;p&gt;A used Telstra 5G Modem 2 (Arcadyan AW1000 Ultra, MediaTek T750) bought on a Czech classifieds site arrived already joined to the seller&amp;#x27;s Tailscale network, acting as an exit node and advertising the buyer&amp;#x27;s home LAN as a subnet route with key expiry disabled. The firmware also exposes a passwordless root shell reachable over the network; the author documents the findings and is porting Linux 6.12 plus OpenWrt 25.12 to replace the stock firmware.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;二手 5G 路由器暗藏 Tailscale 后门与免密 root&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实案例揭示二手网络设备的供应链安全风险，对采购与固件审计有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -208,9 +217,9 @@
 <category>连接器</category>
 <category>API 密钥</category>
 </item>
-<item><title>Freehand Unveils General Agent Harness Cutting Cost 49%</title><link>https://microsoft.github.io/FreeHand/</link><guid isPermaLink="true">https://microsoft.github.io/FreeHand/</guid>
+<item><title>FreeHand 提出通用智能体外壳 成本降 49% 且提速 17%</title><link>https://microsoft.github.io/FreeHand/</link><guid isPermaLink="true">https://microsoft.github.io/FreeHand/</guid>
 <pubDate>Sat, 05 Dec 2026 13:29:40 +0800</pubDate>
-<description>&lt;p&gt;The paper applies the Bitter Lesson to agent harnesses, arguing that mainstream harnesses pre-fix prompts, tool suites, timeouts and compaction before the model sees the task, which cages frontier models. Freehand gives the model only a shell, its own memory and a meter, letting it decide everything else. Across five domains and three frontier model families, it beats first-party harnesses Codex, Claude Code and Gemini CLI in all 11 settings by 5.1 points on average at 49% lower cost, and runs fastest, with rivals taking 17-62% longer.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;FreeHand 提出通用智能体外壳 成本降 49% 且提速 17%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以“苦涩的教训”重构智能体外壳设计，并在多模型多领域上给出成本、速度、效果三重优势的实测证据，对 Agent 工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 84/100&lt;/p&gt;</description>
+<description>&lt;p&gt;论文将“苦涩的教训”引入智能体外壳（harness）设计，指出主流外壳在模型看到任务前就预设了提示、工具集、超时与记忆压缩策略，对前沿模型反而构成束缚。FreeHand 只给模型一个 shell、自有记忆和一个计量器，其余全部交由模型自主决定。在五个领域、三个前沿模型家族的 11 个设置中，它全面超过 Codex、Claude Code、Gemini CLI 等第一方外壳，平均高 5.1 分、成本低 49%，且平均运行最快，其他外壳耗时多出 17% 至 62%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以“苦涩的教训”重构智能体外壳设计，并在多模型多领域上给出成本、速度、效果三重优势的实测证据，对 Agent 工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 84/100&lt;/p&gt;</description>
 <source url="https://microsoft.github.io/FreeHand/">Hacker News AI</source>
 <category>智能体</category>
 <category>Agent Harness</category>
@@ -259,15 +268,6 @@
 <category>开源工具</category>
 <category>电路仿真</category>
 <category>EDA</category>
-</item>
-<item><title>OpenAI Python SDK 发布 v3.65.0 支持 X.509 工作负载身份</title><link>https://github.com/openai/openai-python/releases/tag/v3.65.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.65.0</guid>
-<pubDate>Sat, 05 Dec 2026 12:19:10 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 官方 Python 库发布 v3.65.0，新增基于应用自有 OPENAI_AUTH_MODE 环境变量的 X.509 工作负载身份认证，可在 API Key 之外选择证书认证方式。该能力目前仅覆盖 HTTP API，Realtime 与 WebSocket 通道暂不支持。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 引入企业级证书认证，对需要零密钥部署的团队有实际参考价值。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://github.com/openai/openai-python/releases/tag/v3.65.0">OpenAI Python SDK 发布</source>
-<category>开发者工具</category>
-<category>SDK</category>
-<category>身份认证</category>
-<category>OpenAI</category>
 </item>
 </channel>
 </rss>
