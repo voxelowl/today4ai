@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 05 Dec 2026 17:19:34 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 02:13:53 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI 与 Anthropic 联合披露加密算法底层数学缺陷</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
+<pubDate>Sun, 06 Dec 2026 02:13:53 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 在测试未发布模型时，各自独立发现部分互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。这些弱点并非 AI 新造漏洞，也不影响 NIST 后量子标准，对公众无即时威胁。两家公司已向美国政府报告并协调披露节奏，同时收紧对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。
+
+综合多方信源，该发现源于既有数学缺陷，而非新型攻击手法。两家公司未公开具体方法与发现时间线，但强调与 Anthropic 近期格密码论文无关。政府据此呼吁加速向后量子密码迁移，OpenAI 与 Anthropic 联合支持这一呼吁。此外，Anthropic 同期披露今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，单次训练成本约 1.57 亿美元，其中强化学习占 76%，并主张将监管门槛下调至 10²⁵ FLOPs，引发关于算力红线与安全风险的辩论。
+
+这一事件凸显前沿 AI 模型在密码分析领域的潜在能力，以及企业对双重用途风险的主动管控。对开发者而言，向后量子密码迁移的紧迫性上升；对产业格局，AI 安全治理与算力监管的讨论将更趋复杂，模型能力提升与安全防护的平衡成为核心议题。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News, Simon Willison 博客, IT之家 · 智能时代, OpenAI 官方博客, 量子位官网&lt;/p&gt;</description>
+</item>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
 <description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
@@ -11,21 +19,21 @@
 
 行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 与 OpenAI 共商模型能力预警阈值</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
+<pubDate>Sat, 05 Dec 2026 21:32:45 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 联合创始人兼首席科学官 Jared Kaplan 首次公开了公司内部的预训练损失曲线，覆盖从 Claude 1 到三个未发布内部模型，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。此举是对 OpenAI 首席科学家 Jakub Pachocki 此前发布同类数据的直接回应，两家竞争对手正就如何界定模型能力增长过快展开讨论，核心议题是是否应为预训练损失等指标设定“共同上限”，在监控能力达标前不越线。
+
+然而，Anthropic 同时警告，预训练损失这一单一指标不足以衡量模型真实进展。Kaplan 指出，大规模强化学习可在损失不变的情况下大幅提升能力，例如 Claude 3.5 至 3.7 Sonnet 的预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。此外，单一指标还会因古德哈特定律被操纵。因此，他主张改用 ECI 等训练后能力基准，并结合独立监测，建立更综合的评估框架。
+
+从数据看，2026 年两家实验室的损失曲线均出现历史最陡下行，OpenAI 约从 90% 降至 77%，Anthropic 约从 84% 降至 75.5%，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。这一加速让“是否给损失设上限”的争论恰逢预训练重新提速的节点。尽管各实验室使用自建评测口径，损失数值尚不可直接横向比较，但已有三家实验室参与披露，为观察前沿模型能力演进节奏提供了新的公开参照，也标志着行业在缺乏外部监管的背景下，开始自发探索能力增长的预警与协调机制。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Latent Space&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数跃升 28 分</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
 <pubDate>Sat, 05 Dec 2026 15:28:58 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。其在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。终端任务能力跃升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。
 
 M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
 
-M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 公开预训练损失曲线 倡议设立行业共同上限</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
-<pubDate>Sat, 05 Dec 2026 10:53:58 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。曲线显示，2026 年 Anthropic 的预训练损失从约 84% 降至 75.5%，同期 OpenAI 从约 90% 降至 77%，两家均出现历史最陡下行，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
-
-Kaplan 在披露数据的同时，对 OpenAI 提出的以预训练损失作为行业速度上限的倡议提出异议。他指出，大规模强化学习可在损失不变的情况下大幅提升模型能力，例如 Claude 3.5 至 3.7 Sonnet 的预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。单一指标还易受古德哈特定律操纵。因此，他主张改用 ECI 等训练后能力基准，并结合独立监测来设定“共同上限”，在监控能力达标前不越线。
-
-此次披露为观察前沿模型能力演进节奏提供了新参照，但各实验室使用自建评测口径，损失数值尚不可直接横向比较。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，关于是否给损失设上限的争论将直接影响未来 AI 安全治理与行业自律方向。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
 </item>
 <item><title>英伟达延迟提交季报 自曝调查黄仁勋涉华关系</title><link>https://todayforai.com/en/story/story-6c14898c-190</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c14898c-190</guid>
 <pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
@@ -43,14 +51,6 @@ Kaplan 在披露数据的同时，对 OpenAI 提出的以预训练损失作为�
 
 这一营收预警在潜在 IPO 前放大了市场对 OpenAI 商业化能力的疑虑，并直接引发科技股抛售。分析认为，OpenAI 增长放缓可能拖累整个 AI 赛道的估值逻辑，尤其是在其与 Anthropic 等竞争对手的角逐中增添变数。公司预计今年将烧掉约 450 亿美元现金，如何平衡巨额算力投入与营收增长，将成为其上市前最严峻的考验。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder, TechCrunch AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 披露 Claude 训练算力低于 1e26 FLOPs</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
-<pubDate>Sat, 05 Dec 2026 17:19:34 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 联合创始人 Sam McCandlish 与 Jared Kaplan 近日公开披露，今年发布的大多数 Claude 模型训练算力均低于 10²⁶ FLOPs，部分前沿模型甚至明显更低。这一数据远低于外界对前沿大模型算力投入的普遍预期，引发行业对“算力堆叠是否仍是能力提升核心驱动力”的重新审视。
-
-据估算，按 GB300 每小时 4 美元、预训练与强化学习算力 60/40 拆分，单次训练成本约 1.57 亿美元，其中 76% 花在强化学习上。Epoch AI 进一步指出，最终训练仅占前沿实验室研发算力的约 10%，计入研究实验与合成数据后，2026 年开发一个前沿模型的总算力投入可能高达 15 亿美元。Kaplan 同时公开了 2022 年至今 Claude 与 OpenAI 主要模型的预训练 Loss 曲线，其中至少两款未发布内部模型的 Loss 低于最新旗舰 Fable 5.2，显示预训练进展趋缓但模型能力仍在快速提升。Anthropic 据此主张将监管门槛从 10²⁶ 下调至 10²⁵ FLOPs，并警告限制预训练可能迫使行业转向风险更高的强化学习路线。
-
-这一披露对 AI 监管与产业竞争具有双重意义。一方面，算力不再是能力前沿的准确代理指标，监管框架需重新校准；另一方面，Anthropic 承认自身训练效率较高、受影响更大，暗示其可能通过蒸馏等方式以较小算力实现前沿性能，这或加剧模型效率竞赛，推动行业从“堆算力”转向“拼算法”。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
-</item>
 <item><title>亚马逊开源 1.1 万亿参数 Ergo 登顶美国开放权重模型</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Sat, 05 Dec 2026 06:38:51 +0800</pubDate>
 <description>&lt;p&gt;亚马逊在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，以 1.1 万亿总参数、每 token 仅激活 550 亿的稀疏 MoE 架构，在多项编程与智能体基准上登顶美国开放权重模型榜首。据 Artificial Analysis 智能指数，Ergo 得分 38，领先美国同类开源模型 7 分，并与闭源 GPT-6.1 Terra 持平；在 DeepSWE 上得分 74.2，仅次于月之暗面 Kimi K3.1 Pro 的 77.9，但领先 Claude Opus 5.5 与 GPT-6 Astra。
@@ -67,14 +67,6 @@ Kaplan 在披露数据的同时，对 OpenAI 提出的以预训练损失作为�
 
 值得注意的是，特朗普在动工典礼上称台积电在美总投资将达到 3650 亿美元，并称其为美国史上最大工业投资。但台积电发言人随后澄清，美国投资总额仍为 2650 亿美元，即今年 7 月追加 1000 亿美元后的水平，官方口径与政治表述出现明显分歧。此次动工实质是重申既有扩产计划，涵盖先进制程晶圆厂与先进封装布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>Black Forest Labs 发布 FLUX 3.1 图像模型 3 秒生成</title><link>https://todayforai.com/en/story/story-bb6bfd77-5a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb6bfd77-5a8</guid>
-<pubDate>Sat, 05 Dec 2026 01:56:52 +0800</pubDate>
-<description>&lt;p&gt;Black Forest Labs 正式发布 FLUX 3.1 Image 模型，实现 1 兆像素图像生成或编辑仅需 3 秒的突破性速度，最高支持 16 兆像素输出且耗时低于 15 秒。该模型提供 Quality 与 Fast 两种模式，定价分别为每千张 30 美元和 15 美元，较前代最高降价 69%，即日起在 Image Studio 与 BFL API 上线。
-
-综合多方信源，FLUX 3.1 在 Artificial Analysis 的文生图与图像编辑榜单上均跃升 14 位，分别位列第 7 和第 8，成为 OpenAI 与微软之外排名最高的图像模型，编辑场景更超越 Seedream 5.5 与 Nano Banana 2.1。技术层面，模型强化了多参考图一致性与像素级精准编辑，支持遮罩编辑、精确色值与边界框定位，官方称画质领先 Nano Banana 2.1，主打广告与电商场景中人物与商品的一致性。
-
-FLUX 3.1 的近实时生成速度与大幅降价策略，直接瞄准高并发创意生产场景，有望推动电商、零售等行业的大批量内容生成效率。其开放 API 与具有竞争力的定价，可能加剧图像生成市场的竞争，进一步压缩中小型服务商的生存空间，并加速 AI 图像工具在商业广告中的普及。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
 <pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
 <description>&lt;p&gt;谷歌正式发布开源医疗模型 MedGemma 2，基于 Gemma 4 构建，提供 26B MoE 和 E4B 两个版本，其中 E4B 版本可在手机、平板和笔记本上完全离线运行。该模型面向病历检索、临床评分计算和指南引用等场景，强调输出需在临床监督下使用，不替代医生诊断。谷歌透露，MedGemma 系列累计下载已超 1000 万次，衍生模型与应用逾 1000 个。
@@ -82,6 +74,14 @@ FLUX 3.1 的近实时生成速度与大幅降价策略，直接瞄准高并发�
 MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
 
 该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 内部模型宣称证伪四维庞加莱猜想</title><link>https://todayforai.com/en/story/story-57c5f3ec-180</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57c5f3ec-180</guid>
+<pubDate>Sat, 05 Dec 2026 17:05:18 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 公开了由内部未命名模型生成的 736 篇数学手稿，归为 376 个论文族，其中核心主张为证伪光滑四维庞加莱猜想。模型通过两条独立技术路线构造出奇异四维球面反例，并推导出无穷多个反例的存在性，相关成果已以 6 篇论文、约 465 页的形式在 GitHub 发布。
+
+OpenAI 明确将这些材料定位为未经完整验证的原始研究数据，而非成熟论文。部分结果附有 Lean 形式化证明，但未形式化部分可能包含错误，官方承认这一点并将优先权与正确性完全交由数学界同行评议裁定。这一做法凸显了 AI 数学能力评价正从解题转向出题，即从解决已知问题转向提出开放猜想。
+
+若该猜想被证实，将是数学界的重大突破，同时也会引发关于 AI 在基础科学研究中角色与可信度的广泛讨论。OpenAI 主动放弃署名与优先权裁定，将验证责任交给数学界，既体现了对学术规范的尊重，也反映了当前 AI 生成数学结果的验证瓶颈。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
