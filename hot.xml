@@ -3,6 +3,14 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Sat, 05 Dec 2026 17:19:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数跃升 28 分</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
+<pubDate>Sat, 05 Dec 2026 15:28:58 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。其在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。终端任务能力跃升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。
+
+M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
+
+M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
+</item>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
 <description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
@@ -11,13 +19,13 @@
 
 行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
-<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数追平 Kimi K3.1 Pro</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
-<pubDate>Sat, 05 Dec 2026 04:27:32 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数高达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。据 Artificial Analysis 评测，其智能指数达到 47 分，较前代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。在 Agent Arena Index 上，M4 以 1194 分登顶开源模型榜首，较 M3.1-Flash 提升 149 分，并进入能力与成本权衡的帕累托前沿。
+<item><title>Anthropic 公开预训练损失曲线 倡议设立行业共同上限</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
+<pubDate>Sat, 05 Dec 2026 10:53:58 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。曲线显示，2026 年 Anthropic 的预训练损失从约 84% 降至 75.5%，同期 OpenAI 从约 90% 降至 77%，两家均出现历史最陡下行，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
 
-技术层面，M4 在全部 68 个注意力层采用新的稀疏注意力机制 MSA2，通过提前两层预测选取 128 个块，并配合 MFlashKV 将完整 KV 历史卸载至 SSD，仅按需调入 HBM，从而大幅降低显存需求。该架构在华为昇腾 950DT 上实现单芯片 1589 tokens/s 的吞吐，优于 GB300 小模型。模型原生支持文本、图像、视频输入，在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上表现突出，Terminal-Bench 4.1 得分从 2% 跃升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，单任务中位成本仅 0.35 美元，比 Kimi K3.1 Pro 低 73%。
+Kaplan 在披露数据的同时，对 OpenAI 提出的以预训练损失作为行业速度上限的倡议提出异议。他指出，大规模强化学习可在损失不变的情况下大幅提升模型能力，例如 Claude 3.5 至 3.7 Sonnet 的预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。单一指标还易受古德哈特定律操纵。因此，他主张改用 ECI 等训练后能力基准，并结合独立监测来设定“共同上限”，在监控能力达标前不越线。
 
-M4 发布时为闭源权重，官方承诺在完成内部与第三方安全评估后开源，许可证尚未公布。该模型已上线 OpenRouter、OpenCode Go 等平台…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost), OpenCode (@opencode), IT之家 · 智能时代, Hacker News AI, Arena.ai (@arena), MiniMax 官方发布&lt;/p&gt;</description>
+此次披露为观察前沿模型能力演进节奏提供了新参照，但各实验室使用自建评测口径，损失数值尚不可直接横向比较。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，关于是否给损失设上限的争论将直接影响未来 AI 安全治理与行业自律方向。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>英伟达延迟提交季报 自曝调查黄仁勋涉华关系</title><link>https://todayforai.com/en/story/story-6c14898c-190</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c14898c-190</guid>
 <pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
@@ -66,10 +74,6 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 亚利桑那园区规划共五座晶圆厂，并配套至少两座先进封装厂，以补足美国本土制造后的封装环节。首座工厂已于 2024 年量产美国境内最先进的 AI 芯片。台积电 CEO 魏哲家表示，AI 芯片需求持续紧张，晶圆产能已无法再向客户追加分配。苹果、AMD、博通、高通等主要客户高管到场支持，但英伟达 CEO 黄仁勋缺席。
 
 值得注意的是，特朗普在动工典礼上称台积电在美总投资将达到 3650 亿美元，并称其为美国史上最大工业投资。但台积电发言人随后澄清，美国投资总额仍为 2650 亿美元，即今年 7 月追加 1000 亿美元后的水平，官方口径与政治表述出现明显分歧。此次动工实质是重申既有扩产计划，涵盖先进制程晶圆厂与先进封装布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 反驳 OpenAI 限速倡议 称预训练损失难控风险</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
-<pubDate>Sat, 05 Dec 2026 08:00:51 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 首席科学官卡普兰公开 Claude 历代预训练损失曲线，回应 OpenAI 提出的以预训练损失作为行业速度上限的倡议。他指出，大规模强化学习可在损失不变的情况下大幅提升能力，Claude 3.5/3.6/3.7 Sonnet 损失几乎相同但内部 AECI 评分从 130 升至 140，GPT-4.5 损失更低却弱于 o3，单一指标还会因古德哈特定律被操纵。他主张改用 ECI 等训练后能力基准并结合独立监测。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>面壁智能开源 MiniCPM5 端侧模型 15B 总参仅激活 2.5B</title><link>https://todayforai.com/en/story/story-c95b11d1-4a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c95b11d1-4a5</guid>
 <pubDate>Sat, 05 Dec 2026 15:43:14 +0800</pubDate>
