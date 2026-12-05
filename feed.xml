@@ -19,6 +19,14 @@
 <category>密码学</category>
 <category>开源基础设施</category>
 </item>
+<item><title>Mistral Launches Vibe Coding Agent for Large Codebases</title><link>https://mistral.ai/products/vibe/</link><guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
+<pubDate>Sat, 05 Dec 2026 23:38:36 +0800</pubDate>
+<description>&lt;p&gt;Mistral has launched Vibe, a coding agent positioned for large codebases and long-horizon tasks, with clients for macOS, Windows, iOS and Android. Enterprise customers can deploy it on-premises, in a private cloud or on Mistral Cloud with data residency, and fine-tune models via Mistral Forge.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Mistral 推出 Vibe 编程智能体 支持本地部署&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Mistral 正式切入编程智能体赛道，且强调企业级本地部署与微调能力，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 68/100&lt;/p&gt;</description>
+<source url="https://mistral.ai/products/vibe/">Hacker News AI</source>
+<category>智能体</category>
+<category>Mistral</category>
+<category>编程工具</category>
+</item>
 <item><title>DoorDash Confirms Hackers Used AI Tools to Breach Data in Four Countries</title><link>https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/</link><guid isPermaLink="true">https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/</guid>
 <pubDate>Sat, 05 Dec 2026 23:36:48 +0800</pubDate>
 <description>&lt;p&gt;DoorDash confirmed a security incident in which attackers used AI tools to probe and breach its systems between October 22 and November 25, 2026, exposing names, emails, phone numbers and delivery addresses of customers in the US, Canada, Australia and New Zealand, though not full payment data or passwords. The company detected and blocked the access in November, patched the flaw, declined to disclose how many customers were affected, and has not identified the attackers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DoorDash 确认黑客借助 AI 工具窃取四国用户数据&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 工具被用于真实大规模数据入侵的确认案例，对关注 AI 安全与产业风险的重度读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 62/100&lt;/p&gt;</description>
@@ -212,9 +220,9 @@
 <category>AI 数据中心</category>
 <category>监管问询</category>
 </item>
-<item><title>Loop Transformer Cut DeepSeek V4.1-Flash KV Cache by 36.8x</title><link>https://www.qbitai.com/2026/12/515552.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+<item><title>DeepSeek V4.1-Flash 改造循环 Transformer 显存降 97%</title><link>https://www.qbitai.com/2026/12/515552.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
 <pubDate>Sat, 05 Dec 2026 17:22:59 +0800</pubDate>
-<description>&lt;p&gt;Researchers from UC San Diego, Tsinghua University and Nanjing University wrapped 18 encoder layers of DeepSeek V4.1-Flash into a looped block run eight times with shared weights, letting all rounds reuse a single global KV cache. On four GB200 GPUs the method fits 38 concurrent 128K requests where the conventional per-round caching baseline cannot fit even one, cutting per-token global KV memory to 1/36.8 and reaching 3.6x peak throughput on 8K-input, 1K-output workloads.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek V4.1-Flash 改造循环 Transformer 显存降 97%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把循环 Transformer 与共享 KV 缓存架构结合，给出可量化的显存与吞吐收益，对推理系统优化有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;加州大学圣迭戈分校、清华大学与南京大学等机构的研究将 DeepSeek V4.1-Flash 编码器中的 18 层封装为循环块，用同一组权重连续运行 8 轮，并让各轮共享同一份全局 KV 缓存。在 4 张 GB200 上，传统逐轮缓存方案连 1 个 128K 请求都放不下，新方案可承载 38 个，单 token 全局 KV 占用降至 1/36.8，8K 输入 1K 输出场景峰值吞吐达基线 3.6 倍。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把循环 Transformer 与共享 KV 缓存架构结合，给出可量化的显存与吞吐收益，对推理系统优化有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/515552.html">量子位官网</source>
 <category>大模型</category>
 <category>循环 Transformer</category>
@@ -257,14 +265,6 @@
 <category>AI Coding</category>
 <category>故障排查</category>
 <category>快手</category>
-</item>
-<item><title>鸿海 11 月营收 1.26 万亿新台币 同比增 49%</title><link>https://www.ithome.com/1/037/484.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/484.htm</guid>
-<pubDate>Sat, 05 Dec 2026 16:15:49 +0800</pubDate>
-<description>&lt;p&gt;鸿海精密 11 月营收达 1.26 万亿新台币，同比增长 49.33%，创历年同期新高，前 11 月累计营收 10.24 万亿新台币、年增 41.44%。增长主要由云端网络产品的 AI 服务器拉货动能驱动，公司预计第四季度 AI 业务持续成长。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 服务器需求直接推高代工龙头营收，是观察算力供应链景气度的关键先行指标。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/484.htm">IT之家 · IT业界</source>
-<category>AI 服务器</category>
-<category>算力供应链</category>
-<category>鸿海精密</category>
 </item>
 </channel>
 </rss>

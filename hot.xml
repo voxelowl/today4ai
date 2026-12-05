@@ -3,14 +3,6 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Sat, 05 Dec 2026 17:19:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数跃升 28 分</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
-<pubDate>Sat, 05 Dec 2026 15:28:58 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。其在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。终端任务能力跃升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。
-
-M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
-
-M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
-</item>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
 <description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
@@ -18,6 +10,14 @@ M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Aren
 技术细节上，模型创新性地采用混合层堆栈：每 4 层中 3 层为 Gated DeltaNet 线性注意力，第 4 层为 Qwen Sparse Attention（每查询最多读取 2048 token），并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，总参数达 57B。稀疏注意力与 NVFP4 KV 缓存使单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 显存，远低于全注意力 BF16 的 80 GiB。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU，FP8 权重下单请求生成速度达 514 tokens/s。4-bit 量化版本仅需 20.5-24.7 GB 显存，单张 24 GB 显卡或 Mac 即可运行。
 
 行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数跃升 28 分</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
+<pubDate>Sat, 05 Dec 2026 15:28:58 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。其在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。终端任务能力跃升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。
+
+M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
+
+M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 公开预训练损失曲线 倡议设立行业共同上限</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
 <pubDate>Sat, 05 Dec 2026 10:53:58 +0800</pubDate>
@@ -59,14 +59,6 @@ Kaplan 在披露数据的同时，对 OpenAI 提出的以预训练损失作为�
 
 行业影响方面，Ergo 是亚马逊首次以开放权重形式进军前沿模型赛道，直接挑战美国开源生态格局，并以极致性价比与深度绑定 Bedrock 和 Tra…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, Rohan Paul (@rohanpaul_ai), Marktechpost (@Marktechpost), TechCrunch AI, The Decoder, 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
-<item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
-<pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布开源医疗模型 MedGemma 2，基于 Gemma 4 构建，提供 26B MoE 和 E4B 两个版本，其中 E4B 版本可在手机、平板和笔记本上完全离线运行。该模型面向病历检索、临床评分计算和指南引用等场景，强调输出需在临床监督下使用，不替代医生诊断。谷歌透露，MedGemma 系列累计下载已超 1000 万次，衍生模型与应用逾 1000 个。
-
-MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
-
-该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
-</item>
 <item><title>台积电亚利桑那第五厂动工 追加千亿美元投资</title><link>https://todayforai.com/en/story/story-57d9eff1-16b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57d9eff1-16b</guid>
 <pubDate>Sat, 05 Dec 2026 10:55:52 +0800</pubDate>
 <description>&lt;p&gt;台积电在亚利桑那州凤凰城正式启动第五座晶圆厂建设，并宣布追加 1000 亿美元投资，使其在美国的总投资规模达到 2650 亿美元。这一投资规模较 2020 年初始的 120 亿美元大幅增长，标志着台积电在美扩张进入新阶段。
@@ -82,6 +74,14 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 综合多方信源，FLUX 3.1 在 Artificial Analysis 的文生图与图像编辑榜单上均跃升 14 位，分别位列第 7 和第 8，成为 OpenAI 与微软之外排名最高的图像模型，编辑场景更超越 Seedream 5.5 与 Nano Banana 2.1。技术层面，模型强化了多参考图一致性与像素级精准编辑，支持遮罩编辑、精确色值与边界框定位，官方称画质领先 Nano Banana 2.1，主打广告与电商场景中人物与商品的一致性。
 
 FLUX 3.1 的近实时生成速度与大幅降价策略，直接瞄准高并发创意生产场景，有望推动电商、零售等行业的大批量内容生成效率。其开放 API 与具有竞争力的定价，可能加剧图像生成市场的竞争，进一步压缩中小型服务商的生存空间，并加速 AI 图像工具在商业广告中的普及。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>谷歌开源 MedGemma 2 医疗模型 支持手机离线运行</title><link>https://todayforai.com/en/story/story-0c92055b-6fa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c92055b-6fa</guid>
+<pubDate>Fri, 04 Dec 2026 16:19:25 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布开源医疗模型 MedGemma 2，基于 Gemma 4 构建，提供 26B MoE 和 E4B 两个版本，其中 E4B 版本可在手机、平板和笔记本上完全离线运行。该模型面向病历检索、临床评分计算和指南引用等场景，强调输出需在临床监督下使用，不替代医生诊断。谷歌透露，MedGemma 系列累计下载已超 1000 万次，衍生模型与应用逾 1000 个。
+
+MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR 或 SQL 查询病历，并输出沙箱执行的 Python 完成临床计算，答案附带指南或 PubMed 原文引用。26B MoE 版本推理时仅激活 40 亿参数，单张 80GB GPU 即可部署，在 AgentEHR 病历基准上 F1 接近 Gemma 4 的三倍。E4B 版本针对手机与笔记本优化，可在诊疗现场完全离线运行，降低医疗数据外传的隐私风险。
+
+该模型将医疗 AI 能力从云端下沉到端侧设备，对隐私敏感场景与资源受限环境具有直接价值。谷歌明确其非医疗设备，开发者须自行取得监管批准并承担结果责任。开源策略有望加速医疗 AI 在基层医疗、移动诊疗等场景的落地，推动行业生态发展。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Google Research, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
