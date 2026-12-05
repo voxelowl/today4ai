@@ -31,6 +31,15 @@
 <category>Kimi</category>
 <category>推理成本</category>
 </item>
+<item><title>OpenAI Releases mcpfs to Mount MCP Servers as Read-Only Filesystems</title><link>https://github.com/openai/mcpfs</link><guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
+<pubDate>Sat, 05 Dec 2026 21:06:08 +0800</pubDate>
+<description>&lt;p&gt;OpenAI has released mcpfs, a developer demo that exposes one or more MCP servers as a read-only filesystem, mountable locally via Linux FUSE or served to a Linux guest over vhost-user virtio-fs. Users can open resource and skill files with standard Unix tools and invoke each mounted tool as a shell command with named options or JSON input. The project is explicitly not production ready and should only be used with trusted MCP servers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 开源 mcpfs 将 MCP 服务挂载为只读文件系统&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把 MCP 工具生态映射进文件系统抽象，为智能体工具调用提供了新的系统级集成路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://github.com/openai/mcpfs">Hacker News AI</source>
+<category>MCP</category>
+<category>OpenAI</category>
+<category>文件系统</category>
+<category>开发者工具</category>
+</item>
 <item><title>Rust Post-Quantum Secure Boot Bootloader Targets ESP32 and Pico 2</title><link>https://github.com/microtun/microtun-boot</link><guid isPermaLink="true">https://github.com/microtun/microtun-boot</guid>
 <pubDate>Sat, 05 Dec 2026 20:50:49 +0800</pubDate>
 <description>&lt;p&gt;microtun boot is an experimental Rust secure-boot bootloader that reuses MCUboot&amp;#x27;s on-flash image formats but authenticates firmware with a post-quantum FN-DSA-512 signature (pre-standard FIPS 206 draft), refusing to boot any image that fails verification. It supports swap, overwrite-only and direct-XIP upgrade strategies plus anti-rollback policy across ESP32-C3/C5/C6, RP2350 Pico 2 and QEMU test targets. The project is explicitly a prototype, and neither imgtool nor stock MCUboot can sign or verify its images.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Rust 编写的后量子安全启动引导器支持 ESP32 与 Pico 2&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把后量子签名落到资源受限 MCU 的安全启动链上，是嵌入式与密码学交叉的少见开源实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
@@ -216,9 +225,9 @@
 <category>视频生成</category>
 <category>开源</category>
 </item>
-<item><title>Japanese Artist Floods Data Black Market with 600M AI Fakes</title><link>https://www.ithome.com/1/037/468.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/468.htm</guid>
+<item><title>日本艺术家用 6 亿条 AI 假数据污染黑市</title><link>https://www.ithome.com/1/037/468.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/468.htm</guid>
 <pubDate>Sat, 05 Dec 2026 16:07:08 +0800</pubDate>
-<description>&lt;p&gt;Japanese media artist Sogen Handa generated 600 million fake personal records with AI and seeded them on a deliberately vulnerable WordPress honeypot to lure hackers, aiming to dilute the credibility of stolen data sold on underground markets. The project also plans real-time visualization of global attack traffic and will be exhibited in Yokohama in January 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;日本艺术家用 6 亿条 AI 假数据污染黑市&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以艺术化蜜罐主动污染数据黑市，为 AI 数据投毒与隐私防护提供了少见的新思路。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;日本媒体艺术家半田壮玄用 AI 生成 6 亿条虚构个人信息，投放到一个故意留有漏洞的 WordPress 蜜罐网站，诱使黑客窃取，借此稀释地下数据交易市场的真实性。该作品还计划实时可视化全球攻击来源，2027 年 1 月在横滨展出。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以艺术化蜜罐主动污染数据黑市，为 AI 数据投毒与隐私防护提供了少见的新思路。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/468.htm">IT之家 · IT业界</source>
 <category>数据安全</category>
 <category>AI 生成数据</category>
@@ -260,15 +269,6 @@
 <category>Anthropic</category>
 <category>AI 监管</category>
 <category>算力</category>
-</item>
-<item><title>浙江司法厅联合千问办公上线法问法律智能体</title><link>https://www.ithome.com/1/037/444.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/444.htm</guid>
-<pubDate>Sat, 05 Dec 2026 15:10:38 +0800</pubDate>
-<description>&lt;p&gt;浙江省司法厅联合阿里云千问办公团队打造的“法问”法律服务智能体正式上线，依托千问大模型与省级法治知识中心，面向公众、企业、法律服务人员和政府部门提供四端差异化服务。企业端、法律服务人员端与政府部门端将于12月底前陆续上线，官方规划2027年达到行业中等专业水平、2028年达到资深法律人研判水平。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是政务垂直领域智能体落地的典型案例，展示了角色化多端架构与明确的能力演进路线图。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/444.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>法律服务</category>
-<category>阿里云</category>
-<category>政务AI</category>
 </item>
 </channel>
 </rss>
