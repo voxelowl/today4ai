@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 05 Dec 2026 15:16:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 05 Dec 2026 17:19:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
 <pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
@@ -35,6 +35,14 @@ M4 发布时为闭源权重，官方承诺在完成内部与第三方安全评�
 
 这一营收预警在潜在 IPO 前放大了市场对 OpenAI 商业化能力的疑虑，并直接引发科技股抛售。分析认为，OpenAI 增长放缓可能拖累整个 AI 赛道的估值逻辑，尤其是在其与 Anthropic 等竞争对手的角逐中增添变数。公司预计今年将烧掉约 450 亿美元现金，如何平衡巨额算力投入与营收增长，将成为其上市前最严峻的考验。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder, TechCrunch AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 披露 Claude 训练算力低于 1e26 FLOPs</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
+<pubDate>Sat, 05 Dec 2026 17:19:34 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 联合创始人 Sam McCandlish 首次披露，今年发布的大多数 Claude 模型训练算力均低于 10²⁶ FLOPs，部分前沿模型甚至明显更低。这一数据远低于外界对前沿大模型算力投入的普遍预期，引发行业对模型训练成本与算力门槛的重新审视。
+
+根据披露信息，按 GB300 每小时 4 美元、预训练与强化学习算力 60/40 拆分估算，单次训练成本约 1.57 亿美元，其中 76% 花在强化学习上。Anthropic 认为，近期 AI 能力提升更多来自算法改进而非算力堆叠，算力已不再是能力前沿的准确代理指标。基于此，公司主张将监管门槛从 10²⁶ 下调至 10²⁵ FLOPs，并承认自身训练效率较高、受该门槛影响更大。
+
+这一披露对 AI 行业具有多重意义。首先，它挑战了“算力即能力”的线性思维，强调算法创新与强化学习效率的重要性。其次，若监管门槛随之下调，将影响未来大模型研发的合规成本与竞争格局。Anthropic 的坦诚也可能推动更多公司披露训练细节，促进 AI 治理的透明化。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
+</item>
 <item><title>亚马逊开源 1.1 万亿参数 Ergo 登顶美国开放权重模型</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Sat, 05 Dec 2026 06:38:51 +0800</pubDate>
 <description>&lt;p&gt;亚马逊在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，以 1.1 万亿总参数、每 token 仅激活 550 亿的稀疏 MoE 架构，在多项编程与智能体基准上登顶美国开放权重模型榜首。据 Artificial Analysis 智能指数，Ergo 得分 38，领先美国同类开源模型 7 分，并与闭源 GPT-6.1 Terra 持平；在 DeepSWE 上得分 74.2，仅次于月之暗面 Kimi K3.1 Pro 的 77.9，但领先 Claude Opus 5.5 与 GPT-6 Astra。
@@ -63,21 +71,13 @@ MedGemma 2 新增原生医疗工具调用与 grounding 能力，可生成 FHIR �
 <pubDate>Sat, 05 Dec 2026 08:00:51 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 首席科学官卡普兰公开 Claude 历代预训练损失曲线，回应 OpenAI 提出的以预训练损失作为行业速度上限的倡议。他指出，大规模强化学习可在损失不变的情况下大幅提升能力，Claude 3.5/3.6/3.7 Sonnet 损失几乎相同但内部 AECI 评分从 130 升至 140，GPT-4.5 损失更低却弱于 o3，单一指标还会因古德哈特定律被操纵。他主张改用 ECI 等训练后能力基准并结合独立监测。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 披露 Claude 训练算力低于 1e26 FLOPs</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
-<pubDate>Sat, 05 Dec 2026 15:16:41 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 联合创始人 Sam McCandlish 首次披露，今年发布的大多数 Claude 模型训练算力均低于 10²⁶ FLOPs，部分前沿模型甚至明显更低。这一数据远低于外界对前沿大模型算力投入的普遍预期，引发行业对模型训练成本与算力门槛的重新审视。
+<item><title>面壁智能开源 MiniCPM5 端侧模型 15B 总参仅激活 2.5B</title><link>https://todayforai.com/en/story/story-c95b11d1-4a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c95b11d1-4a5</guid>
+<pubDate>Sat, 05 Dec 2026 15:43:14 +0800</pubDate>
+<description>&lt;p&gt;面壁智能联合清华 NLP 实验室（OpenBMB）正式发布并开源原生端侧智能体基座 MiniCPM5-15B-A2.5B。该模型采用稀疏混合专家（MoE）架构，总参数 15B，但每 Token 仅激活约 2.5B 参数，专为手机、PC 等端侧设备本地运行设计。其最大亮点在于推理能力的大幅跃升：在 CMO 2026 决赛中获官方金牌认定（123/126 分），IMO 2026 自测得分 32 分，超过金牌线 3 分，成为首个达到 IMO 金牌水准的端侧模型；在 IMO-ProofBench 上更以 64.1 分远超同表最高 35.8 分。
 
-根据披露信息，按 GB300 每小时 4 美元、预训练与强化学习算力 60/40 拆分估算，单次训练成本约 1.57 亿美元，其中 76% 花在强化学习上。Anthropic 认为，近期 AI 能力提升更多来自算法改进而非算力堆叠，算力已不再是能力前沿的准确代理指标。基于此，公司主张将监管门槛从 10²⁶ 下调至 10²⁵ FLOPs，并承认自身训练效率较高、受该门槛影响更大。
+多方信源交叉验证了其高效能与低门槛。Artificial Analysis 智能指数显示，该模型以 11 分位列激活参数低于 4B 的开源权重模型榜首，得分超过激活参数多出约 91% 的 Meta Muse Glimmer 30B（6 分），并在惩罚幻觉的 AA-Omniscience 上以 -2 分领先 Qwen3.8 27B 与 K2 Horizon MoVA 36B A4B。工程落地方面，模型可直接接入 Claude Code、Codex、Opencode 等主流智能体框架，在 iPhone 18 Pro Max 上实测解码速度达 52 tokens/s，日常运行内存占用仅约 3 GB。
 
-这一披露对 AI 行业具有多重意义。首先，它挑战了“算力即能力”的线性思维，强调算法创新与强化学习效率的重要性。其次，若监管门槛随之下调，将影响未来大模型研发的合规成本与竞争格局。Anthropic 的坦诚也可能推动更多公司披露训练细节，促进 AI 治理的透明化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Black Forest Labs 发布 FLUX 3.1 图像模型 3 秒生成</title><link>https://todayforai.com/en/story/story-bb6bfd77-5a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb6bfd77-5a8</guid>
-<pubDate>Sat, 05 Dec 2026 01:56:52 +0800</pubDate>
-<description>&lt;p&gt;Black Forest Labs 正式发布 FLUX 3.1 Image 模型，实现 1 兆像素图像生成或编辑仅需 3 秒的突破性速度，最高支持 16 兆像素输出且耗时低于 15 秒。该模型提供 Quality 与 Fast 两种模式，定价分别为每千张 30 美元和 15 美元，较前代最高降价 69%，即日起在 Image Studio 与 BFL API 上线。
-
-综合多方信源，FLUX 3.1 在 Artificial Analysis 的文生图与图像编辑榜单上均跃升 14 位，分别位列第 7 和第 8，成为 OpenAI 与微软之外排名最高的图像模型，编辑场景更超越 Seedream 5.5 与 Nano Banana 2.1。技术层面，模型强化了多参考图一致性与像素级精准编辑，支持遮罩编辑、精确色值与边界框定位，官方称画质领先 Nano Banana 2.1，主打广告与电商场景中人物与商品的一致性。
-
-FLUX 3.1 的近实时生成速度与大幅降价策略，直接瞄准高并发创意生产场景，有望推动电商、零售等行业的大批量内容生成效率。其开放 API 与具有竞争力的定价，可能加剧图像生成市场的竞争，进一步压缩中小型服务商的生存空间，并加速 AI 图像工具在商业广告中的普及。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
+这一发布标志着端侧模型从“能用”迈向“高能”，首次将奥数金牌级推理能力压缩至手机可承载的规模。对于开发者而言，本地化数学证明、工具调用与智能体应用将具备现实可行性，减少对云端算力的依赖；对于行业格局，面壁智能在稀疏架构与端侧优化上的突破，进一步加剧了…&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 量子位官网, Artificial Analysis, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
