@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:22:40 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 04:59:58 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 与 Anthropic 联合披露模型发现加密算法底层数学缺陷</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
 <pubDate>Sun, 06 Dec 2026 04:04:56 +0800</pubDate>
@@ -19,6 +19,14 @@
 
 行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 与 Anthropic 联合披露未发布模型发现密码学漏洞</title><link>https://todayforai.com/en/story/story-903d344f-556</link><guid isPermaLink="true">https://todayforai.com/en/story/story-903d344f-556</guid>
+<pubDate>Sun, 06 Dec 2026 04:59:58 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，披露两家尚未发布的模型在互联网底层密码学数学基础中发现了长期存在的弱点，并已私下向美国政府通报。此举直接推动美国国家安全局（NSA）于 12 月 2 日要求国家安全系统立即加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年。
+
+据安全专家 Bruce Schneier 引述可靠信源，此次被攻破的是 ECC P-256 椭圆曲线算法，而 RSA-2048 及 NIST 后量子标准均未受影响。联合声明未公布具体算法与方法，但强调相关进展不构成对现有加密体系的即时广泛威胁，同时呼吁加快数字基础设施升级，并在不阻碍正当研究的前提下为前沿能力设定节奏。亚马逊、谷歌、微软等科技巨头也参与了简短声明。
+
+事件凸显 AI 能力评估与密码学安全治理正进入政策协同阶段。前沿模型展现出发现基础数学弱点的能力，迫使国家安全机构与科技公司加速向后量子密码迁移，同时引发对 AI 安全边界与研究伦理的新一轮讨论。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 与 OpenAI 共商模型能力预警阈值</title><link>https://todayforai.com/en/story/story-df3fb10e-60d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df3fb10e-60d</guid>
 <pubDate>Sat, 05 Dec 2026 21:32:45 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 联合创始人兼首席科学官 Jared Kaplan 首次公开了公司内部的预训练损失曲线，覆盖从 Claude 1 到三个未发布内部模型，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。此举是对 OpenAI 首席科学家 Jakub Pachocki 此前发布同类数据的直接回应，两家竞争对手正就如何界定模型能力增长过快展开讨论，核心议题是是否应为预训练损失等指标设定“共同上限”，在监控能力达标前不越线。
@@ -34,14 +42,6 @@
 M4 的核心创新在于硬件感知的模型-系统协同设计。MSA2 稀疏注意力机制在全部 68 层注意力中提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史留在 SSD、仅按需调入 HBM，大幅降低显存需求。在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s，优于 GB300 小模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，缓存折扣高达 94%，单任务中位成本仅 0.35 美元。
 
 M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Arena WebDev 开源第一。官方称其在编程、芯片设计、金融商业、3D 建模与电脑操作等任务上处于中外开源模型智能前沿，但承认与海外最强模型仍有明显差距。权重计划在完成安全评估后开源，M4.1 已在研发中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Marktechpost (@Marktechpost), Hacker News AI, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代, OpenCode (@opencode)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 联合回应密码学新进展</title><link>https://todayforai.com/en/story/story-903d344f-556</link><guid isPermaLink="true">https://todayforai.com/en/story/story-903d344f-556</guid>
-<pubDate>Sun, 06 Dec 2026 04:22:40 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，回应近期密码学领域的研究进展。该研究已引发美国联邦安全机构警觉，但两家公司明确表示，相关突破不构成对现有加密体系的即时威胁。声明强调，应加快数字基础设施升级，并在不阻碍正当研究的前提下为前沿能力设定发展节奏。
-
-综合多方信源，此次联合声明由 OpenAI、Anthropic 牵头，并获亚马逊、谷歌、微软等科技巨头联署。声明核心在于区分“减缓正当研究”与“为前沿设节奏”两种政策取向，呼吁在保障安全的同时保持研究开放性。尽管具体技术细节尚未披露，但 NSA 等机构已表态称相关进展不构成即时广泛威胁，同时敦促尽快升级数字基础设施。
-
-这一事件标志着 AI 能力评估与密码学安全治理正进入政策协同阶段。前沿实验室与科技巨头联合发声，既是对监管关切的主动回应，也试图为后续技术发展设定行业基调。在 AI 安全与密码学交叉领域，如何平衡创新与风险，将成为未来政策博弈的关键。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
 <item><title>英伟达延迟提交季报 自曝调查黄仁勋涉华关系</title><link>https://todayforai.com/en/story/story-6c14898c-190</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c14898c-190</guid>
 <pubDate>Sat, 05 Dec 2026 09:29:08 +0800</pubDate>
