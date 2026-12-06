@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 12:14:48 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 13:37:01 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>alphaXiv Curates Top 100 AI Papers Ahead of NeurIPS 2026</title><link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</link><guid isPermaLink="true">https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</guid>
+<pubDate>Sun, 06 Dec 2026 13:37:01 +0800</pubDate>
+<description>&lt;p&gt;The alphaXiv team, together with Latent Space, released a curated index of 100 notable 2026 AI papers ahead of NeurIPS, combining platform readership data with researcher interviews. Multiple guests independently picked Recursive Language Models as their top read, and the companion site lets readers filter by topics such as agent memory or GPU kernels and compare citation counts against social buzz.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;alphaXiv 盘点 2026 年度百篇必读 AI 论文&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供一份可检索的年度论文阅读清单，并透露研究者对递归语言模型等方向的集体偏好。&lt;/p&gt;&lt;p&gt;Latent Space · llm · signal 42/100&lt;/p&gt;</description>
+<source url="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">Latent Space</source>
+<category>论文盘点</category>
+<category>NeurIPS</category>
+<category>alphaXiv</category>
+<category>递归语言模型</category>
+</item>
+<item><title>Carozerra Revives Pioneer Head Unit Animations via Open Source</title><link>https://github.com/youxufkhan/carozerra</link><guid isPermaLink="true">https://github.com/youxufkhan/carozerra</guid>
+<pubDate>Sun, 06 Dec 2026 13:08:43 +0800</pubDate>
+<description>&lt;p&gt;Carozerra reverse-engineers the legacy .lkd animation format used by old Pioneer head units, revealing it as a 20-byte header wrapping a gzip-compressed TAR containing a 24-bit BMP sliced into 60 frames of 256x64. It ships a web and Linux desktop player with working stereo controls, runnable in-browser with no install.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源工具 Carozerra 复活 Pioneer 车载动画格式&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对复古硬件格式的完整逆向与开源复现，具备明确技术细节与可运行成果。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://github.com/youxufkhan/carozerra">Hacker News AI</source>
+<category>逆向工程</category>
+<category>开源项目</category>
+<category>复古硬件</category>
+</item>
 <item><title>Microsoft Paper Finds Minimal Harness Boosts Frontier Agent Performance at Lower Cost</title><link>https://x.com/rohanpaul_ai/status/2129429322507436078</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129429322507436078</guid>
 <pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
 <description>&lt;p&gt;A new Microsoft paper introduces Freehand, a minimal agent harness with a single bash tool, model-editable chat history, and token/cost/time metering, using a roughly 200-word prompt that prescribes no workflow. Across 11 settings in 5 domains, Freehand beat each model&amp;#x27;s own first-party harness every time, averaging 5.1 points higher at 49% lower cost, while first-party harnesses won by 5.1 to 6.7 points on lower-tier models. The takeaway: strip frontier agents down to a shell with editable memory and cost feedback, but keep heavier presets for weaker models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软新论文发现极简外壳让前沿智能体更省更强&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用系统性对比给出反直觉结论，直接指导智能体外壳设计取舍，对构建 agent 的开发者有高实操价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
@@ -11,6 +28,15 @@
 <category>微软</category>
 <category>论文</category>
 <category>成本优化</category>
+</item>
+<item><title>MSRA Open-Sources Freehand Agent Harness Cutting Costs 49%</title><link>https://www.qbitai.com/2026/12/515599.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
+<pubDate>Sun, 06 Dec 2026 12:13:24 +0800</pubDate>
+<description>&lt;p&gt;Microsoft Research Asia, with Xi&amp;#x27;an Jiaotong University, Zhejiang University and Fudan University, released Freehand, an open-source agent harness that replaces multi-thousand-word system prompts and dozens of bespoke tools with a ~200-word runtime brief, a single configurable-timeout bash tool, and a model-editable local memory file. Across five domain benchmarks and three frontier models, Freehand scored 5.1% higher on average than the official Codex, Claude Code and Gemini CLI harnesses while cutting per-task cost by 49%, and posted the fastest average speed in same-machine reruns. It is open-sourced on GitHub under MIT and published on PyPI.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MSRA 开源 Freehand 智能体框架 成本降 49%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极简脚手架反超三大厂官方 Harness，同时给出降本 49% 的量化证据，对智能体框架设计有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 84/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/515599.html">量子位官网</source>
+<category>智能体</category>
+<category>开源框架</category>
+<category>微软亚洲研究院</category>
+<category>Agent Harness</category>
 </item>
 <item><title>Xuxiang Tech Debuts Four AI Compute Devices Spanning Edge to Cloud</title><link>https://www.ithome.com/1/037/649.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/649.htm</guid>
 <pubDate>Sun, 06 Dec 2026 12:12:49 +0800</pubDate>
@@ -173,27 +199,27 @@
 <category>基座大模型</category>
 <category>产学研</category>
 </item>
-<item><title>Developer Uses Claude to Pilot a $100 Drone Autonomously</title><link>https://oleksgorpynich.com/blog/claude-drone</link><guid isPermaLink="true">https://oleksgorpynich.com/blog/claude-drone</guid>
+<item><title>开发者用 Claude 操控 100 美元无人机自主飞行</title><link>https://oleksgorpynich.com/blog/claude-drone</link><guid isPermaLink="true">https://oleksgorpynich.com/blog/claude-drone</guid>
 <pubDate>Sun, 06 Dec 2026 07:13:03 +0800</pubDate>
-<description>&lt;p&gt;A developer wired Claude into the control loop of a sub-$100 drone to build an autonomous agent prototype, validating inference on a local Mac or an onboard Jetson. Framed as a proof of concept, the project highlights search-and-rescue, delivery and irrigation use cases while urging a balanced view of autonomous drone risk.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开发者用 Claude 操控 100 美元无人机自主飞行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了 LLM 智能体与低成本具身硬件结合的实操路径，对关注 agent 落地与边缘推理的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一位开发者以 100 美元级小型无人机为载体，将 Claude 接入飞控回路，构建出可自主执行指令的智能体原型，并验证了在本地 Mac 或机载 Jetson 上运行推理的可行路径。作者将其定位为概念验证，重点展望搜救、自主配送与农业灌溉等真实场景，同时呼吁理性看待自主无人机的风险与潜力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了 LLM 智能体与低成本具身硬件结合的实操路径，对关注 agent 落地与边缘推理的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 42/100&lt;/p&gt;</description>
 <source url="https://oleksgorpynich.com/blog/claude-drone">Hacker News AI</source>
 <category>智能体</category>
 <category>具身智能</category>
 <category>边缘推理</category>
 <category>Claude</category>
 </item>
-<item><title>OpenAI Annualized Revenue Hits $50B but Growth Falls Short</title><link>https://www.ithome.com/1/037/563.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/563.htm</guid>
+<item><title>OpenAI 年化营收约 500 亿美元增长未达预期</title><link>https://www.ithome.com/1/037/563.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/563.htm</guid>
 <pubDate>Sun, 06 Dec 2026 06:50:58 +0800</pubDate>
-<description>&lt;p&gt;OpenAI&amp;#x27;s annualized revenue reached roughly $50 billion by end of November, essentially flat versus two months earlier, signaling quarterly growth below internal expectations, per WSJ sources. The new flagship model launched November 17 did not immediately lift revenue, a billing glitch wrongly discounted existing users, and the company faces heavy debt and data-center commitments ahead of any IPO.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 年化营收约 500 亿美元增长未达预期&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司营收增速放缓是判断行业景气度与商业化节奏的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;据《华尔街日报》消息人士透露，截至 11 月底 OpenAI 年化营收约 500 亿美元，与两个月前基本持平，意味着本季度增长未达预期。11 月 17 日发布的新旗舰模型未能立即拉动营收，叠加计费故障导致老用户被错误减免费用，公司还面临上市前高额债务与数据中心资金承诺的压力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司营收增速放缓是判断行业景气度与商业化节奏的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/563.htm">IT之家 · IT业界</source>
 <category>OpenAI</category>
 <category>营收</category>
 <category>商业化</category>
 <category>融资</category>
 </item>
-<item><title>FBI Warns Hackers Use AI Agents to Automate Government Network Intrusions</title><link>https://x.com/rohanpaul_ai/status/2129347254423306708</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129347254423306708</guid>
+<item><title>FBI 警告黑客用 AI 智能体自动化入侵政府网络</title><link>https://x.com/rohanpaul_ai/status/2129347254423306708</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129347254423306708</guid>
 <pubDate>Sun, 06 Dec 2026 06:48:41 +0800</pubDate>
-<description>&lt;p&gt;The FBI warned that since at least October 2026, hackers have used AI agents such as ARTEX to run end-to-end automated intrusions against government, police and infrastructure networks, spanning subdomain discovery, browser-based login testing, password spraying, service-account and API-token hijacking, and chaining misconfigurations into admin control. The speed leaves traces like accounts created seconds apart, sub-second write/delete operations and \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;FBI 警告黑客用 AI 智能体自动化入侵政府网络&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是官方首次点名 AI 智能体被用于全流程自动化攻击关键基础设施，对安全与智能体从业者具有直接警示价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;FBI 警告称，至少自 2026 年 10 月起，黑客利用 ARTEX 等 AI 智能体对政府、警察与基础设施网络发起端到端自动化入侵，覆盖子域名发现、浏览器登录测试、密码喷洒、服务账号与 API 令牌劫持，以及将配置错误串联为管理员权限。其高速操作留下账号秒级创建、亚秒级写入删除及 user-agent 含 &amp;quot;artex&amp;quot; 等痕迹，但攻击者可伪造这些特征。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是官方首次点名 AI 智能体被用于全流程自动化攻击关键基础设施，对安全与智能体从业者具有直接警示价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 74/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2129347254423306708">Rohan Paul (@rohanpaul_ai)</source>
 <category>AI 安全</category>
 <category>智能体</category>
@@ -243,33 +269,6 @@
 <category>软件工程</category>
 <category>Anthropic</category>
 <category>智能体</category>
-</item>
-<item><title>巴西法院责令谷歌关闭 14 个 AI 假医生频道</title><link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link><guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
-<pubDate>Sun, 06 Dec 2026 05:20:56 +0800</pubDate>
-<description>&lt;p&gt;圣保罗法官裁定谷歌须关闭 14 个 YouTube 频道，这些频道用 AI 虚构的医生向巴西老年观众推销疗法。最有力的风险证据来自观众自述：有人在观看后自行停用了药物。报道指出，这类内容披着 AI 披露标签、以近 30 万播放量触达普通用户，平台下架难以逆转已经发生的用药改变。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生成内容造成现实健康伤害并进入司法裁决的典型案例，对平台治理与内容审核有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/">Hacker News AI</source>
-<category>AI 治理</category>
-<category>内容审核</category>
-<category>深度伪造</category>
-<category>医疗健康</category>
-</item>
-<item><title>传闻称椭圆曲线密钥安全强度降至 N/3 比特</title><link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link><guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
-<pubDate>Sun, 06 Dec 2026 04:59:58 +0800</pubDate>
-<description>&lt;p&gt;近期关于密码学进展的传闻逐渐具体化，有说法称新算法将 N 比特椭圆曲线密钥的安全强度从 N/2 比特降至 N/3 比特，而 RSA 不受影响。若属实，256 比特 ECC 的实际安全强度将从 128 比特降至约 85 比特，384 比特密钥才能恢复原有安全水平。目前该说法仍属未经证实的推测，尚无公开论文或可验证证据。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;密码学安全强度若真出现代际下滑，将直接冲击 AI 基础设施的传输与存储安全，值得持续关注但需谨慎对待未证实传闻。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">Hacker News AI</source>
-<category>密码学</category>
-<category>椭圆曲线</category>
-<category>安全</category>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露未发布模型发现密码学漏洞</title><link>https://x.com/rohanpaul_ai/status/2129319895892627855</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129319895892627855</guid>
-<pubDate>Sun, 06 Dec 2026 04:59:58 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 发布联合声明，称两家尚未发布的模型在互联网底层密码学数学基础中发现了长期存在的弱点，并已私下向美国政府披露。此事直接推动 NSA 于 12 月 2 日要求国家安全系统立即加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年。声明未公布具体算法，但据 Schneier 引述可靠信源，ECC P-256 已被攻破，而 RSA-2048 未受影响，NIST 后量子标准亦不受波及。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次被指发现真实密码学弱点并触发国家级安全迁移，是 AI 安全与基础设施领域的标志性事件。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2129319895892627855">Rohan Paul (@rohanpaul_ai)</source>
-<category>AI 安全</category>
-<category>密码学</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>后量子迁移</category>
 </item>
 </channel>
 </rss>

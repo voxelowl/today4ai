@@ -19,13 +19,21 @@ Kaplan 同时讨论了以预训练损失作为前沿能力节奏度量的优劣�
 
 Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不可直接横向比较，但为观察前沿模型能力演进节奏提供了新的公开参照。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，这场关于“是否给损失设上限”的争论，可能推动行业形成更透明、更负责任的前沿模型开发规范。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
+<item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
+<pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
+<description>&lt;p&gt;微软亚洲研究院联合多所高校开源了极简智能体外壳 FreeHand，通过大幅削减预设提示与工具集，让前沿模型自主决策，在多个基准测试中实现平均得分提升 5.1 分、成本降低 49% 的突破。
+
+FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运行说明、一个可自设超时的 bash 工具和模型可自行编辑的本地记忆文件，替代了传统外壳数千词的系统提示词与数十个专用工具。在五个领域、三个前沿模型家族的 11 个设置中，FreeHand 全面超越 Codex、Claude Code、Gemini CLI 等官方外壳，且运行速度最快，其他外壳耗时多出 17% 至 62%。但研究也发现，对于较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
+
+这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax M4 追平 Kimi K3.1 Pro 任务成本降逾五成</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
 <pubDate>Sat, 05 Dec 2026 21:10:04 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 发布旗舰开源权重多模态模型 M4，总参数 2.74 万亿、每 token 激活 660 亿，支持 100 万 token 上下文。在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分跃升 28 分，追平 Kimi K3.1 Pro；单任务成本仅 1.74 美元，不到后者 3.68 美元的一半，性价比成为核心卖点。
 
 技术层面，M4 在全部 68 层注意力中采用 MSA2 稀疏注意力，通过提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史卸载至 SSD、按需调入 HBM，大幅降低显存依赖，在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s。终端任务能力提升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，权重将在安全评估后开源。
 
-M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与成本的双重比拼。其硬件感知的协同设计使模型在国产芯片上高效运行，为受限算力下的持续扩展强化学习提供了新路径。官方同时承认与海外最强模型仍有差距，并确认 M4.1 已在研发中，计划进一步扩大强化学习规模。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI, MiniMax 官方发布, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
+M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与成本的双重比拼。其硬件感知的协同设计使模型在国产芯片上高效运行，为受限算力下的持续扩展强化学习提供了新路径。官方同时承认与海外最强模型仍有差距，并确认 M4.1 已在研发中，计划进一步扩大强化学习规模。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI, MiniMax 官方发布, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 年化营收停滞 500 亿美元引发科技股抛售</title><link>https://todayforai.com/en/story/story-77a6383a-98a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-77a6383a-98a</guid>
 <pubDate>Sun, 06 Dec 2026 06:50:58 +0800</pubDate>
@@ -54,14 +62,6 @@ M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与�
 <item><title>OpenCode 推出 Tinsel Alpha 小模型 支持 100 万上下文</title><link>https://todayforai.com/en/story/story-98e9c1b4-0c5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-98e9c1b4-0c5</guid>
 <pubDate>Sat, 05 Dec 2026 11:53:26 +0800</pubDate>
 <description>&lt;p&gt;OpenCode 宣布 Tinsel Alpha 限时免费开放，该小模型面向高并发编程与工具调用场景，支持 100 万 token 上下文与多模态输入，并承诺不使用用户数据训练。目前仅在部分区域提供。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode)&lt;/p&gt;</description>
-</item>
-<item><title>微软极简外壳 FreeHand 让前沿智能体成本降 49% 提速 17%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
-<pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
-<description>&lt;p&gt;微软研究院一篇新论文提出极简智能体外壳 FreeHand，通过剥离主流外壳的预设提示、工具集、超时与记忆压缩策略，将决策权完全交还给前沿模型，在五个领域、三个前沿模型家族的 11 个设置中全面超越 Codex、Claude Code、Gemini CLI 等第一方外壳，平均得分高 5.1 分，成本降低 49%，运行速度也最快，其他外壳耗时多出 17% 至 62%。
-
-FreeHand 的设计理念源于“苦涩的教训”，即应减少人为先验、充分利用模型自身能力。它仅提供一个 bash 工具、可编辑的对话历史以及 token/成本/时间计量器，提示词约 200 词且不规定工作流，让模型自主决定如何分解任务、使用工具和管理记忆。交叉验证显示，这种极简策略对前沿模型效果显著，但对较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
-
-该研究对智能体生态具有重要启示：随着模型能力提升，传统“重型脚手架”可能成为束缚，开发者应转向更灵活、以成本反馈为核心的轻量级外壳，以充分释放前沿模型的潜力。同时，这也提示工具链提供商需重新思考自身价值定位，从预设流程转向提供可观测性与控制接口。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>亚马逊开源 1.1 万亿参数 Ergo 登顶美国开放权重模型</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Sat, 05 Dec 2026 06:38:51 +0800</pubDate>
