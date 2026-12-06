@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 10:25:51 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 11:03:29 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>ByteDance Flags Gap With Frontier Labs, Bets on Domestic Chips</title><link>https://www.ithome.com/1/037/614.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/614.htm</guid>
+<pubDate>Sun, 06 Dec 2026 11:03:29 +0800</pubDate>
+<description>&lt;p&gt;ByteDance&amp;#x27;s Zhu Wenjia, who leads post-training for its large models, publicly conceded the company is not leading the current AI wave and still trails frontier labs in technical head start, research know-how and resource investment. He said domestic Chinese chips could become key support for large-scale training, noting the open-source Seed-OSS models were pre-trained on domestic chips and that this experience will feed larger training runs on next-generation domestic hardware. Reuters earlier reported ByteDance, Tencent and Alibaba are shifting part of their 2027 Nvidia chip budgets to domestic alternatives.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;字节跳动承认与前沿实验室存在差距 押注国产卡训练&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;字节跳动核心模型负责人罕见公开承认与前沿实验室的差距，并明确国产卡已承担预训练任务，是观察国产算力替代进程的一手信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/037/614.htm">IT之家 · 智能时代</source>
+<category>国产算力</category>
+<category>字节跳动</category>
+<category>大模型训练</category>
+<category>芯片</category>
+</item>
+<item><title>A Simple Rotation and Scale Let LLMs Share Representations</title><link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link><guid isPermaLink="true">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
+<pubDate>Sun, 06 Dec 2026 10:30:00 +0800</pubDate>
+<description>&lt;p&gt;Stanford&amp;#x27;s Hazy Research shows the Platonic Representation Hypothesis is actionable: a single closed-form rotation plus one global scale is enough to transplant a donor LLM&amp;#x27;s hidden state into a recipient model, with no gradient descent. Across 12 base LLMs from eight families (1.5B–27B parameters), swapping in a rotated donor state flips factual recall answers, e.g. turning &amp;#x27;The capital of Germany is&amp;#x27; from Berlin to Paris. The finding suggests representations across models are not merely geometrically similar but partly interchangeable.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;仅需旋转与缩放即可跨模型复用表征&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把表征相似性推进到可互换层面，为跨模型表征复用与模型间对齐提供了极简闭式方法。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Hacker News AI</source>
+<category>表征学习</category>
+<category>大模型</category>
+<category>模型对齐</category>
+<category>柏拉图表征假说</category>
+</item>
 <item><title>Bebox Packs Eight Backend Services into One Process</title><link>https://bebox.run</link><guid isPermaLink="true">https://bebox.run</guid>
 <pubDate>Sun, 06 Dec 2026 10:25:51 +0800</pubDate>
 <description>&lt;p&gt;Bebox is a Show HN open-source project that collapses edge TLS, API gateway, auth, rate limiting, HTTP cache, embedded databases, background queues and polyglot handlers into a single executable configured by one bebox.toml, replacing 8+ networked services with zero-IPC execution. The author claims 539k req/s at 6.2 µs on cache hits and 154 ms hot-swap, though these figures come from the project&amp;#x27;s own page and lack third-party validation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Bebox 把后端八件套塞进单个进程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单进程一体化后端是值得关注的工程架构尝试，但性能数据为自测，需谨慎看待。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -190,18 +208,18 @@
 <category>智能体</category>
 <category>大模型</category>
 </item>
-<item><title>Anthropic Rethinks AI-Native SDLC with Skills and Hooks</title><link>https://x.com/dotey/status/2129327785533444505</link><guid isPermaLink="true">https://x.com/dotey/status/2129327785533444505</guid>
+<item><title>Anthropic 用 Skill 与 Hooks 重构 AI 原生软件生命周期</title><link>https://x.com/dotey/status/2129327785533444505</link><guid isPermaLink="true">https://x.com/dotey/status/2129327785533444505</guid>
 <pubDate>Sun, 06 Dec 2026 05:31:19 +0800</pubDate>
-<description>&lt;p&gt;Baoyu highlights two Anthropic articles on AI-native software development lifecycle practices, arguing that as AI coding slashes build cost, planning, design and testing become the new bottlenecks. Anthropic closes the SDLC into a loop, passing artifacts via docs and a shared codebase, encoding rules in Skills and enforcing them with Hooks at key stages, while humans set direction, review output and gate sensitive operations.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 用 Skill 与 Hooks 重构 AI 原生软件生命周期&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一套可借鉴的 AI 原生研发流程范式，对工程团队落地智能体协作有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;宝玉解读 Anthropic 的两篇 AI 原生软件开发生命周期（SDLC）实践文章，指出 AI 编程让构建成本骤降后，计划、设计、测试成为新瓶颈。Anthropic 将生命周期接成闭环，用文档与共享代码库传递阶段产物，以 Skill 约束 AI 行为、用 Hooks 在关键节点强制校验，人则聚焦定方向、验收与高风险操作把关。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一套可借鉴的 AI 原生研发流程范式，对工程团队落地智能体协作有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2129327785533444505">宝玉 (@dotey)</source>
 <category>AI 原生开发</category>
 <category>软件工程</category>
 <category>Anthropic</category>
 <category>智能体</category>
 </item>
-<item><title>Brazil Court Orders Google to Shut 14 Fake AI Doctor Channels</title><link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link><guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
+<item><title>巴西法院责令谷歌关闭 14 个 AI 假医生频道</title><link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link><guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
 <pubDate>Sun, 06 Dec 2026 05:20:56 +0800</pubDate>
-<description>&lt;p&gt;A São Paulo judge ordered Google to shut down 14 YouTube channels that used AI-generated fictional physicians to pitch cures to older Brazilians. The most telling evidence of harm came from viewers who said they stopped taking medication after watching. The case highlights how AI-disclosed content with hundreds of thousands of views can reach ordinary users, and that takedowns cannot undo medication changes already made.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;巴西法院责令谷歌关闭 14 个 AI 假医生频道&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生成内容造成现实健康伤害并进入司法裁决的典型案例，对平台治理与内容审核有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;圣保罗法官裁定谷歌须关闭 14 个 YouTube 频道，这些频道用 AI 虚构的医生向巴西老年观众推销疗法。最有力的风险证据来自观众自述：有人在观看后自行停用了药物。报道指出，这类内容披着 AI 披露标签、以近 30 万播放量触达普通用户，平台下架难以逆转已经发生的用药改变。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生成内容造成现实健康伤害并进入司法裁决的典型案例，对平台治理与内容审核有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/">Hacker News AI</source>
 <category>AI 治理</category>
 <category>内容审核</category>
@@ -253,25 +271,6 @@
 <category>后量子加密</category>
 <category>OpenAI</category>
 <category>Anthropic</category>
-</item>
-<item><title>微软提出 Freehand 智能体外壳 把决策权交还大模型</title><link>https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/</link><guid isPermaLink="true">https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/</guid>
-<pubDate>Sun, 06 Dec 2026 04:00:14 +0800</pubDate>
-<description>&lt;p&gt;微软与中国多所高校的研究者联合构建了 Freehand，一个把几乎所有决策都交给语言模型的智能体外壳（agent harness）。与 OpenAI Codex、Claude Code、Gemini CLI 类似，Freehand 负责向模型提供上下文、执行其命令并回传结果，但刻意减少框架层的硬编码控制，体现了“苦涩教训”在智能体软件栈上的延伸。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出一种把控制权交还模型的智能体外壳设计思路，对关注 Agent 架构演进的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/">The Decoder</source>
-<category>智能体</category>
-<category>微软</category>
-<category>Agent Harness</category>
-<category>苦涩教训</category>
-</item>
-<item><title>OpenAI 与 Anthropic 发现互联网加密底层数学弱点</title><link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
-<pubDate>Sun, 06 Dec 2026 03:49:32 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 发布联合声明，称两家研究团队在测试未发布模型时，各自独立发现当前互联网加密体系所依赖的底层数学存在弱点，并已第一时间向美国政府披露。两家公司同时确认，它们正是 NSA 12 月 2 日公告中所指的“前沿 SI 公司”；该公告建议加速向后量子密码标准迁移。声明强调，这些弱点一直存在，不影响 NIST 后量子标准，对公众也不构成即时威胁。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿 AI 实验室首次公开承认其模型在密码学数学层面取得突破性发现，并直接触发国家级后量子迁移政策联动，是 AI 安全与基础设施领域的标志性事件。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 88/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge AI</source>
-<category>AI 安全</category>
-<category>后量子密码</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>政策监管</category>
 </item>
 </channel>
 </rss>
