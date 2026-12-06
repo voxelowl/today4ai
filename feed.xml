@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 10:06:47 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 10:25:51 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Bebox Packs Eight Backend Services into One Process</title><link>https://bebox.run</link><guid isPermaLink="true">https://bebox.run</guid>
+<pubDate>Sun, 06 Dec 2026 10:25:51 +0800</pubDate>
+<description>&lt;p&gt;Bebox is a Show HN open-source project that collapses edge TLS, API gateway, auth, rate limiting, HTTP cache, embedded databases, background queues and polyglot handlers into a single executable configured by one bebox.toml, replacing 8+ networked services with zero-IPC execution. The author claims 539k req/s at 6.2 µs on cache hits and 154 ms hot-swap, though these figures come from the project&amp;#x27;s own page and lack third-party validation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Bebox 把后端八件套塞进单个进程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单进程一体化后端是值得关注的工程架构尝试，但性能数据为自测，需谨慎看待。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://bebox.run">Hacker News AI</source>
+<category>开发者工具</category>
+<category>后端架构</category>
+<category>开源项目</category>
+</item>
 <item><title>Meta Paper Finds Model Strength Beats Search Machinery in LLM Program Search</title><link>https://x.com/rohanpaul_ai/status/2129397106360357086</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129397106360357086</guid>
 <pubDate>Sun, 06 Dec 2026 10:06:47 +0800</pubDate>
 <description>&lt;p&gt;A new Meta paper benchmarks 9 models against 7 search methods on 20 tasks in one shared setup and concludes that upgrading the base model beats adding search machinery, with a simple greedy loop proving sufficient. Evolutionary search used up to 4.3x the median tokens and showed no clear advantage at equal cost, while attempts beyond 1,000 tripled cost without clear gains.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 新论文称程序搜索中模型强度比搜索机制更关键&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 LLM 程序搜索的算力预算分配给出可操作的实证结论，直接影响团队在模型与搜索框架间的取舍。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
@@ -200,17 +208,17 @@
 <category>深度伪造</category>
 <category>医疗健康</category>
 </item>
-<item><title>Rumors Suggest Elliptic Curve Key Security Drops to N/3 Bits</title><link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link><guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
+<item><title>传闻称椭圆曲线密钥安全强度降至 N/3 比特</title><link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link><guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
 <pubDate>Sun, 06 Dec 2026 04:59:58 +0800</pubDate>
-<description>&lt;p&gt;Rumors about cryptographic breakthroughs are becoming more specific, with speculation that a new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits while leaving RSA unaffected. If true, 256-bit ECC would drop from 128 bits to roughly 85 bits of security, requiring 384-bit keys to restore the previous level. The claim remains unverified speculation with no public paper or reproducible evidence.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;传闻称椭圆曲线密钥安全强度降至 N/3 比特&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;密码学安全强度若真出现代际下滑，将直接冲击 AI 基础设施的传输与存储安全，值得持续关注但需谨慎对待未证实传闻。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;近期关于密码学进展的传闻逐渐具体化，有说法称新算法将 N 比特椭圆曲线密钥的安全强度从 N/2 比特降至 N/3 比特，而 RSA 不受影响。若属实，256 比特 ECC 的实际安全强度将从 128 比特降至约 85 比特，384 比特密钥才能恢复原有安全水平。目前该说法仍属未经证实的推测，尚无公开论文或可验证证据。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;密码学安全强度若真出现代际下滑，将直接冲击 AI 基础设施的传输与存储安全，值得持续关注但需谨慎对待未证实传闻。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">Hacker News AI</source>
 <category>密码学</category>
 <category>椭圆曲线</category>
 <category>安全</category>
 </item>
-<item><title>OpenAI and Anthropic Say Unreleased Models Found Cryptography Flaws</title><link>https://x.com/rohanpaul_ai/status/2129319895892627855</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129319895892627855</guid>
+<item><title>OpenAI 与 Anthropic 联合披露未发布模型发现密码学漏洞</title><link>https://x.com/rohanpaul_ai/status/2129319895892627855</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129319895892627855</guid>
 <pubDate>Sun, 06 Dec 2026 04:59:58 +0800</pubDate>
-<description>&lt;p&gt;OpenAI and Anthropic issued a joint statement saying their unreleased models uncovered long-standing weaknesses in the mathematics underlying internet cryptography, disclosed privately to the US government. The disclosure triggered an NSA push on December 2 for national security systems to accelerate post-quantum migration, and both labs moved their own migration from several years out to the first half of 2027. The algorithm was not named, but Schneier cites a reliable source saying ECC P-256 is broken while RSA-2048 is unaffected and NIST post-quantum standards remain intact.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 联合披露未发布模型发现密码学漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次被指发现真实密码学弱点并触发国家级安全迁移，是 AI 安全与基础设施领域的标志性事件。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 与 Anthropic 发布联合声明，称两家尚未发布的模型在互联网底层密码学数学基础中发现了长期存在的弱点，并已私下向美国政府披露。此事直接推动 NSA 于 12 月 2 日要求国家安全系统立即加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年。声明未公布具体算法，但据 Schneier 引述可靠信源，ECC P-256 已被攻破，而 RSA-2048 未受影响，NIST 后量子标准亦不受波及。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型首次被指发现真实密码学弱点并触发国家级安全迁移，是 AI 安全与基础设施领域的标志性事件。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2129319895892627855">Rohan Paul (@rohanpaul_ai)</source>
 <category>AI 安全</category>
 <category>密码学</category>
@@ -218,9 +226,9 @@
 <category>Anthropic</category>
 <category>后量子迁移</category>
 </item>
-<item><title>NVIDIA Paper Turns Codex Agent Into Self-Programming 3D Vision Solver</title><link>https://x.com/rohanpaul_ai/status/2129314201411956739</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129314201411956739</guid>
+<item><title>英伟达新论文让 Codex 智能体自主编程攻克 3D 视觉</title><link>https://x.com/rohanpaul_ai/status/2129314201411956739</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129314201411956739</guid>
 <pubDate>Sun, 06 Dec 2026 04:37:21 +0800</pubDate>
-<description>&lt;p&gt;A new NVIDIA paper wraps off-the-shelf vision models as tools for a general coding agent that writes and runs its own program per input and switches strategy when self-checks fail, with no task-specific training. Backed by GPT-6 Astra, it beat the strongest existing method in 15 of 16 benchmark settings by up to 5.8x, while open-weight Kimi K3.1 won only 5 of 16, showing base-model capability matters. The trade-off is minutes instead of seconds per input, suiting hard high-value cases.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达新论文让 Codex 智能体自主编程攻克 3D 视觉&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用通用编码智能体替代固定 3D 视觉流水线，给出可复用的智能体范式与明确的量化增益。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达新论文提出，把现成视觉模型封装为工具交给通用编码智能体，由其在每个输入上自行编写并运行程序、在自检失败时切换策略，无需任何任务专项训练。以 GPT-6 Astra 为底座时，该方法在 16 项基准中的 15 项超越最强现有方法，最高提升 5.8 倍；开源权重 Kimi K3.1 仅赢下 5 项，说明底座模型能力是关键变量。代价是单样本耗时从秒级升至分钟级，更适合高价值难例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用通用编码智能体替代固定 3D 视觉流水线，给出可复用的智能体范式与明确的量化增益。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2129314201411956739">Rohan Paul (@rohanpaul_ai)</source>
 <category>智能体</category>
 <category>3D 视觉</category>
@@ -264,15 +272,6 @@
 <category>OpenAI</category>
 <category>Anthropic</category>
 <category>政策监管</category>
-</item>
-<item><title>YouTube 将纯 AI 音乐排除在订阅分成之外</title><link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
-<pubDate>Sun, 06 Dec 2026 02:51:03 +0800</pubDate>
-<description>&lt;p&gt;YouTube 宣布将“完全由 AI 生成”的音乐排除在订阅收入分成之外，但不会下架这类曲目，同时推出供艺人扫描并申请移除 AI 仿声歌曲的工具。该政策只针对全 AI 生成内容，未涉及广告分成，与 Tidal 上月全面下架 AI 曲目的做法形成对比。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流音乐平台首次以分成规则而非下架方式应对 AI 生成内容，直接影响 AI 音乐创作者与版权生态。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">TechCrunch AI</source>
-<category>AI 音乐</category>
-<category>版权</category>
-<category>YouTube</category>
-<category>平台政策</category>
 </item>
 </channel>
 </rss>
