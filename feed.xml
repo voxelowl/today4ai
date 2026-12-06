@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 07 Dec 2026 00:35:19 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 07 Dec 2026 01:44:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Daily Elliptic Curve Break Speedrun Adds Production Canary Tracking</title><link>https://ecdlp.live/</link><guid isPermaLink="true">https://ecdlp.live/</guid>
+<pubDate>Mon, 07 Dec 2026 01:44:04 +0800</pubDate>
+<description>&lt;p&gt;ecdlp.live launches a daily speedrun and live canary that tracks elliptic-curve discrete-log break progress by Pollard&amp;#x27;s rho operation counts, spanning a 36-bit browser warm-up up to production curves such as Ed25519, secp256k1 and P-256, with each curve mapped to its RFC 9380 hash-to-curve suite. It is a cryptography engineering and security-monitoring effort rather than an AI advance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;椭圆曲线破解速度日榜与生产级金丝雀监控上线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;属于密码学安全监测的开源实践，与 AI 主线关联较弱，但对关注安全基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
+<source url="https://ecdlp.live/">Hacker News AI</source>
+<category>密码学</category>
+<category>椭圆曲线</category>
+<category>安全监测</category>
+<category>开源项目</category>
+</item>
+<item><title>Opsh Launches Terminal AI Assistant for Linux Servers over SSH</title><link>https://opsh.dev/</link><guid isPermaLink="true">https://opsh.dev/</guid>
+<pubDate>Mon, 07 Dec 2026 01:20:26 +0800</pubDate>
+<description>&lt;p&gt;Opsh is a terminal AI assistant for Linux servers that connects over SSH and generates and executes operational commands through a TUI. It ships as a self-contained binary with no Node.js dependency, and users can switch model providers via /models. Commands run with the remote user&amp;#x27;s privileges, so every plan and approval must be reviewed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Opsh 发布终端 AI 助手 通过 SSH 管理 Linux 服务器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向运维场景的 SSH 终端 AI 助手，安装轻量且直接执行命令，对开发者有实用参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 52/100&lt;/p&gt;</description>
+<source url="https://opsh.dev/">Hacker News AI</source>
+<category>开发者工具</category>
+<category>运维</category>
+<category>SSH</category>
+<category>终端助手</category>
+</item>
+<item><title>Gemini API Adds Mid-Conversation System Instruction Updates</title><link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
+<pubDate>Mon, 07 Dec 2026 01:08:35 +0800</pubDate>
+<description>&lt;p&gt;Google has launched a preview of mid-conversation system instruction and tool updates in the Gemini API via its Interactions API, letting developers change rules or tool sets mid-session while keeping the prompt cache intact. The feature targets long-running agents, avoiding full conversation re-reads and cost spikes when instructions change.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini API 支持对话中动态更新系统指令&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向长周期智能体的缓存友好指令更新，直接降低多轮会话的推理成本与延迟。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Hacker News AI</source>
+<category>Gemini API</category>
+<category>智能体</category>
+<category>缓存优化</category>
+<category>Google</category>
+</item>
 <item><title>Cactus Releases Mirage 22 MB On-Device Vision Model</title><link>https://cactuscompute.com/blog/mirage</link><guid isPermaLink="true">https://cactuscompute.com/blog/mirage</guid>
 <pubDate>Mon, 07 Dec 2026 00:35:19 +0800</pubDate>
 <description>&lt;p&gt;Cactus Compute released Mirage, a 51.3M-parameter on-device vision model compressed to roughly 22 MB with 2-bit Cactus Quants, handling scene description, detection, OCR, segmentation, spatial relations and decision-making in a single pass. It runs in 74 ms on a Samsung Galaxy S26 NPU and 107 ms on CPU, with weights published on Hugging Face and a browser-local demo.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cactus 发布 22 MB 端侧视觉模型 Mirage&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把多任务视觉能力压进 22 MB 并给出端侧实测延迟，对手机、机器人与可穿戴开发者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
@@ -193,26 +220,26 @@
 <category>合成数据</category>
 <category>研究工具</category>
 </item>
-<item><title>Colossus 2 Power Capacity to Double to 2.5 GW in 30 Days</title><link>https://www.ithome.com/1/037/720.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/720.htm</guid>
+<item><title>Colossus 2 电力容量 30 天内翻倍至 2.5 吉瓦</title><link>https://www.ithome.com/1/037/720.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/720.htm</guid>
 <pubDate>Sun, 06 Dec 2026 17:39:23 +0800</pubDate>
-<description>&lt;p&gt;Musk said SpaceX&amp;#x27;s Colossus 2 data center will roughly double its IT power capacity within about 30 days, rising from 1,246 MW to around 2.5 GW, widening its lead over Amazon&amp;#x27;s New Carlisle campus and OpenAI&amp;#x27;s Stargate site in Abilene. A TVA grid interconnection added nearly 1 GW, and SpaceX is currently adding about 0.5 GW of compute per month, roughly 220,000 GB300 chips, with plans to exceed 1 GW per month by the end of next year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Colossus 2 电力容量 30 天内翻倍至 2.5 吉瓦&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全球最大 AI 数据中心电力容量翻倍，直接反映前沿算力扩张速度与供电瓶颈。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;马斯克称 SpaceX 旗下 Colossus 2 数据中心的 IT 电力容量将在约 30 天内翻倍，从 1246 兆瓦增至约 2.5 吉瓦，进一步拉大与亚马逊新卡莱尔园区及 OpenAI 星际之门阿比林园区的差距。田纳西河谷管理局并网已额外提供近 1 吉瓦电力，SpaceX 目前每月新增约 0.5 吉瓦算力，约合 22 万颗 GB300 芯片，并计划明年底提升至每月超 1 吉瓦。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全球最大 AI 数据中心电力容量翻倍，直接反映前沿算力扩张速度与供电瓶颈。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/720.htm">IT之家 · IT业界</source>
 <category>算力基础设施</category>
 <category>数据中心</category>
 <category>SpaceX</category>
 <category>马斯克</category>
 </item>
-<item><title>MiniMax H3 Video Model Hits 200 Million Downloads in Four Months</title><link>https://www.ithome.com/1/037/719.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/719.htm</guid>
+<item><title>MiniMax H3 开源 4 个月下载量破 2 亿</title><link>https://www.ithome.com/1/037/719.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/719.htm</guid>
 <pubDate>Sun, 06 Dec 2026 17:37:08 +0800</pubDate>
-<description>&lt;p&gt;MiniMax founder Yan Junjie said at the company&amp;#x27;s Partner Day that its open-weight general video model H3 surpassed 200 million downloads just four months after release, averaging about 26 downloads per second over the past 30 days, with 1,893 derivative repositories and adoption by over 100 universities and labs. He framed next-generation video models as an intelligent visual expression layer that interacts with language models and moves toward real-time, interactive generation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax H3 开源 4 个月下载量破 2 亿&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源视频模型 H3 的下载与生态数据具备客观参考价值，且创始人给出了视频模型定位的技术判断。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;MiniMax 创始人闫俊杰在伙伴日披露，开源通用视频模型 H3 开放权重仅 4 个月累计下载量突破 2 亿次，近 30 天平均约 26 次/秒，并已衍生 1893 个仓库、被 100 多家高校与实验室采用。他提出下一代视频模型将作为智能的视觉表达层，与语言模型交互，走向实时、可交互生成。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源视频模型 H3 的下载与生态数据具备客观参考价值，且创始人给出了视频模型定位的技术判断。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/719.htm">IT之家 · 智能时代</source>
 <category>视频生成</category>
 <category>开源模型</category>
 <category>MiniMax</category>
 </item>
-<item><title>Berkeley Unveils FrontierCS 2 Benchmark to Test Agent Research Skills</title><link>https://bair.berkeley.edu/blog/2026/12/03/fcs2/</link><guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</guid>
+<item><title>伯克利发布 FrontierCS 2 基准 48 项任务检验智能体科研能力</title><link>https://bair.berkeley.edu/blog/2026/12/03/fcs2/</link><guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</guid>
 <pubDate>Sun, 06 Dec 2026 17:03:28 +0800</pubDate>
-<description>&lt;p&gt;A UC Berkeley team released FrontierCS 2, a benchmark of 48 open-ended R&amp;amp;D tasks across 13 computer science domains, each built by deleting a paper&amp;#x27;s key contribution from its repository and asking an agent to rewrite it within five hours and beat the authors&amp;#x27; code. Among 20 evaluated models, Claude Opus 5.5 leads with 28 of 48 tasks (58%), followed by Gemini 4 Carbon and Gemini 4 Argon at 26 each and Claude Sonnet 5.5 at 24, with under one point separating the top three on the capability index.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;伯克利发布 FrontierCS 2 基准 48 项任务检验智能体科研能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该基准以真实论文代码为靶标，把智能体能力评测从刷题推进到可验证的科研复现，是评估自主研发智能体的重要新标尺。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;加州大学伯克利分校团队发布 FrontierCS 2 基准，包含 13 个计算机科学领域的 48 项开放式研发任务，每项任务都从已发表论文的代码库中删除核心贡献，要求智能体在 5 小时内重写并超越原作者代码。评测 20 个模型后，Claude Opus 5.5 以通过 28/48 项任务（58%）居首，Gemini 4 Carbon 与 Argon 各通过 26 项，Claude Sonnet 5.5 通过 24 项，前三名能力指数差距不足 1 分。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该基准以真实论文代码为靶标，把智能体能力评测从刷题推进到可验证的科研复现，是评估自主研发智能体的重要新标尺。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://bair.berkeley.edu/blog/2026/12/03/fcs2/">Hacker News AI</source>
 <category>基准评测</category>
 <category>智能体</category>
@@ -235,33 +262,6 @@
 <category>开源模型</category>
 <category>视频生成</category>
 <category>MiniMax</category>
-</item>
-<item><title>英特尔确认多代酷睿超线程缺陷无法修复</title><link>https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</link><guid isPermaLink="true">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</guid>
-<pubDate>Sun, 06 Dec 2026 15:53:47 +0800</pubDate>
-<description>&lt;p&gt;英特尔在 2026 年 11 月的规格更新中正式记录了一项超线程缺陷，波及 Alder Lake、Raptor Lake、Meteor Lake 及部分 Core Ultra 200U 处理器。该缺陷会导致同一物理核心上的一个逻辑线程延迟另一线程的指令执行，英特尔将其标注为芯片层面“无法修复”，仅能通过主板固件更新缓解。实际性能影响尚不明确，英特尔未披露触发条件与发生频率。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及多代主流 CPU 的硬件级缺陷且官方确认无法修复，对算力基础设施选型与稳定性评估有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">Hacker News AI</source>
-<category>芯片算力</category>
-<category>英特尔</category>
-<category>CPU 架构</category>
-<category>硬件安全</category>
-</item>
-<item><title>太空 AI 信息底座航展首秀 星上响应提速至秒级</title><link>https://www.ithome.com/1/037/697.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/697.htm</guid>
-<pubDate>Sun, 06 Dec 2026 15:52:18 +0800</pubDate>
-<description>&lt;p&gt;中国航天科技集团在第十六届中国航展首次展出太空人工智能核心信息底座，由智算、智联、智控三类单机分别承担星载大模型与智能体运行、星间星内高速传输、姿态控制与任务规划。官方称系统上星后观测到反馈的时效将从小时级压缩到秒级，服务智慧交通、智慧海洋与应急救援等场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;星载大模型与智能体首次以完整硬件底座形态公开亮相，并给出时效量级指标，是太空算力路线的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/697.htm">IT之家 · 智能时代</source>
-<category>太空算力</category>
-<category>星载智能</category>
-<category>中国航展</category>
-<category>航天科技集团</category>
-</item>
-<item><title>铠侠 19 亿日元购入北上 15.3 万平方米工业用地</title><link>https://www.ithome.com/1/037/696.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/696.htm</guid>
-<pubDate>Sun, 06 Dec 2026 15:50:24 +0800</pubDate>
-<description>&lt;p&gt;日本岩手县北上市议会通过提案，以 19 亿日元向铠侠出售北上工业园区 15.3 万平方米土地，为 K3 晶圆厂之后的进一步扩建预留空间。铠侠-闪迪联盟承诺到 2032 年在日本投资超 310 亿美元，北上与四日市为其两大闪存制造基地。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NAND 闪存产能扩张的实质性土地落地，反映 AI 存储需求驱动的长期资本投入节奏。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/696.htm">IT之家 · IT业界</source>
-<category>芯片算力</category>
-<category>铠侠</category>
-<category>存储</category>
-<category>产能扩张</category>
 </item>
 </channel>
 </rss>
