@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 06 Dec 2026 14:56:22 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 06 Dec 2026 15:24:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>SK Hynix and TSMC Move to Cut Reliance on Nvidia</title><link>https://www.ithome.com/1/037/691.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/691.htm</guid>
+<pubDate>Sun, 06 Dec 2026 15:24:18 +0800</pubDate>
+<description>&lt;p&gt;Nvidia-related turmoil has prompted SK Hynix and TSMC to reassess customer concentration risk, with Nvidia accounting for roughly 15% and 19% of their revenue respectively and up to 70% of SK Hynix&amp;#x27;s HBM business. SK Hynix has signed long-term agreements with 14 customers covering over half of its 2027-2028 capacity, while TSMC retains leverage through its advanced packaging technology.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SK 海力士与台积电谋求降低对英伟达依赖&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 AI 芯片供应链的客户集中风险与多元化动向，对理解算力产业格局有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/037/691.htm">IT之家 · IT业界</source>
+<category>芯片算力</category>
+<category>供应链</category>
+<category>英伟达</category>
+<category>SK 海力士</category>
+<category>台积电</category>
+</item>
+<item><title>China Telecom Launches Low-Altitude Infrastructure Push With 6 Million Flights Served</title><link>https://www.ithome.com/1/037/690.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/690.htm</guid>
+<pubDate>Sun, 06 Dec 2026 15:23:54 +0800</pubDate>
+<description>&lt;p&gt;China Telecom officially launched its low-altitude new infrastructure program at the 2026 Digital Intelligence Ecosystem Conference, prioritizing cities and coordinating network, sensing, compute and service platforms. It also formed a nationwide flight service operations team; six city-level low-altitude flight service centers are already running routinely, supporting nearly 6 million flights and over 600 client enterprises.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;中国电信启动低空基建工程 已保障飞行近 600 万次&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;央企规模化落地低空经济基础设施，运营数据具体，是 AI 与感知算力结合的真实产业案例。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/037/690.htm">IT之家 · IT业界</source>
+<category>低空经济</category>
+<category>中国电信</category>
+<category>基础设施</category>
+</item>
 <item><title>SKYSI Unveils E310 AI Box for Local 10B Model Inference</title><link>https://www.ithome.com/1/037/681.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/681.htm</guid>
 <pubDate>Sun, 06 Dec 2026 14:56:22 +0800</pubDate>
 <description>&lt;p&gt;SKYSI launched the E310 Star Core Pro AI compute box, built on Hygon&amp;#x27;s 1000-series CPU and able to host Houmo AI&amp;#x27;s domestic accelerator card via an expansion slot, delivering up to 320 TOPS INT8 and 96GB of VRAM for locally running 10B-parameter LLMs with 256K context. The unit supports up to 96GB DDR4 memory and 4TB SSD, and is compatible with Ubuntu and Kylin OS.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;天思智慧发布 E310 智算盒 支持 10B 模型本地运行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力终端以 CPU 加国产加速卡组合切入本地大模型推理，参数与兼容性信息具体，值得关注国产 AI 硬件生态进展的读者一读。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
@@ -36,6 +54,14 @@
 <category>开源模型</category>
 <category>MiniMax</category>
 <category>模型发布</category>
+</item>
+<item><title>WP Rocket CVE-2026-125812 Exploited in the Wild to Plant Backdoors</title><link>https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</link><guid isPermaLink="true">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</guid>
+<pubDate>Sun, 06 Dec 2026 14:12:48 +0800</pubDate>
+<description>&lt;p&gt;A critical flaw in the WordPress caching plugin WP Rocket, tracked as CVE-2026-125812, is being actively exploited in the wild and affects versions 3.15 through 3.24.1. Attackers abuse the rocket_beacon AJAX endpoint to submit URLs pointing to malicious PHP files, which the plugin then downloads and stores on the server, enabling a dropper and two backdoors. The issue is fixed in 3.24.2, and virtual patching rules now cover the campaign.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;WP Rocket 高危漏洞遭野外利用 攻击者植入后门&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及广泛部署的 WordPress 插件真实在野漏洞利用，附完整攻击链拆解，对站点运维与安全从业者具有直接处置价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812">Hacker News AI</source>
+<category>安全漏洞</category>
+<category>WordPress</category>
+<category>在野利用</category>
 </item>
 <item><title>OpenSSH Adds Composite ML-DSA 87 and ECDSA p384 Support</title><link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link><guid isPermaLink="true">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
 <pubDate>Sun, 06 Dec 2026 13:37:18 +0800</pubDate>
@@ -167,27 +193,27 @@
 <category>咪咕音乐</category>
 <category>国风</category>
 </item>
-<item><title>TSMC Adds $100B to US Plan with 1.4nm Fab in Arizona</title><link>https://www.ithome.com/1/037/605.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/605.htm</guid>
+<item><title>台积电追加 1000 亿美元在美建 1.4 纳米产线</title><link>https://www.ithome.com/1/037/605.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/605.htm</guid>
 <pubDate>Sun, 06 Dec 2026 09:57:41 +0800</pubDate>
-<description>&lt;p&gt;TSMC CEO C.C. Wei announced another $100 billion in US investment at the Arizona campus event, lifting its total commitment to $265 billion. Trump said the newly started Fab 5 will produce the world&amp;#x27;s first 1.4nm (A14) chips, which TSMC plans to mass-produce in 2028 with 10-15% performance gains or 25-30% lower power versus N2.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;台积电追加 1000 亿美元在美建 1.4 纳米产线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全球最先进制程落地美国本土，直接牵动 AI 芯片供应链与算力成本格局。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;台积电 CEO 魏哲家在亚利桑那园区活动上宣布对美投资再增 1000 亿美元，总额升至 2650 亿美元；特朗普称 Fab 5 将生产全球首颗 1.4 纳米（A14）芯片。台积电官方规划 A14 于 2028 年量产，较 N2 性能提升 10% 至 15% 或功耗降低 25% 至 30%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全球最先进制程落地美国本土，直接牵动 AI 芯片供应链与算力成本格局。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/605.htm">IT之家 · IT业界</source>
 <category>台积电</category>
 <category>先进制程</category>
 <category>算力基础设施</category>
 <category>美国制造</category>
 </item>
-<item><title>Anthropic Mathematician Solves Riemann Hypothesis with Claude</title><link>https://www.ithome.com/1/037/599.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/599.htm</guid>
+<item><title>Anthropic 数学家借 Claude 攻克黎曼猜想</title><link>https://www.ithome.com/1/037/599.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/599.htm</guid>
 <pubDate>Sun, 06 Dec 2026 09:39:17 +0800</pubDate>
-<description>&lt;p&gt;Anthropic mathematician Levent Alpöge used Claude to derive a proof of the Riemann Hypothesis, and the argument holds mathematically, though its human-comprehensibility is still being assessed. The Clay Mathematics Institute says the $1M Millennium Prize attribution remains undecided as it works out how to credit AI versus human contribution.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 数学家借 Claude 攻克黎曼猜想&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 首次深度参与千禧年难题证明，直接触发学术荣誉与奖金归属的制度性讨论。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 数学家 Levent Alpöge 借助 Claude 完成黎曼猜想的证明推导，成果在数学层面成立，但人类可理解性仍在梳理中。克雷数学研究所表示百万美元千禧年奖金的归属尚无定论，需先确认 AI 与人类贡献的边界。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 首次深度参与千禧年难题证明，直接触发学术荣誉与奖金归属的制度性讨论。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/599.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>Anthropic</category>
 <category>数学证明</category>
 <category>AI for Science</category>
 </item>
-<item><title>Ex-GitHub CEO Hires 14-Year-Old Who Codes With AI</title><link>https://www.ithome.com/1/037/593.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/593.htm</guid>
+<item><title>GitHub 前 CEO 聘用 14 岁少年用 AI 写代码</title><link>https://www.ithome.com/1/037/593.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/593.htm</guid>
 <pubDate>Sun, 06 Dec 2026 09:06:23 +0800</pubDate>
-<description>&lt;p&gt;Former GitHub CEO Thomas Dohmke has hired Suhan, a 14-year-old high schooler, at his new startup Entire after the teenager&amp;#x27;s AI-assisted output impressed him. Dohmke argues that multitasking-native teens are especially adept at orchestrating multiple AI assistants, and predicts a wave of AI-fluent graduates will reshape the developer workforce within five to seven years.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 前 CEO 聘用 14 岁少年用 AI 写代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名技术高管以真实招聘案例揭示 AI 编程对开发者年龄结构与能力模型的冲击，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;GitHub 前 CEO 托马斯·多姆克在其新公司 Entire 聘用了一名 14 岁高中生苏汉，后者借助 AI 完成任务的效率与质量令其震惊。多姆克认为，习惯多任务处理的青少年尤其擅长同时操控多个 AI 助手，并预测五到七年后精通 AI 的新一代开发者将冲击现有工程师群体。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名技术高管以真实招聘案例揭示 AI 编程对开发者年龄结构与能力模型的冲击，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/037/593.htm">IT之家 · IT业界</source>
 <category>AI 编程</category>
 <category>开发者生态</category>
@@ -237,34 +263,6 @@
 <category>英伟达 GB300</category>
 <category>Grok</category>
 <category>Colossus 2</category>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://x.com/dotey/status/2129365734069329958</link><guid isPermaLink="true">https://x.com/dotey/status/2129365734069329958</guid>
-<pubDate>Sun, 06 Dec 2026 08:02:07 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，称在测试未发布模型时，各自发现现行互联网加密算法存在底层数学弱点，但未影响后量子加密标准，对公众无现实威胁。两家拒绝公开具体算法与方法，并将自身系统迁移后量子加密的期限提前至 2027 年上半年。事件已引发比特币单日跌超 10% 的市场震荡与 NSA、白宫的介入协调。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是前沿 AI 能力首次被官方确认触及密码学底层安全，牵动全行业加密迁移与监管协调，属于 AI 时间线上的关键节点。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · industry · signal 88/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2129365734069329958">宝玉 (@dotey)</source>
-<category>AI 安全</category>
-<category>加密算法</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>后量子加密</category>
-</item>
-<item><title>Datasette 推出 AI 助手 支持自然语言分析 SQLite 数据</title><link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
-<pubDate>Sun, 06 Dec 2026 07:57:34 +0800</pubDate>
-<description>&lt;p&gt;Datasette 发布 Datasette Agent，一款可对话式分析 SQLite 数据库的 AI 助手，并演示了与 Datasette Charts 的集成，能按指令为图表添加注释解释数据异常。该功能目前以预览实例形式开放，用户可通过 GitHub 登录试用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 SQLite 数据探索引入对话式分析能力，并打通图表注释，对数据工具链用户有直接实用价值。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://simonwillison.net/2026/Dec/5/datasette-agent/">Simon Willison 博客</source>
-<category>SQLite</category>
-<category>数据分析</category>
-<category>AI 助手</category>
-<category>Datasette</category>
-</item>
-<item><title>哈工程成立中国首个深海机器人研究院并发布海洋基座大模型</title><link>https://www.ithome.com/1/037/570.htm</link><guid isPermaLink="true">https://www.ithome.com/1/037/570.htm</guid>
-<pubDate>Sun, 06 Dec 2026 07:13:15 +0800</pubDate>
-<description>&lt;p&gt;哈尔滨工程大学深海机器人研究院于 11 月底在哈尔滨成立，定位为中国首个深海机器人研究院，由世航智能创始人陈晓博任首任院长，目标是打通从基础研究、样机研制到产业落地的链条。成立仪式上发布了号称全球首个海洋通用基座大模型“沧穹 CEORION”，基于语言-世界-动作统一架构融合视觉、声学、压力、流体、姿态等多模态传感数据，宣称可完成水下感知、任务研判、路径规划、自主作业与应急处置的端到端闭环。目前公开信息以机构定位与能力描述为主，缺少模型参数、评测数据与可验证细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国内首个深海机器人研究院叠加海洋基座大模型发布，是具身智能向海洋场景延伸的标志性事件，但技术细节披露有限。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/037/570.htm">IT之家 · 智能时代</source>
-<category>具身智能</category>
-<category>海洋机器人</category>
-<category>基座大模型</category>
-<category>产学研</category>
 </item>
 </channel>
 </rss>
