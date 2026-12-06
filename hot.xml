@@ -27,6 +27,10 @@
 
 这一营收预警在潜在 IPO 前放大了市场对 OpenAI 商业化能力的担忧，并直接引发科技股抛售。为应对压力，OpenAI 总裁布罗克曼在内部备忘录中宣布战略转向，不再以用户数量为最重要指标，转而将“时间折现收入”作为北极星指标，要求员工启动项目前先核算收入贡献。此举标志着 OpenAI 在上市前从追求规模扩张转向营收优先，但其能否在激烈竞争与高昂成本间找到平衡，仍是未知数。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · IT业界, TechCrunch AI, Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 公开预训练损失曲线并探讨前沿模型节奏</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
+<pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 公开了自家模型的预训练损失趋势，回应 OpenAI 研究员此前分享的同类数据，并讨论了以损失作为衡量前沿模型进展指标的利弊。Sam Altman 对此公开致谢，两大实验室罕见地在同一技术指标上形成对照。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Sam Altman (@sama)&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 发布 2.74 万亿参数 M4 模型 智能指数跃升 28 分</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
 <pubDate>Sat, 05 Dec 2026 15:28:58 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 正式发布旗舰多模态 MoE 模型 M4，总参数达 2.74 万亿，每 token 激活 66B，支持 100 万 token 上下文。其在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分大幅提升 28 分，追平 Kimi K3.1 Pro，且每任务成本不到后者一半。终端任务能力跃升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。
@@ -70,14 +74,6 @@ M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，并拿下 Code Aren
 亚利桑那园区规划共五座晶圆厂，并配套至少两座先进封装厂，以补足美国本土制造后的封装环节。首座工厂已于 2024 年量产美国境内最先进的 AI 芯片。台积电 CEO 魏哲家表示，AI 芯片需求持续紧张，晶圆产能已无法再向客户追加分配。苹果、AMD、博通、高通等主要客户高管到场支持，但英伟达 CEO 黄仁勋缺席。
 
 值得注意的是，特朗普在动工典礼上称台积电在美总投资将达到 3650 亿美元，并称其为美国史上最大工业投资。但台积电发言人随后澄清，美国投资总额仍为 2650 亿美元，即今年 7 月追加 1000 亿美元后的水平，官方口径与政治表述出现明显分歧。此次动工实质是重申既有扩产计划，涵盖先进制程晶圆厂与先进封装布局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>阿里开源 Qwen4-35B-A3B 激活 3B 支持百万上下文</title><link>https://todayforai.com/en/story/story-80475aad-1a5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80475aad-1a5</guid>
-<pubDate>Sat, 05 Dec 2026 02:30:12 +0800</pubDate>
-<description>&lt;p&gt;阿里通义千问团队正式开源 Qwen4 系列首款模型 Qwen4-35B-A3B，采用原生多模态混合专家（MoE）架构，总参数 35B，每次推理仅激活约 3B 参数，原生支持 100 万 token 上下文，并以 Apache 2.0 协议在魔搭与 Hugging Face 开放权重。该模型在 Artificial Analysis 智能指数上以 25 分登顶 625 个模型榜首，成为激活参数低于 5B 的最强模型，部分能力媲美千亿参数的 Qwen3.8-Flash。
-
-技术细节上，模型创新性地采用混合层堆栈：每 4 层中 3 层为 Gated DeltaNet 线性注意力，第 4 层为 Qwen Sparse Attention（每查询最多读取 2048 token），并叠加 20B n-gram 嵌入与 2B 多 token 预测模块，总参数达 57B。稀疏注意力与 NVFP4 KV 缓存使单张 B300 即可承载完整 100 万 token 上下文，每百万 token 上下文仅需约 8 GiB 显存，远低于全注意力 BF16 的 80 GiB。vLLM 在发布当天完成 Day-0 适配，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 及平头哥真武 PPU，FP8 权重下单请求生成速度达 514 tokens/s。4-bit 量化版本仅需 20.5-24.7 GB 显存，单张 24 GB 显卡或 Mac 即可运行。
-
-行业影响方面，该模型以极低激活参数实现高性能，单任务成本仅约 0.55 美元，较前代降低约 6 倍；在 Agent A…&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hugging Face Blog, IT之家 · 智能时代, Marktechpost (@Marktechpost), Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
