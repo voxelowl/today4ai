@@ -27,6 +27,14 @@ Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不�
 
 行业影响方面，YouTube 的新规标志着主流平台对生成式音乐版权与收益分配机制的实质性收紧，有望为真人音乐人争取更公平的收益份额。然而，与 Tidal 上月全面下架 AI 曲目的做法相比，YouTube 的力度较弱，且“完全 AI”定义模糊可能引发执行争议。未来，平台如何在鼓励创新与保护版权之间取得平衡，将成为 AI 音乐治理的关键议题。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Decoder, The Verge AI&lt;/p&gt;</description>
 </item>
+<item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
+<pubDate>Sun, 06 Dec 2026 17:51:00 +0800</pubDate>
+<description>&lt;p&gt;中国电信在 2026 数智科技生态大会上正式发布并开源星辰大模型 Xing4.1-Preview，总参数 2850 亿、单次激活 170 亿，原生支持百万级上下文。该模型全程使用 8192 张华为昇腾 910C 芯片与 MindSpore 框架从零训练，未依赖英伟达 GPU 与 CUDA，实现了芯片、框架、数据、模型到推理的全链路国产化自主可控。
+
+技术层面，团队针对昇腾芯片向量计算与带宽受限的特点，采用更浅更宽的架构并调整专家设计与分布式训练策略，单步训练耗时 22.883 秒。模型主打 Coding 与长程 Agent 任务，据 SuperCLUE 成绩在代码与智能体场景进入前三。官方同步直播万卡集群训练监控，并在天翼 AI 开放平台提供每人 10 亿 Tokens 免费额度，模型权重与技术报告已在 GitHub 和 Hugging Face 开放。
+
+此次开源标志着国产算力训练千亿级 MoE 大模型走通全栈路径，为国内 AI 生态提供了不依赖 CUDA 的可行方案，有望推动更多企业基于昇腾体系进行大模型研发。不过，官方也承认模型在 3D 动画生成稳定性上存在不足，承诺下月初版本将大幅优化，显示其仍在快速迭代中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 机器之心 (微信公众号), IT之家 · 智能时代, 新智元 (微信公众号)&lt;/p&gt;</description>
+</item>
 <item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
 <pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
 <description>&lt;p&gt;微软亚洲研究院联合多所高校开源了极简智能体外壳 FreeHand，通过大幅削减预设提示与工具集，让前沿模型自主决策，在多个基准测试中实现平均得分提升 5.1 分、成本降低 49% 的突破。
@@ -34,14 +42,6 @@ Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不�
 FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运行说明、一个可自设超时的 bash 工具和模型可自行编辑的本地记忆文件，替代了传统外壳数千词的系统提示词与数十个专用工具。在五个领域、三个前沿模型家族的 11 个设置中，FreeHand 全面超越 Codex、Claude Code、Gemini CLI 等官方外壳，且运行速度最快，其他外壳耗时多出 17% 至 62%。但研究也发现，对于较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
 
 这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax M4 追平 Kimi K3.1 Pro 任务成本降逾五成</title><link>https://todayforai.com/en/story/story-f678afeb-0d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f678afeb-0d2</guid>
-<pubDate>Sat, 05 Dec 2026 21:10:04 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 发布旗舰开源权重多模态模型 M4，总参数 2.74 万亿、每 token 激活 660 亿，支持 100 万 token 上下文。在 Artificial Analysis 智能指数上取得 47 分，较上代 M3 的 19 分跃升 28 分，追平 Kimi K3.1 Pro；单任务成本仅 1.74 美元，不到后者 3.68 美元的一半，性价比成为核心卖点。
-
-技术层面，M4 在全部 68 层注意力中采用 MSA2 稀疏注意力，通过提前两层预测选取 128 个块，配合 MFlashKV 将完整 KV 历史卸载至 SSD、按需调入 HBM，大幅降低显存依赖，在华为昇腾 950DT 上单芯片吞吐达 1589 tokens/s。终端任务能力提升显著，Terminal-Bench 4.1 从 2% 升至 56%，FrontierCode-AA 2.0 以 33% 领先 GLM-5.4、Qwen4 Max 等国内模型。API 定价为每百万 token 输入 0.80 美元、输出 3.10 美元，权重将在安全评估后开源。
-
-M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与成本的双重比拼。其硬件感知的协同设计使模型在国产芯片上高效运行，为受限算力下的持续扩展强化学习提供了新路径。官方同时承认与海外最强模型仍有差距，并确认 M4.1 已在研发中，计划进一步扩大强化学习规模。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), The Decoder, Artificial Analysis (@ArtificialAnlys), Hacker News AI, MiniMax 官方发布, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 <item><title>Pangram CEO 承认 AI 检测器被过度信任</title><link>https://todayforai.com/en/story/story-874d9e40-04f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-874d9e40-04f</guid>
 <pubDate>Mon, 07 Dec 2026 00:32:36 +0800</pubDate>
@@ -55,14 +55,6 @@ M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与�
 
 这一事件标志着 AI 数学能力评价标准正从解题转向出题，即从解决已知问题转向提出开放问题。若结果通过独立评审，将极大提升 AI 在数学研究中的角色，并引发关于 AI 署名权与学术优先权的新讨论。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位官网, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
-<pubDate>Sun, 06 Dec 2026 17:51:00 +0800</pubDate>
-<description>&lt;p&gt;中国电信在 2026 数智科技生态大会上正式发布并开源星辰大模型 Xing4.1-Preview，总参数 2850 亿、单次激活 170 亿，采用稀疏 MoE 架构，原生支持百万级上下文。该模型全程使用 8192 张华为昇腾 910C 芯片与 MindSpore 框架从零训练，未依赖英伟达 GPU 与 CUDA，实现了芯片、框架、数据、模型、推理全链路国产化自主可控。
-
-据官方披露，训练过程单步耗时 22.883 秒，并同步直播了万卡集群训练监控。模型主打 Coding 与长程 Agent 任务，在 SuperCLUE 评测中代码与智能体场景进入前三。目前模型已在 GitHub 与 Hugging Face 开源，天翼 AI 开放平台提供每人 10 亿 Tokens 免费额度。针对早期“鹈鹕骑车”视频生成翻车，中电信人工智能公司总经理何忠江承认 3D 动画稳定性不足，并承诺下月初版本大幅优化。
-
-此次发布标志着国产 AI 算力生态迈出关键一步，验证了昇腾芯片与 MindSpore 框架支撑千亿级 MoE 模型训练的可行性，为国内大模型厂商提供了不依赖 CUDA 的完整参考路径。开源策略与免费额度有望降低开发者门槛，加速国产模型在代码与智能体场景的落地，同时推动国产芯片、框架与模型协同生态的成熟。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), 量子位 (微信公众号), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>OpenCode 推出 Tinsel Alpha 小模型 支持 100 万上下文</title><link>https://todayforai.com/en/story/story-98e9c1b4-0c5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-98e9c1b4-0c5</guid>
 <pubDate>Sat, 05 Dec 2026 11:53:26 +0800</pubDate>
 <description>&lt;p&gt;OpenCode 宣布 Tinsel Alpha 限时免费开放，该小模型面向高并发编程与工具调用场景，支持 100 万 token 上下文与多模态输入，并承诺不使用用户数据训练。目前仅在部分区域提供。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode)&lt;/p&gt;</description>
@@ -70,6 +62,14 @@ M4 的发布标志着开源中文模型竞争从纯能力对齐转向能力与�
 <item><title>谷歌 Antigravity 周活跃用户突破 500 万</title><link>https://todayforai.com/en/story/story-e1428b06-d44</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e1428b06-d44</guid>
 <pubDate>Sun, 06 Dec 2026 14:52:46 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 工程师瓦伦·莫汉宣布，AI 开发平台 Antigravity 的周活跃用户已突破 500 万，官方将为所有用户重置 Gemini 额度以示庆祝。该平台此前已向香港、澳门用户开放，并按套餐分层提供 Gemini 4 Hydrogen、Carbon、Neon 等模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>MiniMax 发布 2.74 万亿参数 M4 模型并开源 Forge V2.0 框架</title><link>https://todayforai.com/en/story/story-672663d0-ec5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-672663d0-ec5</guid>
+<pubDate>Sun, 06 Dec 2026 18:16:56 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布旗舰大模型 M4，总参数达 2.74 万亿，单 Token 激活 660 亿，支持百万 Token 上下文窗口，并同步推出自研强化学习框架 Forge V2.0。官方称 M4 在编程、长程智能体任务与多模态推理上刷新了开源权重模型的 SOTA，但创始人闫俊杰坦言内部评分仅 50 分，仍有提升空间。
+
+Forge V2.0 将原生 Agent RL 扩展至 3T 参数、100 万上下文与万卡集群规模，系统披露了 RL 基础设施、训练推理系统与训练配方的端到端方案。为应对国内 HBM 短缺，MiniMax 自研稀疏注意力机制 MSA，并将 KV 缓存计算下沉至 SSD，同时通过异构算力调度实现两个月内 5 倍吞吐提升。本轮 RL 仅消耗全公司 20% 算力，下一代模型计划提升至 50%。
+
+M4 的发布标志着 MiniMax 重回国内开源模型智能前沿，其权重将在安全评测后开放。Forge V2.0 的公开为智能体强化学习提供了可复现的工程范式，有望降低万卡级 RL 训练门槛，推动开源生态在长程任务与多模态推理上的竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), IT之家 · 智能时代, MiniMax 官方发布&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
