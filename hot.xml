@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 07 Dec 2026 00:32:36 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 07 Dec 2026 07:17:48 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 与 Anthropic 联合披露未发布模型发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
 <pubDate>Sun, 06 Dec 2026 08:06:00 +0800</pubDate>
@@ -10,6 +10,14 @@
 综合多方信源，这些弱点源于算法数学设计本身，并非 AI 新造漏洞，对公众无即时威胁，但攻击者可能已在收集待解密的加密数据。两家公司未公开具体算法与方法，并同步收紧了对最强模型的访问与安全防护，防止其被用于开发新的加密攻击。受此影响，NSA 要求国家安全系统立即加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年，关键系统更早切换。
 
 此事标志着 AI 首次在基础数学领域发现实质性安全缺陷，凸显前沿模型的双重用途风险。对加密行业而言，后量子迁移的紧迫性被大幅提升；对 AI 治理而言，模型能力越强，滥用风险越高，安全管控与披露机制面临新挑战。市场已现震荡，比特币单日跌超 10%，白宫与 NSA 介入协调，预示 AI 安全与网络安全政策将加速联动。&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
+<pubDate>Mon, 07 Dec 2026 07:17:48 +0800</pubDate>
+<description>&lt;p&gt;中国电信在 2026 数智科技生态大会上正式发布并开源星辰大模型 Xing4.1-Preview，总参数 2850 亿、单次激活 170 亿，原生支持百万级上下文。该模型全程基于 8192 张华为昇腾 910C 芯片与 MindSpore 框架训练，未使用英伟达 GPU 与 CUDA，实现了从芯片、框架、数据到推理的全链路国产化自主可控。
+
+技术细节上，模型采用稀疏 MoE 架构，结合 MLA 与 DSA 稀疏注意力，并针对昇腾平台向量计算与带宽受限的特点，设计了 45 层宽浅网络与 256 专家 Top8 路由，使训练吞吐提升约 10%。官方同步直播了万卡集群训练监控，单步耗时 22.883 秒，并在天翼 AI 开放平台提供每人 10 亿 Tokens 免费额度。模型权重与技术报告已在 GitHub、Hugging Face 及 ModelScope 开源。
+
+这一发布标志着国产算力集群训练千亿参数大模型的端到端路径首次跑通，验证了昇腾生态支撑超大规模模型训练的可行性。模型主打 Coding 与长程 Agent 任务，据 SuperCLUE 成绩在代码与智能体场景进入前三，有望推动国产 AI 软硬件协同生态加速成熟。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), 量子位 (微信公众号), 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 公开预训练损失曲线 倡议共建前沿模型节奏标尺</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
 <pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
@@ -26,14 +34,6 @@ Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不�
 多方信源交叉验证显示，该政策仅针对全 AI 生成内容，未涉及广告分成，相关曲目仍可保留在平台上，限制集中在收益端而非下架。声音检测工具从视频扩展至歌声，艺人可主动举报仿冒并申请下架。此举紧随 Tidal、Deezer 的类似政策，反映流媒体平台在唱片业与听众压力下收紧 AI 音乐变现通道。环球音乐对此表示欢迎，但“完全 AI”的界定标准模糊，执行尺度仍存争议。
 
 行业影响方面，YouTube 的新规标志着主流平台对生成式音乐版权与收益分配机制的实质性收紧，有望为真人音乐人争取更公平的收益份额。然而，与 Tidal 上月全面下架 AI 曲目的做法相比，YouTube 的力度较弱，且“完全 AI”定义模糊可能引发执行争议。未来，平台如何在鼓励创新与保护版权之间取得平衡，将成为 AI 音乐治理的关键议题。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Decoder, The Verge AI&lt;/p&gt;</description>
-</item>
-<item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
-<pubDate>Sun, 06 Dec 2026 17:51:00 +0800</pubDate>
-<description>&lt;p&gt;中国电信在 2026 数智科技生态大会上正式发布并开源星辰大模型 Xing4.1-Preview，总参数 2850 亿、单次激活 170 亿，原生支持百万级上下文。该模型全程使用 8192 张华为昇腾 910C 芯片与 MindSpore 框架从零训练，未依赖英伟达 GPU 与 CUDA，实现了芯片、框架、数据、模型到推理的全链路国产化自主可控。
-
-技术层面，团队针对昇腾芯片向量计算与带宽受限的特点，采用更浅更宽的架构并调整专家设计与分布式训练策略，单步训练耗时 22.883 秒。模型主打 Coding 与长程 Agent 任务，据 SuperCLUE 成绩在代码与智能体场景进入前三。官方同步直播万卡集群训练监控，并在天翼 AI 开放平台提供每人 10 亿 Tokens 免费额度，模型权重与技术报告已在 GitHub 和 Hugging Face 开放。
-
-此次开源标志着国产算力训练千亿级 MoE 大模型走通全栈路径，为国内 AI 生态提供了不依赖 CUDA 的可行方案，有望推动更多企业基于昇腾体系进行大模型研发。不过，官方也承认模型在 3D 动画生成稳定性上存在不足，承诺下月初版本将大幅优化，显示其仍在快速迭代中。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 机器之心 (微信公众号), IT之家 · 智能时代, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
 <pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
