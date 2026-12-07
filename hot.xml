@@ -3,6 +3,14 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Tue, 08 Dec 2026 04:06:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>SubQ Snap 1.3 以 77 分登顶决策模型榜</title><link>https://todayforai.com/en/story/story-2d32fe79-720</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2d32fe79-720</guid>
+<pubDate>Tue, 08 Dec 2026 01:42:00 +0800</pubDate>
+<description>&lt;p&gt;SubQ 发布决策模型 Snap 1.3，在 Artificial Analysis Decision Index v2.1 上以 77 分登顶，小幅领先 Liquid AI d1.3-ultra 与 Base Labs Bison 31B（均为 76 分）。这是该系列从 Snap 1.1（68 分）和 Snap 1.2（73 分）持续迭代的最新成果，定价维持每百万输入 token 0.04 美元，上下文窗口 384K。
+
+交叉验证显示，Snap 1.3 的提升主要来自 AA-Symmetry（+11 分至 92）和 AA-Paperclip（+6 分），其中一致性从 53% 升至 69%。然而，HLE-MultiChoice 的改善源于弃答率上升而非准确率提升，作答比例从 50% 降至 22%，准确率反而由 9% 跌至 2%。这一细节揭示了模型在不确定性问题上的策略调整，而非真实能力突破。
+
+尽管领先优势仅 1 分，但 Snap 1.3 以极低定价和长上下文窗口，为决策智能体场景提供了高性价比选择。此次登顶可能加剧决策模型赛道的竞争，推动更多厂商在一致性、弃答策略与成本效率上优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
+</item>
 <item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://todayforai.com/en/story/story-c375250f-fb2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c375250f-fb2</guid>
 <pubDate>Tue, 08 Dec 2026 04:06:11 +0800</pubDate>
 <description>&lt;p&gt;特斯拉与 SpaceX 已正式终止全股票合并谈判，核心分歧在于换股比例与估值溢价无法达成一致。特斯拉在提交给 SEC 的 8-K 文件中确认，为此设立的特别委员会已解散，外部顾问合作同步终止。消息公布后，特斯拉股价开盘下跌 10%，盘前一度跌超 10%，而 SpaceX 盘前小幅上涨，市场反应凸显特斯拉股价此前已计入合并溢价预期。
@@ -17,15 +25,7 @@
 
 综合多家信源，触发此次行动的是 OpenAI 与 Anthropic 在密码学领域取得的未公开突破。两家公司向 NSA 及 AI 标准与创新中心通报，称在可能破解加密的数学方法上进展超出预期，但尚未真正破解加密。有传闻称新算法将 N 比特椭圆曲线密钥的安全强度从 N/2 比特降至 N/3 比特，若属实，256 比特 ECC 的实际安全强度将从 128 比特降至约 85 比特，需 384 比特密钥才能恢复原有水平，但该说法尚未得到公开论文或可验证证据支持。NSA 联合 CISA 与 ONCD 已发布紧急公告，要求国家安全系统立即加速向后量子密码迁移。
 
-这一动向对 AI 与密码学交叉领域的研究生态将产生深远影响。安全许可制度通常要求美国公民身份，可能将美国实验室的非公民研究者排除在外，且仅约束美国机构，实际效果取决于海外模型在该领域的追赶速度。两家实验室警告，研究冻结无法阻止对手取得同类破译发现。行业面临研究透明度与合规压力的双重挑战，后量子密码迁移的紧迫性亦随之上升。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号), Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
-<pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试未发布的前沿模型时，独立发现了现行互联网加密算法底层数学的长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。尽管未公开具体受影响算法，但安全专家 Bruce Schneier 援引可靠信源称，椭圆曲线算法 ECC P-256 已被攻破，而 RSA-2048 及 NIST 后量子标准未受影响。
-
-声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
-
-市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
+这一动向对 AI 与密码学交叉领域的研究生态将产生深远影响。安全许可制度通常要求美国公民身份，可能将美国实验室的非公民研究者排除在外，且仅约束美国机构，实际效果取决于海外模型在该领域的追赶速度。两家实验室警告，研究冻结无法阻止对手取得同类破译发现。行业面临研究透明度与合规压力的双重挑战，后量子密码迁移的紧迫性亦随之上升。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号), Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-4f7b02cf-83d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4f7b02cf-83d</guid>
 <pubDate>Tue, 08 Dec 2026 03:49:54 +0800</pubDate>
@@ -38,6 +38,14 @@
 <item><title>中国电信开源星辰 Xing4.1-Preview：2850 亿参数模型全程基于昇腾 910C 训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
 <pubDate>Mon, 07 Dec 2026 15:21:56 +0800</pubDate>
 <description>&lt;p&gt;中国电信在2026数智科技生态大会上正式发布星辰大模型4.1，并开源预览版Xing4.1-Preview。该模型总参数2850亿、单次激活170亿，原生支持百万级上下文，使用8192张华为昇腾910C芯片与MindSpore框架从零训练，未使用英伟达GPU与CUDA。官方同时开放每人10亿Tokens免费体验额度，并回应了模型在3D动画生成稳定性上的不足。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), 量子位 (微信公众号), 机器之心 (微信公众号), 量子位官网&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
+<pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试未发布的前沿模型时，独立发现了现行互联网加密算法底层数学的长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。尽管未公开具体受影响算法，但安全专家 Bruce Schneier 援引可靠信源称，椭圆曲线算法 ECC P-256 已被攻破，而 RSA-2048 及 NIST 后量子标准未受影响。
+
+声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
+
+市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
 <pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
@@ -66,14 +74,6 @@ M4 的发布标志着 MiniMax 重回开源模型智能前沿，其 SSD 卸载方
 研究通过两条独立技术路线给出论证，部分结果附有 Lean 形式化证明，但并非全部形式化。OpenAI 明确将这些材料定位为原始研究数据而非成熟论文，承认未形式化部分可能存在错误，并将优先权与正确性完全交由数学界裁定。目前同行评议仍在进行中，数学家对论证仍存疑。
 
 这一事件标志着 AI 数学能力评价标准正从解题转向出题，即从解决已知问题转向提出开放问题。若结果通过独立评审，将极大提升 AI 在数学研究中的角色，并引发关于 AI 署名权与学术优先权的新讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位官网, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>蚂蚁数科开源 zkDTVM 单卡 3.7 秒完成以太坊证明</title><link>https://todayforai.com/en/story/story-52c2effe-673</link><guid isPermaLink="true">https://todayforai.com/en/story/story-52c2effe-673</guid>
-<pubDate>Mon, 07 Dec 2026 19:03:05 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁数科旗下蚂蚁链正式开源零知识证明虚拟机 zkDTVM，在以太坊基金会 EthProofs 基准测试中，将单区块证明时间压缩至 3.7 秒，成为首个在单张消费级 RTX 5090 显卡上达到以太坊实时证明标准的 zkVM，刷新了此前 4.2 秒的纪录。
-
-zkDTVM 基于 RISC-V 架构，采用纯哈希密码学路线，不依赖椭圆曲线等代数结构，安全假设更少且更易审计，同时具备抗量子计算与抗 AI 辅助算法攻击的韧性。其证明大小不足 250 KB，验证密钥仅 32 字节，大幅降低了链上验证开销。
-
-这一突破意味着以太坊区块证明首次可在消费级硬件上实时完成，为轻客户端、跨链桥和隐私应用提供了更高效、更安全的底层基础设施，有望推动零知识证明技术从实验室走向大规模产业应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, InfoQ 中文&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
