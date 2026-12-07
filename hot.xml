@@ -27,14 +27,6 @@
 
 行业影响方面，YouTube 的新规标志着主流平台对生成式音乐版权与收益分配机制的实质性收紧，有望为真人音乐人争取更公平的收益份额。然而，与 Tidal 上月全面下架 AI 曲目的做法相比，YouTube 的力度较弱，且“完全 AI”定义模糊可能引发执行争议。未来，平台如何在鼓励创新与保护版权之间取得平衡，将成为 AI 音乐治理的关键议题。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Decoder, The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 公开预训练损失曲线 倡议共建前沿模型节奏标尺</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
-<pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 首次公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。此举是对 OpenAI 首席科学家 Jakub Pachocki 此前分享同类数据的直接回应，Sam Altman 公开致谢，显示两大竞争对手在技术透明度上罕见互动。曲线显示 2026 年两家实验室的损失均出现历史最陡下降，OpenAI 约从 90% 降至 77%，Anthropic 约从 84% 降至 75.5%，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
-
-Kaplan 同时讨论了以预训练损失作为前沿能力节奏度量的优劣，并倡议各实验室采用基于损失等指标的“共同上限”，在监控能力达标前不越线。但他也强调单一损失指标存在局限：大规模强化学习可在损失不变的情况下大幅提升能力，例如 Claude 3.5 至 3.7 Sonnet 预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。此外，古德哈特定律可能导致指标被操纵。因此他主张结合 ECI 等训练后能力基准和独立监测，建立更综合的评估框架。
-
-Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不可直接横向比较，但为观察前沿模型能力演进节奏提供了新的公开参照。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，这场关于“是否给损失设上限”的争论，可能推动行业形成更透明、更负责任的前沿模型开发规范。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
-</item>
 <item><title>亚马逊开源 1.1 万亿参数 Ergo 模型 每百万 Token 仅 1 美元</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
 <pubDate>Sun, 06 Dec 2026 18:16:56 +0800</pubDate>
 <description>&lt;p&gt;亚马逊在 re:Invent 2026 大会上意外发布其首个开放权重前沿模型 Amazon Ergo，总参数达 1.1 万亿，采用稀疏混合专家（MoE）架构，每 Token 仅激活 550 亿参数，支持 100 万 Token 上下文窗口与 128K 输出。模型权重已在 Hugging Face 免费开放商用，并通过 Amazon Bedrock 提供服务，定价为每百万 Token 输入 1 美元、输出 3 美元，缓存输入低至 0.03 美元，约为 Claude Opus 5.5 的 15%。
@@ -51,13 +43,13 @@ FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运
 
 这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>克雷研究所认可黎曼猜想证明但暂缓颁发百万奖金</title><link>https://todayforai.com/en/story/story-6840f756-838</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6840f756-838</guid>
-<pubDate>Sun, 06 Dec 2026 21:00:23 +0800</pubDate>
-<description>&lt;p&gt;克雷数学研究所正式认可 Anthropic 数学家 Levent Alpöge 提交的黎曼猜想证明，称其为“具有重大历史意义的时刻”。该证明已通过 Lean 与 Mathlib 社区的形式化验证，标志着 AI 辅助数学证明首次攻克千禧年难题。然而，研究所强调，仅靠形式化验证不足以领取 100 万美元千禧年大奖，证明还须被人类数学家理解并获得广泛接受。
+<item><title>Anthropic 公开预训练损失曲线 倡议共建前沿模型节奏标尺</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
+<pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 首次公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。此举是对 OpenAI 首席科学家 Jakub Pachocki 此前分享同类数据的直接回应，Sam Altman 公开致谢，显示两大竞争对手在技术透明度上罕见互动。曲线显示 2026 年两家实验室的损失均出现历史最陡下降，OpenAI 约从 90% 降至 77%，Anthropic 约从 84% 降至 75.5%，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
 
-综合多方信源，Alpöge 借助 Claude 完成证明推导，其本人提供初始思路，而 AI 在细节上远超其水平。克雷研究所所长 Martin Bridson 表示，黎曼猜想与纳维-斯托克斯方程因 AI 参与的突破被列为“Active Problems”进入重点评估，但奖金发放仍需满足正式发表、发表满两年、全球数学界普遍认可三项条件。AI 证明的可解释性成为关键障碍，奖金归属在 AI 模型开发者、数学家与证明解释者之间尚无定论。
+Kaplan 同时讨论了以预训练损失作为前沿能力节奏度量的优劣，并倡议各实验室采用基于损失等指标的“共同上限”，在监控能力达标前不越线。但他也强调单一损失指标存在局限：大规模强化学习可在损失不变的情况下大幅提升能力，例如 Claude 3.5 至 3.7 Sonnet 预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。此外，古德哈特定律可能导致指标被操纵。因此他主张结合 ECI 等训练后能力基准和独立监测，建立更综合的评估框架。
 
-这一事件迫使传统数学奖项评审标准面临调整压力。AI 参与数学证明的荣誉归属尚无先例可循，佩雷尔曼拒领庞加莱奖金的先例被重提。克雷研究所对“英雄式数学家”逐渐消失感到失落，并预测 P 与 NP 问题将是最后被攻克的千禧年难题。AI 在数学领域的突破性进展正引发学界对贡献认定与奖项规则的深刻反思。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
+Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不可直接横向比较，但为观察前沿模型能力演进节奏提供了新的公开参照。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，这场关于“是否给损失设上限”的争论，可能推动行业形成更透明、更负责任的前沿模型开发规范。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
 <item><title>FBI 警告黑客用 AI 智能体自动化入侵政府网络</title><link>https://todayforai.com/en/story/story-c05d7cd0-5d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c05d7cd0-5d2</guid>
 <pubDate>Mon, 07 Dec 2026 10:28:08 +0800</pubDate>
@@ -78,6 +70,10 @@ FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运
 <item><title>Pangram CEO 承认 AI 检测器被过度信任</title><link>https://todayforai.com/en/story/story-874d9e40-04f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-874d9e40-04f</guid>
 <pubDate>Mon, 07 Dec 2026 00:32:36 +0800</pubDate>
 <description>&lt;p&gt;Pangram CEO Max Spero 公开表示，用户对 AI 文本检测器的信任超出其实际可靠性。他称纯人类写作可稳定判为 100% 人类，但全 AI 生成文本未必总能得满分，人机混合文本识别仍有很大改进空间。独立测试亦显示不同检测器准确率差异悬殊，误判风险可能波及学术、招聘与出版等场景。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>英伟达提出智能体几何感知 16 项测试赢下 15 项</title><link>https://todayforai.com/en/story/story-64aa2237-beb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-64aa2237-beb</guid>
+<pubDate>Sun, 06 Dec 2026 17:03:00 +0800</pubDate>
+<description>&lt;p&gt;英伟达联合高校团队提出 Agentic Geometric Perception，让 AI 编程 Agent 针对每张图片或每段视频现场编写程序、调用视觉模型并组合几何信息，反复校验预测结果。由 GPT-6 Astra 驱动的 Codex 在 12 项任务、16 个基准设置中赢下 15 项，光流估计误差降低 83%，立体匹配误差降低 80%，六自由度位姿估计最高提升 106%，甚至超过可逐样本挑选最优模型的 Oracle 基线。该路线不训练新的 3D 视觉大模型，而是动态编排已有模型与算法。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
