@@ -47,14 +47,6 @@
 <pubDate>Mon, 07 Dec 2026 15:21:56 +0800</pubDate>
 <description>&lt;p&gt;中国电信在2026数智科技生态大会上正式发布星辰大模型4.1，并开源预览版Xing4.1-Preview。该模型总参数2850亿、单次激活170亿，原生支持百万级上下文，使用8192张华为昇腾910C芯片与MindSpore框架从零训练，未使用英伟达GPU与CUDA。官方同时开放每人10亿Tokens免费体验额度，并回应了模型在3D动画生成稳定性上的不足。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), 量子位 (微信公众号), 机器之心 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
-<pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试未发布的前沿模型时，独立发现了现行互联网加密算法底层数学的长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。尽管未公开具体受影响算法，但安全专家 Bruce Schneier 援引可靠信源称，椭圆曲线算法 ECC P-256 已被攻破，而 RSA-2048 及 NIST 后量子标准未受影响。
-
-声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
-
-市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
-</item>
 <item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
 <pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布总参数达 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。其核心创新在于自研稀疏注意力机制 MSA2 与 SSD 级 KV 缓存系统 MFlashKV，将 KV 缓存从稀缺的 HBM 迁移至 NVMe SSD，从而大幅降低显存占用，使模型能在显存仅为 NVIDIA GB300 一半的华为昇腾芯片上运行。
@@ -74,6 +66,14 @@ M4 的发布标志着 MiniMax 重回开源模型智能前沿，其 SSD 卸载方
 多方信息显示，Alpöge 提供了初始思路，而 Claude 在证明细节上表现远超其本人，但人类可理解性仍在梳理中。克雷研究所所长 Martin Bridson 表示，黎曼猜想与纳维-斯托克斯方程已被列为“Active Problems”进入重点评估，但 AI 证明的可解释性成为关键障碍。奖金归属在 AI 模型开发者、数学家与证明解释者之间尚无定论，佩雷尔曼拒领庞加莱奖金的先例被重提。
 
 这一事件在数学界引发“mathocalypse”冲击波。近几个月，数十个开放数学问题被 AI 或重度 AI 辅助的人类解决，研究协作与产出计量方式正被重新定义。AI 在数学发现中的角色正迫使传统奖项评审标准、荣誉分配机制乃至“英雄式数学家”的文化范式面临深刻调整，数学研究范式剧变已然到来。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
+<pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试未发布的前沿模型时，独立发现了现行互联网加密算法底层数学的长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。尽管未公开具体受影响算法，但安全专家 Bruce Schneier 援引可靠信源称，椭圆曲线算法 ECC P-256 已被攻破，而 RSA-2048 及 NIST 后量子标准未受影响。
+
+声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
+
+市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
