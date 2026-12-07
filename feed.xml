@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 03:23:44 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 04:09:43 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI Python SDK 3.66.0 Adds X.509 Workload Identity Auth</title><link>https://github.com/openai/openai-python/releases/tag/v3.66.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.66.0</guid>
+<pubDate>Tue, 08 Dec 2026 04:09:43 +0800</pubDate>
+<description>&lt;p&gt;OpenAI released version 3.66.0 of its official Python library, adding X.509 workload identity authentication selectable via an application-owned environment variable alongside API keys. The feature currently covers HTTP APIs only, excluding Realtime and WebSockets, while the SDK also moves to HTTPX2 and remains generated from the OpenAPI specification.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI Python SDK 发布 3.66.0 支持 X.509 工作负载身份&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 引入企业级证书认证方式，对采用零信任与工作负载身份的团队有直接工程价值。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://github.com/openai/openai-python/releases/tag/v3.66.0">OpenAI Python SDK 发布</source>
+<category>开发者工具</category>
+<category>SDK</category>
+<category>身份认证</category>
+<category>OpenAI</category>
+</item>
+<item><title>Cohere Releases Transcribe 2 Open-Weight Speech Recognition Models</title><link>https://cohere.com/blog/transcribe-2</link><guid isPermaLink="true">https://cohere.com/blog/transcribe-2</guid>
+<pubDate>Tue, 08 Dec 2026 03:49:54 +0800</pubDate>
+<description>&lt;p&gt;Cohere released Transcribe 2, an open-weight speech recognition model it claims is the most accurate open-weight ASR system on the Open ASR Leaderboard, alongside a 450M-parameter Nano variant for edge deployment. Both models target state-of-the-art offline serving throughput on vLLM and add native word-level timestamps, automatic language detection and verbatim or clean transcripts, with weights on Hugging Face under Apache 2.0.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cohere 开源 Transcribe 2 语音识别模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重语音识别迎来新的准确率与吞吐标杆，且附带可边缘部署的小模型，对做语音链路的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://cohere.com/blog/transcribe-2">Hacker News AI</source>
+<category>语音识别</category>
+<category>开源模型</category>
+<category>Cohere</category>
+<category>vLLM</category>
+</item>
 <item><title>JPMorgan in Talks for Direct Agent Card Integrations</title><link>https://x.com/rohanpaul_ai/status/2130020454572417230</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130020454572417230</guid>
 <pubDate>Tue, 08 Dec 2026 03:23:44 +0800</pubDate>
 <description>&lt;p&gt;JPMorgan Chase is negotiating direct card integrations with leading AI firms so personal agents can charge Chase cards without third-party wallets or raw card numbers. It is simultaneously blocking agent purchases made with customer-shared card numbers and has not let Visa or Mastercard tokenize Chase cards for agents. Most agents today pay via Stripe single-use virtual cards, which obscure merchant identity, fraud checks, disputes and category rewards.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;摩根大通洽谈 AI 智能体直接绑卡支付&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;支付巨头与 AI 智能体在交易授权链路上的正面博弈，直接决定智能体商业化的支付基础设施走向。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 72/100&lt;/p&gt;</description>
@@ -205,18 +223,18 @@
 <category>Microsoft Copilot</category>
 <category>迁移</category>
 </item>
-<item><title>AWS Enforces Content Safety Guardrails at AgentCore Gateway</title><link>https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</guid>
+<item><title>AWS 在 AgentCore 网关层为智能体强制内容安全护栏</title><link>https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</guid>
 <pubDate>Tue, 08 Dec 2026 00:22:10 +0800</pubDate>
-<description>&lt;p&gt;AWS introduces Policy in Amazon Bedrock AgentCore, enforcing content safety at the gateway boundary by evaluating agent requests and tool outputs without changing agent code. The solution uses AWS CDK to deploy the agent runtime, gateway, policy engine and seven policies, treating guardrail results as authorization decisions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 在 AgentCore 网关层为智能体强制内容安全护栏&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把内容安全下沉到智能体网关并纳入授权决策，是智能体工程化落地的实用范式。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS 发布 Amazon Bedrock AgentCore 的 Policy 能力，在网关边界对智能体请求与工具输出执行内容安全校验，无需改动智能体代码。方案通过 AWS CDK 部署智能体运行时、网关、策略引擎与七条策略，并将护栏结果纳入授权决策。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把内容安全下沉到智能体网关并纳入授权决策，是智能体工程化落地的实用范式。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
 <category>智能体</category>
 <category>内容安全</category>
 <category>AWS</category>
 <category>AgentCore</category>
 </item>
-<item><title>Amazon Cuts Image Summarization Costs 90% with Prompt Engineering</title><link>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</guid>
+<item><title>亚马逊分享图像摘要降本 90% 的提示词工程实践</title><link>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</guid>
 <pubDate>Tue, 08 Dec 2026 00:20:50 +0800</pubDate>
-<description>&lt;p&gt;Amazon engineers distill prompt engineering practices from a production vision-language summarization pipeline to cut per-image inference cost without quality regression. The approach separates perception from composition, grounds outputs in structured CV signals, and tailors prompts to each inference tier so quality holds on cost-optimized tiers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊分享图像摘要降本 90% 的提示词工程实践&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自真实高并发生产流水线的降本方法论，对多模态推理成本敏感团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;亚马逊工程团队基于生产级视觉语言摘要流水线，总结出一套在不牺牲质量的前提下降低单图推理成本的提示词工程方法。核心思路是将感知与组合解耦、用结构化 CV 信号约束输出，并针对不同推理档位定制提示词，从而在成本优化档位上恢复质量。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自真实高并发生产流水线的降本方法论，对多模态推理成本敏感团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/">AWS Machine Learning Blog</source>
 <category>提示词工程</category>
 <category>多模态</category>
@@ -249,24 +267,6 @@
 <category>数据治理</category>
 <category>亚马逊云科技</category>
 <category>Nasuni</category>
-</item>
-<item><title>亚马逊用强化学习训练生物医学数据库智能体</title><link>https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/</guid>
-<pubDate>Tue, 08 Dec 2026 00:15:32 +0800</pubDate>
-<description>&lt;p&gt;亚马逊基于 Bedrock AgentCore 平台与 RL Toolkit，用强化学习训练了两个生物医学数据库智能体，以 Qwen3.6-27B 为基座、Strands 构建，针对 Biomni 任务中的重复性数据库查询流程做专项优化。其思路是让小模型承接高频固定工作流，把前沿模型留给研究规划与科学综合等更高阶任务。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了用强化学习将重复性智能体工作流下沉到小模型的具体工程路径，对构建生产级智能体有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/">AWS Machine Learning Blog</source>
-<category>智能体</category>
-<category>强化学习</category>
-<category>生物医学</category>
-<category>亚马逊</category>
-</item>
-<item><title>AWS 开源 Agentic OS 支撑 Strands 智能体长任务调度</title><link>https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/</guid>
-<pubDate>Tue, 08 Dec 2026 00:13:29 +0800</pubDate>
-<description>&lt;p&gt;AWS 发布 Quick 智能体的运行时底座 Agentic OS，借鉴操作系统调度思路，让智能体在用户关闭窗口后仍持续执行长达数十分钟的任务，并在等待人工输入时挂起而不阻塞其余工作。该层已作为 Strands Agents 与 ai-functions 的一部分开源，开发者可直接复用其调度与协调能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把操作系统调度模型引入智能体运行时，并直接开源，对构建长任务多智能体系统的开发者有明确参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 72/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/">AWS Machine Learning Blog</source>
-<category>智能体</category>
-<category>AWS</category>
-<category>开源</category>
-<category>运行时调度</category>
 </item>
 </channel>
 </rss>
