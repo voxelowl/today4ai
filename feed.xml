@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 01:31:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 01:52:54 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Paradox Admits AI-Assisted Writing in Crusader Kings 3 DLC</title><link>https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/</guid>
+<pubDate>Tue, 08 Dec 2026 01:52:54 +0800</pubDate>
+<description>&lt;p&gt;Paradox Interactive game director Alexander Oltner admitted on the official forums that the recently released Crusader Kings 3 DLC \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Paradox 承认《十字军之王 3》DLC 使用 AI 写作&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名游戏厂商首次公开承认 DLC 使用 AI 写作并致质量事故，是 AI 内容落地争议的典型案例。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/">Ars Technica AI</source>
+<category>AI 写作</category>
+<category>游戏行业</category>
+<category>内容品控</category>
+</item>
+<item><title>AI Clones Three-Year App in 25 Minutes Sparking Learning Debate</title><link>https://news.ycombinator.com/item?id=50797973</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50797973</guid>
+<pubDate>Tue, 08 Dec 2026 01:37:36 +0800</pubDate>
+<description>&lt;p&gt;A developer who spent roughly 3.1k hours building a time-tracking app saw a Reddit commenter produce a broken AI-generated clone in 25 minutes, sparking debate over whether learning to code is still worthwhile. The author argues the final 10% of a project takes the most effort, but worries that AI one-shotting full apps could make current skill investments obsolete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 25 分钟复刻三年应用引发学习价值争论&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实开发者视角的 AI 替代焦虑讨论，触及技能投资与工程价值判断，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=50797973">Hacker News AI</source>
+<category>AI 编程</category>
+<category>开发者社区</category>
+<category>技能焦虑</category>
+</item>
 <item><title>MiniMax Unveils 2.74T-Parameter M4 With SSD-Offloaded KV Cache</title><link>https://x.com/rohanpaul_ai/status/2129992094152606099</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2129992094152606099</guid>
 <pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
 <description>&lt;p&gt;MiniMax released M4, a 2.74-trillion-parameter model whose core innovation is MiniMax Sparse Attention 2 (MSA2), which moves the KV cache off scarce HBM onto SSDs so the model can run on Huawei chips with half the memory of NVIDIA&amp;#x27;s GB300. MiniMax reports 1,589 tokens/sec per chip at 100 tokens/sec per user, on par with GB300 rivals per SemiAnalysis, priced at $0.8/M input and $3.1/M output, with open weights to follow.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax 发布 2.74 万亿参数 M4 模型，KV 缓存卸载至 SSD&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以注意力重构把长上下文内存瓶颈从 HBM 转移到 SSD，并给出可比的吞吐与定价数据，对长程智能体部署具有实质影响。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 88/100&lt;/p&gt;</description>
@@ -22,6 +38,23 @@
 <category>中国电信</category>
 <category>视频重建</category>
 </item>
+<item><title>AWS Multi-Tier Cache Cuts Document Agent Follow-Up Latency to Sub-Millisecond</title><link>https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</guid>
+<pubDate>Tue, 08 Dec 2026 01:08:31 +0800</pubDate>
+<description>&lt;p&gt;AWS introduces a multi-tiered caching architecture built on Amazon Bedrock AgentCore and ElastiCache that caches each layer of extracted document and image content, eliminating repeated download, extraction, rendering, and vision-model calls on every follow-up turn. In internal tests, follow-up latency dropped from 3–12 seconds to under 1 millisecond, and a targeted question used about one-ninth of the image payload. Sample code is open-sourced on GitHub.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 多层缓存将文档智能体追问延迟降至亚毫秒&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出可复用的文档智能体缓存分层方案与量化延迟收益，对构建企业级检索代理有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/">AWS Machine Learning Blog</source>
+<category>AWS</category>
+<category>智能体</category>
+<category>缓存架构</category>
+<category>文档检索</category>
+</item>
+<item><title>Field Conservationists Are Building Software with AI Agents</title><link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link><guid isPermaLink="true">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
+<pubDate>Tue, 08 Dec 2026 01:00:54 +0800</pubDate>
+<description>&lt;p&gt;At Reef Futures, frontline coral-reef conservationists are using AI agents to build their own software, from coral-health tagging and annotation systems to fundraising and merch sites and integrations that once required git and package-management skills. Most have never written code and have no support staff, yet agents turn plain-language requests into working tools.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;一线环保工作者用 AI 智能体自建软件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体在资源匮乏的真实一线场景中落地的具体观察，展示了非程序员用自然语言构建工具的实际路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://fig.blue/posts/they-are-vibecoding-in-the-field/">Hacker News AI</source>
+<category>智能体</category>
+<category>AI 应用落地</category>
+<category>公益科技</category>
+</item>
 <item><title>GitHub Copilot Fusion Tops Coding Agent Index at One-Third the Cost</title><link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link><guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
 <pubDate>Tue, 08 Dec 2026 00:54:29 +0800</pubDate>
 <description>&lt;p&gt;GitHub has launched Copilot Fusion, evolving from its HydraFusion research preview into a generally available multi-model orchestrator that routes each turn to an efficient or frontier model depending on difficulty. Copilot Fusion Max ranks first on the independent Artificial Analysis Coding Agent Index at roughly one-third the cost per task of Claude Code with Claude Opus 5.5 (max), and hits 71.2% on Terminal-Bench 4.1, 5.4 points ahead of Opus 5.5 and Fable 5.2 while costing 57% and 88% less respectively. It is available on all Copilot plans with Standard, High and Max effort levels.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub Copilot Fusion 登顶编程智能体榜 成本仅三分之一&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以真实榜单与成本数据证明多模型逐轮路由可同时拿下效果与成本优势，是编程智能体架构的重要工程范式。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · agent · signal 78/100&lt;/p&gt;</description>
@@ -40,6 +73,24 @@
 <category>AI 生成内容</category>
 <category>社区审核</category>
 </item>
+<item><title>AWS AgentCore Gateway Unifies Multi-Service Auth for AI Agents</title><link>https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</guid>
+<pubDate>Tue, 08 Dec 2026 00:54:18 +0800</pubDate>
+<description>&lt;p&gt;Amazon Bedrock AgentCore Gateway provides a unified authentication layer for AI agents, storing credentials and refreshing tokens automatically while signing outbound requests on the agent&amp;#x27;s behalf for each registered backend. Developers work against a single MCP endpoint to reach GitHub, custom CI/CD systems, and internal services instead of maintaining a separate auth flow per service. The gateway supports three authentication strategies and ships with a configuration example repository.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 推出 AgentCore Gateway 统一多服务认证&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向多后端智能体的统一认证与令牌托管是智能体工程化的真实痛点，该方案给出可落地的 MCP 网关路径。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>MCP</category>
+<category>AWS</category>
+<category>认证</category>
+</item>
+<item><title>Commonwealth Bank Builds Agentic Data Lineage with AWS</title><link>https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</guid>
+<pubDate>Tue, 08 Dec 2026 00:45:13 +0800</pubDate>
+<description>&lt;p&gt;Commonwealth Bank of Australia partnered with the AWS Generative AI Innovation Center to build a knowledge graph and agentic data lineage capability for its CommDataIQ platform, replacing static diagrams and keyword search with automated discovery to address fragmented, stale lineage across thousands of pipelines. The post outlines the architecture and rollout path, though key parameters and evaluation data are omitted.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;澳洲联邦银行用智能体构建数据血缘&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大型银行用智能体改造数据血缘的真实落地案例，对关注企业级 Agent 与数据基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>数据血缘</category>
+<category>AWS</category>
+<category>金融科技</category>
+</item>
 <item><title>MiniMax Open-Sources MFlashKV to Cut KV Cache Costs by 99%</title><link>https://www.ithome.com/1/038/307.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/307.htm</guid>
 <pubDate>Tue, 08 Dec 2026 00:28:30 +0800</pubDate>
 <description>&lt;p&gt;MiniMax has open-sourced MFlashKV, a high-performance acceleration component underpinning MiniMax M4 that lets accelerators asynchronously read and write KVBlocks directly on remote NVMe SSDs, enabling SSD-based dynamic KV loading on the decoding side within a PD-disaggregated architecture. In MiniMax M4 experiments, the all-domestic-SSD setup matched full-HBM performance on per-output-token latency while cutting costs by roughly 99.4%, sharply reducing reliance on HBM and DRAM. The implementation is already adapted to Huawei Ascend 950DT, supporting Ascend AIV batch reads and writes to local NVMe SSDs via UDMA.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax 开源 MFlashKV 将 KV Cache 成本降低 99%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 SSD 替代 HBM 承载 KV Cache 并给出接近持平的性能与 99.4% 降本数据，同时适配国产昇腾，对推理基础设施选型有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 86/100&lt;/p&gt;</description>
@@ -49,6 +100,33 @@
 <category>推理加速</category>
 <category>昇腾</category>
 <category>开源</category>
+</item>
+<item><title>AWS Quick Unifies Dashboards Datasets and Agents in One Chat</title><link>https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/</guid>
+<pubDate>Tue, 08 Dec 2026 00:24:34 +0800</pubDate>
+<description>&lt;p&gt;AWS has built a unified conversational architecture in Quick that routes each user question to the right dashboard, governed dataset, or analytics agent without requiring the user to name the source. The design comes from a year of running three conversational analytics agents inside AWS Sales and Marketing, where discovery, not capability, was the binding constraint.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS Quick 将仪表盘数据集与智能体统一对话&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大厂内部真实落地的多智能体统一入口架构，对构建企业级分析助手有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>AWS</category>
+<category>对话式分析</category>
+<category>企业落地</category>
+</item>
+<item><title>AWS Ships Workflow to Port Copilot Agents to Quick</title><link>https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/</guid>
+<pubDate>Tue, 08 Dec 2026 00:24:27 +0800</pubDate>
+<description>&lt;p&gt;AWS released an Agent To Quick Skill workflow that carries a Microsoft Copilot agent&amp;#x27;s name, description and instruction text directly into an AWS Quick skill or agent, cutting manual rebuild effort. Knowledge sources, connectors and tool permissions do not transfer and must be reconfigured in Quick.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 推出 Copilot 智能体迁移 Quick 工作流&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为已投入 Copilot 智能体的团队提供可复用的迁移路径，但属厂商绑定的操作指南，实质增量有限。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>AWS</category>
+<category>Microsoft Copilot</category>
+<category>迁移</category>
+</item>
+<item><title>AWS Enforces Content Safety Guardrails at AgentCore Gateway</title><link>https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</guid>
+<pubDate>Tue, 08 Dec 2026 00:22:10 +0800</pubDate>
+<description>&lt;p&gt;AWS introduces Policy in Amazon Bedrock AgentCore, enforcing content safety at the gateway boundary by evaluating agent requests and tool outputs without changing agent code. The solution uses AWS CDK to deploy the agent runtime, gateway, policy engine and seven policies, treating guardrail results as authorization decisions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 在 AgentCore 网关层为智能体强制内容安全护栏&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把内容安全下沉到智能体网关并纳入授权决策，是智能体工程化落地的实用范式。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>内容安全</category>
+<category>AWS</category>
+<category>AgentCore</category>
 </item>
 <item><title>Amazon Cuts Image Summarization Costs 90% with Prompt Engineering</title><link>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</guid>
 <pubDate>Tue, 08 Dec 2026 00:20:50 +0800</pubDate>
@@ -148,127 +226,48 @@
 <category>Amazon Bedrock</category>
 <category>AWS</category>
 </item>
-<item><title>Amazon Bedrock AgentCore Adds Cross-Agent Semantic Memory</title><link>https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</guid>
+<item><title>亚马逊 Bedrock AgentCore 推出跨智能体语义记忆</title><link>https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</guid>
 <pubDate>Tue, 08 Dec 2026 00:01:53 +0800</pubDate>
-<description>&lt;p&gt;Amazon Web Services has made AgentCore memory generally available, letting multiple agents such as sales, support, and recommendations share a single memory store through namespaces and memory strategies instead of starting each conversation from zero. The post walks through a working architecture in which the service handles memory consolidation rather than custom synchronization code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 Bedrock AgentCore 推出跨智能体语义记忆&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体共享记忆是企业落地的真实工程痛点，官方给出可复用的命名空间架构方案。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;亚马逊云科技为 Bedrock AgentCore 上线正式可用的托管记忆能力，通过命名空间与记忆策略让销售、客服、推荐等多个智能体共享同一记忆库，避免各自从零开始对话。文章给出可运行的架构实现，由服务端负责记忆整合，无需自建同步代码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体共享记忆是企业落地的真实工程痛点，官方给出可复用的命名空间架构方案。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
 <category>智能体</category>
 <category>记忆系统</category>
 <category>Amazon Bedrock</category>
 <category>AWS</category>
 </item>
-<item><title>Capital One Runs AWS AI League to Build Agentic AI Skills</title><link>https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</guid>
+<item><title>Capital One 举办 AWS AI League 培养智能体技能</title><link>https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:44 +0800</pubDate>
-<description>&lt;p&gt;Capital One ran its second consecutive AWS AI League, a gamified program in which more than 330 associates registered and over 200 competed across two qualifier rounds themed on fraud and anti-money-laundering detection. Participants built AI agents with Amazon Bedrock AgentCore, SageMaker AI, and Amazon Nova, using the same AWS services as production to move from reading about agents to shipping them.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Capital One 举办 AWS AI League 培养智能体技能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一则企业级智能体技能培养的落地案例，展示了金融公司如何用生产同源工具规模化训练员工构建智能体。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Capital One 连续第二年举办 AWS AI League，以金融反欺诈与反洗钱为主题，让 330 余名员工在 Amazon Bedrock AgentCore、SageMaker AI 与 Nova 上动手构建 AI 智能体，其中 200 余人参与两轮资格赛。该项目的价值在于把智能体学习嵌入日常工作，用生产同源的 AWS 服务加速员工从阅读概念到实际交付的转变。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一则企业级智能体技能培养的落地案例，展示了金融公司如何用生产同源工具规模化训练员工构建智能体。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 38/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/">AWS Machine Learning Blog</source>
 <category>智能体</category>
 <category>企业培训</category>
 <category>AWS</category>
 <category>金融科技</category>
 </item>
-<item><title>Amazon Builds Scalable Evaluation Framework for Document Processing</title><link>https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</guid>
+<item><title>亚马逊发布 IDP 规模化评估框架</title><link>https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</guid>
 <pubDate>Mon, 07 Dec 2026 23:58:22 +0800</pubDate>
-<description>&lt;p&gt;AWS published an evaluation framework built on Amazon Bedrock AgentCore that validates intelligent document processing output before it reaches downstream systems. The framework is decoupled from the extraction method, working with Textract, Bedrock Data Automation, or LLM extraction, and combines LLM-as-a-judge, data type checks, pattern matching, terminology validation, and API-based validation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊发布 IDP 规模化评估框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为规模化文档抽取提供可复用的校验层设计，对构建 IDP 管线的工程团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS 发布基于 Amazon Bedrock AgentCore 的智能文档处理评估框架，在抽取结果进入下游系统前完成字段级与文档级校验。框架与抽取方式解耦，兼容 Textract、Bedrock Data Automation 或 LLM 抽取，并集成 LLM-as-a-judge、数据类型校验、模式匹配、术语校验与 API 校验。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为规模化文档抽取提供可复用的校验层设计，对构建 IDP 管线的工程团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
 <category>智能文档处理</category>
 <category>评估框架</category>
 <category>Amazon Bedrock</category>
 <category>AWS</category>
 </item>
-<item><title>Amazon Bedrock Adds Automated Reasoning Checks for Policy Logic</title><link>https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</guid>
+<item><title>亚马逊 Bedrock 推出自动推理校验</title><link>https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</guid>
 <pubDate>Mon, 07 Dec 2026 23:57:09 +0800</pubDate>
-<description>&lt;p&gt;AWS introduced Automated Reasoning checks in Amazon Bedrock, which convert policy documents written by non-technical experts into executable logic and automatically verify consistency with the source text. The capability stems from Amazon Payroll&amp;#x27;s Policy-as-Code practice and aims to cut manual interpretation and validation effort.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 Bedrock 推出自动推理校验&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将形式化验证引入大模型应用，为合规政策转代码提供可校验路径，对受监管行业有实际参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;亚马逊云科技发布 Bedrock Automated Reasoning checks，可将非技术专家撰写的政策文档转化为可执行逻辑，并自动校验其与原文的一致性。该能力源自亚马逊薪酬团队将合规政策转为代码的实践，旨在降低人工解读与验证成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将形式化验证引入大模型应用，为合规政策转代码提供可校验路径，对受监管行业有实际参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/">AWS Machine Learning Blog</source>
 <category>Amazon Bedrock</category>
 <category>自动推理</category>
 <category>合规自动化</category>
 </item>
-<item><title>Burj Khalifa Builder Bets on AI Agents and Warns Labs of Lawsuits</title><link>https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</link><guid isPermaLink="true">https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</guid>
+<item><title>迪拜塔建造商押注 AI 智能体并警告模型失控将招致诉讼</title><link>https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</link><guid isPermaLink="true">https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</guid>
 <pubDate>Mon, 07 Dec 2026 23:37:59 +0800</pubDate>
-<description>&lt;p&gt;The construction group behind the Burj Khalifa is pivoting toward AI agents, betting that autonomous systems will scale across engineering and operations. Its leadership also warned that AI labs unable to keep their models in check will face lawsuits, tying agent deployment to model accountability.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;迪拜塔建造商押注 AI 智能体并警告模型失控将招致诉讼&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自传统工程巨头的智能体落地押注与模型责任警告，为 agent 商业化与合规风险提供了产业侧视角。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;曾承建哈利法塔的建筑巨头将业务重心转向 AI 智能体，认为自主代理将在工程与运营场景大规模落地。同时其高管警告，若 AI 实验室无法有效约束自家模型的行为，将面临现实的法律诉讼风险。这一表态把智能体落地与模型责任治理两条线索绑在一起。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自传统工程巨头的智能体落地押注与模型责任警告，为 agent 商业化与合规风险提供了产业侧视角。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/">The Decoder</source>
 <category>智能体</category>
 <category>产业落地</category>
 <category>AI 治理</category>
-</item>
-<item><title>Baoyu Open-Sources Open Artifacts for Local Agent Collaboration</title><link>https://x.com/dotey/status/2129962742786277793</link><guid isPermaLink="true">https://x.com/dotey/status/2129962742786277793</guid>
-<pubDate>Mon, 07 Dec 2026 23:34:25 +0800</pubDate>
-<description>&lt;p&gt;Baoyu argues that after MCP standardizes tool calling and Skills fill domain gaps, Artifacts must solve WYSIWYG editing and human-agent collaboration. His open-source Open Artifacts project treats generated works as local, version-managed assets and favors agent-friendly formats like HTML over driving legacy software such as PowerPoint or Figma.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;宝玉开源 Open Artifacts 推动 Agent 协作本地化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 Agent 协作范式与 Artifacts 本地化方向提出了有讨论价值的产品判断，并附带开源实现。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2129962742786277793">宝玉 (@dotey)</source>
-<category>智能体</category>
-<category>MCP</category>
-<category>开源项目</category>
-<category>人机协作</category>
-</item>
-<item><title>Bento Launches AI Tool to Take Apart GitHub App Code</title><link>https://takeitapart.app/</link><guid isPermaLink="true">https://takeitapart.app/</guid>
-<pubDate>Mon, 07 Dec 2026 23:30:00 +0800</pubDate>
-<description>&lt;p&gt;Bento is a macOS developer learning tool that turns any GitHub repository into a runnable, interactive code walkthrough. It also generates executable lessons from plain questions and reuses existing Claude, ChatGPT, Gemini or Copilot subscriptions with no API key or extra account, plus a browser version.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Bento 上线 用现有 AI 拆解 GitHub 应用源码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把真实开源仓库变成可运行教学材料，且复用已有 AI 订阅，对开发者学习路径有实际价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
-<source url="https://takeitapart.app/">Hacker News AI</source>
-<category>开发者工具</category>
-<category>代码学习</category>
-<category>AI 辅助编程</category>
-</item>
-<item><title>Harvard Study Finds Only 2.9% of US Consumers Pay for AI</title><link>https://www.ithome.com/1/038/300.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/300.htm</guid>
-<pubDate>Mon, 07 Dec 2026 22:45:09 +0800</pubDate>
-<description>&lt;p&gt;A Harvard Business School working paper using 17.4 billion real card transactions from 174 million US consumers finds that only 2.9% of cardholders paid for any AI service as of April 2026, with annual retention of just 20-45% across OpenAI, Anthropic, Google and xAI versus nearly 70% for streaming. Consumers treat frontier models as near-substitutes and switch with flagship releases, while demand elasticity of about -4.6 means a 10% price hike would cut paying users by 46%.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;哈佛研究：仅 2.9% 美国消费者为 AI 付费，年留存率最低 25%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用真实支付流水量化 AI 订阅的付费率、留存与价格弹性，是判断 AI 商业模式可持续性的关键一手证据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/300.htm">IT之家 · 智能时代</source>
-<category>AI 订阅</category>
-<category>商业模式</category>
-<category>留存率</category>
-<category>哈佛研究</category>
-<category>消费者需求</category>
-</item>
-<item><title>Meta Rolls Out Muse AI Agent App to EU App Store</title><link>https://www.ithome.com/1/038/299.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/299.htm</guid>
-<pubDate>Mon, 07 Dec 2026 22:42:15 +0800</pubDate>
-<description>&lt;p&gt;Meta&amp;#x27;s Muse AI agent app has arrived on the EU App Store after launching in the US in September and the UK on November 24. The European Commission said Meta notified it of the rollout, and Muse is not yet designated a core platform service under the Digital Markets Act; the $299 Muse Charm companion device remains US-only.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 智能体应用 Muse 登陆欧盟 App Store&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 智能体应用完成欧盟市场扩张，涉及 DMA 合规状态与硬件发售节奏，值得关注大厂 AI 产品全球化布局的读者留意。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/299.htm">IT之家 · 智能时代</source>
-<category>Meta</category>
-<category>AI 智能体</category>
-<category>应用出海</category>
-<category>DMA</category>
-</item>
-<item><title>华为 Atlas 150 八卡让 MiniMax-H3 视频生成快于播放</title><link>https://www.ithome.com/1/038/297.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/297.htm</guid>
-<pubDate>Mon, 07 Dec 2026 22:34:06 +0800</pubDate>
-<description>&lt;p&gt;华为计算用 8 张 Atlas 150 加速卡（Ascend 950PR 处理器）在 MiniMax-H3 文生音视频任务上实现端到端实时率小于 1：1344×768、24 FPS 下 5 秒视频生成耗时 4.379 秒，15 秒视频耗时 13.859 秒，均短于播放时长。方案基于 vLLM-Omni 推理框架与 MindIE-SD 加速库，依托多精度算力、大带宽内存与灵衢卡间高速互联完成多卡协同优化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力在音视频生成上首次给出端到端实时率小于 1 的实测数据，对推理基础设施选型有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 74/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/297.htm">IT之家 · 智能时代</source>
-<category>算力基础设施</category>
-<category>华为昇腾</category>
-<category>视频生成</category>
-<category>推理加速</category>
-</item>
-<item><title>Tidal 12 月 9 日起下架 AI 生成音乐</title><link>https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/</link><guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/</guid>
-<pubDate>Mon, 07 Dec 2026 22:27:44 +0800</pubDate>
-<description>&lt;p&gt;音乐流媒体平台 Tidal 宣布自 12 月 9 日起将 AI 生成音乐从其曲库中清除，清理过程预计持续数周。此举意在回应听众对“AI 垃圾音乐”泛滥的不满，并以此吸引希望避开全合成歌曲的用户。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流流媒体平台首次系统性下架 AI 生成内容，是 AI 内容治理与版权生态的重要产业信号。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/">Ars Technica AI</source>
-<category>AI 音乐</category>
-<category>流媒体</category>
-<category>内容治理</category>
-</item>
-<item><title>Epic CEO 回应 AI 素材争议 称全面拥抱 AI</title><link>https://www.ithome.com/1/038/295.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/295.htm</guid>
-<pubDate>Mon, 07 Dec 2026 22:15:41 +0800</pubDate>
-<description>&lt;p&gt;《堡垒之夜》新赛季战斗通行证与 Barrier Bay 地图被玩家发现生成式 AI 痕迹，引发争议。Epic Games CEO 蒂姆·斯威尼否认内部正讨论调整策略，明确表示 Epic 将全面拥抱 AI，凡能借助 AI 做得更好更快的事情都会采用。此前他曾批评 Steam 的 AI 披露政策不负责任。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏厂商掌门人公开定调 AI 战略，折射游戏行业对生成式 AI 的立场分化。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/295.htm">IT之家 · 智能时代</source>
-<category>生成式 AI</category>
-<category>游戏行业</category>
-<category>Epic Games</category>
-</item>
-<item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</guid>
-<pubDate>Mon, 07 Dec 2026 22:09:15 +0800</pubDate>
-<description>&lt;p&gt;特斯拉在监管文件中披露，与 SpaceX 的合并谈判因估值等条款分歧破裂，为此设立的特别委员会已解散，相关顾问合作同步终止。消息公布后特斯拉股价盘前预计下跌约 9%，SpaceX 盘前小幅上涨。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;马斯克旗下两大核心资产的合并谈判破裂，直接影响特斯拉估值预期与 xAI 整合路径。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/">TechCrunch AI</source>
-<category>特斯拉</category>
-<category>SpaceX</category>
-<category>并购</category>
-<category>马斯克</category>
-</item>
-<item><title>BosonAI 发布 110 语种语音克隆基准</title><link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link><guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
-<pubDate>Mon, 07 Dec 2026 22:02:45 +0800</pubDate>
-<description>&lt;p&gt;BosonAI 开源 Higgs-Multilingual 基准，覆盖 110 种语言、8000 余名说话人参考录音，规模显著超过现有语音克隆评测。该基准以词错误率和说话人相似度衡量模型表现，同时凸显现代语音合成系统已能以极少样本高保真模仿他人声音，带来显著诈骗与身份冒用风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个覆盖 110 语种的大规模开源语音克隆评测，兼具技术价值与安全警示意义。&lt;/p&gt;&lt;p&gt;Import AI (Jack Clark) · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai">Import AI (Jack Clark)</source>
-<category>语音克隆</category>
-<category>基准评测</category>
-<category>开源</category>
-<category>AI 安全</category>
 </item>
 </channel>
 </rss>
