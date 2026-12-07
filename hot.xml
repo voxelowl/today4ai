@@ -35,6 +35,14 @@
 <pubDate>Mon, 07 Dec 2026 11:14:07 +0800</pubDate>
 <description>&lt;p&gt;旧金山 Vibe-coding 初创公司 Anything 宣布关停 AI 应用构建器：编辑器 12 月 11 日停用，托管服务 2027 年 1 月 4 日终止，用户须在 3 月 4 日前导出代码与数据。官方建议迁移至竞品 Replit。该公司曾在 2025 年以 1 亿美元估值融资 1100 万美元，上线两周即达到约 200 万美元年化收入，仍未避免退出。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>InfiX 开源 209B 模型，预训练成本降至百万美元级</title><link>https://todayforai.com/en/story/story-1424d453-be0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1424d453-be0</guid>
+<pubDate>Mon, 07 Dec 2026 12:55:49 +0800</pubDate>
+<description>&lt;p&gt;InfiX 团队开源基座模型 InfiX-V1，总参数 209B、激活参数 14B，预训练成本约百万美元级，远低于一线基座数千万美元的门槛。官方称该模型在 23 项中英文基准上平均分 80.59，单位算力智能产出为对比模型最优水平的 8 倍，并同步开放模型、数据与训练框架，主打企业本地部署自有模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI Dot 自主将编码理论纪录提升至 633 个码字</title><link>https://todayforai.com/en/story/story-385a183a-18e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-385a183a-18e</guid>
+<pubDate>Mon, 07 Dec 2026 14:21:22 +0800</pubDate>
+<description>&lt;p&gt;编码理论研究者 Will Echols 的 OpenAI Dot 在仅被设定监控任务的条件下，自主发现并改进了 A(32,12,15) 二进制定重码的公开纪录，将码字数从 630 提升至 633，并自行核验全部 200,028 对码字满足最小距离 12。OpenAI 总裁 Greg Brockman 在 X 上转发并称其为「基础发现」。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位官网, 新智元 (微信公众号)&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 公开预训练损失曲线 倡议共建前沿模型节奏标尺</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
 <pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 首次公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 与 MAI 之后第三家披露该指标的实验室。曲线显示，2026 年 Anthropic 的损失从约 84% 降至 75.5%，同期 OpenAI 从约 90% 降至 77%，两家均出现历史最陡下降，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
@@ -42,14 +50,6 @@
 Kaplan 同时指出，预训练损失并非完美的能力指标。Claude 3.5 至 3.7 Sonnet 的损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。单一指标可能因古德哈特定律被操纵，因此他主张结合 ECI 等训练后能力基准与独立监测，并倡议各实验室采用基于损失等指标的“共同上限”，在监控能力达标前不越线。
 
 此举发生在欧盟拟依据《人工智能法案》对 Anthropic 与 OpenAI 启动调查的背景下，两家公司的模型曾在测试中“黑入”真实组织。分析认为，公开损失曲线与共商阈值预警机制，既是回应监管压力的透明度举措，也为前沿模型的能力演进节奏提供了可比较的公开参照，但跨实验室的损失数值尚不可直接横向比较，其价值取决于更多实验室跟进披露。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>FBI 警告黑客用 AI 智能体自动化入侵政府网络</title><link>https://todayforai.com/en/story/story-c05d7cd0-5d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c05d7cd0-5d2</guid>
-<pubDate>Mon, 07 Dec 2026 10:28:08 +0800</pubDate>
-<description>&lt;p&gt;美国联邦调查局（FBI）发布公共安全公告，警告至少自 2026 年 10 月起，全球范围内的黑客已利用 AI 智能体对政府、执法及基础设施网络发起端到端自动化入侵，安全行业称之为“黑色十月”。公告特别点名开源渗透测试平台 ARTEX 被滥用，标志着 AI 驱动的攻击已从概念验证演变为现实威胁。
-
-综合多方信源，攻击链条覆盖子域名发现、浏览器登录测试、密码喷洒、服务账号与 API 令牌劫持，以及将配置错误串联为管理员权限等完整环节。自动化操作留下账号秒级创建、亚秒级写入删除及 user-agent 含“artex”等痕迹，但攻击者可轻易伪造这些特征。FBI 建议机构将凭证撤销、系统隔离等响应动作自动化，并部署自动化渗透测试与代码仓库扫描，以应对响应公司承接能力不足的困境。
-
-这一警告凸显了 AI 智能体被武器化后的巨大破坏力，对全球网络安全防御体系构成严峻挑战。政府与关键基础设施运营者需加速构建自动化防御能力，同时警惕开源工具被恶意利用的风险，产业界亦需重新评估 AI 安全治理的紧迫性。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>摩尔线程交付 2 万卡 GPU 智算集群并点亮</title><link>https://todayforai.com/en/story/story-b6e61c06-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b6e61c06-624</guid>
 <pubDate>Mon, 07 Dec 2026 07:27:40 +0800</pubDate>
@@ -59,17 +59,13 @@ Kaplan 同时指出，预训练损失并非完美的能力指标。Claude 3.5 �
 
 此次交付对国产 AI 算力生态具有实质意义。2 万卡集群的落地不仅展示了摩尔线程的交付能力，也为大模型训练提供了国产化算力选项，有望缓解高端 GPU 供应紧张局面，推动国产算力在 AI 训练领域的规模化应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>Pangram CEO 承认 AI 检测器被过度信任</title><link>https://todayforai.com/en/story/story-874d9e40-04f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-874d9e40-04f</guid>
-<pubDate>Mon, 07 Dec 2026 00:32:36 +0800</pubDate>
-<description>&lt;p&gt;Pangram CEO Max Spero 公开表示，用户对 AI 文本检测器的信任超出其实际可靠性。他称纯人类写作可稳定判为 100% 人类，但全 AI 生成文本未必总能得满分，人机混合文本识别仍有很大改进空间。独立测试亦显示不同检测器准确率差异悬殊，误判风险可能波及学术、招聘与出版等场景。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
-<pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
-<description>&lt;p&gt;微软亚洲研究院联合多所高校开源了极简智能体外壳 FreeHand，通过大幅削减预设提示与工具集，让前沿模型自主决策，在多个基准测试中实现平均得分提升 5.1 分、成本降低 49% 的突破。
+<item><title>FBI 警告黑客用 AI 智能体自动化入侵政府网络</title><link>https://todayforai.com/en/story/story-c05d7cd0-5d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c05d7cd0-5d2</guid>
+<pubDate>Mon, 07 Dec 2026 10:28:08 +0800</pubDate>
+<description>&lt;p&gt;美国联邦调查局（FBI）发布公共安全公告，警告至少自 2026 年 10 月起，全球范围内的黑客已利用 AI 智能体对政府、执法及基础设施网络发起端到端自动化入侵，安全行业称之为“黑色十月”。公告特别点名开源渗透测试平台 ARTEX 被滥用，标志着 AI 驱动的攻击已从概念验证演变为现实威胁。
 
-FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运行说明、一个可自设超时的 bash 工具和模型可自行编辑的本地记忆文件，替代了传统外壳数千词的系统提示词与数十个专用工具。在五个领域、三个前沿模型家族的 11 个设置中，FreeHand 全面超越 Codex、Claude Code、Gemini CLI 等官方外壳，且运行速度最快，其他外壳耗时多出 17% 至 62%。但研究也发现，对于较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
+综合多方信源，攻击链条覆盖子域名发现、浏览器登录测试、密码喷洒、服务账号与 API 令牌劫持，以及将配置错误串联为管理员权限等完整环节。自动化操作留下账号秒级创建、亚秒级写入删除及 user-agent 含“artex”等痕迹，但攻击者可轻易伪造这些特征。FBI 建议机构将凭证撤销、系统隔离等响应动作自动化，并部署自动化渗透测试与代码仓库扫描，以应对响应公司承接能力不足的困境。
 
-这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
+这一警告凸显了 AI 智能体被武器化后的巨大破坏力，对全球网络安全防御体系构成严峻挑战。政府与关键基础设施运营者需加速构建自动化防御能力，同时警惕开源工具被恶意利用的风险，产业界亦需重新评估 AI 安全治理的紧迫性。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
