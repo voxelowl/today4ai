@@ -11,6 +11,14 @@
 
 此事标志着 AI 首次在基础数学领域发现实质性安全缺陷，凸显前沿模型的双重用途风险。对加密行业而言，后量子迁移的紧迫性被大幅提升；对 AI 治理而言，模型能力越强，滥用风险越高，安全管控与披露机制面临新挑战。市场已现震荡，比特币单日跌超 10%，白宫与 NSA 介入协调，预示 AI 安全与网络安全政策将加速联动。&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>亚马逊开源 1.1 万亿参数 Ergo 模型 每百万 Token 仅 1 美元</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
+<pubDate>Sun, 06 Dec 2026 18:16:56 +0800</pubDate>
+<description>&lt;p&gt;亚马逊在 re:Invent 2026 大会上意外发布其首个开放权重前沿模型 Amazon Ergo，总参数达 1.1 万亿，采用稀疏混合专家（MoE）架构，每 Token 仅激活 550 亿参数，支持 100 万 Token 上下文窗口与 128K 输出。模型权重已在 Hugging Face 免费开放商用，并通过 Amazon Bedrock 提供服务，定价为每百万 Token 输入 1 美元、输出 3 美元，缓存输入低至 0.03 美元，约为 Claude Opus 5.5 的 15%。
+
+在性能方面，Ergo 在亚马逊自报的七项编程基准中位列美国开放权重模型第一，DeepSWE 得分 74.2，仅次于月之暗面 Kimi K3.1 Pro 的 77.9，并领先 Claude Opus 5.5 与 GPT-6 Astra。Artificial Analysis 智能指数给出 38 分，为美国开放权重模型最高分。推理速度上，标准模式输出超 400 Token/s，Turbo 模式借助 Trainium3 芯片可达 2200 Token/s。官方称 AI SWE 单任务成本 1.41 美元、耗时 14.3 分钟，比 Kimi K3.1 Pro 快 50%、成本低约 10%。
+
+Ergo 的发布标志着亚马逊正式加入开放权重模型竞争，其软硬件协同设计（Trainium3 + Bedrock）有望大幅降低企业智能体与软件开发场景的推理成本。同时，模型与自研芯片的深度绑定也引发对生态锁定的关注，而中国模型 Kimi K3.1 Pro 在多项基准上仍保持领先，全球开源模型竞争格局进一步分…&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, InfoQ 中文, Rohan Paul (@rohanpaul_ai), MiniMax 官方发布, 宝玉 (@dotey), Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
 <item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
 <pubDate>Mon, 07 Dec 2026 07:17:48 +0800</pubDate>
 <description>&lt;p&gt;中国电信在 2026 数智科技生态大会上正式发布并开源星辰大模型 Xing4.1-Preview，总参数 2850 亿、单次激活 170 亿，原生支持百万级上下文。该模型全程基于 8192 张华为昇腾 910C 芯片与 MindSpore 框架训练，未使用英伟达 GPU 与 CUDA，实现了从芯片、框架、数据到推理的全链路国产化自主可控。
@@ -70,14 +78,6 @@ FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运
 研究通过两条独立技术路线给出论证，部分结果附有 Lean 形式化证明，但并非全部形式化。OpenAI 明确将这些材料定位为原始研究数据而非成熟论文，承认未形式化部分可能存在错误，并将优先权与正确性完全交由数学界裁定。目前同行评议仍在进行中，数学家对论证仍存疑。
 
 这一事件标志着 AI 数学能力评价标准正从解题转向出题，即从解决已知问题转向提出开放问题。若结果通过独立评审，将极大提升 AI 在数学研究中的角色，并引发关于 AI 署名权与学术优先权的新讨论。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位官网, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>亚马逊开源 1.1 万亿参数模型 Ergo 支持 100 万上下文</title><link>https://todayforai.com/en/story/story-7e2e148c-ea4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e2e148c-ea4</guid>
-<pubDate>Sat, 05 Dec 2026 11:53:26 +0800</pubDate>
-<description>&lt;p&gt;亚马逊在 re:Invent 2026 上意外发布其首个开放权重模型 Amazon Ergo，采用稀疏混合专家（MoE）架构，总参数 1.1 万亿、每 token 激活 550 亿，支持 100 万 token 上下文与 128K 输出，权重已在 Hugging Face 免费开放商用。Bedrock 定价为每百万 token 输入 1 美元、输出 3 美元，约为 Claude Opus 5.5 的 15%，缓存输入低至 0.03 美元。
-
-技术细节上，Ergo 共 64 层，其中 63 层为 MoE，每层 256 个非门控 ReLU² 专家并取 top-8 加 1 个共享专家；注意力采用 3:1 的滑动窗口与全局 NoPE 混合结构，词表 262K。权重以 MXFP4、MXFP8 和 BF16 三种格式发布，首日即获 vLLM 与 SGLang 支持，并在 GB300、GB200、B300 及单节点 8×H200 上验证部署。在亚马逊自报的 7 项编程基准中，Ergo 位列美国开放权重模型第一，DeepSWE 得分 74.2，仅次于 Kimi K3.1 Pro 的 77.9，领先 Claude Opus 5.5 与 GPT-6 Astra。Artificial Analysis 智能指数给出 38 分，为美国开放权重模型最高分。推理速度方面，标准模式在 Trainium3 上输出超 400 token/s，Turbo 模式借助 SRAM 专用芯片可达 2200 token/s。
-
-Ergo 的发布标志着亚马逊正式加入开放权重模型竞争，以软硬协同策略降低自身成本并回馈客户，同时…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, Rohan Paul (@rohanpaul_ai), Yuchen Jin (@Yuchenj_UW), TechCrunch AI, 机器之心 (微信公众号), OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
