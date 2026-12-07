@@ -1,8 +1,141 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 07 Dec 2026 23:37:59 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 00:20:50 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Amazon Cuts Image Summarization Costs 90% with Prompt Engineering</title><link>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</guid>
+<pubDate>Tue, 08 Dec 2026 00:20:50 +0800</pubDate>
+<description>&lt;p&gt;Amazon engineers distill prompt engineering practices from a production vision-language summarization pipeline to cut per-image inference cost without quality regression. The approach separates perception from composition, grounds outputs in structured CV signals, and tailors prompts to each inference tier so quality holds on cost-optimized tiers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊分享图像摘要降本 90% 的提示词工程实践&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自真实高并发生产流水线的降本方法论，对多模态推理成本敏感团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/">AWS Machine Learning Blog</source>
+<category>提示词工程</category>
+<category>多模态</category>
+<category>推理成本</category>
+<category>亚马逊</category>
+</item>
+<item><title>CNX Builds Governed Enterprise AI Assistant on Amazon Bedrock</title><link>https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/</guid>
+<pubDate>Tue, 08 Dec 2026 00:20:15 +0800</pubDate>
+<description>&lt;p&gt;Natural gas producer CNX Resources, working with AWS and Pariveda, built a governed enterprise AI foundation on Amazon Bedrock. Its first workload, the Dwight assistant, now serves 160 active users across roughly 76 TB and 100+ document types plus a Snowflake data lake, with CNX estimating about 99 hours saved per pilot user per year. Content stays in CNX-controlled AWS, productivity-suite tenant and Snowflake environments, with source citations.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CNX 基于 Amazon Bedrock 构建企业级治理 AI 助手&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;传统能源企业落地治理型企业 AI 的具体部署案例，含用户规模、数据体量与效率数据，对关注企业级 RAG 落地者具参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · industry · signal 42/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/">AWS Machine Learning Blog</source>
+<category>企业AI</category>
+<category>Amazon Bedrock</category>
+<category>RAG</category>
+<category>能源行业</category>
+</item>
+<item><title>SageMaker Prefix Caching Cuts Time-to-First-Token by 86%</title><link>https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/</guid>
+<pubDate>Tue, 08 Dec 2026 00:19:03 +0800</pubDate>
+<description>&lt;p&gt;An AWS blog post details how to enable prefix caching for LLMs on Amazon SageMaker AI using the AWS SGLang Deep Learning Container and RadixAttention, benchmarked on a single-GPU ml.g5.xlarge with DeepSeek-R1-Distill-Qwen-1.5B and 7B. For the 7B model with a 2,048-token shared prefix, a cache hit cut time-to-first-token from 530.3 ms to 72.6 ms, an 86.3% drop, while freeing GPU capacity for more requests. The key point is that prompt caching is a property of the inference engine, not just managed model APIs, and benefits long system prompts, tool schemas and few-shot blocks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SageMaker 前缀缓存将首字延迟降低 86%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出可复现的部署配置与量化延迟收益，对自建推理服务的工程团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/">AWS Machine Learning Blog</source>
+<category>推理优化</category>
+<category>前缀缓存</category>
+<category>SageMaker</category>
+<category>SGLang</category>
+</item>
+<item><title>Nasuni and Amazon Bedrock AgentCore Enable Governed AI File Access</title><link>https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/</guid>
+<pubDate>Tue, 08 Dec 2026 00:16:39 +0800</pubDate>
+<description>&lt;p&gt;Nasuni has partnered with AWS to let AI agents access enterprise file data through Amazon Bedrock AgentCore while inheriting file-level permissions, avoiding data copies that bypass access controls. The offering targets regulated industries such as manufacturing, energy, and life sciences that need to connect petabytes of unstructured data to generative AI securely.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Nasuni 联手亚马逊 Bedrock 实现文件级权限管控 AI 访问&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为企业非结构化文件数据接入 AI 智能体提供了权限治理方案，对受监管行业的 AI 落地有实际参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>企业AI</category>
+<category>数据治理</category>
+<category>亚马逊云科技</category>
+<category>Nasuni</category>
+</item>
+<item><title>AWS Trains Biomedical Database Agents with Reinforcement Learning</title><link>https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/</guid>
+<pubDate>Tue, 08 Dec 2026 00:15:32 +0800</pubDate>
+<description>&lt;p&gt;Amazon trained two biomedical database agents on Bedrock AgentCore using its RL Toolkit, built with Strands and powered by Qwen3.6-27B, targeting recurring database query workflows from Biomni tasks. The approach offloads high-frequency, well-defined work to a smaller specialized model, freeing frontier models for research planning and scientific synthesis.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊用强化学习训练生物医学数据库智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了用强化学习将重复性智能体工作流下沉到小模型的具体工程路径，对构建生产级智能体有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>强化学习</category>
+<category>生物医学</category>
+<category>亚马逊</category>
+</item>
+<item><title>AWS Open Sources Agentic OS to Orchestrate Long-Running Strands Agents</title><link>https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/</guid>
+<pubDate>Tue, 08 Dec 2026 00:13:29 +0800</pubDate>
+<description>&lt;p&gt;AWS introduced the Agentic OS, the runtime layer behind its Quick agents, borrowing OS scheduling ideas so agents keep working after a user closes the laptop, suspend while awaiting human input, and coordinate shared jobs without blocking. The layer is open sourced as part of Strands Agents and ai-functions for developers to reuse.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 开源 Agentic OS 支撑 Strands 智能体长任务调度&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把操作系统调度模型引入智能体运行时，并直接开源，对构建长任务多智能体系统的开发者有明确参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>AWS</category>
+<category>开源</category>
+<category>运行时调度</category>
+</item>
+<item><title>Build the System First: An Agentic Path to Foundation Models</title><link>https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/</guid>
+<pubDate>Tue, 08 Dec 2026 00:12:16 +0800</pubDate>
+<description>&lt;p&gt;The post proposes an agentic approach to foundation model development that starts with the system around the model: combine an existing model with proprietary data, tools and guardrails, and only train a model when that system reveals a concrete gap. The authors argue that training on large volumes of proprietary data is often a poor starting point, since raw data may be irrelevant, inconsistent or misaligned with business outcomes and does not define what actions the model should take.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;先建系统再训模型 智能体式基础模型开发路径&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向企业决策者的方法论文章，给出可操作的投入顺序判断，对规划基础模型路线的团队有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/">AWS Machine Learning Blog</source>
+<category>基础模型</category>
+<category>智能体</category>
+<category>企业落地</category>
+<category>方法论</category>
+</item>
+<item><title>AWS Open Sources Governed Inference Solution for Bedrock</title><link>https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/</guid>
+<pubDate>Tue, 08 Dec 2026 00:10:22 +0800</pubDate>
+<description>&lt;p&gt;AWS released an open-source sample solution that adds a shared governance control plane on top of Amazon Bedrock for clients such as Claude Code, Codex CLI, and Claude Desktop, centralizing sign-in, model and Region access policies, and usage and cost tracking. Built around OpenID Connect, it removes the need for each team to rebuild authentication and policy per client.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 开源 Bedrock 统一治理推理方案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向企业多客户端调用大模型时的统一身份、策略与成本治理，具备直接可部署的工程参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/">AWS Machine Learning Blog</source>
+<category>Amazon Bedrock</category>
+<category>AI 治理</category>
+<category>开源方案</category>
+<category>AWS</category>
+</item>
+<item><title>AWS Batch and Bedrock Enable Mass Agent CLI Runs</title><link>https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/</guid>
+<pubDate>Tue, 08 Dec 2026 00:07:56 +0800</pubDate>
+<description>&lt;p&gt;AWS published a reference architecture that packages an existing agent CLI into a container image and runs one container per work item on AWS Batch with Fargate, using Amazon Bedrock for model access. It delivers per-item cost accounting, fault isolation and resumable runs without rewriting the agent as a distributed system, with CDK stack and worker script samples.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 推出 Batch 与 Bedrock 批量运行智能体 CLI 方案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向已构建智能体 CLI 的团队，给出可直接复用的批量编排与成本核算落地路径。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/">AWS Machine Learning Blog</source>
+<category>AWS</category>
+<category>智能体</category>
+<category>批量推理</category>
+<category>Bedrock</category>
+</item>
+<item><title>Telia Scales Team-Owned AI Agents on Amazon Bedrock AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/</guid>
+<pubDate>Tue, 08 Dec 2026 00:04:49 +0800</pubDate>
+<description>&lt;p&gt;Telia Play abandoned the single central-team agent in favor of domain teams building their own agents behind an orchestration layer, each keeping its own trust boundary with identity re-verified at every hop. Its first domain agent cut support effort by nearly 90% from peak with a potential return of about 3.3x its run cost, going from whiteboard in December 2025 to daily production by late May 2026.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Telia 用 AgentCore 让各团队自建智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了企业级多团队智能体架构的真实落地路径与量化收益，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>Amazon Bedrock</category>
+<category>企业落地</category>
+</item>
+<item><title>Carbon Arc Cuts Data Pipeline Build Time to 2.5 Hours with AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/</guid>
+<pubDate>Tue, 08 Dec 2026 00:03:32 +0800</pubDate>
+<description>&lt;p&gt;Carbon Arc built agents on Amazon Bedrock AgentCore that write and test data pipeline code, cutting a median 59-day manual build to about 2.5 hours at roughly $23 in model costs, with engineers reviewing and approving results. The case illustrates concrete agent deployment in data engineering workflows.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Carbon Arc 用 AgentCore 把数据管道搭建缩至 2.5 小时&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了智能体替代人工数据工程的明确时间与成本量级，对关注 Agent 落地效率的读者有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>数据工程</category>
+<category>Amazon Bedrock</category>
+<category>AWS</category>
+</item>
+<item><title>Amazon Bedrock AgentCore Adds Cross-Agent Semantic Memory</title><link>https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/</guid>
+<pubDate>Tue, 08 Dec 2026 00:01:53 +0800</pubDate>
+<description>&lt;p&gt;Amazon Web Services has made AgentCore memory generally available, letting multiple agents such as sales, support, and recommendations share a single memory store through namespaces and memory strategies instead of starting each conversation from zero. The post walks through a working architecture in which the service handles memory consolidation rather than custom synchronization code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 Bedrock AgentCore 推出跨智能体语义记忆&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体共享记忆是企业落地的真实工程痛点，官方给出可复用的命名空间架构方案。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>记忆系统</category>
+<category>Amazon Bedrock</category>
+<category>AWS</category>
+</item>
+<item><title>Capital One Runs AWS AI League to Build Agentic AI Skills</title><link>https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:44 +0800</pubDate>
+<description>&lt;p&gt;Capital One ran its second consecutive AWS AI League, a gamified program in which more than 330 associates registered and over 200 competed across two qualifier rounds themed on fraud and anti-money-laundering detection. Participants built AI agents with Amazon Bedrock AgentCore, SageMaker AI, and Amazon Nova, using the same AWS services as production to move from reading about agents to shipping them.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Capital One 举办 AWS AI League 培养智能体技能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一则企业级智能体技能培养的落地案例，展示了金融公司如何用生产同源工具规模化训练员工构建智能体。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>企业培训</category>
+<category>AWS</category>
+<category>金融科技</category>
+</item>
+<item><title>Amazon Builds Scalable Evaluation Framework for Document Processing</title><link>https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/</guid>
+<pubDate>Mon, 07 Dec 2026 23:58:22 +0800</pubDate>
+<description>&lt;p&gt;AWS published an evaluation framework built on Amazon Bedrock AgentCore that validates intelligent document processing output before it reaches downstream systems. The framework is decoupled from the extraction method, working with Textract, Bedrock Data Automation, or LLM extraction, and combines LLM-as-a-judge, data type checks, pattern matching, terminology validation, and API-based validation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊发布 IDP 规模化评估框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为规模化文档抽取提供可复用的校验层设计，对构建 IDP 管线的工程团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能文档处理</category>
+<category>评估框架</category>
+<category>Amazon Bedrock</category>
+<category>AWS</category>
+</item>
+<item><title>Amazon Bedrock Adds Automated Reasoning Checks for Policy Logic</title><link>https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/</guid>
+<pubDate>Mon, 07 Dec 2026 23:57:09 +0800</pubDate>
+<description>&lt;p&gt;AWS introduced Automated Reasoning checks in Amazon Bedrock, which convert policy documents written by non-technical experts into executable logic and automatically verify consistency with the source text. The capability stems from Amazon Payroll&amp;#x27;s Policy-as-Code practice and aims to cut manual interpretation and validation effort.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 Bedrock 推出自动推理校验&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将形式化验证引入大模型应用，为合规政策转代码提供可校验路径，对受监管行业有实际参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/">AWS Machine Learning Blog</source>
+<category>Amazon Bedrock</category>
+<category>自动推理</category>
+<category>合规自动化</category>
+</item>
 <item><title>Burj Khalifa Builder Bets on AI Agents and Warns Labs of Lawsuits</title><link>https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</link><guid isPermaLink="true">https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/</guid>
 <pubDate>Mon, 07 Dec 2026 23:37:59 +0800</pubDate>
 <description>&lt;p&gt;The construction group behind the Burj Khalifa is pivoting toward AI agents, betting that autonomous systems will scale across engineering and operations. Its leadership also warned that AI labs unable to keep their models in check will face lawsuits, tying agent deployment to model accountability.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;迪拜塔建造商押注 AI 智能体并警告模型失控将招致诉讼&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自传统工程巨头的智能体落地押注与模型责任警告，为 agent 商业化与合规风险提供了产业侧视角。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
@@ -90,180 +223,48 @@
 <category>开源</category>
 <category>AI 安全</category>
 </item>
-<item><title>Cohere Upgrades Open-Source Transcription Model and Adds Nano Version</title><link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
+<item><title>Cohere 开源转录模型升级并推出 4.5 亿参数 Nano 版</title><link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
 <pubDate>Mon, 07 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;Cohere released Transcribe 2, keeping the 2-billion-parameter scale while lowering word error rate and adding word-level timestamps, automatic language detection, and verbatim versus clean output modes. It also launched a 450-million-parameter Nano variant that runs on consumer devices, claiming Transcribe 2 is the top-ranked open model on Hugging Face&amp;#x27;s OpenASR leaderboard.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cohere 开源转录模型升级并推出 4.5 亿参数 Nano 版&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源语音转录模型在精度与端侧部署上同步推进，对自建转录管线的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · opensource · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Cohere 发布 Transcribe 2，保持 20 亿参数规模但降低词错误率，新增词级时间戳与自动语种识别，并提供逐字与净化两种输出模式。同时推出 4.5 亿参数的 Nano 版，可在消费级设备本地运行，官方称 Transcribe 2 是 Hugging Face OpenASR 榜单排名最高的开源模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源语音转录模型在精度与端侧部署上同步推进，对自建转录管线的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · opensource · signal 68/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch AI</source>
 <category>开源模型</category>
 <category>语音转录</category>
 <category>Cohere</category>
 <category>端侧推理</category>
 </item>
-<item><title>CoreWeave Seeks $3 Billion in Combined Stock and Warrant Offering</title><link>https://www.ithome.com/1/038/291.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/291.htm</guid>
+<item><title>CoreWeave 拟组合发行募资约 30 亿美元</title><link>https://www.ithome.com/1/038/291.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/291.htm</guid>
 <pubDate>Mon, 07 Dec 2026 21:57:04 +0800</pubDate>
-<description>&lt;p&gt;AI cloud provider CoreWeave filed a preliminary prospectus supplement with the SEC to offer 7 million Class A shares, 50 million detachable warrants and 43 million pre-funded warrants, covering 93 million shares in total and targeting roughly $3 billion. The detachable warrants carry a $95 strike price and expire on December 19, 2031.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CoreWeave 拟组合发行募资约 30 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 算力基础设施头部厂商的大额再融资动作，是观察算力资本开支与市场情绪的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AI 云服务商 CoreWeave 向 SEC 提交初步招股说明书补充文件，拟发行 700 万股 A 类普通股、5000 万份可分离认股权证及 4300 万份预融资认股权证，合计涉及 9300 万股，预计募资约 30 亿美元。可分离认股权证行权价为每股 95 美元，有效期至 2031 年 12 月 19 日。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 算力基础设施头部厂商的大额再融资动作，是观察算力资本开支与市场情绪的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/038/291.htm">IT之家 · 智能时代</source>
 <category>算力基础设施</category>
 <category>CoreWeave</category>
 <category>融资</category>
 <category>AI 云服务</category>
 </item>
-<item><title>Sand.ai Opens MAGI-2 Video Generation API at $0.07 per Second</title><link>https://www.ithome.com/1/038/287.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/287.htm</guid>
+<item><title>MAGI-2 视频生成 API 上线 1080P 每秒 0.5 元</title><link>https://www.ithome.com/1/038/287.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/287.htm</guid>
 <pubDate>Mon, 07 Dec 2026 21:24:22 +0800</pubDate>
-<description>&lt;p&gt;Sand.ai has opened its MAGI-2 standard and Batch APIs, generating native 1080P videos with audio of 4 to 30 seconds and accepting up to 20 mixed image, video and audio references. Standard pricing is RMB 0.5 per second and Batch RMB 0.3 per second, with batches of up to 50,000 tasks and no charge for failed or timed-out jobs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MAGI-2 视频生成 API 上线 1080P 每秒 0.5 元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产视频生成模型以明确低价开放 API 并配套批量离线接口，对开发者选型与规模化生产成本有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Sand.ai 三呆科技正式开放 MAGI-2 标准 API 与 Batch API，支持单次生成 4 至 30 秒原生 1080P 有声视频，并可混合输入最多 20 份图片、视频、音频参考素材。标准 API 定价每秒 0.5 元，Batch API 每秒 0.3 元，单批最多提交 5 万条任务，失败或超时任务不收费。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产视频生成模型以明确低价开放 API 并配套批量离线接口，对开发者选型与规模化生产成本有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/038/287.htm">IT之家 · 智能时代</source>
 <category>视频生成</category>
 <category>API</category>
 <category>Sand.ai</category>
 <category>多模态</category>
 </item>
-<item><title>IBM Launches Series of Events to Accelerate Post-Quantum Cryptography Migration</title><link>https://www.ithome.com/1/038/286.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/286.htm</guid>
+<item><title>IBM 启动系列活动加速企业后量子密码迁移</title><link>https://www.ithome.com/1/038/286.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/286.htm</guid>
 <pubDate>Mon, 07 Dec 2026 21:10:26 +0800</pubDate>
-<description>&lt;p&gt;IBM announced a series of events to help enterprises and governments accelerate migration to post-quantum cryptography (PQC), having already integrated post-quantum protections into products including z17, LinuxONE 5, IBM Storage and Power11. IBM argues that AI advances are helping researchers uncover new cryptographic attacks, so organizations should not wait for fault-tolerant quantum computers before acting, and it plans a December 9 online event on identifying vulnerabilities and migration practices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;IBM 启动系列活动加速企业后量子密码迁移&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;IBM 推动企业后量子密码迁移，并点出 AI 加速密码攻击的现实风险，对关注安全基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;IBM 宣布启动系列活动，帮助企业及政府机构加快向后量子密码学（PQC）迁移，并已将后量子安全防护集成至 z17、LinuxONE 5、IBM Storage 及 Power11 等产品。IBM 强调，AI 进展正帮助研究人员发现新的加密攻击方式，组织不应等待容错量子计算机问世才行动，并计划于 12 月 9 日举办线上活动分享漏洞识别与迁移经验。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;IBM 推动企业后量子密码迁移，并点出 AI 加速密码攻击的现实风险，对关注安全基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/038/286.htm">IT之家 · IT业界</source>
 <category>后量子密码</category>
 <category>IBM</category>
 <category>网络安全</category>
 </item>
-<item><title>OpenAI Chief Scientist Proposes an AI Slowdown Mechanism</title><link>https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</guid>
+<item><title>OpenAI 首席科学家提出 AI 减速与刹车机制方案</title><link>https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</guid>
 <pubDate>Mon, 07 Dec 2026 21:10:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI chief scientist Jakub Pachocki warns that unchecked AI development could trigger an arms race and produce systems people cannot control, and proposes a new mechanism to enforce a slowdown among rival labs. The stance signals a leading frontier lab&amp;#x27;s public position on AI safety governance, though the mechanism&amp;#x27;s details are not elaborated in the source.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 首席科学家提出 AI 减速与刹车机制方案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首席科学家公开提出 AI 减速执行机制，是观察头部机构安全路线与治理话语变化的重要信号。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 首席科学家 Jakub Pachocki 公开表达对 AI 无节制发展进入军备竞赛的担忧，并提出一套在竞争实验室之间强制执行 AI 减速的新机制，主张行业内外必须协作设立“停止点”。该表态代表前沿实验室核心人物对 AI 安全治理路径的公开立场，但具体机制细节尚未在素材中展开。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首席科学家公开提出 AI 减速执行机制，是观察头部机构安全路线与治理话语变化的重要信号。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/">MIT Technology Review</source>
 <category>AI 安全</category>
 <category>OpenAI</category>
 <category>AI 治理</category>
-</item>
-<item><title>QIZ Security Raises $19 Million Series A for Encryption Testing</title><link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</guid>
-<pubDate>Mon, 07 Dec 2026 21:00:00 +0800</pubDate>
-<description>&lt;p&gt;Israel-based startup QIZ Security has raised a $19 million Series A led by Team8, with Bessemer Venture Partners and Merlin Ventures participating, bringing total funding to $36 million. The company sells a service that assesses organizations&amp;#x27; encryption strength, probes for weak spots, and helps plan remediation amid rising anxiety over AI-driven attacks and legacy encryption.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;QIZ Security 完成 1900 万美元 A 轮融资&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;加密安全评估赛道获得头部 VC 加注，反映 AI 攻击焦虑下的企业安全支出新方向。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/">TechCrunch AI</source>
-<category>网络安全</category>
-<category>融资</category>
-<category>加密</category>
-<category>Team8</category>
-</item>
-<item><title>Top Five Enterprise SSD Makers Post 48.2% QoQ Revenue Growth in Q3 2026</title><link>https://www.ithome.com/1/038/282.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/282.htm</guid>
-<pubDate>Mon, 07 Dec 2026 20:47:42 +0800</pubDate>
-<description>&lt;p&gt;TrendForce reports that enterprise SSD contract prices rose nearly 20% quarter over quarter in Q3 2026, lifting the top five vendors&amp;#x27; combined revenue by 48.2% QoQ, driven by North American customers scaling agent services and inventory building in other markets. Micron, SanDisk and SK hynix led the gains, though the firm expects growth to narrow markedly this quarter.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;企业级 SSD 五强 2026Q3 营收环比增 48.2%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 智能体负载拉动企业级存储需求，是算力基础设施景气度的重要观测指标。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/282.htm">IT之家 · IT业界</source>
-<category>企业级 SSD</category>
-<category>存储</category>
-<category>算力基础设施</category>
-<category>TrendForce</category>
-</item>
-<item><title>Nadella Says Frontier Models Alone Won&#x27;t Deliver Enterprise Gains</title><link>https://www.ithome.com/1/038/280.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/280.htm</guid>
-<pubDate>Mon, 07 Dec 2026 20:46:45 +0800</pubDate>
-<description>&lt;p&gt;Microsoft CEO Satya Nadella argues in his essay &amp;#x27;The Two Frontiers of Intelligence&amp;#x27; that enterprises should measure AI by verifiable real-world outcomes rather than by pouring more spend into frontier models. He proposes a decision engine of millisecond classifiers that dynamically routes model calls, citing GitHub Copilot Fusion and a Unilever trade-claims system as evidence that system-level optimization beats any single model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;纳德拉称企业堆砌前沿模型未必增效 动态调度更关键&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软掌门人系统阐述 AI 投入从模型能力转向成本与结果的前沿判断，对理解企业 AI 落地路线有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/280.htm">IT之家 · 智能时代</source>
-<category>微软</category>
-<category>企业 AI</category>
-<category>模型调度</category>
-<category>AI 落地</category>
-</item>
-<item><title>Goodix Unveils GSE30 Security Chip with Post-Quantum Cryptography</title><link>https://www.ithome.com/1/038/279.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/279.htm</guid>
-<pubDate>Mon, 07 Dec 2026 20:44:59 +0800</pubDate>
-<description>&lt;p&gt;Goodix has launched the GSE30, a new security chip that supports both classical and post-quantum cryptography, with a reconfigurable post-quantum hardware coprocessor to offload the main processor. It targets hardware protection of cloud LLM API keys, Android StrongBox key storage and NFC contactless authentication, letting vendors migrate in stages.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;汇顶科技发布 GSE30 安全芯片 支持后量子密码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 AI 终端与后量子迁移的硬件安全芯片，为设备侧密钥与凭证保护提供具体方案。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/279.htm">IT之家 · IT业界</source>
-<category>安全芯片</category>
-<category>后量子密码</category>
-<category>汇顶科技</category>
-<category>边缘 AI</category>
-</item>
-<item><title>G42 CEO Warns Global AI Rules Will Arrive Too Late</title><link>https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/</link><guid isPermaLink="true">https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/</guid>
-<pubDate>Mon, 07 Dec 2026 20:04:44 +0800</pubDate>
-<description>&lt;p&gt;G42 CEO Peng Xiao warned that global AI regulation will land too slowly to prevent a major cybersecurity or biotech incident. The remark points to a structural mismatch between frontier capability diffusion and governance cadence, framed as a risk warning rather than a concrete technical release.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;G42 掌门人警告全球 AI 监管将姗姗来迟&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自中东重要 AI 企业掌门人的治理风险判断，对关注 AI 安全与监管节奏的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/">The Decoder</source>
-<category>AI 治理</category>
-<category>AI 安全</category>
-<category>G42</category>
-</item>
-<item><title>Tesla and SpaceX End Merger Talks as Tesla Shares Fall Over 10%</title><link>https://www.ithome.com/1/038/259.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/259.htm</guid>
-<pubDate>Mon, 07 Dec 2026 19:58:41 +0800</pubDate>
-<description>&lt;p&gt;Tesla filed an 8-K with the SEC announcing it has ended talks with SpaceX over a potential business combination after the two sides failed to agree on valuation and other deal terms, and Tesla&amp;#x27;s special committee has been dissolved. Tesla shares fell more than 10% in premarket trading on the news while SpaceX turned positive. At the valuations disclosed in October, a combined entity would have been worth roughly $3.5 trillion, potentially the largest merger in history.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;特斯拉与 SpaceX 终止合并谈判 盘前跌超 10%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及马斯克旗下两大核心资产的史上最大规模并购谈判破裂，直接影响特斯拉资本市场定价与 AI、航天业务协同预期。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/259.htm">IT之家 · IT业界</source>
-<category>特斯拉</category>
-<category>SpaceX</category>
-<category>并购</category>
-<category>资本市场</category>
-</item>
-<item><title>AI Reportedly Disproves Smooth 4D Poincare Conjecture</title><link>https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</link><guid isPermaLink="true">https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</guid>
-<pubDate>Mon, 07 Dec 2026 19:53:21 +0800</pubDate>
-<description>&lt;p&gt;A preprint hosted in an OpenAI research repository claims the smooth 4D Poincare conjecture is false, offering two independent proof routes: one via Khovanov homology and lasagna modules, the other via monopoles. If verified, this would be one of the most significant breakthroughs in geometric topology in decades and a leap for AI-driven mathematical proof.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 证明光滑四维庞加莱猜想不成立&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;若属实，这是 AI 攻克几何拓扑核心难题的里程碑事件，值得所有关注 AI for Science 的读者优先阅读。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/">Hacker News AI</source>
-<category>AI for Science</category>
-<category>数学证明</category>
-<category>几何拓扑</category>
-<category>OpenAI</category>
-</item>
-<item><title>Qualcomm Acquires Ganzin for NT$2.57B to Boost Eye Tracking</title><link>https://www.ithome.com/1/038/256.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/256.htm</guid>
-<pubDate>Mon, 07 Dec 2026 19:48:36 +0800</pubDate>
-<description>&lt;p&gt;Qualcomm is acquiring Taiwan-based eye-tracking firm Ganzin through a wholly owned UK subsidiary for about NT$2.574 billion (roughly RMB 521 million). Ganzin brings the Aurora hardware-software eye-tracking solution for smart glasses and XR devices plus the Sol Glasses research-grade wearable eye tracker, strengthening Qualcomm&amp;#x27;s XR eye-tracking stack.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;高通 25.74 亿新台币收购见臻加码眼动追踪&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;XR 眼动追踪是智能眼镜交互的关键环节，此次收购体现高通在空间计算硬件链上的持续布局。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/256.htm">IT之家 · IT业界</source>
-<category>XR</category>
-<category>眼动追踪</category>
-<category>高通</category>
-<category>收购</category>
-</item>
-<item><title>WeChat Tests Article-to-Video Tool in November Feature Wave</title><link>https://www.ithome.com/1/038/254.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/254.htm</guid>
-<pubDate>Mon, 07 Dec 2026 19:43:28 +0800</pubDate>
-<description>&lt;p&gt;WeChat unveiled ten November feature updates, headlined by an internal test of an article-to-video capability in Channels that lets creators turn written posts into short videos without editing skills. Enterprise WeChat&amp;#x27;s Dayuan assistant also gains Skills and MCP connectors for reusable team workflows and external tool access. The remaining updates focus on account promotion, mini-program traffic vouchers and e-commerce incentives.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微信 11 月更新 视频号内测文章转视频&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微信生态首次将 MCP 连接器与文章转视频纳入产品能力，对关注 AI 工具落地与内容生产自动化的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/254.htm">IT之家 · IT业界</source>
-<category>微信</category>
-<category>视频号</category>
-<category>MCP</category>
-<category>内容生成</category>
-</item>
-<item><title>TeamViewer Clients Patched Against Critical RCE Vulnerability Chain</title><link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link><guid isPermaLink="true">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
-<pubDate>Mon, 07 Dec 2026 19:35:17 +0800</pubDate>
-<description>&lt;p&gt;TeamViewer disclosed a critical vulnerability chain (CVE-2026-125690) in its clients that could let an attacker execute code over the network; it was reported via its bug bounty program and has been fixed, with patched versions available for all supported platforms. The company says there is no indication of exploitation, is withholding technical details to reduce risk, and urges all users to update immediately.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;TeamViewer 客户端曝远程代码执行漏洞链&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;远程桌面软件的高危 RCE 漏洞直接影响大量企业终端，修复窗口与升级动作具有现实紧迫性。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Hacker News AI</source>
-<category>安全漏洞</category>
-<category>远程桌面</category>
-<category>TeamViewer</category>
-</item>
-<item><title>夏普推出傲娇嘴硬个性 Poketomo 陪伴机器人</title><link>https://www.ithome.com/1/038/252.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/252.htm</guid>
-<pubDate>Mon, 07 Dec 2026 19:30:51 +0800</pubDate>
-<description>&lt;p&gt;夏普正式发售 Poketomo 口袋陪伴 AI 机器人第二弹 Armi 款，主打与首发 Mia 不同的“傲娇嘴硬”人格设定，并同步推送多台机器人之间的自动聊天功能。硬件基于高通骁龙 662 平台，配备 3GB 内存与 32GB 存储，定位消费级情感陪伴玩具。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;消费级 AI 陪伴硬件的新品迭代，人格差异化与多机互动是值得关注的产品方向信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/252.htm">IT之家 · 智能时代</source>
-<category>AI 硬件</category>
-<category>陪伴机器人</category>
-<category>夏普</category>
-</item>
-<item><title>DigitalBridge CEO 警告美国电网已触顶</title><link>https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/</link><guid isPermaLink="true">https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/</guid>
-<pubDate>Mon, 07 Dec 2026 19:30:28 +0800</pubDate>
-<description>&lt;p&gt;DigitalBridge 负责人 Marc Ganzi 在 GITEX AI Summit 2026 上表示，未来五年制约 AI 扩张的首要瓶颈是电力而非模型或数据，并称美国电网已接近承载极限。他还批评德国要求数据中心 50% 用电来自可再生能源的规则，认为这拖慢了当地 AI 基础设施建设。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从基础设施投资视角指出电力与审批正成为 AI 扩张的核心瓶颈，并给出对德国可再生能源配比规则的直接批评。&lt;/p&gt;&lt;p&gt;The Decoder · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/">The Decoder</source>
-<category>算力基础设施</category>
-<category>数据中心</category>
-<category>电力瓶颈</category>
-<category>GITEX</category>
-</item>
-<item><title>cuLA 开源纯 CuTe DSL 线性注意力内核库</title><link>https://github.com/inclusionAI/cuLA</link><guid isPermaLink="true">https://github.com/inclusionAI/cuLA</guid>
-<pubDate>Mon, 07 Dec 2026 19:21:31 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI 开源 cuLA，用纯 CuTe DSL 手写 GLA、KDA、GDN、Lightning Attention 等线性注意力变体的 CUDA 内核，面向 Blackwell SM10X 与 Hopper SM90，不依赖 FLA、Triton 或 C++ 扩展。项目仍处早期，多数内核尚有较大优化空间，API 可能变动。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;纯 CuTe DSL 实现线性注意力内核且不依赖 Triton/FLA，为长上下文 LLM 推理提供了一条新的底层优化路径。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://github.com/inclusionAI/cuLA">蚂蚁 inclusionAI 官方仓库</source>
-<category>线性注意力</category>
-<category>CUDA 内核</category>
-<category>开源项目</category>
-<category>长上下文</category>
-</item>
-<item><title>OpenAI 首席科学家呼吁为 AI 发展设立停止点</title><link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</guid>
-<pubDate>Mon, 07 Dec 2026 19:21:08 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首席科学家 Jakub Pachocki 在采访中表达了对 AI 失控风险与军备竞赛的深切担忧，主张企业间及国家间必须建立协调机制，为前沿模型开发设定明确的停止点。此番表态与 OpenAI、Anthropic 近期密集发布的安全议题博客相呼应，反映头部实验室内部对发展速度的焦虑正在公开化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室核心科学家公开呼吁设立开发停止点，是观察前沿 AI 安全治理风向的重要信号。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">MIT Technology Review</source>
-<category>AI 安全</category>
-<category>OpenAI</category>
-<category>产业治理</category>
-</item>
-<item><title>三星 DRAM 报价 2026Q4 再涨 20% 年内累计涨 275%</title><link>https://www.ithome.com/1/038/247.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/247.htm</guid>
-<pubDate>Mon, 07 Dec 2026 19:06:01 +0800</pubDate>
-<description>&lt;p&gt;三星电子与主要客户签订合同，2026Q4 DRAM 报价环比再涨约 15%-20%，HBM 与服务器 DRAM 涨幅最显著，年内 ASP 累计涨幅约 275%。与此同时 DDR4 等传统通用 DRAM 因囤货过峰与需求下滑开始降价，而材料设备供应链扩产跟不上，新产能上线慢于预期，供需瓶颈短期难解。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;存储涨价直接推高 AI 算力与服务器成本，是算力基础设施供需格局的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/038/247.htm">IT之家 · IT业界</source>
-<category>DRAM</category>
-<category>三星电子</category>
-<category>HBM</category>
-<category>算力基础设施</category>
-<category>存储涨价</category>
 </item>
 </channel>
 </rss>
