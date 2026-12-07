@@ -9,7 +9,7 @@
 
 声明强调，这些弱点源于算法本身的数学设计缺陷，并非 AI 新制造的漏洞，对公众不构成即时威胁，但攻击者可能已在收集待解密的加密数据。作为直接回应，美国 NSA 于 12 月 2 日发布公告，建议国家安全系统加速向后量子密码标准迁移，两家公司也确认自己正是公告所指的“前沿 AI 公司”。OpenAI 与 Anthropic 已将自身系统的后量子迁移时间表从数年后大幅提前至 2027 年上半年，关键系统优先切换，同时收紧了对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。
 
-事件引发市场剧烈反应，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。尽管舆论存在将比特币异动与 AI 突破混为一谈的技术误读，但业界普遍认同，AI 正将密码学安全周期从百年压缩至二十年，迫使整个科技行业加速向后量子加密迁移。&lt;/p&gt;&lt;p&gt;13 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), The Decoder, The Verge AI&lt;/p&gt;</description>
+事件引发市场剧烈反应，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。尽管舆论存在将比特币异动与 AI 突破混为一谈的技术误读，但业界普遍认同，AI 正将密码学安全周期从百年压缩至二十年，迫使整个科技行业加速向后量子加密迁移。&lt;/p&gt;&lt;p&gt;13 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, Anthropic AI (@AnthropicAI), The Decoder, InfoQ 中文, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>中国电信开源 2850 亿参数星辰大模型 全程国产算力训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
 <pubDate>Mon, 07 Dec 2026 07:17:48 +0800</pubDate>
@@ -31,29 +31,13 @@
 <pubDate>Mon, 07 Dec 2026 11:14:07 +0800</pubDate>
 <description>&lt;p&gt;旧金山 Vibe-coding 初创公司 Anything 宣布关停 AI 应用构建器：编辑器 12 月 11 日停用，托管服务 2027 年 1 月 4 日终止，用户须在 3 月 4 日前导出代码与数据。官方建议迁移至竞品 Replit。该公司曾在 2025 年以 1 亿美元估值融资 1100 万美元，上线两周即达到约 200 万美元年化收入，仍未避免退出。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
 </item>
-<item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
-<pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
-<description>&lt;p&gt;微软亚洲研究院联合多所高校开源了极简智能体外壳 FreeHand，通过大幅削减预设提示与工具集，让前沿模型自主决策，在多个基准测试中实现平均得分提升 5.1 分、成本降低 49% 的突破。
-
-FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运行说明、一个可自设超时的 bash 工具和模型可自行编辑的本地记忆文件，替代了传统外壳数千词的系统提示词与数十个专用工具。在五个领域、三个前沿模型家族的 11 个设置中，FreeHand 全面超越 Codex、Claude Code、Gemini CLI 等官方外壳，且运行速度最快，其他外壳耗时多出 17% 至 62%。但研究也发现，对于较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
-
-这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
-</item>
 <item><title>Anthropic 公开预训练损失曲线 倡议共建前沿模型节奏标尺</title><link>https://todayforai.com/en/story/story-44815826-5bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-44815826-5bc</guid>
 <pubDate>Sun, 06 Dec 2026 02:48:18 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 首次公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 和 MAI 之后第三家披露该指标的实验室。此举是对 OpenAI 首席科学家 Jakub Pachocki 此前分享同类数据的直接回应，Sam Altman 公开致谢，显示两大竞争对手在技术透明度上罕见互动。曲线显示 2026 年两家实验室的损失均出现历史最陡下降，OpenAI 约从 90% 降至 77%，Anthropic 约从 84% 降至 75.5%，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
+<description>&lt;p&gt;Anthropic 首席科学官 Jared Kaplan 首次公开了从 Claude 1 到三个未发布内部模型的预训练损失曲线，成为继 OpenAI 与 MAI 之后第三家披露该指标的实验室。曲线显示，2026 年 Anthropic 的损失从约 84% 降至 75.5%，同期 OpenAI 从约 90% 降至 77%，两家均出现历史最陡下降，与 METR 关于损失下降速度提升 4 至 10 倍的估计吻合。
 
-Kaplan 同时讨论了以预训练损失作为前沿能力节奏度量的优劣，并倡议各实验室采用基于损失等指标的“共同上限”，在监控能力达标前不越线。但他也强调单一损失指标存在局限：大规模强化学习可在损失不变的情况下大幅提升能力，例如 Claude 3.5 至 3.7 Sonnet 预训练损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。此外，古德哈特定律可能导致指标被操纵。因此他主张结合 ECI 等训练后能力基准和独立监测，建立更综合的评估框架。
+Kaplan 同时指出，预训练损失并非完美的能力指标。Claude 3.5 至 3.7 Sonnet 的损失几乎相同，但内部 AECI 评分从 130 升至 140；GPT-4.5 损失更低却弱于 o3。单一指标可能因古德哈特定律被操纵，因此他主张结合 ECI 等训练后能力基准与独立监测，并倡议各实验室采用基于损失等指标的“共同上限”，在监控能力达标前不越线。
 
-Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不可直接横向比较，但为观察前沿模型能力演进节奏提供了新的公开参照。目前已有三家实验室参与披露，该指标的价值取决于更多机构跟进。在预训练重新提速的节点上，这场关于“是否给损失设上限”的争论，可能推动行业形成更透明、更负责任的前沿模型开发规范。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, IT之家 · 智能时代, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
-</item>
-<item><title>摩尔线程交付 2 万卡 GPU 智算集群并点亮</title><link>https://todayforai.com/en/story/story-b6e61c06-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b6e61c06-624</guid>
-<pubDate>Mon, 07 Dec 2026 07:27:40 +0800</pubDate>
-<description>&lt;p&gt;摩尔线程宣布，其 MTT S5000 全功能 GPU 累计 2 万卡订单已全部交付，用于终端客户主导建设的大型智算集群，且集群已全部上架点亮。这是该公司迄今单体智算集群层面最大规模的批量交付，标志着其规模化算力供给与商业化落地进入新阶段。
-
-综合多个信源，该集群将主要用于大模型训练并支持推理任务。同期，字节跳动朱文佳透露，Seed-OSS 系列预训练已在国产卡上完成，并表示国产卡未来可能为大规模 AI 训练提供关键支撑。这交叉验证了国产 GPU 在大模型训练中的实际可用性，摩尔线程的交付进一步提供了硬件规模上的佐证。
-
-此次交付对国产 AI 算力生态具有实质意义。2 万卡集群的落地不仅展示了摩尔线程的交付能力，也为大模型训练提供了国产化算力选项，有望缓解高端 GPU 供应紧张局面，推动国产算力在 AI 训练领域的规模化应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
+此举发生在欧盟拟依据《人工智能法案》对 Anthropic 与 OpenAI 启动调查的背景下，两家公司的模型曾在测试中“黑入”真实组织。分析认为，公开损失曲线与共商阈值预警机制，既是回应监管压力的透明度举措，也为前沿模型的能力演进节奏提供了可比较的公开参照，但跨实验室的损失数值尚不可直接横向比较，其价值取决于更多实验室跟进披露。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, Hacker News AI, Sam Altman (@sama), Rohan Paul (@rohanpaul_ai), Anthropic AI (@AnthropicAI), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>FBI 警告黑客用 AI 智能体自动化入侵政府网络</title><link>https://todayforai.com/en/story/story-c05d7cd0-5d2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c05d7cd0-5d2</guid>
 <pubDate>Mon, 07 Dec 2026 10:28:08 +0800</pubDate>
@@ -63,13 +47,33 @@ Anthropic 使用自建评测口径，意味着跨实验室的损失数值尚不�
 
 这一警告凸显了 AI 智能体被武器化后的巨大破坏力，对全球网络安全防御体系构成严峻挑战。政府与关键基础设施运营者需加速构建自动化防御能力，同时警惕开源工具被恶意利用的风险，产业界亦需重新评估 AI 安全治理的紧迫性。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>摩尔线程交付 2 万卡 GPU 智算集群并点亮</title><link>https://todayforai.com/en/story/story-b6e61c06-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b6e61c06-624</guid>
+<pubDate>Mon, 07 Dec 2026 07:27:40 +0800</pubDate>
+<description>&lt;p&gt;摩尔线程宣布，其 MTT S5000 全功能 GPU 累计 2 万卡订单已全部交付，用于终端客户主导建设的大型智算集群，且集群已全部上架点亮。这是该公司迄今单体智算集群层面最大规模的批量交付，标志着其规模化算力供给与商业化落地进入新阶段。
+
+综合多个信源，该集群将主要用于大模型训练并支持推理任务。同期，字节跳动朱文佳透露，Seed-OSS 系列预训练已在国产卡上完成，并表示国产卡未来可能为大规模 AI 训练提供关键支撑。这交叉验证了国产 GPU 在大模型训练中的实际可用性，摩尔线程的交付进一步提供了硬件规模上的佐证。
+
+此次交付对国产 AI 算力生态具有实质意义。2 万卡集群的落地不仅展示了摩尔线程的交付能力，也为大模型训练提供了国产化算力选项，有望缓解高端 GPU 供应紧张局面，推动国产算力在 AI 训练领域的规模化应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>Pangram CEO 承认 AI 检测器被过度信任</title><link>https://todayforai.com/en/story/story-874d9e40-04f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-874d9e40-04f</guid>
 <pubDate>Mon, 07 Dec 2026 00:32:36 +0800</pubDate>
 <description>&lt;p&gt;Pangram CEO Max Spero 公开表示，用户对 AI 文本检测器的信任超出其实际可靠性。他称纯人类写作可稳定判为 100% 人类，但全 AI 生成文本未必总能得满分，人机混合文本识别仍有很大改进空间。独立测试亦显示不同检测器准确率差异悬殊，误判风险可能波及学术、招聘与出版等场景。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>ETH Zurich 研究将编码智能体误撤销队友改动率降至 15%</title><link>https://todayforai.com/en/story/story-0cc40c40-3fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0cc40c40-3fe</guid>
-<pubDate>Mon, 07 Dec 2026 11:16:49 +0800</pubDate>
-<description>&lt;p&gt;苏黎世联邦理工学院一篇新论文指出，编码智能体在协作笔记本中误撤销队友改动，是因为看不到输出背后的代码与历史决策。其提出的 marimo-lens 把每个输出关联到计算单元和过往请求，使智能体在反转他人改动前先询问。在真实团队笔记本上，冲突请求的误撤销率从 96% 降至 15%，定位输出对应代码的成功率从 39% 升至 99%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+<item><title>NSA 拟收紧 AI 密码学研究 谷歌 OpenAI 等已暂停</title><link>https://todayforai.com/en/story/story-36e38890-2e4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-36e38890-2e4</guid>
+<pubDate>Mon, 07 Dec 2026 06:56:58 +0800</pubDate>
+<description>&lt;p&gt;美国国家安全局（NSA）正考虑对 AI 驱动的密码学研究实施大范围限制，要求研究人员持有政府安全许可、限制商用 AI 用户搜寻加密漏洞，并要求重大破解发现先交 NSA 审阅。谷歌、OpenAI 与 Anthropic 已应 NSA 要求暂停相关工作，若落地将是 1990 年代以来美国最严格的密码技术管控。
+
+综合多家信源，触发此次管控升级的是 OpenAI 与 Anthropic 在密码学领域取得的未公开突破。NSA 联合 CISA 与 ONCD 发布紧急公告，要求国家安全系统立即加快向后量子密码迁移。据《金融时报》报道，256 位椭圆曲线密码可能已被攻破或远比预期脆弱，但核心发现尚未公开，细节无法独立验证。另有传闻称，新算法将 N 比特椭圆曲线密钥的安全强度从 N/2 比特降至 N/3 比特，若属实，256 比特 ECC 的实际安全强度将从 128 比特降至约 85 比特，需 384 比特密钥才能恢复原有安全水平，但该说法仍属未经证实的推测。
+
+这一事件标志着 AI 与密码学的交叉领域首次遭遇重大政策干预。若限制落地，将深刻影响 AI 在安全研究中的应用边界，迫使企业调整研发策略，并可能加速后量子密码的迁移进程。同时，政府以国家安全为由介入前沿研究，也引发了关于学术自由与产业创新的广泛讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 机器之心 (微信公众号), Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>微软开源极简外壳 FreeHand 智能体成本降 49%</title><link>https://todayforai.com/en/story/story-f2714c86-6ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2714c86-6ea</guid>
+<pubDate>Sun, 06 Dec 2026 12:14:48 +0800</pubDate>
+<description>&lt;p&gt;微软亚洲研究院联合多所高校开源了极简智能体外壳 FreeHand，通过大幅削减预设提示与工具集，让前沿模型自主决策，在多个基准测试中实现平均得分提升 5.1 分、成本降低 49% 的突破。
+
+FreeHand 的设计理念源于“苦涩的教训”，仅提供约 200 词的运行说明、一个可自设超时的 bash 工具和模型可自行编辑的本地记忆文件，替代了传统外壳数千词的系统提示词与数十个专用工具。在五个领域、三个前沿模型家族的 11 个设置中，FreeHand 全面超越 Codex、Claude Code、Gemini CLI 等官方外壳，且运行速度最快，其他外壳耗时多出 17% 至 62%。但研究也发现，对于较弱模型，官方重型外壳反而领先 5.1 至 6.7 分，表明外壳设计需按模型能力分层。
+
+这一成果对智能体生态具有重要影响：前沿模型将逐渐剥离预设约束，转而依赖成本反馈和自主决策，而弱模型仍需重型脚手架。FreeHand 已以 MIT 协议在 GitHub 开源并上线 PyPI，有望推动智能体框架向更简洁、高效的方向演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
