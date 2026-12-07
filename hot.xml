@@ -23,17 +23,17 @@
 <pubDate>Mon, 07 Dec 2026 15:21:56 +0800</pubDate>
 <description>&lt;p&gt;中国电信在2026数智科技生态大会上正式发布星辰大模型4.1，并开源预览版Xing4.1-Preview。该模型总参数2850亿、单次激活170亿，原生支持百万级上下文，使用8192张华为昇腾910C芯片与MindSpore框架从零训练，未使用英伟达GPU与CUDA。官方同时开放每人10亿Tokens免费体验额度，并回应了模型在3D动画生成稳定性上的不足。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), 量子位 (微信公众号), 机器之心 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布总参数达 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。其核心创新在于自研稀疏注意力机制 MSA2 与 SSD 级 KV 缓存系统 MFlashKV，将 KV 缓存从稀缺的 HBM 迁移至 NVMe SSD，从而大幅降低显存占用，使模型能在显存仅为 NVIDIA GB300 一半的华为昇腾芯片上运行。
+
+据官方数据，M4 在单芯片上实现 1589 tokens/s 的吞吐和单用户 100 tokens/s 的生成速度，与 GB300 同级，定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token。MFlashKV 已适配华为昇腾 950DT，在 PD 分离架构下实现 Decoding 侧基于 SSD 的动态 KV 加载，全国产 SSD 方案每输出 token 耗时与全显存方案持平，成本降低约 99.4%。创始人闫俊杰透露，M4 预训练完成后进行了两个月强化学习，训练了二十余个专家模型并整合，内部自评仅 50 分，下一版计划将强化学习算力占比从 20% 提升至 50%。
+
+M4 的发布标志着 MiniMax 重回开源模型智能前沿，其 SSD 卸载方案显著削弱了对 HBM 与 DRAM 的依赖，为在国产算力上运行超大规模模型提供了可行路径。长 Agent 任务仅约千分之二数据需计算，对应约 500 倍效率提升，并在国产算力上实现同量级模型 2-3 倍推理吞吐。此举有望降低长上下文推理成本，推动智能体应用普及，并加剧开源大模型在算力效率上…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>摩尔线程完成 2 万卡 MTT S5000 单集群交付并点亮</title><link>https://todayforai.com/en/story/story-b6e61c06-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b6e61c06-624</guid>
 <pubDate>Mon, 07 Dec 2026 17:01:18 +0800</pubDate>
 <description>&lt;p&gt;摩尔线程公告称，MTT S5000全功能GPU累计2万卡订单已全部交付，用于终端客户主导建设的大型智算集群，集群已全部上架点亮，后续主要用于大模型训练并支持推理。这是该公司迄今单体智算集群层面最大规模批量交付，公告未披露终端客户、订单金额及交付周期。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, InfoQ 中文, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
-<pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布总参数达 2.74 万亿的 M4 大模型，单 Token 激活 660 亿参数，支持百万 Token 上下文，并宣布将在安全评测后开源权重。其核心突破在于自研稀疏注意力机制 MSA2 与 SSD 级 KV 缓存系统 MFlashKV，将 KV 缓存从稀缺的 HBM 迁移至 SSD，使模型能在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片解码吞吐达 1589 tokens/s，单用户 100 tokens/s，与 GB300 同级。
-
-据创始人闫俊杰在伙伴日披露，M4 预训练完成后又进行了两个月强化学习，训练了二十余个专家模型并整合，但内部自评仅 50 分，下一版计划将强化学习算力占比从 20% 提升至 50%。MSA2 在全部 68 层中采用，注意力内核解码吞吐为初代 MSA 的 8 倍；MFlashKV 使长 Agent 任务仅约千分之二数据需计算，对应约 500 倍效率提升，并在国产算力上实现同量级模型 2-3 倍推理吞吐。定价为每百万输入 token 0.8 美元、输出 3.1 美元。
-
-M4 的发布标志着 MiniMax 重回国内开源模型智能前沿，其将 KV 缓存卸载至 SSD 的思路为长上下文与 Agent 场景提供了新的显存扩展路径，有望降低对高端 HBM 的依赖，推动国产算力生态的推理效率提升。同时，强化学习算力占比的提升计划也反映了行业对后训练 scaling 的持续加码。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>AI 攻克黎曼猜想 克雷研究所暂缓颁发百万美元奖金</title><link>https://todayforai.com/en/story/story-6840f756-838</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6840f756-838</guid>
 <pubDate>Mon, 07 Dec 2026 13:41:56 +0800</pubDate>
