@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 05:25:44 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 05:46:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
+<pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
+<description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
+
+两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
+
+此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
+</item>
 <item><title>SubQ Snap 1.3 以 77 分登顶决策模型榜</title><link>https://todayforai.com/en/story/story-2d32fe79-720</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2d32fe79-720</guid>
 <pubDate>Tue, 08 Dec 2026 01:42:00 +0800</pubDate>
 <description>&lt;p&gt;SubQ 发布决策模型 Snap 1.3，在 Artificial Analysis Decision Index v2.1 上以 77 分登顶，小幅领先 Liquid AI d1.3-ultra 与 Base Labs Bison 31B（均为 76 分）。这是该系列从 Snap 1.1（68 分）和 Snap 1.2（73 分）持续迭代的最新成果，定价维持每百万输入 token 0.04 美元，上下文窗口 384K。
@@ -10,14 +18,6 @@
 交叉验证显示，Snap 1.3 的提升主要来自 AA-Symmetry（+11 分至 92）和 AA-Paperclip（+6 分），其中一致性从 53% 升至 69%。然而，HLE-MultiChoice 的改善源于弃答率上升而非准确率提升，作答比例从 50% 降至 22%，准确率反而由 9% 跌至 2%。这一细节揭示了模型在不确定性问题上的策略调整，而非真实能力突破。
 
 尽管领先优势仅 1 分，但 Snap 1.3 以极低定价和长上下文窗口，为决策智能体场景提供了高性价比选择。此次登顶可能加剧决策模型赛道的竞争，推动更多厂商在一致性、弃答策略与成本效率上优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
-</item>
-<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
-<pubDate>Tue, 08 Dec 2026 03:49:54 +0800</pubDate>
-<description>&lt;p&gt;Cohere 正式发布开源权重语音识别模型 Transcribe 2 与轻量版 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率降至 4.39%。4.5 亿参数的 Nano 以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
-
-两款模型新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言，并以 Apache 2.0 协议在 Hugging Face 开放权重。在 vLLM 上实现领先的离线推理吞吐，Nano 版可在消费级设备本地运行，面向边缘部署场景。
-
-此次发布标志着 Cohere 正式进军语音识别赛道，以开源策略挑战商业闭源服务。Transcribe 2 在准确率与功能丰富度上树立了开源新标杆，而 Nano 版则降低了边缘端部署门槛，有望推动语音转写技术在更多实时、隐私敏感场景中的普及，对现有 ASR 市场格局形成冲击。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://todayforai.com/en/story/story-c375250f-fb2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c375250f-fb2</guid>
 <pubDate>Tue, 08 Dec 2026 04:06:11 +0800</pubDate>
