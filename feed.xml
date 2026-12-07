@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 00:20:50 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 00:28:30 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>MiniMax Open-Sources MFlashKV to Cut KV Cache Costs by 99%</title><link>https://www.ithome.com/1/038/307.htm</link><guid isPermaLink="true">https://www.ithome.com/1/038/307.htm</guid>
+<pubDate>Tue, 08 Dec 2026 00:28:30 +0800</pubDate>
+<description>&lt;p&gt;MiniMax has open-sourced MFlashKV, a high-performance acceleration component underpinning MiniMax M4 that lets accelerators asynchronously read and write KVBlocks directly on remote NVMe SSDs, enabling SSD-based dynamic KV loading on the decoding side within a PD-disaggregated architecture. In MiniMax M4 experiments, the all-domestic-SSD setup matched full-HBM performance on per-output-token latency while cutting costs by roughly 99.4%, sharply reducing reliance on HBM and DRAM. The implementation is already adapted to Huawei Ascend 950DT, supporting Ascend AIV batch reads and writes to local NVMe SSDs via UDMA.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax 开源 MFlashKV 将 KV Cache 成本降低 99%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 SSD 替代 HBM 承载 KV Cache 并给出接近持平的性能与 99.4% 降本数据，同时适配国产昇腾，对推理基础设施选型有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 86/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/038/307.htm">IT之家 · 智能时代</source>
+<category>KV Cache</category>
+<category>MiniMax</category>
+<category>推理加速</category>
+<category>昇腾</category>
+<category>开源</category>
+</item>
 <item><title>Amazon Cuts Image Summarization Costs 90% with Prompt Engineering</title><link>https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/</guid>
 <pubDate>Tue, 08 Dec 2026 00:20:50 +0800</pubDate>
 <description>&lt;p&gt;Amazon engineers distill prompt engineering practices from a production vision-language summarization pipeline to cut per-image inference cost without quality regression. The approach separates perception from composition, grounds outputs in structured CV signals, and tailors prompts to each inference tier so quality holds on cost-optimized tiers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊分享图像摘要降本 90% 的提示词工程实践&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自真实高并发生产流水线的降本方法论，对多模态推理成本敏感团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
@@ -214,9 +224,9 @@
 <category>并购</category>
 <category>马斯克</category>
 </item>
-<item><title>BosonAI Releases 110-Language Voice Cloning Benchmark</title><link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link><guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
+<item><title>BosonAI 发布 110 语种语音克隆基准</title><link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link><guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
 <pubDate>Mon, 07 Dec 2026 22:02:45 +0800</pubDate>
-<description>&lt;p&gt;BosonAI has open-sourced Higgs-Multilingual, a text-to-speech benchmark covering 110 languages with reference recordings from over 8,000 speakers, far exceeding the language and speaker diversity of prior voice cloning evaluations. Scoring systems on word error rate and speaker similarity, the benchmark also underscores how few recordings modern TTS systems need to convincingly mimic a person&amp;#x27;s voice, raising serious fraud and impersonation risks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;BosonAI 发布 110 语种语音克隆基准&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个覆盖 110 语种的大规模开源语音克隆评测，兼具技术价值与安全警示意义。&lt;/p&gt;&lt;p&gt;Import AI (Jack Clark) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;BosonAI 开源 Higgs-Multilingual 基准，覆盖 110 种语言、8000 余名说话人参考录音，规模显著超过现有语音克隆评测。该基准以词错误率和说话人相似度衡量模型表现，同时凸显现代语音合成系统已能以极少样本高保真模仿他人声音，带来显著诈骗与身份冒用风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个覆盖 110 语种的大规模开源语音克隆评测，兼具技术价值与安全警示意义。&lt;/p&gt;&lt;p&gt;Import AI (Jack Clark) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai">Import AI (Jack Clark)</source>
 <category>语音克隆</category>
 <category>基准评测</category>
@@ -257,14 +267,6 @@
 <category>后量子密码</category>
 <category>IBM</category>
 <category>网络安全</category>
-</item>
-<item><title>OpenAI 首席科学家提出 AI 减速与刹车机制方案</title><link>https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/</guid>
-<pubDate>Mon, 07 Dec 2026 21:10:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首席科学家 Jakub Pachocki 公开表达对 AI 无节制发展进入军备竞赛的担忧，并提出一套在竞争实验室之间强制执行 AI 减速的新机制，主张行业内外必须协作设立“停止点”。该表态代表前沿实验室核心人物对 AI 安全治理路径的公开立场，但具体机制细节尚未在素材中展开。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首席科学家公开提出 AI 减速执行机制，是观察头部机构安全路线与治理话语变化的重要信号。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/">MIT Technology Review</source>
-<category>AI 安全</category>
-<category>OpenAI</category>
-<category>AI 治理</category>
 </item>
 </channel>
 </rss>
