@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 00:54:29 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 01:31:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
 <pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
@@ -9,7 +9,7 @@
 
 声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
 
-市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;12 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
+市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;10 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>NSA 拟对 AI 密码学研究实施安全审查与成果预审</title><link>https://todayforai.com/en/story/story-36e38890-2e4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-36e38890-2e4</guid>
 <pubDate>Mon, 07 Dec 2026 17:37:20 +0800</pubDate>
@@ -26,6 +26,14 @@
 <item><title>摩尔线程完成 2 万卡 MTT S5000 单集群交付并点亮</title><link>https://todayforai.com/en/story/story-b6e61c06-624</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b6e61c06-624</guid>
 <pubDate>Mon, 07 Dec 2026 17:01:18 +0800</pubDate>
 <description>&lt;p&gt;摩尔线程公告称，MTT S5000全功能GPU累计2万卡订单已全部交付，用于终端客户主导建设的大型智算集群，集群已全部上架点亮，后续主要用于大模型训练并支持推理。这是该公司迄今单体智算集群层面最大规模批量交付，公告未披露终端客户、订单金额及交付周期。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, InfoQ 中文, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
+<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布总参数达 2.74 万亿的 M4 大模型，单 Token 激活 660 亿参数，支持百万 Token 上下文，并宣布将在安全评测后开源权重。其核心突破在于自研稀疏注意力机制 MSA2 与 SSD 级 KV 缓存系统 MFlashKV，将 KV 缓存从稀缺的 HBM 迁移至 SSD，使模型能在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片解码吞吐达 1589 tokens/s，单用户 100 tokens/s，与 GB300 同级。
+
+据创始人闫俊杰在伙伴日披露，M4 预训练完成后又进行了两个月强化学习，训练了二十余个专家模型并整合，但内部自评仅 50 分，下一版计划将强化学习算力占比从 20% 提升至 50%。MSA2 在全部 68 层中采用，注意力内核解码吞吐为初代 MSA 的 8 倍；MFlashKV 使长 Agent 任务仅约千分之二数据需计算，对应约 500 倍效率提升，并在国产算力上实现同量级模型 2-3 倍推理吞吐。定价为每百万输入 token 0.8 美元、输出 3.1 美元。
+
+M4 的发布标志着 MiniMax 重回国内开源模型智能前沿，其将 KV 缓存卸载至 SSD 的思路为长上下文与 Agent 场景提供了新的显存扩展路径，有望降低对高端 HBM 的依赖，推动国产算力生态的推理效率提升。同时，强化学习算力占比的提升计划也反映了行业对后训练 scaling 的持续加码。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>AI 攻克黎曼猜想 克雷研究所暂缓颁发百万美元奖金</title><link>https://todayforai.com/en/story/story-6840f756-838</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6840f756-838</guid>
 <pubDate>Mon, 07 Dec 2026 13:41:56 +0800</pubDate>
@@ -62,10 +70,6 @@ zkDTVM 基于 RISC-V 架构，采用纯哈希密码学路线，不依赖椭圆�
 <item><title>GitHub Copilot Fusion 登顶编程智能体指数 单任务成本仅 4.13 美元</title><link>https://todayforai.com/en/story/story-200e9f7d-98e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-200e9f7d-98e</guid>
 <pubDate>Tue, 08 Dec 2026 00:54:29 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 编程智能体指数 v2.1 显示，GitHub Copilot 中的 Copilot Fusion 以 60 分登顶，领先 Gemini 4 Neon 与 Claude Fable 5.2 等竞品。其单任务成本仅 4.13 美元，约为 Claude Code 中 Claude Opus 5.5 的三分之一，单任务 token 消耗 7.7M 也仅为后者一半。Copilot Fusion 通过编排 Anthropic、OpenAI 等多个模型家族完成请求，在 Terminal-Bench 4.1 上以 71% 领先。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), GitHub Blog · AI &amp;amp; ML&lt;/p&gt;</description>
-</item>
-<item><title>AWS 开源 Agentic OS 支撑 Strands 智能体长任务调度</title><link>https://todayforai.com/en/story/story-b50f2fa7-9ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b50f2fa7-9ea</guid>
-<pubDate>Tue, 08 Dec 2026 00:13:29 +0800</pubDate>
-<description>&lt;p&gt;AWS 发布 Quick 智能体的运行时底座 Agentic OS，借鉴操作系统调度思路，让智能体在用户关闭窗口后仍持续执行长达数十分钟的任务，并在等待人工输入时挂起而不阻塞其余工作。该层已作为 Strands Agents 与 ai-functions 的一部分开源，开发者可直接复用其调度与协调能力。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
