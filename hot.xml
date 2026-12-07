@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 07 Dec 2026 19:53:21 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 07 Dec 2026 22:09:15 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-1d1c1271-9c1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d1c1271-9c1</guid>
+<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
 <pubDate>Mon, 07 Dec 2026 12:27:31 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认两家研究团队在测试尚未发布的前沿模型时，各自独立发现现行互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。据安全专家 Schneier 引述信源，受影响的可能是 ECC P-256 椭圆曲线算法，而 RSA-2048 及 NIST 后量子标准未受影响。
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试未发布的前沿模型时，独立发现了现行互联网加密算法底层数学的长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。尽管未公开具体受影响算法，但安全专家 Bruce Schneier 援引可靠信源称，椭圆曲线算法 ECC P-256 已被攻破，而 RSA-2048 及 NIST 后量子标准未受影响。
 
-声明强调，这些弱点源于算法本身的数学设计缺陷，并非 AI 新制造的漏洞，对公众不构成即时威胁，但攻击者可能已在收集待解密的加密数据。作为直接回应，美国 NSA 于 12 月 2 日发布公告，建议国家安全系统加速向后量子密码标准迁移，两家公司也确认自己正是公告所指的“前沿 AI 公司”。OpenAI 与 Anthropic 已将自身系统的后量子迁移时间表从数年后大幅提前至 2027 年上半年，关键系统优先切换，同时收紧了对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。
+声明强调，这些弱点源于算法数学设计本身，并非新攻击，对公众不构成即时威胁。然而，事件已引发连锁反应：NSA 于 12 月 2 日发布公告，建议加速向后量子密码标准迁移；OpenAI 与 Anthropic 也将自身系统的迁移计划从数年后提前至 2027 年上半年，关键系统更早切换。同时，两家公司收紧了对最强模型的访问与安全管控，以防其被用于开发新的加密攻击。
 
-事件引发市场剧烈反应，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。尽管舆论存在将比特币异动与 AI 突破混为一谈的技术误读，但业界普遍认同，AI 正将密码学安全周期从百年压缩至二十年，迫使整个科技行业加速向后量子加密迁移。&lt;/p&gt;&lt;p&gt;12 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News, Simon Willison 博客, Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
+市场反应剧烈，网络安全与量子计算板块单日大涨超 13%，比特币同期下跌超 10%。分析认为，尽管部分舆论将市场波动与 AI 突破混为一谈，但 AI 将安全周期从百年压缩至二十年的警示值得重视。此事件标志着 AI 能力对现有安全基础设施的实质冲击，后量子加密迁移已从长远规划变为紧迫任务。&lt;/p&gt;&lt;p&gt;12 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), OpenAI 官方博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>NSA 拟对 AI 密码学研究实施安全审查与成果预审</title><link>https://todayforai.com/en/story/story-36e38890-2e4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-36e38890-2e4</guid>
 <pubDate>Mon, 07 Dec 2026 17:37:20 +0800</pubDate>
@@ -35,6 +35,14 @@
 
 这一事件在数学界引发“mathocalypse”冲击波。近几个月，数十个开放数学问题被 AI 或重度 AI 辅助的人类解决，研究协作与产出计量方式正被重新定义。AI 在数学发现中的角色正迫使传统奖项评审标准、荣誉分配机制乃至“英雄式数学家”的文化范式面临深刻调整，数学研究范式剧变已然到来。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://todayforai.com/en/story/story-c375250f-fb2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c375250f-fb2</guid>
+<pubDate>Mon, 07 Dec 2026 22:09:15 +0800</pubDate>
+<description>&lt;p&gt;特斯拉与 SpaceX 已正式终止潜在的业务合并谈判，核心分歧在于估值等交易条款无法达成一致。特斯拉在向 SEC 提交的 8-K 文件中确认，为此次合并设立的特别委员会已解散，相关外部顾问合作同步终止。这一决定意味着原本可能创下人类史上最大并购纪录的交易（按 10 月估值合并后市值约 3.5 万亿美元）就此搁浅。
+
+市场反应迅速且分化：消息公布后，特斯拉美股盘前一度跌超 10%，而 SpaceX 盘前则由跌转涨 2.6%。两家公司虽同属马斯克旗下，但估值逻辑与业务前景的差异成为谈判难以逾越的障碍。特别委员会的解散也表明，双方短期内重启谈判的可能性较低。
+
+此次合并谈判的破裂对特斯拉的股价和投资者信心构成直接冲击，同时也反映出马斯克旗下企业间深度整合的复杂性。对于 SpaceX 而言，独立发展或许更有利于其航天业务的长期估值。行业观察人士认为，这一事件将促使市场重新评估特斯拉的增长叙事与马斯克系公司的协同效应。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, TechCrunch AI&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 内部模型宣称证伪四维庞加莱猜想</title><link>https://todayforai.com/en/story/story-57c5f3ec-180</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57c5f3ec-180</guid>
 <pubDate>Mon, 07 Dec 2026 19:53:21 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 于 12 月 4 日公开了由内部未命名模型生成的数学手稿库，共 736 篇、归为 376 个族，其中核心主张为证伪光滑四维庞加莱猜想，并推导出无穷多个奇异四维球面反例。该猜想是广义庞加莱猜想最后一个未决情形，若成立将终结拓扑学跨越百年的重要篇章。
@@ -58,14 +66,6 @@ zkDTVM 基于 RISC-V 架构，采用纯哈希密码学路线，不依赖椭圆�
 <item><title>InfiX 开源 209B 模型，预训练成本降至百万美元级</title><link>https://todayforai.com/en/story/story-1424d453-be0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1424d453-be0</guid>
 <pubDate>Mon, 07 Dec 2026 12:55:49 +0800</pubDate>
 <description>&lt;p&gt;InfiX 团队开源基座模型 InfiX-V1，总参数 209B、激活参数 14B，预训练成本约百万美元级，远低于一线基座数千万美元的门槛。官方称该模型在 23 项中英文基准上平均分 80.59，单位算力智能产出为对比模型最优水平的 8 倍，并同步开放模型、数据与训练框架，主打企业本地部署自有模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>YouTube 将纯 AI 歌曲移出订阅分成并上线声音仿冒检测</title><link>https://todayforai.com/en/story/story-18e76c03-cef</link><guid isPermaLink="true">https://todayforai.com/en/story/story-18e76c03-cef</guid>
-<pubDate>Mon, 07 Dec 2026 00:21:15 +0800</pubDate>
-<description>&lt;p&gt;YouTube 宣布将“完全由 AI 生成”的歌曲排除在音乐订阅分成之外，把收益更多导向真人音乐人，同时上线自动扫描工具检测模仿参与计划艺人演唱声音的 AI 内容。此前该类检测仅覆盖人脸，发现匹配后艺人可选择下架或保留视频。平台还将降低低质量 AI 曲目在 YouTube 与 YouTube Music 推荐中的权重并加注 AI 标识。
-
-多方信源交叉验证显示，该政策仅针对全 AI 生成内容，未涉及广告分成，相关曲目仍可保留在平台上，限制集中在收益端而非下架。声音检测工具从视频扩展至歌声，艺人可主动举报仿冒并申请下架。此举紧随 Tidal、Deezer 的类似政策，反映流媒体平台在唱片业与听众压力下收紧 AI 音乐变现通道。环球音乐对此表示欢迎，但“完全 AI”的界定标准模糊，执行尺度仍存争议。
-
-行业影响方面，YouTube 的新规标志着主流平台对生成式音乐版权与收益分配机制的实质性收紧，有望为真人音乐人争取更公平的收益份额。然而，与 Tidal 上月全面下架 AI 曲目的做法相比，YouTube 的力度较弱，且“完全 AI”定义模糊可能引发执行争议。未来，平台如何在鼓励创新与保护版权之间取得平衡，将成为 AI 音乐治理的关键议题。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Decoder, The Verge AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
