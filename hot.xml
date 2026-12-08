@@ -35,6 +35,14 @@ M4 的核心技术突破是自研稀疏注意力 MSA2 与 SSD 级 KV 缓存系�
 
 M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回开源前沿，其将 KV 缓存卸载至 SSD 的创新大幅降低长上下文推理成本，削弱对 HBM 的依赖，并为国产算力适配提供新路径。MFlashKV 的开源有望推动智能体长会话应用普及，而闫俊杰给 M4 内部仅 50 分的评…&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
 </item>
+<item><title>谷歌 Decisions API 以 1.5 美分完成 1440 次视频判断</title><link>https://todayforai.com/en/story/story-321659e1-2a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-321659e1-2a8</guid>
+<pubDate>Wed, 09 Dec 2026 04:13:51 +0800</pubDate>
+<description>&lt;p&gt;谷歌在 AI Studio 中推出 Decisions API，支持对视频、图片、文本等文件批量回答是/否、多选或打分等固定答案问题，且不生成文本，因此成本极低。实测显示，处理 160 段视频共 1440 次判断仅花费 1.5 美分，对 5.8 TB 归档视频进行全量结构化标注总成本也仅约 1 至 6 美元。
+
+该 API 的核心优势在于将多模态理解转化为高效的结构化查询，避免了生成式模型的高昂开销。用户可将其复用于相册清理、发票审核、通话质检、合同审查等重复性判断任务，也可用于媒体检索、体育集锦、卡片预评级等场景，为海量非结构化素材的批量筛选与标注提供了低成本可落地的路径。
+
+业内认为，Decisions API 以极低的边际成本打开了视频内容理解与结构化标注的商业化空间，有望推动多模态 AI 在垂直行业中的大规模应用，并进一步降低中小企业和开发者的使用门槛。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;GREG ISENBERG (@gregisenberg), 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
 <item><title>顶尖模型在浏览器办公基准上饱和至 98%</title><link>https://todayforai.com/en/story/story-06ef34d5-504</link><guid isPermaLink="true">https://todayforai.com/en/story/story-06ef34d5-504</guid>
 <pubDate>Tue, 08 Dec 2026 17:03:22 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 构建的浏览器办公基准显示，GPT-6 Astra、GPT-6.1 Terra 与 Claude Opus 5.5 在 52 项 Excel、Word、PowerPoint 网页任务中均达到 98% 的完成率，基准已饱和，无法区分头部模型强弱。该基准仅允许模型通过截图、点击和键盘输入操作，模拟真实办公场景。
@@ -59,14 +67,6 @@ M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回�
 
 此案将 AI 训练数据与实时内容抓取的版权边界再次推上法庭，可能为媒体与 AI 公司之间的版权纠纷树立重要先例。随着多数类似案件仍在审理中，该诉讼结果将影响未来 AI 公司获取新闻内容的合规路径，并可能重塑内容授权市场格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Ars Technica AI, The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
-<pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
-<description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
-
-两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
-
-此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
-</item>
 <item><title>Niantic 发布空间智能模型 Vega 重建真实世界提速 15 倍</title><link>https://todayforai.com/en/story/story-eb84219f-c38</link><guid isPermaLink="true">https://todayforai.com/en/story/story-eb84219f-c38</guid>
 <pubDate>Wed, 09 Dec 2026 03:19:10 +0800</pubDate>
 <description>&lt;p&gt;Niantic 分拆公司 Niantic Spatial 正式发布空间智能基础模型 Vega，可将照片、无人机影像与传感器数据快速转化为高精度真实世界三维地图，标准输入下重建速度较此前最优方法提升 15 倍，城市级街景重建提速超 500 倍。
@@ -75,13 +75,13 @@ Vega 的核心突破在于以真实数据为锚，规避生成式世界模型常
 
 Vega 的发布标志着空间智能赛道从生成式视频预测向真实数据驱动的范式转变，有望加速物理 AI 在机器人、自动驾驶与数字孪生等领域的落地，并进一步巩固 Niantic Spatial 在真实世界三维重建中的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;MIT Technology Review, Hacker News AI&lt;/p&gt;</description>
 </item>
-<item><title>HashiCorp 遭供应链攻击 签名凭证疑似外泄</title><link>https://todayforai.com/en/story/story-ed3d5930-59c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ed3d5930-59c</guid>
-<pubDate>Tue, 08 Dec 2026 20:57:15 +0800</pubDate>
-<description>&lt;p&gt;HashiCorp 证实其持续集成系统遭入侵，攻击者利用两个长期使用的 GitHub 机器人账号向 Vault、Packer 及 Terraform 多云 Provider 等 12 个仓库推送恶意分支，导致至少 6 个仓库的 CI/CD 敏感凭证疑似外泄，涉及构建、签名与分发环节。这是继 2021 年 Codecov 事件后，HashiCorp 第二次因签名密钥问题拉响供应链警报。
+<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
+<pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
+<description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
 
-HashiCorp 于 12 月 5 日发现 CI 系统可疑活动后立即启动调查与遏制措施，发布安全公告 HCSEC-2026-64，紧急轮换凭证并限制新版本发布，同时建议用户暂停 Terraform 等软件的自动升级。官方表示目前尚无证据表明已发布的社区版或企业版产品遭到篡改，但调查与凭证轮换仍在进行中。若签名凭证被滥用，恶意软件可能通过正常数字签名验证进入企业生产环境，风险极高。
+两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
 
-此次事件再次暴露了基础设施软件供应链的脆弱性。HashiCorp 的 Vault、Terraform 等工具被广泛用于企业多云环境，一旦签名环节失守，影响范围可能波及大量下游用户。业界呼吁企业加强 CI/CD 凭证管理，并密切关注官方后续通告。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Hacker News AI&lt;/p&gt;</description>
+此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
