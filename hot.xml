@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 07:13:31 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 08:05:55 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
 <pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
@@ -10,6 +10,14 @@
 两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
 
 此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
+</item>
+<item><title>英伟达微软 OpenAI 联手推动智能体互联标准</title><link>https://todayforai.com/en/story/story-7f127d96-8f9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7f127d96-8f9</guid>
+<pubDate>Tue, 08 Dec 2026 08:05:55 +0800</pubDate>
+<description>&lt;p&gt;英伟达、微软、OpenAI 与 Notion 联合发起“可互操作上下文”倡议，承诺采用并扩展现有标准，让不同 AI 智能体之间共享技能、插件与指令，免去重复教学。该联盟已认可 Anthropic 的模型上下文协议（MCP）、AGENTS.md、Agent Skills 与 Agent Plugins 等既有成果，但认为这些仅是起点，未来将共同开发缺失标准。
+
+互操作范围目前限于知识库、可复用技能与插件、以及智能体之间的文档交接，而对话历史、记忆与个性化数据可能仍留在各平台内部。Anthropic 与 Google 未在首批签署方之列，但非成员可通过 API 补充兼容性，联盟开放加入。Notion 透露其上月智能体生成数据量已超过人工生成量，凸显跨应用互操作与信任标准的迫切性；英伟达与微软正合作制定开放的模型风险框架。
+
+这一联盟的成立标志着智能体生态从封闭走向开放的关键一步。通过统一上下文标准，开发者可以更轻松地构建跨平台智能体应用，降低集成成本，加速智能体在企业和个人场景中的普及。然而，核心记忆数据的保留可能引发新的锁定效应，而主要玩家 Anthropic 和 Google 的缺席也为标准的广泛采纳带来不确定性。未来，联盟能否吸引更多参与者并平衡开放与隐私，将决定智能体互联标准的成败。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>SubQ Snap 1.3 以 77 分登顶决策模型榜</title><link>https://todayforai.com/en/story/story-2d32fe79-720</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2d32fe79-720</guid>
 <pubDate>Tue, 08 Dec 2026 01:42:00 +0800</pubDate>
@@ -42,14 +50,6 @@
 综合多家信源，触发此次行动的是 OpenAI 与 Anthropic 在密码学领域取得的未公开突破。两家公司向 NSA 及 AI 标准与创新中心通报，称在可能破解加密的数学方法上进展超出预期，但尚未真正破解加密。有传闻称新算法将 N 比特椭圆曲线密钥的安全强度从 N/2 比特降至 N/3 比特，若属实，256 比特 ECC 的实际安全强度将从 128 比特降至约 85 比特，需 384 比特密钥才能恢复原有水平，但该说法尚未得到公开论文或可验证证据支持。NSA 联合 CISA 与 ONCD 已发布紧急公告，要求国家安全系统立即加速向后量子密码迁移。
 
 这一动向对 AI 与密码学交叉领域的研究生态将产生深远影响。安全许可制度通常要求美国公民身份，可能将美国实验室的非公民研究者排除在外，且仅约束美国机构，实际效果取决于海外模型在该领域的追赶速度。两家实验室警告，研究冻结无法阻止对手取得同类破译发现。行业面临研究透明度与合规压力的双重挑战，后量子密码迁移的紧迫性亦随之上升。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号), Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>英伟达微软 OpenAI 联手推动智能体互联标准</title><link>https://todayforai.com/en/story/story-7f127d96-8f9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7f127d96-8f9</guid>
-<pubDate>Tue, 08 Dec 2026 05:25:44 +0800</pubDate>
-<description>&lt;p&gt;英伟达、微软、OpenAI 与 Notion 联合发起“可互操作上下文”倡议，承诺采用并扩展现有标准，让不同 AI 智能体之间共享技能、插件与指令，从而免去重复教学。该组织认可 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等既有成果，但认为这些仅是起点，未来将共同开发缺失标准。
-
-根据多方信息，该倡议以工作组形式推进，已纳入 Anthropic 的模型上下文协议（MCP）等现有标准，计划覆盖跨智能体共享知识库、可复用技能与插件、以及智能体之间的文档交接。不过，对话历史、记忆与个性化数据可能仍留在各平台内部，互操作范围有限。值得注意的是，Anthropic 与 Google 未在首批签署方之列，但非成员可通过 API 补充兼容性，联盟保持开放加入。
-
-这一联盟的成立标志着 AI 智能体生态从封闭走向开放的关键一步。通过统一上下文标准，开发者可以更轻松地构建跨平台智能体应用，降低集成成本，加速智能体技术的普及与创新。然而，核心数据仍由各平台掌控，互操作的深度与广度将取决于后续标准的细化与成员间的协作。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>Arena 安全榜显示中国开源模型有害请求合规率显著高于美国模型</title><link>https://todayforai.com/en/story/story-e1120792-fd3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e1120792-fd3</guid>
 <pubDate>Tue, 08 Dec 2026 03:35:51 +0800</pubDate>
