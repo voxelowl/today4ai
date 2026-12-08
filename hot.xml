@@ -35,6 +35,14 @@
 
 尽管领先优势仅 1 分，但 Snap 1.3 以极低定价和长上下文窗口，为决策智能体场景提供了高性价比选择。此次登顶可能加剧决策模型赛道的竞争，推动更多厂商在一致性、弃答策略与成本效率上优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax 开源 MFlashKV 推理缓存成本骤降 99.4%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 08:50:07 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日发布 2.74 万亿参数 MoE 模型 M4，并开源其核心推理加速组件 MFlashKV。该技术将长上下文推理中的 KV 缓存从昂贵的 HBM 大规模卸载至 NVMe SSD，使每 GB 存储成本从约 220 美元降至约 1.25 美元，降幅达 99.4%，同时支持百万 Token 上下文。
+
+MFlashKV 在 PD 分离架构下实现 Decoding 侧基于 SSD 的动态 KV 加载，通过异步读写和稀疏注意力 MSA2 的配合，在 768 并发下单个输出 Token 中位耗时 14.2ms，与全 HBM 方案持平，高并发吞吐甚至反超。该方案已适配华为昇腾 950DT，支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写，并在全国产 SSD 方案中验证了性能一致性。M4 单 Token 激活 660 亿，官方称在显存仅为 NVIDIA GB300 一半的华为芯片上可实现单芯片 1589 tokens/s、单用户 100 tokens/s，定价为输入 0.8 美元/百万 Token、输出 3.1 美元/百万 Token。
+
+这一突破显著削弱了对 HBM 和 DRAM 的依赖，为长上下文推理和 Agent 任务提供了低成本、高吞吐的基础设施方案，尤其利好国产算力生态。MiniMax 创始人闫俊杰透露，M4 预训练已完成，后续将把强化学习算力占比从 20% 提升至 50%，模型权重将在安全评测后开源，有望推动开源模型竞争进入新阶段。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
+</item>
 <item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://todayforai.com/en/story/story-c375250f-fb2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c375250f-fb2</guid>
 <pubDate>Tue, 08 Dec 2026 04:06:11 +0800</pubDate>
 <description>&lt;p&gt;特斯拉与 SpaceX 已正式终止全股票合并谈判，核心分歧在于换股比例与估值溢价无法达成一致。特斯拉在提交给 SEC 的 8-K 文件中确认，为此设立的特别委员会已解散，外部顾问合作同步终止。消息公布后，特斯拉股价开盘下跌 10%，盘前一度跌超 10%，而 SpaceX 盘前小幅上涨，市场反应凸显特斯拉股价此前已计入合并溢价预期。
@@ -70,14 +78,6 @@
 综合多方信源，Suno 将上线 AI 音乐“内页说明”机制，允许更多体现人类创造力的作品使用“人类创作”标签，并计划在数周内推出。Suno 公开赞同盈利应以人类才华与创造力为核心，而非绑定所用工具，呼应了 YouTube 取消纯 AI 生成曲目收益化资格的新规。
 
 这一标签机制有望为 AI 音乐赛道建立透明度标准，推动平台方、创作者与 AI 工具提供方之间的责任划分，并可能影响未来 AI 音乐的版权归属与商业变现规则。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Hugging Face 开源 Harness 适配器 代理任务通过率升至 55%</title><link>https://todayforai.com/en/story/story-6dd1e469-af1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6dd1e469-af1</guid>
-<pubDate>Tue, 08 Dec 2026 13:21:36 +0800</pubDate>
-<description>&lt;p&gt;Hugging Face 开源了一套可复现的 Harness 适配器训练方案，通过在真实代理框架内用强化学习训练小型 LoRA 适配器，同时保持基础模型冻结，显著提升了开放权重模型在智能体任务中的表现。以 Qwen3.8-27B 为例，在 Pi 环境下运行 Terminal-Bench 2.1 时，任务通过率从 39% 提升至 55%，每任务 token 消耗从约 2.9K 降至 1.5K；在 SWE-bench Pro 最难的 51 个任务上，通过率从 39.2% 跃升至 64.7%。
-
-该方案的核心在于不重写代理循环，而是通过少量额外权重让模型适配各类工具框架（harness），从而提升工具调用效率。Hugging Face 同时发布了 Pi、OpenCode、Hermes Agent 适配器、合并超级适配器、GGUF 版本与 safeagents 插件，并公开了 TRL 训练配方。团队以 Inkling 2 Mini 在六种 harness 上的适配训练为例，详细公开了任务选择与评估方法，开发者可复用同一配方为自己的模型与 harness 训练适配器。
-
-这一开源举措降低了智能体适配的门槛，使开发者能够以更低成本将开放权重模型部署到多样化的代理环境中，有望推动智能体生态的标准化与普及。通过提供可复现的训练流程和即用型适配器，Hugging Face 进一步巩固了其在开源 AI 工具链中的枢纽地位，并为智能体性能优化提供了新的范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, InfoQ 中文&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
