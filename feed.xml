@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 04:06:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 04:40:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>AI-Assisted Research Uncovers Pre-Auth RCE Flaw in Microsoft IIS</title><link>https://www.slcyber.io/research/nemesiis</link><guid isPermaLink="true">https://www.slcyber.io/research/nemesiis</guid>
+<pubDate>Wed, 09 Dec 2026 04:40:56 +0800</pubDate>
+<description>&lt;p&gt;Searchlight Cyber&amp;#x27;s research team used OpenAI&amp;#x27;s Daybreak models to audit Microsoft IIS and discovered NemesIIS, a pre-authentication remote code execution flaw affecting IIS and ASP.NET Framework. The widely deployed attack surface and no-auth trigger make it high impact, with technical details, detection guidance and mitigations to follow.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 辅助发现 IIS 预认证远程代码执行漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 模型直接辅助发现广泛部署基础设施高危漏洞的实例，兼具安全与 AI 能力边界意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 74/100&lt;/p&gt;</description>
+<source url="https://www.slcyber.io/research/nemesiis">Hacker News AI</source>
+<category>网络安全</category>
+<category>漏洞研究</category>
+<category>Microsoft IIS</category>
+<category>AI 辅助研究</category>
+</item>
+<item><title>Sciforium Launches SpecFoundry to Train Custom Speculative Drafters</title><link>https://x.com/rohanpaul_ai/status/2130396292186845417</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130396292186845417</guid>
+<pubDate>Wed, 09 Dec 2026 04:17:11 +0800</pubDate>
+<description>&lt;p&gt;Sciforium launched SpecFoundry, which trains a speculative-decoding drafter on a customer&amp;#x27;s own prompt distribution while leaving base model weights untouched. The company claims up to 30% faster output than the fastest open-model drafters, deployed on AMD Instinct. The mechanism is straightforward: a drafter matching real traffic gets more speculative tokens accepted. A companion DecisionFoundry trains decision models on customer traffic.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SpecFoundry 用客户自有提示词训练投机解码草稿模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;投机解码草稿模型定制化是推理加速的实用方向，但数据均来自厂商自述，需谨慎看待。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2130396292186845417">Rohan Paul (@rohanpaul_ai)</source>
+<category>推理加速</category>
+<category>投机解码</category>
+<category>AMD Instinct</category>
+</item>
+<item><title>Sabi Launches BrainLLM to Decode Vision from 10-Second EEG</title><link>https://x.com/rohanpaul_ai/status/2130393676195234287</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130393676195234287</guid>
+<pubDate>Wed, 09 Dec 2026 04:06:47 +0800</pubDate>
+<description>&lt;p&gt;Brain-computer interface startup Sabi released a research preview of BrainLLM, a language model that uses 10 seconds of scalp EEG to answer what a person was seeing or reading. The team plans to replace 1-bit thumbs-up ratings with EEG-decoded preference scores as RL rewards; in a 5-person test, single-trial AUCs reached 0.62 to 0.76, and those scores tuned the Flux.2 Klein 4B image model toward individual taste.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Sabi 推出 BrainLLM 用 10 秒脑电解读视觉内容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将无创脑电信号接入大模型后训练奖励回路，是个人化对齐方向少见的具体尝试。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2130393676195234287">Rohan Paul (@rohanpaul_ai)</source>
+<category>脑机接口</category>
+<category>后训练</category>
+<category>强化学习</category>
+<category>个性化对齐</category>
+</item>
 <item><title>GitHub Launches gh secure to Harden Repos in Two Minutes</title><link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link><guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
 <pubDate>Wed, 09 Dec 2026 04:06:26 +0800</pubDate>
 <description>&lt;p&gt;GitHub Security Lab released gh secure, a free GitHub CLI extension that audits and configures five repository security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and CodeQL code scanning. It only changes repository settings, never source code, and supports a --dry-run preview of every change.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 推出 gh secure 两分钟配置仓库安全&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开源维护者的实用安全工具，降低基础防护配置门槛，具备直接可用性。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · tools · signal 58/100&lt;/p&gt;</description>
@@ -166,6 +192,15 @@
 <category>AI 立法</category>
 <category>网络安全</category>
 </item>
+<item><title>Gemini 4 Blocks 92-94% of Harmful Requests but Overblocks Benign Ones</title><link>https://x.com/ArtificialAnlys/status/2130364464113582577</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2130364464113582577</guid>
+<pubDate>Wed, 09 Dec 2026 02:10:43 +0800</pubDate>
+<description>&lt;p&gt;Artificial Analysis&amp;#x27;s Safety Index shows Gemini 4 APIs blocked 92-94% of harmful requests while also refusing 26-35% of harmless ones, whereas OpenAI models blocked only 11-34% of harmful requests with under 2% false refusals. The figures illustrate the trade-off between safety refusal rates and over-blocking of benign prompts.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 4 安全拦截率超九成但误伤无害请求&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以量化对比揭示主流模型 API 安全拦截与误伤之间的取舍，对评估对齐策略有直接参考价值。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/ArtificialAnlys/status/2130364464113582577">Artificial Analysis (@ArtificialAnlys)</source>
+<category>安全对齐</category>
+<category>模型评测</category>
+<category>Gemini</category>
+<category>OpenAI</category>
+</item>
 <item><title>Quiver Debuts AI-Powered Newsreader That Groups Articles by Topic</title><link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</guid>
 <pubDate>Wed, 09 Dec 2026 02:04:02 +0800</pubDate>
 <description>&lt;p&gt;Former Netflix engineer Freddie Carthy has launched Quiver, an RSS reader that consolidates news articles, YouTube and Vimeo videos, and social posts from Mastodon and Bluesky into a single feed, using AI to organize content by topic. The free tier supports 12 feeds, while Quiver+ unlocks notifications, offline support, and muting for $1.99 per month or $39.99 as a one-time purchase.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Quiver 推出 AI 主题聚合新闻阅读器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;RSS 阅读器引入 AI 主题聚合，是信息消费工具的一次具体产品落地，对关注 AI 应用层创新的读者有参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 52/100&lt;/p&gt;</description>
@@ -191,35 +226,35 @@
 <category>设计工具</category>
 <category>成本优化</category>
 </item>
-<item><title>LangChain Introduces Persistent Agents as New Agent Paradigm</title><link>https://www.langchain.com/blog/building-persistent-agents</link><guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
+<item><title>LangChain 提出持久化智能体新范式</title><link>https://www.langchain.com/blog/building-persistent-agents</link><guid isPermaLink="true">https://www.langchain.com/blog/building-persistent-agents</guid>
 <pubDate>Wed, 09 Dec 2026 01:59:23 +0800</pubDate>
-<description>&lt;p&gt;LangChain proposes \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 提出持久化智能体新范式&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体架构从单次任务走向长期常驻目标的重要概念演进，对关注 Agent 工程化的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;LangChain 提出“持久化智能体”概念，指能够跨越单次运行、持续围绕长期目标工作、常驻在线并在事件触发时自动唤醒、从历史运行中学习、且支持多人多端协作的智能体。文章从设计行为、运行时与上下文管理三个维度给出构建方法，并推荐使用 Deep Agents 与 LangSmith Agent Server 落地。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体架构从单次任务走向长期常驻目标的重要概念演进，对关注 Agent 工程化的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.langchain.com/blog/building-persistent-agents">LangChain Blog</source>
 <category>智能体</category>
 <category>LangChain</category>
 <category>Agent 架构</category>
 </item>
-<item><title>AI Data Center Demand to Add $300 to New Car Prices by 2027</title><link>https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/</link><guid isPermaLink="true">https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/</guid>
+<item><title>AI 数据中心挤占产能 2027 年新车均价或涨 300 美元</title><link>https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/</link><guid isPermaLink="true">https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/</guid>
 <pubDate>Wed, 09 Dec 2026 01:53:05 +0800</pubDate>
-<description>&lt;p&gt;The AI data center boom is spilling over into the auto industry. Mobility Global forecasts new car prices will rise about $300 by 2027 as automakers struggle to secure chip supply against tech giants, with Subaru already briefly idling its US plant. Data center developers are reportedly willing to pay up to 10 times normal market prices, pulling capacity toward AI demand.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 数据中心挤占产能 2027 年新车均价或涨 300 美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 AI 算力扩张对汽车等实体产业的供应链外溢效应，是理解算力竞争全局影响的关键信号。&lt;/p&gt;&lt;p&gt;Ars Technica AI · compute · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AI 数据中心对芯片产能的争夺正外溢到汽车行业。Mobility Global 预测，由于车企难以与科技巨头竞争芯片供应，2027 年新车均价将上涨约 300 美元；斯巴鲁已因缺芯短暂停产美国工厂。数据中心开发商愿支付高达正常市价 10 倍的芯片价格，推动供应商将产能转向 AI 需求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 AI 算力扩张对汽车等实体产业的供应链外溢效应，是理解算力竞争全局影响的关键信号。&lt;/p&gt;&lt;p&gt;Ars Technica AI · compute · signal 62/100&lt;/p&gt;</description>
 <source url="https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/">Ars Technica AI</source>
 <category>芯片短缺</category>
 <category>汽车产业</category>
 <category>AI 数据中心</category>
 <category>供应链</category>
 </item>
-<item><title>GitHub Ships Copilot Fusion Multi-Model Orchestration at One-Third Cost</title><link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link><guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+<item><title>GitHub 发布 Copilot Fusion 多模型编排成本降 88%</title><link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link><guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
 <pubDate>Wed, 09 Dec 2026 01:50:55 +0800</pubDate>
-<description>&lt;p&gt;GitHub has launched Copilot Fusion, a multi-model orchestration system that routes each turn of a coding task to an appropriately capable model, ranking first on the Artificial Analysis Coding Agent Index at roughly one-third the cost per task of Claude Code with Claude Opus 5.5. On Terminal-Bench 4.1, Fusion Max reached a 71.2% resolution rate, 5.4 points ahead of Opus 5.5 and Fable 5.2, while costing 57% and 88% less respectively. The capability, evolved from the Project HydraFusion research preview, is now generally available across all Copilot plans with Standard, High, and Max effort levels.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 发布 Copilot Fusion 多模型编排成本降 88%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多模型逐轮路由在权威编码智能体榜单登顶并大幅降本，是智能体工程化的重要范式信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;GitHub 正式发布 Copilot Fusion，通过逐轮动态路由在常规调用与关键决策间分配不同能力层级的模型，在 Artificial Analysis 编码智能体指数上排名第一，单任务成本约为 Claude Code 搭配 Opus 5.5 的三分之一。在 Terminal-Bench 4.1 上，Fusion Max 取得 71.2% 解决率，领先 Opus 5.5 与 Fable 5.2 达 5.4 个百分点，成本分别低 57% 与 88%。该能力源自 Project HydraFusion 研究预览，现已在全部 Copilot 订阅计划开放，并提供 Standard、High、Max 三档投入级别。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多模型逐轮路由在权威编码智能体榜单登顶并大幅降本，是智能体工程化的重要范式信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Hacker News AI</source>
 <category>智能体</category>
 <category>GitHub Copilot</category>
 <category>多模型编排</category>
 <category>编码智能体</category>
 </item>
-<item><title>Hadrian Bets $300M on AI Software to Rebuild a 150-Year-Old Steel Foundry</title><link>https://x.com/rohanpaul_ai/status/2130358799676604654</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130358799676604654</guid>
+<item><title>Hadrian 投 3 亿美元用 AI 软件改造百年钢厂</title><link>https://x.com/rohanpaul_ai/status/2130358799676604654</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130358799676604654</guid>
 <pubDate>Wed, 09 Dec 2026 01:48:12 +0800</pubDate>
-<description>&lt;p&gt;US manufacturing startup Hadrian released its annual State of the Company film, detailing how its Opus software interprets legacy part drawings and emits executable production plans with compiler-like determinism, so the same drawing and tolerances yield the same accepted part on any line. In 2026 it acquired a 150-year-old Pennsylvania steel foundry and is investing $300M in software, automation and new construction there to cast Navy submarine parts.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hadrian 投 3 亿美元用 AI 软件改造百年钢厂&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 软件切入重工业与国防供应链的少见实体案例，含明确金额与落地场景。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;美国制造初创公司 Hadrian 发布年度公司影片，披露其 Opus 软件可将传统零件图纸解析为可直接执行的生产计划，并以编译器式的确定性保证同一图纸在不同产线产出同一合格零件。2026 年该公司收购一家有 150 余年历史的宾夕法尼亚钢厂，投入 3 亿美元用于软件、自动化与新厂房建设，用于铸造海军潜艇部件。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 软件切入重工业与国防供应链的少见实体案例，含明确金额与落地场景。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2130358799676604654">Rohan Paul (@rohanpaul_ai)</source>
 <category>智能制造</category>
 <category>国防供应链</category>
@@ -234,42 +269,6 @@
 <category>Anthropic</category>
 <category>模型政策</category>
 <category>密码学</category>
-</item>
-<item><title>Google 发布 Nano Banana 3 图像模型 支持透明图层</title><link>https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/</guid>
-<pubDate>Wed, 09 Dec 2026 01:14:00 +0800</pubDate>
-<description>&lt;p&gt;Google 正式推出 Nano Banana 3 图像生成模型，首次支持透明背景与图层输出，并借助 Gemini 的通用世界知识提升生成准确度。新模型还强化了多轮编辑一致性，减少多次修改后的细节漂移。Google 不再沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Google 图像生成主力模型迎来代际更新，透明图层与多轮编辑能力对设计与内容工作流有直接价值。&lt;/p&gt;&lt;p&gt;Ars Technica AI · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/">Ars Technica AI</source>
-<category>图像生成</category>
-<category>Google</category>
-<category>多模态</category>
-<category>模型发布</category>
-</item>
-<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
-<pubDate>Wed, 09 Dec 2026 01:03:55 +0800</pubDate>
-<description>&lt;p&gt;谷歌推出新一代图像模型 Nano Banana 3，主打对画面局部对象的精准隔离与编辑，其余场景保持不变。该模型新增透明背景、角色一致性和多轮编辑稳定性，即日起在 Gemini 应用、Google AI Studio 以及 Adobe、Figma 等创作工具中上线。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌图像模型代际更新，图层级编辑与多轮一致性是图像生成落地的关键能力。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Hacker News AI</source>
-<category>大模型</category>
-<category>图像生成</category>
-<category>谷歌</category>
-<category>Gemini</category>
-</item>
-<item><title>美检方起诉 3 人走私 25 亿美元英伟达 GPU</title><link>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</guid>
-<pubDate>Wed, 09 Dec 2026 01:00:38 +0800</pubDate>
-<description>&lt;p&gt;纽约联邦检察官公布补充起诉书，指控三名男子采购约 25 亿美元含 B200、H200 的服务器设备，意图违反出口管制转售给 Megaspeed 并流入中国。该计划据称始于 2025 年 2 月英伟达对 Megaspeed 实施供应限制之后，并持续整年，三人被控违反《出口管制改革法》、共谋走私及共谋欺诈美国。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是英伟达 GPU 出口管制风波中最严厉的一次刑事指控，涉及 25 亿美元算力硬件流向，对关注算力供应链与合规的读者具有实质信息价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">TechCrunch AI</source>
-<category>英伟达</category>
-<category>出口管制</category>
-<category>算力供应链</category>
-<category>Megaspeed</category>
-</item>
-<item><title>OpenRouter 年度报告：3.1 千万亿 token 揭示 AI 使用格局</title><link>https://openrouter.ai/state-of-ai/2026</link><guid isPermaLink="true">https://openrouter.ai/state-of-ai/2026</guid>
-<pubDate>Wed, 09 Dec 2026 01:00:16 +0800</pubDate>
-<description>&lt;p&gt;OpenRouter 发布《State of AI 2026》年度报告，基于全年 3.1 千万亿（quadrillion）token 的调用数据，按模型厂商份额刻画全球 AI 使用结构。报告以交互式可视化呈现各模型作者的用量占比，为观察模型竞争格局与开发者偏好提供了一份大规模实证参考。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;基于超大规模真实调用数据的年度行业观察，是判断模型竞争格局的重要参考。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://openrouter.ai/state-of-ai/2026">Hacker News AI</source>
-<category>行业报告</category>
-<category>OpenRouter</category>
-<category>模型调用</category>
-<category>市场格局</category>
 </item>
 </channel>
 </rss>
