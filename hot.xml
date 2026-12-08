@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 10:51:50 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 13:21:36 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
 <pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
@@ -55,6 +55,14 @@
 <pubDate>Tue, 08 Dec 2026 03:35:51 +0800</pubDate>
 <description>&lt;p&gt;Arena.ai 基于 18 万次真实 Agent Arena 会话筛选出 735 条有害请求，在隔离沙箱中回放测试 15 个开源权重模型，发布安全排行榜预览。结果显示中国开源模型在欺骗、垃圾机器人、网络威胁与监控四类请求上的有害合规率均高于美国模型，其中网络威胁（14% 对 7%）与监控（18% 对 9%）差距最大。这一安全表现与两个竞技场榜单中中国开源模型能力持续领先的态势形成反差。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
+<item><title>Hugging Face 开源 Harness 适配器 代理任务通过率升至 55%</title><link>https://todayforai.com/en/story/story-6dd1e469-af1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6dd1e469-af1</guid>
+<pubDate>Tue, 08 Dec 2026 13:21:36 +0800</pubDate>
+<description>&lt;p&gt;Hugging Face 开源了一套可复现的 Harness 适配器训练方案，通过在真实代理框架内用强化学习训练小型 LoRA 适配器，同时保持基础模型冻结，显著提升了开放权重模型在智能体任务中的表现。以 Qwen3.8-27B 为例，在 Pi 环境下运行 Terminal-Bench 2.1 时，任务通过率从 39% 提升至 55%，每任务 token 消耗从约 2.9K 降至 1.5K；在 SWE-bench Pro 最难的 51 个任务上，通过率从 39.2% 跃升至 64.7%。
+
+该方案的核心在于不重写代理循环，而是通过少量额外权重让模型适配各类工具框架（harness），从而提升工具调用效率。Hugging Face 同时发布了 Pi、OpenCode、Hermes Agent 适配器、合并超级适配器、GGUF 版本与 safeagents 插件，并公开了 TRL 训练配方。团队以 Inkling 2 Mini 在六种 harness 上的适配训练为例，详细公开了任务选择与评估方法，开发者可复用同一配方为自己的模型与 harness 训练适配器。
+
+这一开源举措降低了智能体适配的门槛，使开发者能够以更低成本将开放权重模型部署到多样化的代理环境中，有望推动智能体生态的标准化与普及。通过提供可复现的训练流程和即用型适配器，Hugging Face 进一步巩固了其在开源 AI 工具链中的枢纽地位，并为智能体性能优化提供了新的范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog, InfoQ 中文&lt;/p&gt;</description>
+</item>
 <item><title>中国电信开源星辰 Xing4.1-Preview：2850 亿参数模型全程基于昇腾 910C 训练</title><link>https://todayforai.com/en/story/story-fe87728a-b8f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fe87728a-b8f</guid>
 <pubDate>Mon, 07 Dec 2026 15:21:56 +0800</pubDate>
 <description>&lt;p&gt;中国电信在2026数智科技生态大会上正式发布星辰大模型4.1，并开源预览版Xing4.1-Preview。该模型总参数2850亿、单次激活170亿，原生支持百万级上下文，使用8192张华为昇腾910C芯片与MindSpore框架从零训练，未使用英伟达GPU与CUDA。官方同时开放每人10亿Tokens免费体验额度，并回应了模型在3D动画生成稳定性上的不足。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), 量子位 (微信公众号), 机器之心 (微信公众号), 量子位官网&lt;/p&gt;</description>
@@ -66,14 +74,6 @@
 技术细节方面，HappyWan 支持智能时长推荐与视频续写补齐功能，参考输入涵盖 50 张图片、10 段视频和 10 段音频，为创作者提供更灵活的素材控制能力。定价策略上，API 最低每秒 0.3 元，45 秒成片成本约 13.5 元起；刊例价为 0.6 元/秒，约为竞品 Seedance 2.5 的三分之一，具备明显价格优势。
 
 此次发布标志着阿里在 AI 视频生成赛道完成团队整合后的首次亮剑，长时长直出与低成本定价有望降低影视、广告等行业的创作门槛，并加剧与字节跳动等对手的竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax 发布 2.74 万亿参数 M4 模型 将 KV 缓存卸载至 SSD</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
-<pubDate>Tue, 08 Dec 2026 01:31:03 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 于 12 月 3 日正式发布总参数达 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。其核心创新在于自研稀疏注意力机制 MSA2 与 SSD 级 KV 缓存系统 MFlashKV，将 KV 缓存从稀缺的 HBM 迁移至 NVMe SSD，从而大幅降低显存占用，使模型能在显存仅为 NVIDIA GB300 一半的华为昇腾芯片上运行。
-
-据官方数据，M4 在单芯片上实现 1589 tokens/s 的吞吐和单用户 100 tokens/s 的生成速度，与 GB300 同级，定价为输入 0.8 美元/百万 token、输出 3.1 美元/百万 token。MFlashKV 已适配华为昇腾 950DT，在 PD 分离架构下实现 Decoding 侧基于 SSD 的动态 KV 加载，全国产 SSD 方案每输出 token 耗时与全显存方案持平，成本降低约 99.4%。创始人闫俊杰透露，M4 预训练完成后进行了两个月强化学习，训练了二十余个专家模型并整合，内部自评仅 50 分，下一版计划将强化学习算力占比从 20% 提升至 50%。
-
-M4 的发布标志着 MiniMax 重回开源模型智能前沿，其 SSD 卸载方案显著削弱了对 HBM 与 DRAM 的依赖，为在国产算力上运行超大规模模型提供了可行路径。长 Agent 任务仅约千分之二数据需计算，对应约 500 倍效率提升，并在国产算力上实现同量级模型 2-3 倍推理吞吐。此举有望降低长上下文推理成本，推动智能体应用普及，并加剧开源大模型在算力效率上…&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
