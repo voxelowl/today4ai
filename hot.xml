@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 08 Dec 2026 19:12:10 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 08 Dec 2026 20:57:15 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>MiniMax 开源 M4 模型 缓存成本骤降 99%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 15:53:47 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日发布总参数 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。创始人闫俊杰在 2026 伙伴日上复盘 M3 失利，称公司过去五个月重构组织与研发体系，重建约 80% 基础设施，将大规模强化学习系统吞吐提升五倍，M4 已重回国内开源模型智能前沿。
+
+M4 的核心技术突破是自研稀疏注意力 MSA2 与 SSD 级 KV 缓存系统 MFlashKV。MFlashKV 基于 PD 分离架构，让加速器直接对远端 NVMe SSD 中的 KV 缓存块发起异步读写，在解码侧动态加载，从而将 KV 缓存从昂贵的 HBM 大规模下沉至 SSD，存储成本降低约 99.4%（每 GB 成本从约 220 美元降至约 1.25 美元）。在 M4 真实回放测试中，768 并发下单个输出 Token 耗时中位数为 14.2ms，与全 HBM 方案持平，高并发下吞吐量甚至反超。该方案已完成对华为昇腾 950DT 的适配，使模型可在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片 1589 tokens/s、单用户 100 tokens/s，定价 0.8 美元/百万输入、3.1 美元/百万输出。
+
+M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回开源前沿，其将 KV 缓存卸载至 SSD 的创新大幅降低长上下文推理成本，削弱对 HBM 的依赖，并为国产算力适配提供新路径。MFlashKV 的开源有望推动智能体长会话应用普及，而闫俊杰给 M4 内部仅 50 分的评…&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
+</item>
 <item><title>顶尖模型在浏览器办公基准上饱和至 98%</title><link>https://todayforai.com/en/story/story-06ef34d5-504</link><guid isPermaLink="true">https://todayforai.com/en/story/story-06ef34d5-504</guid>
 <pubDate>Tue, 08 Dec 2026 17:03:22 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 构建的浏览器办公基准显示，GPT-6 Astra、GPT-6.1 Terra 与 Claude Opus 5.5 在 52 项 Excel、Word、PowerPoint 网页任务中均达到 98% 的完成率，基准已饱和，无法区分头部模型强弱。该基准仅允许模型通过截图、点击和键盘输入操作，模拟真实办公场景。
@@ -27,13 +35,13 @@
 
 此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
-<item><title>MiniMax 开源 MFlashKV 推理缓存成本骤降 99.4%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
-<pubDate>Tue, 08 Dec 2026 08:50:07 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 于 12 月 3 日正式开源生产级推理加速组件 MFlashKV，该组件支撑其最新发布的 2.74 万亿参数 M4 模型。MFlashKV 的核心突破在于将长上下文推理中昂贵的 KV 缓存从 HBM 大规模下沉至 NVMe SSD，使每 GB 缓存成本从约 220 美元骤降至约 1.25 美元，降幅高达 99.4%，从根本上削弱了对稀缺 HBM 与 DRAM 的依赖。
+<item><title>HashiCorp 遭供应链攻击 签名凭证疑似外泄</title><link>https://todayforai.com/en/story/story-ed3d5930-59c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ed3d5930-59c</guid>
+<pubDate>Tue, 08 Dec 2026 20:57:15 +0800</pubDate>
+<description>&lt;p&gt;HashiCorp 证实其持续集成系统遭入侵，攻击者利用两个长期使用的 GitHub 机器人账号向 Vault、Packer 及 Terraform 多云 Provider 等 12 个仓库推送恶意分支，导致至少 6 个仓库的 CI/CD 敏感凭证疑似外泄，涉及构建、签名与分发环节。这是继 2021 年 Codecov 事件后，HashiCorp 第二次因签名密钥问题拉响供应链警报。
 
-技术层面，MFlashKV 基于 PD 分离架构，让加速器直接对远端 NVMe SSD 上的 KV 缓存块发起异步读写，在解码侧动态加载 KV 块，从而大幅扩展缓存总容量并降低单请求 HBM 占用。在 M4 的真实回放测试中，768 并发下单个输出 Token 耗时中位数为 14.2ms，与全 HBM 方案持平，高并发下吞吐量甚至反超。该方案已完成对华为昇腾 950DT 的适配，支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写，为国产算力生态提供了关键基础设施。
+HashiCorp 于 12 月 5 日发现 CI 系统可疑活动后立即启动调查与遏制措施，发布安全公告 HCSEC-2026-64，紧急轮换凭证并限制新版本发布，同时建议用户暂停 Terraform 等软件的自动升级。官方表示目前尚无证据表明已发布的社区版或企业版产品遭到篡改，但调查与凭证轮换仍在进行中。若签名凭证被滥用，恶意软件可能通过正常数字签名验证进入企业生产环境，风险极高。
 
-此次开源对 AI 推理赛道具有深远影响。M4 模型总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，而 MFlashKV 使其能够在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片吞吐达 1589 tokens/s。这不仅显著降低了长上下文与智能体应用的部署成本，更展示了通过系统级创新突破硬件限制的可行路径，有望推动推理基础设施向更经济、更普惠的方向演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网&lt;/p&gt;</description>
+此次事件再次暴露了基础设施软件供应链的脆弱性。HashiCorp 的 Vault、Terraform 等工具被广泛用于企业多云环境，一旦签名环节失守，影响范围可能波及大量下游用户。业界呼吁企业加强 CI/CD 凭证管理，并密切关注官方后续通告。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>英伟达微软 OpenAI 联手推动智能体互联标准</title><link>https://todayforai.com/en/story/story-7f127d96-8f9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7f127d96-8f9</guid>
 <pubDate>Tue, 08 Dec 2026 08:05:55 +0800</pubDate>
@@ -74,14 +82,6 @@ HappyWan 的发布不仅体现了阿里在视频生成领域的技术整合能�
 多方信源交叉验证显示，关停主因是苹果持续收紧 App Store 对“氛围编程”类应用的审核，Anything 应用曾多次因违反审核指南第 2.5.2 条被下架。尽管该产品曾在 2025 年上线两周内实现约 200 万美元年化收入，但早期增长未能抵消平台政策风险与赛道竞争压力。TechCrunch 指出，Lovable、Replit 等玩家的挤压进一步加速了其退出。
 
 此事凸显氛围编程赛道在巨头审核与激烈竞争下的残酷淘汰。Anything 的退场不仅让剩余用户资产流向直接竞品，也为依赖应用商店分发的 AI 编程工具敲响警钟：平台政策风险可能瞬间瓦解商业模型。开发者需更重视代码与数据的可迁移性，而赛道整合或将持续。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, TechCrunch AI&lt;/p&gt;</description>
-</item>
-<item><title>英伟达 NeurIPS 开源多款模型 推理模型家族获最佳论文</title><link>https://todayforai.com/en/story/story-823b4639-60f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-823b4639-60f</guid>
-<pubDate>Tue, 08 Dec 2026 07:13:31 +0800</pubDate>
-<description>&lt;p&gt;英伟达在 NeurIPS 2026 上集中发布并开源了覆盖智能体、机器人、自动驾驶与气候模拟的多款模型、工具与数据集，参与论文、演讲和研讨会超过 150 项。其中，推理模型家族 Nemotron-Cascade 荣获 NeurIPS 最佳论文奖，成为本届大会最受瞩目的成果之一。
-
-技术细节方面，Nemotron-Labs-Sigma 首次现场演示了面向智能体的高速文本生成新方法，采用分段式文本生成，单次可输出超过 16 个词元，显著加速智能体思考与工具调用；其 80 亿参数版本已在 Hugging Face 开源，两周下载量超过 4 万次。Nemotron-Cascade 则通过逐领域级联训练降低多任务混合调优难度。此外，NeMo User Sim 提供了智能体测试手段，STRATA-SCREAM 等数据集公开以缓解物理 AI 真实训练数据短缺。
-
-这一系列动作表明，英伟达正从硬件供应商向全栈 AI 平台延伸，通过开源模型与数据集构建开发者生态，尤其在智能体与物理 AI 两大前沿领域抢占标准制定权。其开源策略有望降低研究门槛，加速智能体应用落地，并推动物理 AI 训练数据的标准化进程。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;NVIDIA Blog, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
