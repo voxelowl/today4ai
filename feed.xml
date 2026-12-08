@@ -12,6 +12,25 @@
 <category>融资</category>
 <category>宏观经济</category>
 </item>
+<item><title>Princeton and UC Berkeley Study Shows AI Agents Can Reverse-Engineer App Encryption</title><link>https://x.com/rohanpaul_ai/status/2130101502853492920</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130101502853492920</guid>
+<pubDate>Tue, 08 Dec 2026 08:45:48 +0800</pubDate>
+<description>&lt;p&gt;Princeton and UC Berkeley released WiREBench, a benchmark that gives AI agents only an app binary and captured traffic, then asks them to characterize the custom encryption, decrypt past messages and rebuild the cipher. Claude Code with Opus 4.7 fully solved 53.6% of 22 historical protocols on average, while Codex with GPT-5.4 solved 50.4%. Run against 228 never-audited protocols from 628 popular apps, Claude Sonnet 4.6 agents confirmed 63 real flaws enabling decryption of user data, implying custom encryption can no longer withstand scaled AI auditing.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;普林斯顿与伯克利新研究：AI 智能体可逆向破解应用自定义加密&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个系统量化 AI 智能体逆向自定义加密能力的基准，并给出大规模真实漏洞确认结果，对移动安全与协议设计有直接冲击。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2130101502853492920">Rohan Paul (@rohanpaul_ai)</source>
+<category>AI 安全</category>
+<category>智能体</category>
+<category>逆向工程</category>
+<category>加密协议</category>
+<category>基准测试</category>
+</item>
+<item><title>Developer Builds Theorem Prover in Pure TypeScript Types to Verify Riemann Hypothesis</title><link>https://github.com/FrickHazard/typescript-riemann-hypothesis</link><guid isPermaLink="true">https://github.com/FrickHazard/typescript-riemann-hypothesis</guid>
+<pubDate>Tue, 08 Dec 2026 08:30:19 +0800</pubDate>
+<description>&lt;p&gt;A developer implemented a LEAN-style Calculus of Inductive Constructions kernel entirely in TypeScript&amp;#x27;s type system, based on nano-lean, and exported a full Riemann Hypothesis proof into roughly 1.5 GB of TypeScript types (about 16 GB after inflation) that a single tsc -b call verifies. The project also ships export tooling to convert LEAN proofs into TypeScript, in principle for any proof.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用纯 TypeScript 类型系统构建定理证明器并验证黎曼猜想&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极端方式展示 TypeScript 类型系统可承载形式化证明内核，对形式化验证与 AI 数学证明工具链有启发价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/FrickHazard/typescript-riemann-hypothesis">Hacker News AI</source>
+<category>TypeScript</category>
+<category>形式化验证</category>
+<category>定理证明</category>
+<category>黎曼猜想</category>
+</item>
 <item><title>Anthropic Raises $119.5B in Record IPO With $26B From Suppliers</title><link>https://ai-circular-economy.com/</link><guid isPermaLink="true">https://ai-circular-economy.com/</guid>
 <pubDate>Tue, 08 Dec 2026 08:08:07 +0800</pubDate>
 <description>&lt;p&gt;Anthropic completed the largest IPO on record on 19 November, selling 1.127 billion shares at $83 to raise $119.5B; the next day seven chip and cloud companies, most of them its own suppliers, bought $26.0B more at the same price. The prospectus also discloses $900.9B in committed compute and leases, a circular supplier-customer funding structure now flagged by the Federal Reserve and the Bank of England as a financial stability concern.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 上市募资 1195 亿美元 供应商认购 260 亿&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;史上最大 IPO 叠加供应商循环注资与监管警示，是判断 AI 资本泡沫的关键样本。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 78/100&lt;/p&gt;</description>
@@ -30,6 +49,15 @@
 <category>英伟达</category>
 <category>微软</category>
 <category>OpenAI</category>
+</item>
+<item><title>LLM CLI Adds Reasoning Output and One-Shot OpenAI Endpoint Support</title><link>https://simonwillison.net/2026/Dec/7/llm/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+<pubDate>Tue, 08 Dec 2026 07:57:32 +0800</pubDate>
+<description>&lt;p&gt;Simon Willison&amp;#x27;s Datasette Advent video walks through LLM&amp;#x27;s two biggest 2026 features: reasoning token display (grey text on stderr, also exposed via the Python API) and the llm openai endpoint command, which runs prompts against any OpenAI-compatible endpoint without prior configuration, and via uvx without installation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LLM 命令行工具新增推理展示与 OpenAI 端点支持&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的实用 CLI 工具更新，演示了推理输出与免配置调用任意兼容端点的具体用法。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/7/llm/">Simon Willison 博客</source>
+<category>开发者工具</category>
+<category>命令行</category>
+<category>推理模型</category>
+<category>Datasette</category>
 </item>
 <item><title>AI Is Ending the Theorem Economy in Mathematics</title><link>https://davidbessis.substack.com/p/beyond-the-theorem-economy</link><guid isPermaLink="true">https://davidbessis.substack.com/p/beyond-the-theorem-economy</guid>
 <pubDate>Tue, 08 Dec 2026 07:56:19 +0800</pubDate>
@@ -203,27 +231,27 @@
 <category>DeepSeek</category>
 <category>算力</category>
 </item>
-<item><title>AWS Brings HyperPod EKS Training and Deployment into SageMaker Studio</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</guid>
+<item><title>SageMaker Studio 集成 HyperPod EKS 训练与部署能力</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</guid>
 <pubDate>Tue, 08 Dec 2026 05:20:42 +0800</pubDate>
-<description>&lt;p&gt;AWS announced new developer experience capabilities that bring training job submission, model deployment, and observability for SageMaker HyperPod EKS clusters directly into SageMaker Studio. Previously these tasks required writing Kubernetes manifests and running kubectl commands, with failure diagnosis spread across multiple consoles.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SageMaker Studio 集成 HyperPod EKS 训练与部署能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 EKS 编排的 HyperPod 用户降低了 Kubernetes 操作门槛，属于有实际工程价值的平台能力更新。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS 为 SageMaker HyperPod 的 EKS 编排集群新增开发者体验能力，将训练任务提交、模型部署与可观测性直接集成进 SageMaker Studio。此前这些操作需手写 Kubernetes 清单并执行 kubectl 命令，故障排查还需在多个控制台间切换。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 EKS 编排的 HyperPod 用户降低了 Kubernetes 操作门槛，属于有实际工程价值的平台能力更新。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/">AWS Machine Learning Blog</source>
 <category>AWS</category>
 <category>SageMaker</category>
 <category>Kubernetes</category>
 <category>开发者工具</category>
 </item>
-<item><title>21-Year-Old Linux Kernel Flaw Allows Firewall Bypass</title><link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link><guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
+<item><title>潜伏 21 年的 Linux 内核漏洞可绕过防火墙</title><link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link><guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
 <pubDate>Tue, 08 Dec 2026 05:20:41 +0800</pubDate>
-<description>&lt;p&gt;A critical 21-year-old vulnerability, CVE-2026-139281 (CVSS 9.1), has been disclosed in the Linux kernel&amp;#x27;s IPv6 connection tracking subsystem, letting attackers bypass stateful iptables or nftables firewall rules via crafted IPv6 fragments and reach services that should be blocked. Affecting kernels from 2.6.15 through 7.3.x, it has no public proof-of-concept or in-the-wild exploitation reported yet; patched stable releases are available and immediate upgrading is advised.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;潜伏 21 年的 Linux 内核漏洞可绕过防火墙&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;影响面极广的内核级安全漏洞，直接关系所有运行 IPv6 防火墙的 AI 基础设施与云环境安全。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Linux 内核 IPv6 连接跟踪子系统被披露存在一个潜伏 21 年的严重漏洞 CVE-2026-139281（CVSS 9.1），攻击者可通过构造 IPv6 分片数据包绕过 iptables 或 nftables 有状态防火墙规则，访问本应被阻断的内部服务。该漏洞影响 2.6.15 至 7.3.x 的广泛内核版本，目前尚无公开 PoC 或在野利用报告，官方已发布多个稳定分支的修复版本，建议立即升级。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;影响面极广的内核级安全漏洞，直接关系所有运行 IPv6 防火墙的 AI 基础设施与云环境安全。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
 <source url="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/">Hacker News AI</source>
 <category>安全漏洞</category>
 <category>Linux 内核</category>
 <category>IPv6</category>
 <category>防火墙</category>
 </item>
-<item><title>ECB Reviews Top Euro Zone Banks&#x27; Plans Against Frontier AI Cyberattacks</title><link>https://x.com/rohanpaul_ai/status/2130049290722770981</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130049290722770981</guid>
+<item><title>欧洲央行审查大型银行抵御前沿 AI 网络攻击方案</title><link>https://x.com/rohanpaul_ai/status/2130049290722770981</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130049290722770981</guid>
 <pubDate>Tue, 08 Dec 2026 05:18:19 +0800</pubDate>
-<description>&lt;p&gt;The European Central Bank is reviewing plans from the euro zone&amp;#x27;s largest banks to withstand frontier AI cyberattacks, with each plan required to cover six areas including protecting exposed systems, faster patching, and AI-assisted monitoring and governance, while legacy system replacement and resilience testing are treated as longer-term work. To free bank staff for this effort, the ECB moved its annual IT risk questionnaire from September 2026 to February 2027 and will share cross-bank findings with the industry.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;欧洲央行审查大型银行抵御前沿 AI 网络攻击方案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;监管机构首次系统性要求大型银行针对前沿 AI 攻击制定防御方案，标志 AI 安全风险进入金融监管实操层面。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;欧洲央行正在审查欧元区大型银行提交的抵御前沿 AI 网络攻击的应对方案，要求覆盖暴露系统防护、快速补丁、AI 辅助监控与治理等六个领域，其中替换遗留系统与韧性测试被列为长期工作。为让银行人员专注此项工作，欧洲央行将年度 IT 风险问卷从 2026 年 9 月推迟至 2027 年 2 月，并计划向业界共享跨行发现。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;监管机构首次系统性要求大型银行针对前沿 AI 攻击制定防御方案，标志 AI 安全风险进入金融监管实操层面。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2130049290722770981">Rohan Paul (@rohanpaul_ai)</source>
 <category>AI 安全</category>
 <category>金融监管</category>
@@ -247,31 +275,6 @@
 <category>加州立法</category>
 <category>OpenAI</category>
 <category>Anthropic</category>
-</item>
-<item><title>OpenRouter 开源权重模型调用占比升至 76%</title><link>https://x.com/OpenRouter/status/2130040419996340275</link><guid isPermaLink="true">https://x.com/OpenRouter/status/2130040419996340275</guid>
-<pubDate>Tue, 08 Dec 2026 04:43:05 +0800</pubDate>
-<description>&lt;p&gt;OpenRouter 披露，2026 年开源权重模型在其平台全部 token 中的占比从约 30% 升至 76%，显示开源模型正成为实际调用的主力。OpenRouter 与 Hugging Face 将于 12 月 10 日直播解读全年数据，并讨论头部基准模型为何往往不是最常被使用的模型，以及用户对模型的忠诚度是否正在消失。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;平台级 token 占比数据直观反映开源权重模型在真实调用中的崛起，是观察模型竞争格局的重要信号。&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter) · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/OpenRouter/status/2130040419996340275">OpenRouter (@OpenRouter)</source>
-<category>开源模型</category>
-<category>OpenRouter</category>
-<category>模型使用数据</category>
-</item>
-<item><title>RMIT 推出反爬字体 让 AI 抓取文本变乱码</title><link>https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/</link><guid isPermaLink="true">https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/</guid>
-<pubDate>Tue, 08 Dec 2026 04:39:38 +0800</pubDate>
-<description>&lt;p&gt;澳大利亚皇家墨尔本理工大学（RMIT）发布一款名为 Sans AI 的字体，人类阅读时显示正常，但网页爬虫与 AI 机器人抓取到的文本会变成乱码，从而干扰大模型训练数据的采集。该方案属于针对 AI 数据抓取的对抗性防御手段，与 Cloudflare 提出的“付费爬取”思路形成呼应。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一种低成本、可落地的反 AI 爬取技术路径，对关注数据版权与内容防护的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 62/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/">The Decoder</source>
-<category>反爬取</category>
-<category>数据版权</category>
-<category>字体技术</category>
-</item>
-<item><title>MIT 提出多智能体加密协议 阻断跨厂商串谋</title><link>https://x.com/rohanpaul_ai/status/2130038829214286117</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130038829214286117</guid>
-<pubDate>Tue, 08 Dec 2026 04:36:45 +0800</pubDate>
-<description>&lt;p&gt;MIT 新论文提出一种通用转换方法，将任意多智能体协议改造为安全协议：所有智能体消息经由非 AI 程序与密码学证明路由，服务商既看不到用户提示词，也无法在回复中夹带隐蔽信息或互相串谋。论文证明该转换在标准数学假设下对任意智能体协议成立，但未实测开销，引用数据显示 4000 亿参数模型生成此类证明需 70 至 95 倍常规 GPU 时间。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次给出可证明安全的多智能体通用协议转换方案，直击跨厂商智能体互信与数据泄露痛点。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2130038829214286117">Rohan Paul (@rohanpaul_ai)</source>
-<category>多智能体</category>
-<category>密码学</category>
-<category>隐私安全</category>
-<category>MIT</category>
 </item>
 </channel>
 </rss>
