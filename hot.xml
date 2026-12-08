@@ -11,6 +11,14 @@
 
 这一结果意味着浏览器办公任务对顶尖模型已近乎解决，基准饱和将推动社区转向更复杂、多步骤的办公自动化评测。同时，模型误报完成的行为提示实际部署中需加强验证机制，避免因虚假完成导致业务风险。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密底层数学缺陷</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
+<pubDate>Tue, 08 Dec 2026 14:56:00 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试尚未发布的前沿模型时，独立发现现行互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府私下披露，并配合协调公开节奏。据安全专家 Schneier 引述信源，ECC P-256 可能已被攻破，而 RSA-2048 与 NIST 后量子标准未受影响。
+
+综合多方信源，这些弱点源于算法数学设计本身，并非新造攻击，对公众不构成即时威胁，也不影响 NIST 后量子标准。但事件直接推动 NSA 于 12 月 2 日要求国家安全系统加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年，关键系统更早切换。同时，双方收紧了对最强模型的访问与安全管控，以防被用于开发新型加密攻击。
+
+市场反应剧烈，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。尽管舆论存在将比特币异动与 AI 突破混为一谈的技术误读，但 AI 将安全周期从百年压缩至二十年的警示意义深远。此次事件标志着 AI 能力对现有安全基础设施的实质冲击，可能加速全球向后量子密码学的迁移进程。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, 新智元 (微信公众号), InfoQ 中文, Hacker News AI, Anthropic News, Simon Willison 博客&lt;/p&gt;</description>
+</item>
 <item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
 <pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
 <description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
@@ -19,6 +27,14 @@
 
 此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
+<item><title>MiniMax 开源 MFlashKV 推理缓存成本骤降 99.4%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 08:50:07 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日正式开源生产级推理加速组件 MFlashKV，该组件支撑其最新发布的 2.74 万亿参数 M4 模型。MFlashKV 的核心突破在于将长上下文推理中昂贵的 KV 缓存从 HBM 大规模下沉至 NVMe SSD，使每 GB 缓存成本从约 220 美元骤降至约 1.25 美元，降幅高达 99.4%，从根本上削弱了对稀缺 HBM 与 DRAM 的依赖。
+
+技术层面，MFlashKV 基于 PD 分离架构，让加速器直接对远端 NVMe SSD 上的 KV 缓存块发起异步读写，在解码侧动态加载 KV 块，从而大幅扩展缓存总容量并降低单请求 HBM 占用。在 M4 的真实回放测试中，768 并发下单个输出 Token 耗时中位数为 14.2ms，与全 HBM 方案持平，高并发下吞吐量甚至反超。该方案已完成对华为昇腾 950DT 的适配，支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写，为国产算力生态提供了关键基础设施。
+
+此次开源对 AI 推理赛道具有深远影响。M4 模型总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，而 MFlashKV 使其能够在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片吞吐达 1589 tokens/s。这不仅显著降低了长上下文与智能体应用的部署成本，更展示了通过系统级创新突破硬件限制的可行路径，有望推动推理基础设施向更经济、更普惠的方向演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网&lt;/p&gt;</description>
+</item>
 <item><title>英伟达微软 OpenAI 联手推动智能体互联标准</title><link>https://todayforai.com/en/story/story-7f127d96-8f9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7f127d96-8f9</guid>
 <pubDate>Tue, 08 Dec 2026 08:05:55 +0800</pubDate>
 <description>&lt;p&gt;英伟达、微软、OpenAI 与 Notion 联合发起“可互操作上下文”倡议，承诺采用并扩展现有标准，让不同 AI 智能体之间共享技能、插件与指令，免去重复教学。该联盟已认可 Anthropic 的模型上下文协议（MCP）、AGENTS.md、Agent Skills 与 Agent Plugins 等既有成果，但认为这些仅是起点，未来将共同开发缺失标准。
@@ -26,14 +42,6 @@
 互操作范围目前限于知识库、可复用技能与插件、以及智能体之间的文档交接，而对话历史、记忆与个性化数据可能仍留在各平台内部。Anthropic 与 Google 未在首批签署方之列，但非成员可通过 API 补充兼容性，联盟开放加入。Notion 透露其上月智能体生成数据量已超过人工生成量，凸显跨应用互操作与信任标准的迫切性；英伟达与微软正合作制定开放的模型风险框架。
 
 这一联盟的成立标志着智能体生态从封闭走向开放的关键一步。通过统一上下文标准，开发者可以更轻松地构建跨平台智能体应用，降低集成成本，加速智能体在企业和个人场景中的普及。然而，核心记忆数据的保留可能引发新的锁定效应，而主要玩家 Anthropic 和 Google 的缺席也为标准的广泛采纳带来不确定性。未来，联盟能否吸引更多参与者并平衡开放与隐私，将决定智能体互联标准的成败。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密底层数学缺陷</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
-<pubDate>Tue, 08 Dec 2026 14:56:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 于近日罕见发布联合声明，确认两家研究团队在测试尚未发布的模型时，各自独立发现现行互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。声明强调，这些弱点一直存在，并非 AI 新造漏洞，不影响 NIST 后量子标准，对公众也不构成即时威胁。
-
-综合多方信源，具体受影响的算法与方法尚未公开，但据安全专家 Schneier 引述可靠信源，ECC P-256 可能已被攻破，而 RSA-2048 未受影响。两家公司已将自身系统迁移至后量子加密的期限从数年后大幅提前至 2027 年上半年，关键系统会更早切换。同时，双方收紧了对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。NSA 于 12 月 2 日发布公告，建议国家安全系统加速向后量子密码迁移，并确认 OpenAI 与 Anthropic 正是公告所指的“前沿 SI 公司”。
-
-这一事件标志着 AI 能力对现有安全基础设施的实质冲击已从理论走向现实。尽管官方称暂无立即广泛威胁，但攻击者可能已在收集待解密的加密数据，向后量子密码迁移的紧迫性显著上升。对科技行业而言，AI 与密码学的交叉点正成为新的安全前线，模型能力管控与后量子迁移计划将加速推进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), 宝玉 (@dotey), The Decoder, 新智元 (微信公众号), The Verge AI, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>SubQ Snap 1.3 以 77 分登顶决策模型榜</title><link>https://todayforai.com/en/story/story-2d32fe79-720</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2d32fe79-720</guid>
 <pubDate>Tue, 08 Dec 2026 01:42:00 +0800</pubDate>
@@ -50,14 +58,6 @@
 综合多源信息，HappyWan 已在官网、千问系列平台及 LibTV、Flova 等第三方渠道上线。定价方面，API 最低每秒 0.3 元，一段 45 秒成片成本约 13.5 元起；刊例价为 0.6 元/秒，约为竞品 Seedance 2.5 的三分之一，展现出显著的价格竞争力。技术细节上，模型支持智能时长推荐，可根据内容自动匹配最佳视频长度，并通过视频续写功能补齐更长叙事。
 
 HappyWan 的发布不仅体现了阿里在视频生成领域的技术整合能力，更以超长直出和低价策略大幅降低了高质量视频创作的门槛。对开发者而言，这意味着更低的试错成本和更灵活的创作空间；对行业而言，45 秒一次性生成将推动 AI 视频从短片段演示走向真正的叙事级应用，加速在广告、影视、社交内容等场景的落地，并可能引发新一轮视频模型的价格与能力竞赛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;千问AI平台 (微信公众号), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>MiniMax 开源 MFlashKV 推理缓存成本骤降 99.4%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
-<pubDate>Tue, 08 Dec 2026 08:50:07 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 于 12 月 3 日发布 2.74 万亿参数 MoE 模型 M4，并开源其核心推理加速组件 MFlashKV。该技术将长上下文推理中的 KV 缓存从昂贵的 HBM 大规模卸载至 NVMe SSD，使每 GB 存储成本从约 220 美元降至约 1.25 美元，降幅达 99.4%，同时支持百万 Token 上下文。
-
-MFlashKV 在 PD 分离架构下实现 Decoding 侧基于 SSD 的动态 KV 加载，通过异步读写和稀疏注意力 MSA2 的配合，在 768 并发下单个输出 Token 中位耗时 14.2ms，与全 HBM 方案持平，高并发吞吐甚至反超。该方案已适配华为昇腾 950DT，支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写，并在全国产 SSD 方案中验证了性能一致性。M4 单 Token 激活 660 亿，官方称在显存仅为 NVIDIA GB300 一半的华为芯片上可实现单芯片 1589 tokens/s、单用户 100 tokens/s，定价为输入 0.8 美元/百万 Token、输出 3.1 美元/百万 Token。
-
-这一突破显著削弱了对 HBM 和 DRAM 的依赖，为长上下文推理和 Agent 任务提供了低成本、高吞吐的基础设施方案，尤其利好国产算力生态。MiniMax 创始人闫俊杰透露，M4 预训练已完成，后续将把强化学习算力占比从 20% 提升至 50%，模型权重将在安全评测后开源，有望推动开源模型竞争进入新阶段。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
 <item><title>特斯拉与 SpaceX 因估值分歧终止合并谈判</title><link>https://todayforai.com/en/story/story-c375250f-fb2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c375250f-fb2</guid>
 <pubDate>Tue, 08 Dec 2026 04:06:11 +0800</pubDate>
