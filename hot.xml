@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 01:14:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
+<pubDate>Wed, 09 Dec 2026 01:14:00 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布第三代图像生成模型 Nano Banana 3，首次引入图层拆分与无损编辑能力，标志着 AI 图像生成从“整图重绘”迈向“对象级精准操控”。该模型可将图像拆分为多个独立图层，支持对任意对象单独选取、改色、换字体而不影响其他区域，并新增透明背景、SVG 导出、自定义风格复用等功能，直指专业设计市场。
+
+综合多家信源，Nano Banana 3 的核心突破在于编辑的精准性与一致性。它借助 Gemini 的通用世界知识提升人物与细节还原准确度，同时强化多轮编辑稳定性，减少反复修改导致的画面漂移。用户还可按十六进制色值改色、指定字体，并构建可跨图复用的自定义风格。即日起，该模型全球上线，覆盖 Gemini 应用、谷歌搜索、Google AI Studio、Antigravity 与 Gemini Notebook，订阅用户还可在 Google Pics 及 Docs、Slides、Drive 中使用，Adobe、Figma 等第三方创作工具也已接入。
+
+此次发布对专业图像编辑赛道影响深远。图层级无损编辑与透明背景输出大幅降低了设计门槛，使 AI 生成内容更易融入现有工作流；SVG 导出与图标提取则拓展了矢量设计场景。谷歌未沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族，但凭借与 Gemini 生态的深度整合，Nano Banana 3 有望在创意工具市场对 Adobe 等传统厂商形成直接竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, The Verge AI, TechCrunch AI&lt;/p&gt;</description>
+</item>
+<item><title>Meta 发布 Muse Ember 1.1 小模型 成本降 30%</title><link>https://todayforai.com/en/story/story-6281c958-0f2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6281c958-0f2</guid>
+<pubDate>Wed, 09 Dec 2026 00:36:40 +0800</pubDate>
+<description>&lt;p&gt;Meta 于首版发布仅四周后推出 Muse Ember 1.1，在保持小尺寸定位的同时实现性能与成本的双重优化。据 Arena.ai 数据，该模型在 Arena 3D 榜单以 1690 分位列第 22，单任务中位成本仅 0.03 美元，成为成本与性能帕累托前沿上的新选择。API 定价调整为每百万输入 0.07 美元、输出 0.35 美元，较 1.0 版本降价 30%。
+
+Artificial Analysis 的评测进一步验证了其效率优势：智能指数从 36 升至 41，单任务成本约 0.08 美元，比同分的 GPT-6.2 Sol 便宜一半以上。在 Muse Code 编码智能体指数上，该模型拿到 46 分，反超自家旗舰 Muse Wonder 的 44 分，展现出在编码任务上的越级能力。不过，其知识面仍是明显短板，AA-Omniscience 准确率仅 25%，幻觉率由 17.4% 升至 24.2%，提示在需要广博知识的场景中需谨慎使用。
+
+Muse Ember 1.1 的发布进一步压低了小模型市场的价格门槛，为开发者提供了高性价比的编码与推理选项。其编码能力反超旗舰机型，可能促使 Meta 内部产品线重新定位，同时也加剧了与 Claude Haiku 5.5、GPT-6 Luna 等竞品在效率档的竞争。尽管知识准确性不足，但在成本敏感型应用与自动化编码场景中，该模型已具备显著的部署吸引力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 开源 M4 模型 缓存成本骤降 99%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
 <pubDate>Tue, 08 Dec 2026 15:53:47 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 于 12 月 3 日发布总参数 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。创始人闫俊杰在 2026 伙伴日上复盘 M3 失利，称公司过去五个月重构组织与研发体系，重建约 80% 基础设施，将大规模强化学习系统吞吐提升五倍，M4 已重回国内开源模型智能前沿。
@@ -66,22 +82,6 @@ HashiCorp 于 12 月 5 日发现 CI 系统可疑活动后立即启动调查与�
 目前该声明仅有推文自述，尚无预印本或同行评审，真实性有待验证。Alpöge 表示成果即将公开，但学界需独立验证。若属实，这将是 AI 辅助数学研究的里程碑，表明大模型在概念创新层面可发挥关键作用，而非仅作为计算工具。
 
 此事引发对 AI 在数学发现中角色的热议。一方面，它展示了 AI 在提出关键定义、打通证明思路上的潜力；另一方面，也凸显了未经同行评审的声明在学术界的敏感性。无论最终结果如何，这一事件都将推动 AI 与数学研究的深度融合，并促使学界重新审视 AI 在理论创新中的定位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>Nothing 推出 199 美元 AI 录音耳机</title><link>https://todayforai.com/en/story/story-588bae30-779</link><guid isPermaLink="true">https://todayforai.com/en/story/story-588bae30-779</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;Nothing 正式发布首款 AI 硬件产品 Ear Note 耳机，售价 199 美元，主打会议录制与转写功能，标志着该公司正式切入 AI 笔记设备赛道。
-
-该产品采用硬件加订阅模式，转录服务年费从 69.99 美元到 149.99 美元不等，首发赠送 12 个月无限转录。Ear Note 的充电盒内置录音按键与 Super Mic 外置麦克风，并配备配套应用用于整理会议内容。The Verge 评测认为，在众多 AI 硬件形态中，会议录音是目前少数真正可用的方向，Ear Note 定位为会议场景而非全天候助手。
-
-Nothing 此举直接对标 Plaud、Pocket 等 AI 笔记设备厂商，争夺个人上下文入口。随着 AI 硬件从概念走向实用，会议录音与转写正成为落地最快的场景之一，Nothing 凭借品牌设计与订阅模式，有望在这一细分市场占据一席之地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Verge AI&lt;/p&gt;</description>
-</item>
-<item><title>阿里发布 HappyWan 视频模型 单次直出 45 秒</title><link>https://todayforai.com/en/story/story-95fe92cf-17c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-95fe92cf-17c</guid>
-<pubDate>Tue, 08 Dec 2026 10:51:50 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴正式发布新一代视频生成大模型 HappyWan，由 ATH 多模态生成实验室在 Wan 与 HappyHorse 两大团队合并后打造。该模型号称全球首个支持一次性原生生成 45 秒视频的模型，标志着 AI 视频生成从单镜头片段迈向完整叙事成片。同时，HappyWan 支持最多 70 个全模态参考输入（50 张图片、10 个视频、10 个音频），覆盖数十种语言与方言，并支持时间戳精准编辑与视频续写，在长程一致性与多参考一致性上重点强化。
-
-综合多源信息，HappyWan 已在官网、千问系列平台及 LibTV、Flova 等第三方渠道上线。定价方面，API 最低每秒 0.3 元，一段 45 秒成片成本约 13.5 元起；刊例价为 0.6 元/秒，约为竞品 Seedance 2.5 的三分之一，展现出显著的价格竞争力。技术细节上，模型支持智能时长推荐，可根据内容自动匹配最佳视频长度，并通过视频续写功能补齐更长叙事。
-
-HappyWan 的发布不仅体现了阿里在视频生成领域的技术整合能力，更以超长直出和低价策略大幅降低了高质量视频创作的门槛。对开发者而言，这意味着更低的试错成本和更灵活的创作空间；对行业而言，45 秒一次性生成将推动 AI 视频从短片段演示走向真正的叙事级应用，加速在广告、影视、社交内容等场景的落地，并可能引发新一轮视频模型的价格与能力竞赛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;千问AI平台 (微信公众号), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
