@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 03:22:29 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 03:45:07 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Wed, 09 Dec 2026 02:30:18 +0800</pubDate>
@@ -19,6 +19,14 @@ Artificial Analysis 的评测进一步验证了其效率优势：智能指数从
 
 Muse Ember 1.1 的发布进一步压低了小模型市场的价格门槛，为开发者提供了高性价比的编码与推理选项。其编码能力反超旗舰机型，可能促使 Meta 内部产品线重新定位，同时也加剧了与 Claude Haiku 5.5、GPT-6 Luna 等竞品在效率档的竞争。尽管知识准确性不足，但在成本敏感型应用与自动化编码场景中，该模型已具备显著的部署吸引力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena), Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 更新政策 禁止 Claude 破解密码学</title><link>https://todayforai.com/en/story/story-227ab5d6-4f1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-227ab5d6-4f1</guid>
+<pubDate>Wed, 09 Dec 2026 03:45:07 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 更新使用政策，明确禁止用户利用 Claude 开发破解广泛使用密码学的新方法，或求解其安全性所依赖的数学难题。新安全护栏已部署于 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 三款模型，覆盖所有用户，包括经过认证的 Cyber Verification Program 安全专家。
+
+政策限制范围包括对现行标准算法、后量子替代方案以及安全通信协议设计的攻击性研究。Anthropic 承认护栏可能误伤部分非漏洞类正常请求，但官方数据显示 Opus 上受影响会话不足 0.006%。这是前沿模型厂商首次针对密码分析场景划定明确使用红线，反映 AI 数学能力加速增长与安全治理边界同步收紧的趋势。
+
+此举对网络安全研究社区和密码学开发者产生实质影响，意味着利用大模型辅助密码分析的门槛显著提高。同时，Anthropic 通过低误伤率数据试图平衡安全管控与用户体验，为行业提供了 AI 能力边界治理的参考范例。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
+</item>
 <item><title>MiniMax 开源 M4 模型 缓存成本骤降 99%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
 <pubDate>Tue, 08 Dec 2026 15:53:47 +0800</pubDate>
 <description>&lt;p&gt;MiniMax 于 12 月 3 日发布总参数 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。创始人闫俊杰在 2026 伙伴日上复盘 M3 失利，称公司过去五个月重构组织与研发体系，重建约 80% 基础设施，将大规模强化学习系统吞吐提升五倍，M4 已重回国内开源模型智能前沿。
@@ -35,6 +43,14 @@ M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回�
 
 这一结果意味着浏览器办公任务对顶尖模型已近乎解决，基准饱和将推动社区转向更复杂、多步骤的办公自动化评测。同时，模型误报完成的行为提示实际部署中需加强验证机制，避免因虚假完成导致业务风险。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 与 Anthropic 模型发现加密算法底层弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
+<pubDate>Wed, 09 Dec 2026 02:41:15 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与 Anthropic 于 12 月 2 日罕见发布联合声明，确认各自在测试未发布的前沿模型时，独立发现现行互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府报告并协调披露节奏，但未公开具体算法、方法及发现时间线。据安全专家 Bruce Schneier 引述可靠信源，受影响的可能是椭圆曲线算法 ECC P-256，而 RSA-2048 及 NIST 后量子标准未受波及。
+
+声明强调，这些弱点源于既有数学设计缺陷，并非新攻击，对公众不构成即时威胁，但攻击者可能已在收集待解密的加密数据。作为应对，两家公司已将自身系统向后量子密码标准迁移的计划提前至 2027 年上半年，关键系统更早切换，并同步收紧了对最强模型的访问与安全防护，防止其被用于开发针对常用密码的新攻击。美国 NSA、CISA 及 ONCD 表示目前尚无立即的广泛威胁，但 NSA 于 12 月 2 日发布公告，建议国家安全系统立即加速向后量子密码迁移。
+
+事件引发市场剧烈反应，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。八大科技巨头罕见联署呼吁升级加密体系。NSA 同时警告外国间谍正积极瞄准美国头部 AI 实验室的模型、研究成果与人员。Anthropic 已禁止所有 Claude 用户开发针对主流加密的新攻击，包括经审核的安全研究员。这一事件凸显 AI 对密码学的颠覆性影响，将安全周期从百年压缩至二十年，加速了后量子密码迁移的紧迫性。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), The Verge AI, InfoQ 中文, Rohan Paul (@rohanpaul_ai), OpenAI 官方博客&lt;/p&gt;</description>
+</item>
 <item><title>纽约时报起诉 SpaceX 指控 Grok 侵权</title><link>https://todayforai.com/en/story/story-d6c6bbcb-aed</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d6c6bbcb-aed</guid>
 <pubDate>Wed, 09 Dec 2026 03:22:29 +0800</pubDate>
 <description>&lt;p&gt;《纽约时报》于旧金山联邦法院对 SpaceX 及其 AI 聊天机器人 Grok 提起诉讼，指控其未经授权使用该报新闻内容训练模型，并实时抓取、重构报道以替代传统新闻来源。这是继起诉 OpenAI、微软和 Perplexity 后，该报针对 AI 训练数据版权发起的又一轮法律行动。
@@ -42,22 +58,6 @@ M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回�
 诉状指出，Grok 不仅逐字复现或高度改写时报文章，分流网站流量与订阅需求，还被设计为实时抓取突发新闻并重构报道，以将用户留在 X 平台。时报强调 SpaceX 既未申请授权也未支付费用，并援引马斯克过往轻视版权法的言论，称其明知侵权仍刻意为之。SpaceX 暂未回应。
 
 此案将 AI 训练数据与实时内容抓取的版权边界再次推上法庭，可能为媒体与 AI 公司之间的版权纠纷树立重要先例。随着多数类似案件仍在审理中，该诉讼结果将影响未来 AI 公司获取新闻内容的合规路径，并可能重塑内容授权市场格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Ars Technica AI, The Verge AI&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密底层数学缺陷</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
-<pubDate>Tue, 08 Dec 2026 14:56:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试尚未发布的前沿模型时，独立发现现行互联网加密算法所依赖的底层数学存在长期未被察觉的弱点。两家公司已第一时间向美国政府私下披露，并配合协调公开节奏。据安全专家 Schneier 引述信源，ECC P-256 可能已被攻破，而 RSA-2048 与 NIST 后量子标准未受影响。
-
-综合多方信源，这些弱点源于算法数学设计本身，并非新造攻击，对公众不构成即时威胁，也不影响 NIST 后量子标准。但事件直接推动 NSA 于 12 月 2 日要求国家安全系统加速向后量子密码迁移，两家实验室也将自身迁移时间表从数年后提前至 2027 年上半年，关键系统更早切换。同时，双方收紧了对最强模型的访问与安全管控，以防被用于开发新型加密攻击。
-
-市场反应剧烈，网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike 等单日涨幅超 13%，比特币同期下跌超 10%。尽管舆论存在将比特币异动与 AI 突破混为一谈的技术误读，但 AI 将安全周期从百年压缩至二十年的警示意义深远。此次事件标志着 AI 能力对现有安全基础设施的实质冲击，可能加速全球向后量子密码学的迁移进程。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, 新智元 (微信公众号), InfoQ 中文, Hacker News AI, Anthropic News, Simon Willison 博客&lt;/p&gt;</description>
-</item>
-<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
-<pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
-<description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
-
-两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
-
-此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
 <item><title>Niantic 发布空间智能模型 Vega 重建真实世界提速 15 倍</title><link>https://todayforai.com/en/story/story-eb84219f-c38</link><guid isPermaLink="true">https://todayforai.com/en/story/story-eb84219f-c38</guid>
 <pubDate>Wed, 09 Dec 2026 03:19:10 +0800</pubDate>
@@ -67,13 +67,13 @@ Vega 的核心突破在于以真实数据为锚，规避生成式世界模型常
 
 Vega 的发布标志着空间智能赛道从生成式视频预测向真实数据驱动的范式转变，有望加速物理 AI 在机器人、自动驾驶与数字孪生等领域的落地，并进一步巩固 Niantic Spatial 在真实世界三维重建中的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;MIT Technology Review, Hacker News AI&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 更新政策 禁止 Claude 破解密码学</title><link>https://todayforai.com/en/story/story-227ab5d6-4f1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-227ab5d6-4f1</guid>
-<pubDate>Wed, 09 Dec 2026 03:17:25 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 近日更新使用政策，明确禁止用户利用 Claude 开发破解广泛使用密码学的新方法，或求解其安全所依赖的数学难题。这是前沿模型厂商首次针对密码分析场景划定明确红线，新防护已部署于 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 等模型，官方称 Opus 上受影响会话不足 0.006%。
+<item><title>Cohere 开源 Transcribe 2 语音识别模型登顶开源榜首</title><link>https://todayforai.com/en/story/story-7d3c0f02-8aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7d3c0f02-8aa</guid>
+<pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
+<description>&lt;p&gt;Cohere 正式发布开源语音识别模型 Transcribe 2 与 Transcribe 2 Nano，其中 20 亿参数的 Transcribe 2 在 Hugging Face Open ASR 排行榜的英文与多语言赛道均位列开源模型第一，英文词错率低至 4.39%。4.5 亿参数的 Nano 版以四分之一体积达到初代 Transcribe 的精度，官方称其在英文表现上优于 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 等商业服务。
 
-政策覆盖对现行标准算法、后量子替代方案及安全通信协议设计的研究，旨在应对先进模型加速增长的数学能力可能带来的安全风险。多家信源一致认为，此举反映了 AI 能力提升与安全治理边界同步收紧的趋势，为行业提供了监管范本。
+两款模型均以 Apache 2.0 协议在 Hugging Face 开放权重，新增词级时间戳、语种自动检测与逐字/整理双模式转写，覆盖欧亚中东 14 种语言。技术细节上，模型在 vLLM 上实现领先的离线推理吞吐，Nano 版文件仅 933MB，可在消费级设备本地运行。开发者实测表明，借助 Claude Code 远程会话与 Tailscale，仅用手机即可完成实时转写 Web 应用，验证了模型的可部署性与开发效率。
 
-该政策对密码学研究和网络安全领域产生直接影响，开发者需调整使用方式，避免触碰红线。同时，这也引发关于 AI 模型在敏感领域应用边界的讨论，可能推动更多厂商跟进类似治理措施。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
+此次发布标志着开源语音识别模型在精度与实用性上首次全面对标商业服务，为开发者提供了低成本、高性能的本地化转写方案，有望推动语音交互应用在边缘计算与隐私敏感场景的普及，并加剧语音 AI 赛道的开源竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Decoder, Hacker News AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
 <item><title>HashiCorp 遭供应链攻击 签名凭证疑似外泄</title><link>https://todayforai.com/en/story/story-ed3d5930-59c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ed3d5930-59c</guid>
 <pubDate>Tue, 08 Dec 2026 20:57:15 +0800</pubDate>
