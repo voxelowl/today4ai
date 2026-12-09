@@ -67,14 +67,6 @@
 
 这一事件标志着 AI 驱动的漏洞发现正走向规模化。OpenAI 预计，随着攻击者同步获得类似能力，防守方抢先响应的窗口正在收窄。协同披露与修复流程的建立，或将成为应对 AI 时代安全挑战的新范式，推动安全行业从被动响应转向主动防御。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
-<item><title>GitHub 发布 Copilot Fusion 编程智能体成本降 88%</title><link>https://todayforai.com/en/story/story-200e9f7d-98e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-200e9f7d-98e</guid>
-<pubDate>Wed, 09 Dec 2026 06:08:24 +0800</pubDate>
-<description>&lt;p&gt;GitHub 正式发布 Copilot Fusion 编程智能体，通过逐轮动态路由机制在多个模型家族间分配任务，在 Artificial Analysis 编程智能体指数上以 60 分登顶，单任务成本仅 4.13 美元，约为 Claude Code 搭配 Claude Opus 5.5 的三分之一。在 Terminal-Bench 4.1 基准上，Fusion Max 取得 71.2% 的解决率，领先 Opus 5.5 与 Fable 5.2 约 5.4 个百分点，成本分别低 57% 与 88%。该能力源自 Project HydraFusion 研究预览，现已在全部 Copilot 套餐开放，用户可选 Standard、High、Max 三档投入级别。
-
-综合多方信源，Copilot Fusion 的核心创新在于按轮次动态路由：常规调用交给高效模型，关键决策交给最强模型，从而在性能与成本间取得帕累托最优。Artificial Analysis 数据显示，其单任务 token 消耗 7.7M，仅为 Claude Code 中 Opus 5.5 的一半，成本优势显著。不过，在 SWE-Atlas-QnA-AA 基准上，Fusion 以 63% 落后于 Devin Fusion 的 68%，显示其在某些场景仍有提升空间。
-
-与此同时，NeoCognition 提出让智能体在真实业务中边做边学的方法，通过将成功经验沉淀为符号化世界模型，实现单任务推理成本持续下降，学会岗位后廉价 DeepSeek 模型在会计任务上接近 Opus 5.5，成本仅为其 1/90。这两项进展共同指向 AI …&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Hacker News AI, Rohan Paul (@rohanpaul_ai), GitHub Blog · AI &amp;amp; ML&lt;/p&gt;</description>
-</item>
 <item><title>英伟达微软 OpenAI 联手推动智能体互联标准</title><link>https://todayforai.com/en/story/story-7f127d96-8f9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7f127d96-8f9</guid>
 <pubDate>Wed, 09 Dec 2026 23:23:37 +0800</pubDate>
 <description>&lt;p&gt;英伟达、微软、OpenAI 与 Notion 联合发起“可互操作上下文”倡议，并签署承诺书，旨在推动不同 AI 智能体之间的数据与上下文互通，包括共享技能、插件与指令。该联盟将采用并扩展现有的 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等标准，以解决跨应用互操作与信任框架的缺失问题。
@@ -82,6 +74,14 @@
 联盟计划覆盖跨智能体共享知识库、可复用技能与插件、以及智能体之间的文档交接，但对话历史、记忆与个性化数据可能仍保留在各平台内部。Anthropic 与 Google 未在首批签署方之列，非成员可通过 API 补充兼容性。Notion 透露其上月智能体生成数据量已超过人工生成量，凸显了互操作标准的迫切性。
 
 这一联盟的成立标志着竞争焦点从单点模型能力转向上下文协议话语权，有望降低用户切换智能体的成本，并推动智能体生态的开放与协作。然而，关键厂商的缺席也预示着后续生态博弈的复杂性。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Rohan Paul (@rohanpaul_ai), InfoQ 中文&lt;/p&gt;</description>
+</item>
+<item><title>OpenRouter 年度报告 全年消耗 3.1 千万亿 Token</title><link>https://todayforai.com/en/story/story-0d05756d-7c3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d05756d-7c3</guid>
+<pubDate>Wed, 09 Dec 2026 01:00:16 +0800</pubDate>
+<description>&lt;p&gt;OpenRouter 正式发布《State of AI 2026》年度报告，基于全年 3.1 千万亿（quadrillion）Token 的调用数据，首次以大规模实证方式刻画全球 AI 使用格局。报告核心结论显示，Token 用量与支出同步爆发式增长，单 Token 价格同比下降 84%，杰文斯效应在数据层面得到验证——即价格下降反而刺激了总需求的扩张。
+
+报告通过交互式可视化拆解各模型厂商的用量份额，为观察模型竞争格局与开发者偏好提供了横向对比的实证参考。Hacker News AI 的解读进一步指出，该统计口径覆盖全年全量路由调用，能够较真实地反映全球 AI 使用结构。不过，OpenRouter 同时提示，近几个月用量与支出的联动已出现松动迹象，暗示增长模式可能正在发生微妙转变。
+
+这份报告的意义在于，它首次以路由平台的全局视角，将 AI 模型竞争从实验室评测拉到了真实调用层面。对开发者而言，厂商份额的可视化有助于选型决策；对行业而言，Token 消耗的爆发式增长与价格通缩并存，印证了 AI 推理经济正在进入规模驱动的新阶段，而近期联动松动则可能预示市场结构的分化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
