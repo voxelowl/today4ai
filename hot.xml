@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 05:04:49 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 05:22:44 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Wed, 09 Dec 2026 20:07:44 +0800</pubDate>
@@ -51,6 +51,14 @@ Minis 的核心创新在于身份与权限设计。每个 Minis 拥有独立的 
 
 这一结果表明，小参数稠密模型通过架构创新仍可在智能体任务上逼近更大模型的表现，为端侧与低成本部署场景提供了新选项。但高 token 消耗意味着实际调用成本未必占优，开发者需在能力与开销之间权衡。对开源权重生态而言，20B 以下区间的竞争将进一步围绕“单位参数智能密度”展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 首次公布 ChatGPT 单次查询能耗数据</title><link>https://todayforai.com/en/story/story-dd2b261f-ea5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dd2b261f-ea5</guid>
+<pubDate>Thu, 10 Dec 2026 05:22:44 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 首次发布技术报告，系统披露 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放数据。报告显示，2026 年 7 月中位查询耗电 0.33 瓦时、现场用水 0.002 毫升，在美国电网下排放 0.15 克二氧化碳当量；但平均查询耗电高达 2.9 瓦时，约为中位数的 9 倍，主要因少量长任务拉高均值。
+
+报告还揭示了水与电的权衡关系：发电环节的耗水远高于数据中心现场冷却用水，冷却方案的选择会显著改变水耗与能耗的平衡。此外，从 3 月到 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要归功于软件优化。不过，该统计口径仅覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，不含 API 流量与芯片制造，预训练成本也未计入。
+
+这份报告以实测数据替代了此前外界从“一瓶水”到“五滴水”的悬殊估算，为 AI 环境成本的公共讨论提供了可核对的基准。它有望推动行业建立统一的能耗披露标准，并促使开发者和政策制定者更理性地评估 AI 的真实环境代价。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
 <pubDate>Wed, 09 Dec 2026 11:12:15 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试尚未发布的前沿模型时，独立发现现行互联网加密算法所依赖的底层数学存在长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。声明强调，这些弱点一直存在，并非新攻击，不影响 NIST 后量子标准，对公众也不构成即时威胁。
@@ -74,14 +82,6 @@ Minis 的核心创新在于身份与权限设计。每个 Minis 拥有独立的 
 此次发现凸显了 AI 在漏洞挖掘中的双重角色。Codex 通过分析二进制文件，独立验证了 Exchange 未授权 RCE 与 SharePoint 需权限利用的差异，展示了 AI 对复杂逻辑漏洞的精准识别能力。OpenAI 强调，Codex 不仅服务于提交报告的研究者，也服务于接收报告的工程师，覆盖从报告提交到修复准备的全链路，从而在公开披露前完成溯源与补丁准备。
 
 这一事件标志着 AI 驱动的漏洞发现正走向规模化。OpenAI 预计，随着攻击者同步获得类似能力，防守方抢先响应的窗口正在收窄。协同披露与修复流程的建立，或将成为应对 AI 时代安全挑战的新范式，推动安全行业从被动响应转向主动防御。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, OpenAI 官方博客&lt;/p&gt;</description>
-</item>
-<item><title>HashiCorp 遭供应链攻击 紧急轮换凭证并暂停 HCP Terraform</title><link>https://todayforai.com/en/story/story-ed3d5930-59c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ed3d5930-59c</guid>
-<pubDate>Thu, 10 Dec 2026 01:01:47 +0800</pubDate>
-<description>&lt;p&gt;HashiCorp 确认其持续集成（CI）系统遭未授权访问，攻击者利用两个 GitHub 机器人账号向 Vault、Packer 及 Terraform 多云 Provider 等 12 个仓库推送恶意分支，至少 6 个仓库的 CI/CD 敏感凭证疑似外泄，涉及构建、签名与分发环节。作为遏制措施，HashiCorp 已主动暂停托管版 HCP Terraform 服务，并发布安全公告 HCSEC-2026-64，紧急轮换凭证、限制新版本发布，同时建议用户暂停自动升级。
-
-交叉验证显示，事件于 12 月 5 日被发现，调查聚焦构建、签名与分发凭证的未授权访问风险。HashiCorp 称自托管产品 Vault、Terraform、Packer、Boundary、Consul、Nomad 及已发布制品经核验未受影响，未发现社区版或企业版发布物被篡改的证据。但若签名凭证被滥用，恶意软件可能通过正常数字签名验证进入企业生产环境，风险不容忽视。
-
-此次事件是继 2021 年 Codecov 事件后 HashiCorp 第二次因签名密钥问题拉响警报，凸显软件供应链中 CI/CD 环节的脆弱性。对于依赖 HashiCorp 工具链的企业，需紧急评估影响并加强供应链安全防护，包括凭证管理、构建环境隔离与发布验证。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, InfoQ 中文&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
