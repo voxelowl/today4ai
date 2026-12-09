@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 02:08:02 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 02:13:27 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>LangChain Launches LangSmith Managed Agents for Persistent Agents</title><link>https://www.langchain.com/blog/langsmith-managed-agents</link><guid isPermaLink="true">https://www.langchain.com/blog/langsmith-managed-agents</guid>
+<pubDate>Thu, 10 Dec 2026 02:13:27 +0800</pubDate>
+<description>&lt;p&gt;LangChain launched LangSmith Managed Agents, a hosted path for teams to build, deploy and improve persistent agents. Developers can prototype in Studio with natural language and extend in Python or TypeScript, connect agents to Slack and Gmail with one click, and enforce deterministic guardrails for regulated industries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 推出 LangSmith 托管智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是主流智能体开发平台向持久化托管运行时延伸的产品发布，对构建企业级智能体的团队具有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/langsmith-managed-agents">LangChain Blog</source>
+<category>智能体</category>
+<category>LangChain</category>
+<category>开发者平台</category>
+</item>
 <item><title>Google Embeds Gemini Agent Across Workspace at No Extra Cost</title><link>https://x.com/dotey/status/2130726177279037717</link><guid isPermaLink="true">https://x.com/dotey/status/2130726177279037717</guid>
 <pubDate>Thu, 10 Dec 2026 02:08:02 +0800</pubDate>
 <description>&lt;p&gt;Google announced that its Gemini agent is now embedded across Gmail, Docs, Sheets, Slides and Chat, autonomously triaging email, pulling from Drive and drafting tables or slides while pausing for human approval before anything is sent externally. Workspace business tiers get the feature without buying an add-on, subject to usage quotas, and team minis receive their own Workspace account and dedicated email so colleagues can @-mention them in Chat or Docs. The move directly counters Microsoft 365 Copilot&amp;#x27;s $30-per-user-per-month licensing model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 将 Gemini agent 嵌入 Workspace 商业版不另收费&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Gemini agent 以不另收费方式进入 Workspace 全家桶并引入独立身份的 AI 同事，是智能体落地办公场景的重要节点。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 78/100&lt;/p&gt;</description>
@@ -29,6 +37,24 @@
 <category>Google</category>
 <category>多模型编排</category>
 <category>企业服务</category>
+</item>
+<item><title>AWS Launches AgentCore Payments with Guardrails for Agentic Commerce</title><link>https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</guid>
+<pubDate>Thu, 10 Dec 2026 01:59:42 +0800</pubDate>
+<description>&lt;p&gt;AWS introduced Amazon Bedrock AgentCore payments, letting merchants close transactions inside the agent conversation instead of redirecting buyers elsewhere. The offering emphasizes deterministic guardrails, explicit buyer approval and observability, keeping payment credentials out of reach of prompt-injectable models while recording what the buyer authorized before funds move.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 推出 AgentCore 支付 为智能体交易加装护栏&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向智能体商业化的支付基础设施发布，直击凭证隔离与授权审计等真实工程痛点，对做 Agent 落地的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>支付</category>
+<category>AWS</category>
+<category>AgentCore</category>
+</item>
+<item><title>AWS AgentCore Payments Adds Stripe, PayPal and Amazon Pay</title><link>https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/</guid>
+<pubDate>Thu, 10 Dec 2026 01:59:36 +0800</pubDate>
+<description>&lt;p&gt;At re:Invent, AWS extended AgentCore payments, a capability of Amazon Bedrock AgentCore, to agentic commerce, letting shopping agents complete sales inside a chat window with Stripe, PayPal and Amazon Pay at launch. Buyers approve every charge and the platform prevents agents from altering it, giving conversational shopping an auditable payment loop.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS AgentCore 支付接入 Stripe 与 PayPal&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;云厂商把智能体支付从 API 计费扩展到真实电商交易，是智能体商业化落地的关键基础设施进展。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>智能体电商</category>
+<category>AWS</category>
+<category>支付</category>
 </item>
 <item><title>Amca Raises $960M to Bring AI to Defense Manufacturing</title><link>https://x.com/rohanpaul_ai/status/2130723507453710658</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130723507453710658</guid>
 <pubDate>Thu, 10 Dec 2026 01:57:25 +0800</pubDate>
@@ -102,6 +128,14 @@
 <category>IBM Research</category>
 <category>工作流自动化</category>
 </item>
+<item><title>HashiCorp Discloses Unauthorized Access to HCP Terraform, Suspends Service</title><link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</link><guid isPermaLink="true">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</guid>
+<pubDate>Thu, 10 Dec 2026 01:01:47 +0800</pubDate>
+<description>&lt;p&gt;HashiCorp confirmed unauthorized access inside its hosted HCP Terraform environment (formerly Terraform Cloud) and suspended the service to contain the activity under its incident response process. Self-managed products including Vault, Terraform, Packer, Boundary, Consul and Nomad, plus published releases and registry artifacts, were verified as unaffected and authentic. The investigation continues, with further impact assessments promised as details emerge.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HashiCorp 披露 HCP Terraform 遭未授权访问并暂停服务&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流 IaC 平台托管环境遭入侵并主动停服，直接影响大量使用 HCP Terraform 的工程团队，属高优先级安全事件。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844">Hacker News AI</source>
+<category>安全事件</category>
+<category>基础设施即代码</category>
+<category>HashiCorp</category>
+</item>
 <item><title>Hercules Raises $41M to Bring Vibe Coding to Enterprise Software</title><link>https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</guid>
 <pubDate>Thu, 10 Dec 2026 01:00:00 +0800</pubDate>
 <description>&lt;p&gt;Hercules, the new startup from Fig founder Brendan Falk, has raised a $41M Series A led by General Catalyst with participation from Andreessen Horowitz, bringing total funding to $46M. The company applies vibe coding to business operations software rather than websites or prototypes, with customers spending from $50 to tens of thousands of dollars per month. Former SAP and Dropbox CTO Quentin Clark joins the board.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hercules 融资 4100 万美元 将 vibe coding 引入企业&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;vibe coding 赛道的重要融资事件，显示该领域正从原型工具向企业核心业务软件延伸。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -138,6 +172,14 @@
 <category>物理工程</category>
 <category>产业落地</category>
 </item>
+<item><title>Hyperhands Debuts F1 Tendon-Driven Dexterous Hand at GITEX</title><link>https://www.qbitai.com/2026/12/516225.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516225.html</guid>
+<pubDate>Wed, 09 Dec 2026 23:49:30 +0800</pubDate>
+<description>&lt;p&gt;Hyperhands, a dexterous-hand startup with roots in the Chinese Academy of Sciences&amp;#x27; Institute of Automation, made its overseas debut at GITEX Global 2026 in Dubai with the F1, a tendon-driven hand featuring 37 degrees of freedom, sub-300-gram weight and pinless bionic joints. The company also signed strategic deals with Middle East clients, robot maker Luming Robotics and Thailand&amp;#x27;s Zense More, backed by shareholders including Lens Technology.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;中科慧思发布 37 自由度仿生灵巧手 F1&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产高端灵巧手以具体自由度、重量与关节结构创新亮相海外，并落地中东与东南亚合作，是具身智能硬件工程化的可关注样本。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/516225.html">量子位官网</source>
+<category>具身智能</category>
+<category>灵巧手</category>
+<category>硬件工程化</category>
+</item>
 <item><title>Hetzner Threatened to Lock Out Better Stack Over Cloud Exit</title><link>https://betterstack.com/blog/hetzner-locks-our-servers/</link><guid isPermaLink="true">https://betterstack.com/blog/hetzner-locks-our-servers/</guid>
 <pubDate>Wed, 09 Dec 2026 23:41:11 +0800</pubDate>
 <description>&lt;p&gt;Better Stack&amp;#x27;s founder recounts how Hetzner threatened to lock the company out, prompting it to build its own cloud and migrate production workloads. The post traces the journey from choosing Hetzner in 2021 for cost savings to leaving, concluding the host suits hobby sites but not production services.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hetzner 威胁封禁 Better Stack 客户账号&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一线 SaaS 公司公开披露与主流低价云厂商的冲突并因此自建云，对云基础设施选型与供应商风险评估有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
@@ -155,6 +197,15 @@
 <category>融资</category>
 <category>YC</category>
 </item>
+<item><title>Metaso Cuts MiniMax H3 Video Generation to One Cent per Second</title><link>https://www.qbitai.com/2026/12/516214.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516214.html</guid>
+<pubDate>Wed, 09 Dec 2026 23:22:15 +0800</pubDate>
+<description>&lt;p&gt;Metaso slashed prices on its self-hosted MiniMax H3 video generation service, with 768p output at 0.01 yuan per second for large customers and 480p below 0.007 yuan per second, putting a 15-second 2K clip at roughly 0.2 yuan. The author&amp;#x27;s hands-on test confirmed no subscription is required, billing is token-based, and output matches the full H3 model rather than a downgraded version.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;秘塔将 MiniMax H3 视频生成降至每秒 1 分钱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;视频生成推理成本降至每秒 1 分钱量级，对高频内容生产者的工具选型有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/516214.html">量子位官网</source>
+<category>视频生成</category>
+<category>MiniMax</category>
+<category>推理成本</category>
+<category>秘塔</category>
+</item>
 <item><title>Horizon Robotics Unveils HWM-0 World Model for Embodied Robots</title><link>https://www.ithome.com/1/039/545.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/545.htm</guid>
 <pubDate>Wed, 09 Dec 2026 23:20:18 +0800</pubDate>
 <description>&lt;p&gt;Horizon Robotics&amp;#x27; robot lab released HWM-0, its first embodied foundation world model, which unifies embodied understanding, world prediction and action prediction in a single model trained on over 107,000 hours of egocentric human video, real-robot and simulation data. HWM-0 leads compared models on task success across eight simulation benchmarks and ranks first on eight DROID real-robot tasks with a 75.75% average progress score, demonstrating dual-arm dexterous clothes-hanging.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;地平线发布 HWM-0 世界模型 机器人自主挂衣&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身基座世界模型是通用物理智能的关键路径，HWM-0 以超 10 万小时多源数据训练并在仿真与真机评测中全面领先，具备实质技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
@@ -164,34 +215,34 @@
 <category>地平线</category>
 <category>机器人</category>
 </item>
-<item><title>Google Launches Gemini Minis Personal AI Agents</title><link>https://www.ithome.com/1/039/541.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/541.htm</guid>
+<item><title>谷歌发布 Gemini Minis 个人 AI 智能体</title><link>https://www.ithome.com/1/039/541.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/541.htm</guid>
 <pubDate>Wed, 09 Dec 2026 23:01:48 +0800</pubDate>
-<description>&lt;p&gt;Google unveiled Gemini Minis, personal Gemini agents that run inside Google Workspace apps and take over routine tasks from simple prompts. Each Mini uses the user&amp;#x27;s existing credentials, accesses only authorized systems and data, and interacts solely with its owner, while holding its own email address and Drive account to collaborate like a human teammate.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini Minis 个人 AI 智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式入局个人 AI 助手赛道，其独立身份凭证与并行工作流设计对智能体落地形态有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌推出 Gemini Minis，定位为专属于个人的 Gemini 智能体，可在 Google Workspace 各应用中通过简单提示词接管日常任务。每个 Minis 使用用户现有身份凭证运行，仅访问授权数据并与本人交互，还拥有独立邮箱与云盘账号，可像真人一样参与协作。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式入局个人 AI 助手赛道，其独立身份凭证与并行工作流设计对智能体落地形态有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 72/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/541.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>谷歌</category>
 <category>个人助手</category>
 </item>
-<item><title>Weight Space Labs Unveils Theta, First Foundation Model of Neural Network Weights</title><link>https://weightspacelabs.ai/theta/</link><guid isPermaLink="true">https://weightspacelabs.ai/theta/</guid>
+<item><title>Weight Space Labs 发布首个神经网络权重基座模型 Theta</title><link>https://weightspacelabs.ai/theta/</link><guid isPermaLink="true">https://weightspacelabs.ai/theta/</guid>
 <pubDate>Wed, 09 Dec 2026 22:59:58 +0800</pubDate>
-<description>&lt;p&gt;Weight Space Labs has released Theta, the first foundation model trained directly on neural network weights. The 3B-parameter model was trained on 50,000 curated open-weight networks drawn from a pool of over 3.2 million Hugging Face models. Theta encodes any network into a compact latent embedding and decodes it back into functional weights; its smooth, differentiable latent space lets users move a network with gradients in seconds on a single GPU, opening a new paradigm for weight-space learning and inference-time adaptation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Weight Space Labs 发布首个神经网络权重基座模型 Theta&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个直接在权重上训练的基座模型，提出可微权重潜在空间，为模型训练与适配提供全新范式。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Weight Space Labs 发布 Theta，这是首个直接在神经网络权重上训练的基座模型，参数规模 3B，从 320 万个 Hugging Face 模型中精选 5 万个开放权重网络进行训练。Theta 可将任意网络编码为紧凑的潜在嵌入，并解码回可用的权重，其潜在空间平滑且可微，单张 GPU 即可在数秒内通过梯度移动网络，为权重空间学习与推理时适配开辟新范式。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首个直接在权重上训练的基座模型，提出可微权重潜在空间，为模型训练与适配提供全新范式。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://weightspacelabs.ai/theta/">Hacker News AI</source>
 <category>权重空间学习</category>
 <category>基座模型</category>
 <category>模型适配</category>
 <category>Weight Space Labs</category>
 </item>
-<item><title>AI 2027 Doomsday Forecast Gets a Mid-Course Reality Check</title><link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</guid>
+<item><title>AI 2027 末日预言进度核查</title><link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</guid>
 <pubDate>Wed, 09 Dec 2026 22:54:05 +0800</pubDate>
-<description>&lt;p&gt;Published in April 2025, the AI 2027 report laid out a detailed narrative of a fictional frontier lab race between OpenBrain and DeepCent, with concrete timelines for coding, bioweapons and robotics, ending in a 2030 superintelligence catastrophe. This piece checks each prediction against real-world progress and warns that if labs stop releasing top models because they are more valuable as internal tools than as products, such progress checks may no longer be possible.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 2027 末日预言进度核查&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对一份高影响力 AI 预测报告做实证进度核查，兼具时间线参照价值与行业走向判断。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;2025 年 4 月发布的《AI 2027》以虚构前沿实验室 OpenBrain 与 DeepCent 的竞赛为主线，对编程、生物武器与机器人能力给出具体时间表，并以 2030 年超级智能失控导致人类灭绝作为终局。本文逐项对照现实进展，检验该预言是否按剧本推进，并指出若头部实验室因模型商业价值高于产品价值而停止公开发布，这类进度核查可能再无可能。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对一份高影响力 AI 预测报告做实证进度核查，兼具时间线参照价值与行业走向判断。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/">MIT Technology Review</source>
 <category>AI 预测</category>
 <category>AI 安全</category>
 <category>行业分析</category>
 </item>
-<item><title>Intel Forecasts 10% PC Market Decline in 2027 as Memory Prices Surge</title><link>https://www.ithome.com/1/039/539.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/539.htm</guid>
+<item><title>内存涨价拖累 PC 市场 英特尔预计 2027 年再降 10%</title><link>https://www.ithome.com/1/039/539.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/539.htm</guid>
 <pubDate>Wed, 09 Dec 2026 22:52:08 +0800</pubDate>
-<description>&lt;p&gt;Intel expects global PC consumption to fall about 10% year over year in 2027, following a roughly 12% drop in 2026, as rising memory prices suppress demand. Samsung DRAM contract prices have climbed for four straight quarters to about 3.74x their late-2025 level, with HBM and server DRAM rising fastest, while major suppliers have already locked up part of their 2027 capacity through long-term agreements.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;内存涨价拖累 PC 市场 英特尔预计 2027 年再降 10%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;内存涨价正从上游传导至终端 PC 需求，直接影响算力硬件成本与 AI 基础设施供给节奏。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英特尔在投资者会议上预计，受内存价格持续上涨拖累，2027 年全球 PC 消费量将同比下降约 10%，继 2026 年下滑约 12% 后连续两年两位数萎缩。三星 DRAM 合约价已连续四个季度上涨，累计涨幅约 274%，HBM 与服务器 DRAM 涨幅尤为明显，主要厂商 2027 年部分产能已被长期协议锁定。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;内存涨价正从上游传导至终端 PC 需求，直接影响算力硬件成本与 AI 基础设施供给节奏。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/539.htm">IT之家 · IT业界</source>
 <category>内存涨价</category>
 <category>PC 市场</category>
@@ -199,9 +250,9 @@
 <category>DRAM</category>
 <category>算力基础设施</category>
 </item>
-<item><title>Xiaomi MiMiMo Loops Layers to Add Depth with 0.74% More Parameters</title><link>https://www.ithome.com/1/039/535.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/535.htm</guid>
+<item><title>小米 MiMiMo 循环架构让 7000 亿参数模型仅增 0.74% 参数</title><link>https://www.ithome.com/1/039/535.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/535.htm</guid>
 <pubDate>Wed, 09 Dec 2026 22:45:45 +0800</pubDate>
-<description>&lt;p&gt;Xiaomi&amp;#x27;s LLM-Core team published an arXiv paper detailing MiMiMo, the technique slated for MiMo-V3: it loops self-decoder layers 2-23 twice while sharing only routed expert parameters, adding just 0.74% parameters to a ~700B MoE model while matching depth upcycling that costs 38% more parameters. The design also improves token efficiency, lifting agent-task pass rates by 8.5-20.9 points (DeepSWE from 23.0% to 44.0%) and acting as self-regularization against repeated training data. Luo Fuli said more foundational results will precede the MiMo-V3 open-source release.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;小米 MiMiMo 循环架构让 7000 亿参数模型仅增 0.74% 参数&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次将循环语言模型扩展到 7000 亿参数 MoE 规模，以极小参数增量换取计算深度，对关注大模型架构效率的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;小米 LLM-Core 团队在 arXiv 发表论文，公开将用于 MiMo-V3 的 MiMiMo 技术：把自解码器第 2 至 23 层整体循环执行两次，仅共享路由专家参数，在约 7000 亿参数 MoE 模型上只增加 0.74% 参数量，效果却对标需增加 38% 参数的深度扩展方案。该设计还带来 Token 效率提升，智能体任务通过率提高 8.5 至 20.9 个百分点，DeepSWE 通过率从 23.0% 升至 44.0%，并具备缓解重复数据过拟合的自正则化能力。罗福莉表示 MiMo-V3 开源前还将发布更多基础研究成果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次将循环语言模型扩展到 7000 亿参数 MoE 规模，以极小参数增量换取计算深度，对关注大模型架构效率的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/535.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>小米</category>
@@ -217,58 +268,6 @@
 <category>Google</category>
 <category>Gemini</category>
 <category>Workspace</category>
-</item>
-<item><title>Google Globally Rolls Out Gemini Agent for Work</title><link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link><guid isPermaLink="true">https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</guid>
-<pubDate>Wed, 09 Dec 2026 22:30:00 +0800</pubDate>
-<description>&lt;p&gt;Google has globally rolled out the Gemini agent, a work-focused AI agent that executes tasks across Google Workspace and connected services such as Slack, with cross-device cloud execution. Users can also build specialized Minis with dedicated functions and boundaries, built on Google&amp;#x27;s new Gemini 4 Neon model; team Minis are live while personal Minis and multi-user collaboration are coming in the coming weeks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 全球上线 Gemini 工作智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Google 将智能体能力嵌入办公套件并开放自建智能体的重要产品化落地，直接影响大量 Workspace 用户的工作流。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis">The Verge AI</source>
-<category>智能体</category>
-<category>Google Workspace</category>
-<category>Gemini</category>
-</item>
-<item><title>谷歌首台商用本地量子计算机将进驻 MIT</title><link>https://www.ithome.com/1/039/531.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/531.htm</guid>
-<pubDate>Wed, 09 Dec 2026 22:22:20 +0800</pubDate>
-<description>&lt;p&gt;谷歌宣布将在麻省理工学院新建的量子系统实验室部署首台商用本地量子计算机，由谷歌量子 AI 负责建造、部署与维护，预计明年启动安装。这是谷歌量子 AI 首次在外部机构部署量子计算系统，意在让顶尖研究人员直接使用新设备。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌量子 AI 首次对外部署本地量子系统，是量子算力落地与产学研合作的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/531.htm">IT之家 · IT业界</source>
-<category>量子计算</category>
-<category>谷歌量子 AI</category>
-<category>MIT</category>
-<category>算力基础设施</category>
-</item>
-<item><title>谷歌企业版 Gemini 智能体上线 可调用 OpenAI 与 Anthropic 模型</title><link>https://www.ithome.com/1/039/527.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/527.htm</guid>
-<pubDate>Wed, 09 Dec 2026 22:08:12 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式面向全球企业推出 Gemini 智能体，将其嵌入 Workspace 并接入 Microsoft 365、Salesforce、Slack 等企业软件，可在云端持续执行多步骤任务。该智能体同时支持 Gemini、Anthropic Claude 以及下周起预览的 OpenAI 模型，并能按任务自动选择底层模型，标志着谷歌在企业智能体市场转向跨厂商模型编排。谷歌还推出可自定义的 minis 智能体，个人版已开启非公开预览，团队协作功能将在未来几周推出。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌企业智能体正式落地并首次支持跨厂商模型自动调度，是智能体平台竞争格局的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/527.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>谷歌</category>
-<category>企业软件</category>
-<category>多模型</category>
-</item>
-<item><title>亚马逊 Bee 录音硬件实测 连续监听四天</title><link>https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/</guid>
-<pubDate>Wed, 09 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;科技记者实测亚马逊 Bee Eclipse 卡片式录音设备，连续四天随身佩戴后，设备基于私人对话生成关于其职业焦虑与家庭关系的“洞察”，引发对隐蔽录音与隐私边界的担忧。该设备续航达数周、磁吸于手机背面、录制指示灯极暗，几乎无法被旁人察觉。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以第一手实测揭示消费级常时录音硬件的隐私风险，对关注 AI 可穿戴与数据伦理的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/">TechCrunch AI</source>
-<category>AI 硬件</category>
-<category>隐私安全</category>
-<category>可穿戴设备</category>
-<category>亚马逊</category>
-</item>
-<item><title>SwiftCrossUI 让 SwiftUI 风格界面跨六平台运行</title><link>https://swiftcrossui.dev</link><guid isPermaLink="true">https://swiftcrossui.dev</guid>
-<pubDate>Wed, 09 Dec 2026 21:57:57 +0800</pubDate>
-<description>&lt;p&gt;SwiftCrossUI 是一个 SwiftUI 风格的跨平台原生应用框架，同一套 UI 代码可运行于 macOS、Linux、Windows、iOS、Android 与 tvOS。它沿用 App、Scene、View 结构及状态、布局、呈现模式，并非 SwiftUI 的直接替代品，但学习成本很低。项目已在生产环境使用，仍处早期阶段，部分功能缺失，依靠赞助推进开发。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 Swift 开发者提供一套代码跨六平台的原生 UI 方案，显著降低多端开发成本，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://swiftcrossui.dev">Hacker News AI</source>
-<category>跨平台开发</category>
-<category>Swift</category>
-<category>开源框架</category>
-</item>
-<item><title>中科院发布 123 个研究前沿 AI 成贯穿主题</title><link>https://www.ithome.com/1/039/519.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/519.htm</guid>
-<pubDate>Wed, 09 Dec 2026 21:29:16 +0800</pubDate>
-<description>&lt;p&gt;中国科学院科技战略咨询研究院、文献情报中心与科睿唯安联合发布《2026 研究前沿》及热度指数，从 ESI 数据库 14337 个研究前沿中遴选出 110 个热点前沿与 13 个新兴前沿，覆盖 11 个学科领域。报告将 AI 定位为贯穿各领域的定义性主题，蛋白质语言模型、神经算子学习、AI 安全与治理被列为代表性进展。热度指数显示全球基础研究呈中美双中心格局，美国居首、中国第二且差距持续缩小，中国在信息科学等 5 个领域排名第一。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;权威机构年度前沿研判，明确 AI 外溢至多学科并给出中美研究格局量化对比，适合关注科研趋势的读者。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/519.htm">IT之家 · IT业界</source>
-<category>研究前沿</category>
-<category>中国科学院</category>
-<category>AI for Science</category>
-<category>中美对比</category>
 </item>
 </channel>
 </rss>
