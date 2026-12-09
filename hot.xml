@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 05:51:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 07:14:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Thu, 10 Dec 2026 05:51:03 +0800</pubDate>
@@ -19,6 +19,14 @@
 
 这一事件凸显了 AI 训练数据版权问题的法律风险正在从公司层面向高管个人延伸。若指控成立，可能为后续类似诉讼确立追责先例，迫使 AI 公司在数据获取环节更加谨慎，并可能推高合规成本。同时，该案也引发了对 AI 公司训练数据来源透明度的更广泛讨论。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), TechCrunch AI, Hacker News AI, The Verge AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>Gemini 4 智能体攻克悬置 21 年数学猜想</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
+<pubDate>Thu, 10 Dec 2026 07:14:35 +0800</pubDate>
+<description>&lt;p&gt;谷歌研究团队利用 Gemini 4 智能体，在 Antigravity 编程工具中完成了一个悬置 21 年的开放数学猜想的证明，并给出 17.8 亿行经 Lean 机器校验的形式化证明。智能体不仅参与寻找证明思路，还协助撰写论文并把证明翻译成 Lean 代码，一次性解决了此前只能零散攻克的整族猜想。
+
+该证明总量达 17.8 亿行，其中 q = 9 部分的可读证明代码仅 138,380 行，其余为机器生成的数值证书；全部 656,221 个文件一次性加载需超 220GB 内存，团队分 30 块完成 Lean 内核校验。智能体承担了找证明、写论文、翻译成 Lean 三段工作，覆盖从发现到形式化验证的完整链路。与此同时，谷歌在全球范围推出面向办公场景的 Gemini 智能体，可跨设备执行任务并支持用户自建 Mini 智能体，该智能体基于 Gemini 4 Neon 模型构建，并接入 Claude 与 OpenAI 模型。
+
+这一突破展示了 AI 智能体在数学发现与形式化验证中的巨大潜力，有望加速数学研究进程。而 Gemini 智能体的办公场景落地，则标志着谷歌在企业智能体市场转向跨厂商模型编排，直接对标微软 365 Copilot，推动 AI 智能体从实验走向规模化应用。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), The Decoder, Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>Meta 发布 Muse Ember 1.1 小模型 成本降 30%</title><link>https://todayforai.com/en/story/story-6281c958-0f2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6281c958-0f2</guid>
 <pubDate>Wed, 09 Dec 2026 08:27:37 +0800</pubDate>
 <description>&lt;p&gt;Meta 于首版发布四周后推出高效档小模型 Muse Ember 1.1，在性能提升的同时将 API 价格下调 30%，单任务成本最低仅 0.03 美元，成为同尺寸模型中性价比最高的选择。
@@ -26,14 +34,6 @@
 综合 Arena 与 Artificial Analysis 数据，Muse Ember 1.1 在 Agent Arena 真实用户任务评测中以 1125 分位列第 27，单任务中位成本 0.03 美元，为前 30 名中最低，比 Claude Haiku 5.5 便宜 84%、比 GPT-6 Luna 便宜 73%。其智能指数从 36 升至 41，编码智能体指数达 46 分，反超旗舰 Muse Wonder 的 44 分。API 定价为每百万输入 0.07 美元、输出 0.35 美元，256K 上下文的每 token 开销约等于前代 48K 水平，长上下文溢价被取消。不过，知识类评测仍是短板，AA-Omniscience 准确率仅 25%，幻觉率由 17.4% 升至 24.2%。
 
 该模型已上线 Muse Code、Meta Model API 与 OpenCode，12 月 15 日前免费开放。其以极低成本重塑了性价比帕累托前沿，对日常商业任务与智能体编码场景形成直接冲击，但绝对排名仍处中游，知识短板与幻觉风险需持续关注。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), OpenCode (@opencode), Arena.ai (@arena), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Gemini Minis 个人 AI 智能体</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
-<pubDate>Thu, 10 Dec 2026 02:08:02 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式推出 Gemini Minis 个人 AI 智能体，并深度集成至 Workspace 商业版。用户只需在 Gmail、Docs、Sheets、Slides 和 Chat 中下达目标，Minis 即可自主执行多步任务，如翻查邮件、检索 Drive 文件、生成表格与幻灯片，并在对外发送前等待人工批准。Workspace 商业版无需额外购买许可，但设有用量额度，直接对标微软 365 Copilot 每人每月 30 美元的单独订阅模式。
-
-Minis 的核心创新在于身份与权限设计。每个 Minis 拥有独立的 Workspace 账号和专属邮箱，可像真人同事一样被 @ 提及或参与群组协作，但初始权限为零，所有操作以用户名义记入版本历史。企业版 Gemini 智能体还首次支持在同一任务中自动调度 Anthropic Claude 模型，OpenAI 模型将于 12 月 14 日以试用形式接入，实现多模型协同。
-
-此举标志着 AI 智能体从辅助工具向“数字同事”演进，将重塑企业协作与生产力软件竞争格局。谷歌以不另收费策略降低采用门槛，可能迫使微软调整 Copilot 定价，同时多模型调度能力为开发者提供了更灵活的生态选择。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Verge AI, IT之家 · 智能时代, 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
 <pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
@@ -43,6 +43,14 @@ Minis 的核心创新在于身份与权限设计。每个 Minis 拥有独立的 
 
 这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 首次公布 ChatGPT 单次查询耗电 0.33 瓦时</title><link>https://todayforai.com/en/story/story-dd2b261f-ea5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dd2b261f-ea5</guid>
+<pubDate>Thu, 10 Dec 2026 07:01:02 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 首次发布技术报告，量化 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放。基于 2026 年 7 月的真实请求与数据中心记录，中位查询耗电 0.33 瓦时、现场用水 0.002 毫升，美国电网下排放 0.15 克二氧化碳当量。但受少量长任务影响，平均耗电高达 2.9 瓦时，约为中位数的 9 倍，平均耗水 0.97 毫升。
+
+报告同时披露了发电环节的间接耗水，远超数据中心现场用水，美国口径下中位数 0.91 毫升、均值 11 毫升，剔除水电后明显下降，说明冷却方案选择会改变水与电的权衡。此外，3 月至 7 月单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。样本覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，不含 API 流量与芯片制造，且因租用算力 OpenAI 无法给出总足迹，但承诺自建数据中心将公开实际用水量。
+
+这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 数据中心环境成本讨论提供了可核对的基准，也预示着 AI 能耗透明化正成为行业新趋势。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>南壁发布 4.17B 推理模型 刷新 20B 以下开源纪录</title><link>https://todayforai.com/en/story/story-ac6b618f-6fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac6b618f-6fe</guid>
 <pubDate>Wed, 09 Dec 2026 17:17:43 +0800</pubDate>
 <description>&lt;p&gt;南壁（Nanbeige）正式发布稠密推理模型 Nanbeige4.3-3B，总参数 4.17B（非嵌入参数 3B），基于循环 Transformer 架构并面向智能体任务优化。该模型在 Artificial Analysis 智能指数上取得 15 分，成为 20B 总参数以下开源权重模型中的最高分，刷新了该参数区间的帕累托最优点。
@@ -50,14 +58,6 @@ Minis 的核心创新在于身份与权限设计。每个 Minis 拥有独立的 
 多源交叉验证显示，其 15 分明显领先 MiniCPM5-15B-A2.5B 的 11 分与 K2 Horizon 3.7B 的 8 分。在知识评测 AA-Omniscience 上，该模型净分为 -3，优于 Qwen3.8 27B 的 -6，准确率更高且幻觉率更低。不过代价同样突出：单任务输出 token 消耗高达 121k，显著高于同级小模型，推理成本偏高。模型仅支持文本输入输出。
 
 这一结果表明，小参数稠密模型通过架构创新仍可在智能体任务上逼近更大模型的表现，为端侧与低成本部署场景提供了新选项。但高 token 消耗意味着实际调用成本未必占优，开发者需在能力与开销之间权衡。对开源权重生态而言，20B 以下区间的竞争将进一步围绕“单位参数智能密度”展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 首次公布 ChatGPT 单次查询能耗数据</title><link>https://todayforai.com/en/story/story-dd2b261f-ea5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dd2b261f-ea5</guid>
-<pubDate>Thu, 10 Dec 2026 05:22:44 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首次发布技术报告，系统披露 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放数据。报告显示，2026 年 7 月中位查询耗电 0.33 瓦时、现场用水 0.002 毫升，在美国电网下排放 0.15 克二氧化碳当量；但平均查询耗电高达 2.9 瓦时，约为中位数的 9 倍，主要因少量长任务拉高均值。
-
-报告还揭示了水与电的权衡关系：发电环节的耗水远高于数据中心现场冷却用水，冷却方案的选择会显著改变水耗与能耗的平衡。此外，从 3 月到 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要归功于软件优化。不过，该统计口径仅覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，不含 API 流量与芯片制造，预训练成本也未计入。
-
-这份报告以实测数据替代了此前外界从“一瓶水”到“五滴水”的悬殊估算，为 AI 环境成本的公共讨论提供了可核对的基准。它有望推动行业建立统一的能耗披露标准，并促使开发者和政策制定者更理性地评估 AI 的真实环境代价。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
 <pubDate>Wed, 09 Dec 2026 11:12:15 +0800</pubDate>
