@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 14:40:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:30:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Wed, 09 Dec 2026 07:03:58 +0800</pubDate>
@@ -67,6 +67,14 @@
 
 微软的五点计划包括要求云厂商核验调用 AI 模型的客户身份，微软自身也将受此约束。这一立法诉求可能推动全球 AI 监管框架的建立，迫使开发者与云服务商承担更多安全责任，并引发对 AI 自主性与可控性的更广泛讨论。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI, Ars Technica AI&lt;/p&gt;</description>
 </item>
+<item><title>谷歌开源 Rust 验证工具 Anneal 用 Lean 4 证明内存安全</title><link>https://todayforai.com/en/story/story-348bc6de-13b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-348bc6de-13b</guid>
+<pubDate>Wed, 09 Dec 2026 16:30:11 +0800</pubDate>
+<description>&lt;p&gt;谷歌近日开源了 Alpha 阶段的 Rust 形式化验证工具 Anneal，它借助 Lean 4 定理证明器，将 Rust 编译器生成的 MIR 转换为 Lean 4 可处理的形式，从而对 unsafe 代码的内存安全、未定义行为及自定义逻辑约束进行数学证明。该工具旨在将验证范围从安全 Rust 的内存安全扩展到 unsafe 代码及其他正确性属性，帮助开发者在早期发现潜在缺陷。
+
+Anneal 的验证流程要求开发者提供程序、行为规约与一致性证明，输出可读的验证回执，并区分已证明、被假设与未通过的部分。证明过程可交由 AI 智能体或自动化工具生成，但最终必须通过 Lean 4 小型内核校验，确保即使自动化工具出错也无法绕过。当前默认配置仅支持 x86-64 Linux 下无指针的标量代码，实验性 Profile v2 才初步支持借用切片、数组与原始指针，且指针别名模型尚未完整建立。项目处于 Alpha 阶段且未经独立安全审计，作者定位为发现缺陷的实用工具，而非可信的正确性判定依据。
+
+Anneal 的开源为 Rust 生态引入了形式化验证的新范式，有望提升系统软件的安全性，尤其是在 unsafe 代码广泛使用的场景。尽管当前功能有限，但其基于 Lean 4 的严谨证明框架和可扩展性，为未来覆盖更复杂的 Rust 特性奠定了基础，也展示了 AI 辅助证明生成的潜力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 员工称用 Claude 攻克 8 项数论难题</title><link>https://todayforai.com/en/story/story-8862199e-20f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8862199e-20f</guid>
 <pubDate>Wed, 09 Dec 2026 11:12:15 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 员工 Levent Alpöge 在社交平台 X 上宣称，他与一位未具名同事重度调用 Claude，在找到「正确定义」后一并得到 abc 猜想、有效版 Roth 定理、有效版 Mordell 定理、Vojta 猜想等 8 项数论成果，并为扩展黎曼猜想给出更简洁的新证明。该推文查看量已超 821 万，引发学界与公众广泛关注。
@@ -74,14 +82,6 @@
 据多个信源交叉验证，Alpöge 强调突破关键在于找到一个「缺失的定义」，而非依赖暴力算力，这使得难题连锁瓦解。然而，所有结果尚未经同行评审，也无预印本公开，作者本人承认绝对 shtuka 候选概念可能早由 Scholze 等人提出，成果真实性有待独立验证。
 
 若该宣称属实，将是 AI 辅助数学研究迄今最激进的突破之一，表明大模型在抽象数学领域可能具备发现关键定义的能力，从而加速数论难题的解决。但当前证据仅为个人推文，学界反应与后续验证将决定其真实份量，对 AI 在基础科学中的角色定位具有深远影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>谷歌 Decisions API 以 1.5 美分完成 1440 次视频判断</title><link>https://todayforai.com/en/story/story-321659e1-2a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-321659e1-2a8</guid>
-<pubDate>Wed, 09 Dec 2026 04:13:51 +0800</pubDate>
-<description>&lt;p&gt;谷歌在 AI Studio 中推出 Decisions API，支持对视频、图片、文本等文件批量回答是/否、多选或打分等固定答案问题，且不生成文本，因此成本极低。实测显示，处理 160 段视频共 1440 次判断仅花费 1.5 美分，对 5.8 TB 归档视频进行全量结构化标注总成本也仅约 1 至 6 美元。
-
-该 API 的核心优势在于将多模态理解转化为高效的结构化查询，避免了生成式模型的高昂开销。用户可将其复用于相册清理、发票审核、通话质检、合同审查等重复性判断任务，也可用于媒体检索、体育集锦、卡片预评级等场景，为海量非结构化素材的批量筛选与标注提供了低成本可落地的路径。
-
-业内认为，Decisions API 以极低的边际成本打开了视频内容理解与结构化标注的商业化空间，有望推动多模态 AI 在垂直行业中的大规模应用，并进一步降低中小企业和开发者的使用门槛。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;GREG ISENBERG (@gregisenberg), 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

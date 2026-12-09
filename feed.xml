@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:28:04 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:30:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Google Open-Sources Anneal to Formally Verify Rust Memory Safety</title><link>https://www.ithome.com/1/039/315.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/315.htm</guid>
+<pubDate>Wed, 09 Dec 2026 16:30:11 +0800</pubDate>
+<description>&lt;p&gt;Google has open-sourced Anneal, an Alpha-stage formal verification tool for Rust that uses the Lean 4 theorem prover to mathematically prove memory safety, undefined-behavior freedom, and user-defined logical constraints in unsafe code. It lowers Rust MIR into Lean 4, lets AI agents or automation search for proofs, and requires every proof to pass Lean 4&amp;#x27;s small kernel, producing a human-reviewable report. The default profile only covers pointer-free scalar Rust on x86-64 Linux, with an experimental Profile v2 beginning to handle borrows, slices, arrays, and raw pointers; the project has not yet undergone independent security audit.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌开源 Rust 验证工具 Anneal 用 Lean 4 证明内存安全&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌把 Lean 4 引入 Rust unsafe 代码验证，为 AI 生成底层代码的可信检查提供了新路径。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/039/315.htm">IT之家 · IT业界</source>
+<category>Rust</category>
+<category>形式化验证</category>
+<category>Lean 4</category>
+<category>谷歌</category>
+<category>开源</category>
+</item>
 <item><title>WeRide Releases GENESIS 2.0 World Model to Accelerate Autonomous Driving R&amp;D</title><link>https://www.ithome.com/1/039/312.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/312.htm</guid>
 <pubDate>Wed, 09 Dec 2026 16:28:04 +0800</pubDate>
 <description>&lt;p&gt;WeRide has upgraded its in-house world model WeRide GENESIS to version 2.0, unifying precise world-variable control, multi-branch interactive parallel-world simulation, long-horizon closed-loop simulation and graded adversarial drills in one framework. The company reports 100% higher scene-generation efficiency, 50% lower long-tail scene cost and a Robotaxi city launch cycle cut from 8-10 months to as fast as 3-4 months.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;文远知行发布世界模型 GENESIS 2.0 场景生成效率翻倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;世界模型直接压缩自动驾驶数据采集与仿真验证周期，是具身智能落地的关键基础设施进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 72/100&lt;/p&gt;</description>
@@ -165,9 +175,9 @@
 <category>Google DeepMind</category>
 <category>行业动向</category>
 </item>
-<item><title>PhD Student Uses Claude to Find New Dwarf Planet Candidate in Five Hours</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247968630&amp;idx=2&amp;sn=ef68b29c16ce38b393fea39132b77b23</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247968630&amp;idx=2&amp;sn=ef68b29c16ce38b393fea39132b77b23</guid>
+<item><title>00 后博士生用 Claude 5 小时发现新矮行星候选体</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247968630&amp;idx=2&amp;sn=ef68b29c16ce38b393fea39132b77b23</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247968630&amp;idx=2&amp;sn=ef68b29c16ce38b393fea39132b77b23</guid>
 <pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
-<description>&lt;p&gt;Astrophysics PhD student Nolan Koblischke prompted Claude Fable 5.2 to search public telescope archives for the hypothetical Planet Nine; within five hours the model surfaced a new dwarf planet candidate. Claude applied the Shift-and-Stack algorithm from an MIT study to TESS time-series images, achieving a discovery previously limited to professional survey teams.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;00 后博士生用 Claude 5 小时发现新矮行星候选体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI for Science 在真实天文发现中的具体案例，展示了前沿模型处理海量观测数据并复现专业算法的能力。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · llm · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;多伦多大学天体物理学博士生 Nolan Koblischke 用一条 Prompt 让 Claude Fable 5.2 在公开望远镜历史数据中搜索太阳系第九大行星，结果不到 5 小时就找到一颗新的矮行星候选体。Claude 借助 MIT 团队的移位叠加算法处理 TESS 连续观测图像，完成了此前需专业巡天团队才能实现的发现。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI for Science 在真实天文发现中的具体案例，展示了前沿模型处理海量观测数据并复现专业算法的能力。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · llm · signal 72/100&lt;/p&gt;</description>
 <source url="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247968630&amp;idx=2&amp;sn=ef68b29c16ce38b393fea39132b77b23">量子位 (微信公众号)</source>
 <category>AI for Science</category>
 <category>Claude</category>
@@ -263,15 +273,6 @@
 <category>Rust</category>
 <category>Lean 4</category>
 <category>开发者工具</category>
-</item>
-<item><title>理想拟拆分 AI 眼镜业务 明年初启动独立融资</title><link>https://www.ithome.com/1/039/077.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/077.htm</guid>
-<pubDate>Wed, 09 Dec 2026 11:25:21 +0800</pubDate>
-<description>&lt;p&gt;理想汽车正考虑将 AI 眼镜业务独立拆分，并计划于 2027 年初启动融资，由范皓宇负责。该决策基于第一代 Livis 累计出货超 10 万套的初步验证，二代产品预计 2027 年底推出，将搭载新芯片并支持显示功能。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;车企将智能眼镜业务独立融资，反映具身智能硬件赛道的新组织形态，值得关注其后续进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/077.htm">IT之家 · 智能时代</source>
-<category>智能眼镜</category>
-<category>理想汽车</category>
-<category>融资</category>
-<category>具身智能</category>
 </item>
 </channel>
 </rss>
