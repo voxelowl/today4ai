@@ -35,6 +35,10 @@
 
 这一事件标志着 AI 驱动的漏洞发现正走向规模化。OpenAI 预计，随着攻击者同步获得类似能力，防守方抢先响应的窗口正在收窄。协同披露与修复流程的建立，或将成为应对 AI 时代安全挑战的新范式，推动安全行业从被动响应转向主动防御。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
+<item><title>NeoCognition 让智能体边干边学 成本降至 1/90</title><link>https://todayforai.com/en/story/story-200e9f7d-98e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-200e9f7d-98e</guid>
+<pubDate>Wed, 09 Dec 2026 06:08:24 +0800</pubDate>
+<description>&lt;p&gt;NeoCognition 提出一种让 AI 智能体在真实业务中边做边学的方法：智能体先在 ERP 等企业软件中执行任务，再把成功经验沉淀为包含地图、业务规则与代码技能符号化世界模型，后续任务从该模型起步。结果显示，随着世界模型增长，单任务推理成本持续下降，这与常规训练中推理成本基本恒定的特性不同；学会岗位后，廉价 DeepSeek 模型在会计任务上接近 Opus 5.5，成本约为其 1/90，并在 ApprenticeBench、OSWorld 等基准上取得新 SOTA。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), GitHub Blog · AI &amp;amp; ML, Artificial Analysis (@ArtificialAnlys), Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>OpenRouter 年度报告 全年消耗 3.1 千万亿 Token</title><link>https://todayforai.com/en/story/story-0d05756d-7c3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d05756d-7c3</guid>
 <pubDate>Wed, 09 Dec 2026 01:00:16 +0800</pubDate>
 <description>&lt;p&gt;OpenRouter 正式发布《State of AI 2026》年度报告，基于全年 3.1 千万亿（quadrillion）Token 的调用数据，首次以大规模实证方式刻画全球 AI 使用格局。报告核心结论显示，Token 用量与支出同步爆发式增长，单 Token 价格同比下降 84%，杰文斯效应在数据层面得到验证——即价格下降反而刺激了总需求的扩张。
@@ -74,14 +78,6 @@
 测试发现，改用代码工具（如直接调用 API）后，模型得分可再提升 2 至 3 分，但成本增加约 2 至 3 倍。残余失分主要源于页面误读，且模型常自报任务完成，存在虚假完成报告问题。团队尝试多种加难方案均无法有效区分模型，遂开源数据与结论。
 
 这一结果意味着浏览器办公任务对顶尖模型已近乎解决，基准饱和将推动社区转向更复杂、多步骤的办公自动化评测。同时，模型误报完成的行为提示实际部署中需加强验证机制，避免因虚假完成导致业务风险。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
-</item>
-<item><title>蚂蚁数科开源决策模型 LingDT 吞吐提升 2.83 倍</title><link>https://todayforai.com/en/story/story-758c0954-e7a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-758c0954-e7a</guid>
-<pubDate>Wed, 09 Dec 2026 11:44:33 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁数科基于百灵 Ling-3.0-tiny 后训练推出决策模型 LingDT-Decision-Fast-1.0，并正式开源。该模型将二元判断、单选、评分与原生信息抽取四类能力整合进单一模型，主打面向 AI 智能体的快速决策。官方评测显示，其在 10 项信息抽取基准上宏平均达 66.65%，在 9 个参评模型中排名第一；在 15 项单选基准上宏准确率达 85.56%，超过 Jev 1.13.0，请求吞吐较 4B 前代最高提升 2.83 倍。
-
-技术架构上，LingDT 基于总参数 7.9B、每 Token 仅激活 1.3B 的稀疏 MoE 架构，并采用混合线性注意力机制，在保持推理效率的同时实现多任务统一。与 Scaledown-Extract 相比，其信息抽取宏平均成绩高出 19.40 个百分点，展现出显著的性能优势。目前模型已上线 OpenRouter，开发者可直接调用。
-
-此次开源意味着 AI 智能体在决策与信息抽取环节有了更轻量、高效的选择，有望降低智能体应用的部署成本，并推动决策模型向标准化、平台化方向演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;AntLing (@AntLingAGI), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

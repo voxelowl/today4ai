@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 09 Dec 2026 15:24:07 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 09 Dec 2026 15:56:19 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Stanford-Led Team Lets 27B Open Model Edit Its Own Weights for 6.6-Point Gain</title><link>https://x.com/rohanpaul_ai/status/2130572235182326206</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130572235182326206</guid>
+<pubDate>Wed, 09 Dec 2026 15:56:19 +0800</pubDate>
+<description>&lt;p&gt;A new paper from Stanford and other top labs shows a 27B open model can improve itself without gradients or retraining by editing its own weights. Given access to its weights, graded practice answers and a Python session, Qwen3.5-27B compared hidden states on completed versus token-truncated answers and weakened the direction separating them, lifting accuracy from 57.2% to 63.8% on 490 held-out problems fixed in advance. The 2B model made no edit, while the 4B and 9B models degraded themselves.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;斯坦福等团队让 27B 开源模型自主编辑权重提升 6.6 个百分点&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工作把部署后模型改进从再训练转向推理期自我权重编辑，并给出可复现的对照结果与规模失效边界，对开源模型运维具有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2130572235182326206">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>权重自编辑</category>
+<category>开源模型</category>
+<category>推理</category>
+<category>斯坦福</category>
+</item>
 <item><title>Huawei Says Wearable Diabetes Risk Study Enrolled Over 1.7 Million</title><link>https://www.ithome.com/1/039/168.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/168.htm</guid>
 <pubDate>Wed, 09 Dec 2026 15:24:07 +0800</pubDate>
 <description>&lt;p&gt;Huawei&amp;#x27;s wearables chief Zhang Wei said at a health technology briefing that the company had already delivered wearable-based diabetes risk assessment in 2023, with more than 1.7 million participants and over 200,000 people screened for high blood sugar risk via Huawei watches. This year Huawei turned that work into products, launching the NMPA Class III certified Weigan G1 continuous glucose monitor, which pairs with the WATCH D3 blood pressure watch for at-a-glance readings.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华为披露智能穿戴糖尿病风险评估研究超 170 万人参与&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 健康算法在可穿戴设备上大规模落地并转化为医疗级产品的具体案例，含参与规模与器械认证等硬信息。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
@@ -93,6 +103,14 @@
 <category>DesignArena</category>
 <category>盲测榜单</category>
 </item>
+<item><title>团队过半成员从 Opus 5.5 转向 Gemini 4 Neon</title><link>https://x.com/Yuchenj_UW/status/2130529300357247011</link><guid isPermaLink="true">https://x.com/Yuchenj_UW/status/2130529300357247011</guid>
+<pubDate>Wed, 09 Dec 2026 13:05:43 +0800</pubDate>
+<description>&lt;p&gt;一位工程负责人称，其团队超过半数成员已将日常复杂编码任务从 Opus 5.5 切换到 Gemini 4 Neon，甚至放弃了长期使用的配套工具链；智能路由仍将子代理分流至开源模型。该说法仅为个人观察，未给出基准测试或具体任务数据，但反映出前沿编码模型之间的用户迁移正在发生。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线团队负责人的模型迁移观察，虽无量化证据，但对关注编码模型选型的读者有参考价值。&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW) · llm · signal 38/100&lt;/p&gt;</description>
+<source url="https://x.com/Yuchenj_UW/status/2130529300357247011">Yuchen Jin (@Yuchenj_UW)</source>
+<category>大模型</category>
+<category>编码模型</category>
+<category>模型选型</category>
+</item>
 <item><title>LangChain Proposes Citizen Evaluator Role to Close Agent Deployment Gap</title><link>https://www.langchain.com/blog/citizen-evaluator-developer</link><guid isPermaLink="true">https://www.langchain.com/blog/citizen-evaluator-developer</guid>
 <pubDate>Wed, 09 Dec 2026 13:04:01 +0800</pubDate>
 <description>&lt;p&gt;LangChain introduces the Citizen Evaluator, a proposed role it frames as the missing half of every Citizen Developer program: subject matter experts should not only build agents but also own the definition of good and bad behavior. Using its own GTM Agent as an example, the post shows how existing user behavior can be turned into a steady feedback stream that improves agents over time.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 提出公民评估者角色补齐智能体落地&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出智能体评估环节的新角色分工，并给出可落地的反馈闭环思路，对推进智能体上生产的团队有参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 52/100&lt;/p&gt;</description>
@@ -156,18 +174,18 @@
 <category>网络交换</category>
 <category>EDA</category>
 </item>
-<item><title>AI Agents Revive the Ironies of Automation as Human Overseers Face Skill Decay</title><link>https://x.com/dotey/status/2130511034788073555</link><guid isPermaLink="true">https://x.com/dotey/status/2130511034788073555</guid>
+<item><title>AI Agent 重演自动化的讽刺 人类监工面临技能退化</title><link>https://x.com/dotey/status/2130511034788073555</link><guid isPermaLink="true">https://x.com/dotey/status/2130511034788073555</guid>
 <pubDate>Wed, 09 Dec 2026 11:53:08 +0800</pubDate>
-<description>&lt;p&gt;Baoyu revisits Lisanne Bainbridge&amp;#x27;s 1983 paper &amp;#x27;Ironies of Automation,&amp;#x27; arguing that the skill decay, slower memory retrieval and practice paradox once seen in factory automation are now replaying verbatim with AI agents. The core claim: AI capability advances but human cognition does not, so monitoring fatigue, disuse-driven skill loss and attention blind spots are hardware limits that no software update can fix.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI Agent 重演自动化的讽刺 人类监工面临技能退化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以经典人因工程论文为框架，对 AI Agent 人机协作模式提出结构性反思，对重度读者有长期参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;宝玉重提 1983 年 Lisanne Bainbridge 的《自动化的讽刺》，指出当年工厂自动化中人类监督者的技能退化、记忆提取变慢、实践悖论等问题，正原样在 AI Agent 时代复现。核心判断是 AI 能力在进步但人类认知结构未变，监控疲劳、用进废退、注意力盲区属于硬件限制，靠软件更新无法解决。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以经典人因工程论文为框架，对 AI Agent 人机协作模式提出结构性反思，对重度读者有长期参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2130511034788073555">宝玉 (@dotey)</source>
 <category>AI Agent</category>
 <category>人机协作</category>
 <category>自动化</category>
 <category>技能退化</category>
 </item>
-<item><title>Alibaba Forms Enterprise AI Unit Merging Qwen, DingTalk and Qoder</title><link>https://www.ithome.com/1/039/100.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/100.htm</guid>
+<item><title>阿里成立企业 AI 事业部 整合千问钉钉 Qoder</title><link>https://www.ithome.com/1/039/100.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/100.htm</guid>
 <pubDate>Wed, 09 Dec 2026 11:51:35 +0800</pubDate>
-<description>&lt;p&gt;Alibaba has created an Enterprise AI business unit under its ATH group, consolidating Qwen Office, DingTalk, Qoder and Lingyang teams plus their enterprise software products into a unified offering. Chen Yusen oversees the unit, Ding Yu leads product and research for Qwen Office and Qoder, and Peng Xinyu builds a new technical services team, signaling an organizational push to unify Alibaba&amp;#x27;s enterprise AI entry points and delivery.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;阿里成立企业 AI 事业部 整合千问钉钉 Qoder&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;阿里将办公 Agent、AI 编程与数据智能团队收拢至同一事业部，是观察其企业 AI 战略走向的重要组织信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;阿里巴巴在 ATH 事业群下成立企业 AI 事业部，将千问办公、钉钉、Qoder 与瓴羊团队及企业级软件产品整合为统一解决方案。该部门由陈宇森统筹，丁宇负责千问办公与 Qoder 产研，朋新宇组建新的技术服务团队，标志阿里对企业 AI 入口与交付体系的组织级收拢。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;阿里将办公 Agent、AI 编程与数据智能团队收拢至同一事业部，是观察其企业 AI 战略走向的重要组织信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/100.htm">IT之家 · IT业界</source>
 <category>企业AI</category>
 <category>阿里巴巴</category>
@@ -254,25 +272,6 @@
 <category>网络攻击</category>
 <category>智能体评测</category>
 <category>GPT-5.6 Sol</category>
-</item>
-<item><title>阿里 HappyWan 视频模型上线千问创作 支持 45 秒生成</title><link>https://www.qbitai.com/2026/12/516091.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516091.html</guid>
-<pubDate>Wed, 09 Dec 2026 10:36:50 +0800</pubDate>
-<description>&lt;p&gt;阿里新一代视频生成大模型 HappyWan 在千问创作首发上线，单次可生成最长 45 秒视频，并支持最多 70 个全模态参考输入与时间戳级精准编辑。该模型已同步登陆千问创作 PC 端与千问 APP，首次使用可限时免费体验。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产视频生成模型在时长与参考输入规模上给出明确参数升级，并直接落地到消费级创作产品，值得关注。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/516091.html">量子位官网</source>
-<category>视频生成</category>
-<category>阿里</category>
-<category>千问</category>
-<category>多模态</category>
-</item>
-<item><title>Claude 自主编写图像程序 5 小时发现潜在矮行星</title><link>https://www.ithome.com/1/039/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/038.htm</guid>
-<pubDate>Wed, 09 Dec 2026 10:11:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 披露，多伦多大学博士生 Nolan Koblischke 使用 Claude 模型，在公开的 TESS 望远镜影像中定位到一颗此前未被识别的潜在矮行星候选天体，其宽度约为冥王星的三分之一。Claude 自主编写了“移位叠加”图像对齐与合并程序，并自行选定银河系北部搜索区域，整个过程不到五小时。该发现随后与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体自主编写科学分析代码并产出可验证天文发现的罕见实证案例，对关注 AI for Science 的读者具有明确参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/038.htm">IT之家 · 智能时代</source>
-<category>AI for Science</category>
-<category>Anthropic</category>
-<category>智能体</category>
-<category>天文</category>
-<category>TESS</category>
 </item>
 </channel>
 </rss>
