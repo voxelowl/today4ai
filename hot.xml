@@ -27,6 +27,14 @@
 
 事件凸显前沿模型在数学研究能力与安全滥用边界之间的张力。有数学家声称借助 Claude 在数论领域取得突破，包括一项黎曼猜想的证明主张。对开发者而言，密码学相关研究需转向离线或专用工具；对行业而言，模型厂商正从被动响应转向主动预设使用边界，密码学、数学等基础研究领域或面临更细粒度的合规审查。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI, Simon Willison 博客, The Decoder, Rohan Paul (@rohanpaul_ai), The Verge AI&lt;/p&gt;</description>
 </item>
+<item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
+<pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 披露，多伦多大学天体物理学博士生 Nolan Koblischke 借助 Claude 模型，在公开的 TESS 望远镜影像数据中定位到一颗此前未被识别的矮行星候选体，其宽度约为冥王星的三分之一。从输入提示到完成候选体筛选，整个过程耗时不到五小时，且 Claude 自主编写了“移位叠加”图像对齐与合并程序，并自行选定银河系北部搜索区域。
+
+该发现随后与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证，凸显了 AI 挖掘公开档案数据的潜力。技术细节上，Claude 将主要算力用于去除星光干扰，并用真实图像中植入的模拟天体验证方法，核心算法借鉴了 MIT 团队的移位叠加技术。此前同类发现依赖 OSSOS、普林斯顿高等研究院和鲁宾天文台等专业巡天团队，而此次仅凭一条提示词和通用大模型即完成端到端流程。
+
+这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 用 Codex 发现 .NET 高危漏洞并协同微软修复</title><link>https://todayforai.com/en/story/story-452a1131-78b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-452a1131-78b</guid>
 <pubDate>Wed, 09 Dec 2026 06:38:08 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 首次公开披露，其 Codex 与 Daybreak 模型在 Windows 平台 .NET 共用组件中发现代号 NemesIIS 的严重逻辑漏洞，可导致 Exchange 未授权远程代码执行。OpenAI 与安全公司 Searchlight Cyber 共同向微软和美国 CISA 报告，并在微软开发补丁期间，利用 Codex 设计并测试临时防护措施，最终协助微软发布安全更新。
@@ -50,14 +58,6 @@
 报告通过交互式可视化拆解各模型厂商的用量份额，为观察模型竞争格局与开发者偏好提供了横向对比的实证参考。Hacker News AI 的解读进一步指出，该统计口径覆盖全年全量路由调用，能够较真实地反映全球 AI 使用结构。不过，OpenRouter 同时提示，近几个月用量与支出的联动已出现松动迹象，暗示增长模式可能正在发生微妙转变。
 
 这份报告的意义在于，它首次以路由平台的全局视角，将 AI 模型竞争从实验室评测拉到了真实调用层面。对开发者而言，厂商份额的可视化有助于选型决策；对行业而言，Token 消耗的爆发式增长与价格通缩并存，印证了 AI 推理经济正在进入规模驱动的新阶段，而近期联动松动则可能预示市场结构的分化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
-</item>
-<item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
-<pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 披露，多伦多大学天体物理学博士生 Nolan Koblischke 借助 Claude 模型，在公开的 TESS 望远镜影像中定位到一颗此前未被识别的潜在矮行星候选天体，其宽度约为冥王星的三分之一。从输入提示到完成定位，整个过程耗时不足五小时，且 Claude 自主完成了方法编写与目标筛选。
-
-技术细节上，Claude 自行编写了“移位叠加”图像对齐与合并程序，将主要算力用于去除背景星光干扰，并自行选定银河系北部搜索区域。为验证方法有效性，研究团队还在真实图像中植入了模拟天体进行校验。该候选天体与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证，凸显了 AI 挖掘公开档案数据的巨大潜力。
-
-这一案例标志着通用大模型首次在真实科研发现流程中实现端到端能力，完成了此前需专业巡天团队才能实现的发现。它展示了 AI 在 astronomy 领域从数据处理到科学发现的全流程自动化前景，有望大幅降低天体搜寻的门槛与成本，对天文学研究范式产生深远影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>南壁发布 4.17B 稠密推理模型 刷新 20B 以下开源权重纪录</title><link>https://todayforai.com/en/story/story-ac6b618f-6fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac6b618f-6fe</guid>
 <pubDate>Wed, 09 Dec 2026 17:17:43 +0800</pubDate>
