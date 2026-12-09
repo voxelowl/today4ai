@@ -35,6 +35,14 @@
 
 这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
+<item><title>南壁发布 4.17B 推理模型 刷新 20B 以下开源纪录</title><link>https://todayforai.com/en/story/story-ac6b618f-6fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac6b618f-6fe</guid>
+<pubDate>Wed, 09 Dec 2026 17:17:43 +0800</pubDate>
+<description>&lt;p&gt;南壁（Nanbeige）正式发布稠密推理模型 Nanbeige4.3-3B，总参数 4.17B（非嵌入参数 3B），基于循环 Transformer 架构并面向智能体任务优化。该模型在 Artificial Analysis 智能指数上取得 15 分，成为 20B 总参数以下开源权重模型中的最高分，刷新了该参数区间的帕累托最优点。
+
+多源交叉验证显示，其 15 分明显领先 MiniCPM5-15B-A2.5B 的 11 分与 K2 Horizon 3.7B 的 8 分。在知识评测 AA-Omniscience 上，该模型净分为 -3，优于 Qwen3.8 27B 的 -6，准确率更高且幻觉率更低。不过代价同样突出：单任务输出 token 消耗高达 121k，显著高于同级小模型，推理成本偏高。模型仅支持文本输入输出。
+
+这一结果表明，小参数稠密模型通过架构创新仍可在智能体任务上逼近更大模型的表现，为端侧与低成本部署场景提供了新选项。但高 token 消耗意味着实际调用成本未必占优，开发者需在能力与开销之间权衡。对开源权重生态而言，20B 以下区间的竞争将进一步围绕“单位参数智能密度”展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
 <item><title>谷歌企业版 Gemini 智能体上线 可调用 OpenAI 与 Anthropic 模型</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
 <pubDate>Wed, 09 Dec 2026 22:30:00 +0800</pubDate>
 <description>&lt;p&gt;谷歌正式面向全球企业推出 Gemini 智能体，将其深度嵌入 Google Workspace，并接入 Microsoft 365、Salesforce、Slack 等第三方企业软件，可在云端持续执行多步骤任务。该智能体基于新一代 Gemini 4 Neon 模型构建，同时支持调用 Anthropic Claude 以及下周起预览的 OpenAI 模型，并能根据任务自动选择底层模型，标志着谷歌在企业智能体市场转向跨厂商模型编排。
@@ -74,14 +82,6 @@
 联盟计划覆盖跨智能体共享知识库、可复用技能与插件、以及智能体之间的文档交接，但对话历史、记忆与个性化数据可能仍保留在各平台内部。Anthropic 与 Google 未在首批签署方之列，非成员可通过 API 补充兼容性。Notion 透露其上月智能体生成数据量已超过人工生成量，凸显了互操作标准的迫切性。
 
 这一联盟的成立标志着竞争焦点从单点模型能力转向上下文协议话语权，有望降低用户切换智能体的成本，并推动智能体生态的开放与协作。然而，关键厂商的缺席也预示着后续生态博弈的复杂性。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI, Rohan Paul (@rohanpaul_ai), InfoQ 中文&lt;/p&gt;</description>
-</item>
-<item><title>OpenRouter 年度报告 全年消耗 3.1 千万亿 Token</title><link>https://todayforai.com/en/story/story-0d05756d-7c3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d05756d-7c3</guid>
-<pubDate>Wed, 09 Dec 2026 01:00:16 +0800</pubDate>
-<description>&lt;p&gt;OpenRouter 正式发布《State of AI 2026》年度报告，基于全年 3.1 千万亿（quadrillion）Token 的调用数据，首次以大规模实证方式刻画全球 AI 使用格局。报告核心结论显示，Token 用量与支出同步爆发式增长，单 Token 价格同比下降 84%，杰文斯效应在数据层面得到验证——即价格下降反而刺激了总需求的扩张。
-
-报告通过交互式可视化拆解各模型厂商的用量份额，为观察模型竞争格局与开发者偏好提供了横向对比的实证参考。Hacker News AI 的解读进一步指出，该统计口径覆盖全年全量路由调用，能够较真实地反映全球 AI 使用结构。不过，OpenRouter 同时提示，近几个月用量与支出的联动已出现松动迹象，暗示增长模式可能正在发生微妙转变。
-
-这份报告的意义在于，它首次以路由平台的全局视角，将 AI 模型竞争从实验室评测拉到了真实调用层面。对开发者而言，厂商份额的可视化有助于选型决策；对行业而言，Token 消耗的爆发式增长与价格通缩并存，印证了 AI 推理经济正在进入规模驱动的新阶段，而近期联动松动则可能预示市场结构的分化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
