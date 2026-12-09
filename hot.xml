@@ -27,13 +27,13 @@
 
 此次发布进一步压低了小模型市场的价格底线，为开发者提供了低成本、长上下文的高效选项，可能迫使竞争对手跟进降价或加速迭代。Meta 通过 Muse Ember 1.1 强化了其在效率档模型中的竞争力，但知识准确性与幻觉问题也提示，在需要高可靠性的场景中仍需谨慎选用。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Artificial Analysis (@ArtificialAnlys), Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
-<item><title>MiniMax 开源 M4 模型 缓存成本骤降 99%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
-<pubDate>Tue, 08 Dec 2026 15:53:47 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 于 12 月 3 日发布总参数 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。创始人闫俊杰在 2026 伙伴日上复盘 M3 失利，称公司过去五个月重构组织与研发体系，重建约 80% 基础设施，将大规模强化学习系统吞吐提升五倍，M4 已重回国内开源模型智能前沿。
+<item><title>OpenRouter 年度报告 全年消耗 3.1 千万亿 Token</title><link>https://todayforai.com/en/story/story-0d05756d-7c3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d05756d-7c3</guid>
+<pubDate>Wed, 09 Dec 2026 01:00:16 +0800</pubDate>
+<description>&lt;p&gt;OpenRouter 正式发布《State of AI 2026》年度报告，基于全年 3.1 千万亿（quadrillion）Token 的调用数据，首次以大规模实证方式刻画全球 AI 使用格局。报告核心结论显示，Token 用量与支出同步爆发式增长，单 Token 价格同比下降 84%，杰文斯效应在数据层面得到验证——即价格下降反而刺激了总需求的扩张。
 
-M4 的核心技术突破是自研稀疏注意力 MSA2 与 SSD 级 KV 缓存系统 MFlashKV。MFlashKV 基于 PD 分离架构，让加速器直接对远端 NVMe SSD 中的 KV 缓存块发起异步读写，在解码侧动态加载，从而将 KV 缓存从昂贵的 HBM 大规模下沉至 SSD，存储成本降低约 99.4%（每 GB 成本从约 220 美元降至约 1.25 美元）。在 M4 真实回放测试中，768 并发下单个输出 Token 耗时中位数为 14.2ms，与全 HBM 方案持平，高并发下吞吐量甚至反超。该方案已完成对华为昇腾 950DT 的适配，使模型可在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片 1589 tokens/s、单用户 100 tokens/s，定价 0.8 美元/百万输入、3.1 美元/百万输出。
+报告通过交互式可视化拆解各模型厂商的用量份额，为观察模型竞争格局与开发者偏好提供了横向对比的实证参考。Hacker News AI 的解读进一步指出，该统计口径覆盖全年全量路由调用，能够较真实地反映全球 AI 使用结构。不过，OpenRouter 同时提示，近几个月用量与支出的联动已出现松动迹象，暗示增长模式可能正在发生微妙转变。
 
-M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回开源前沿，其将 KV 缓存卸载至 SSD 的创新大幅降低长上下文推理成本，削弱对 HBM 的依赖，并为国产算力适配提供新路径。MFlashKV 的开源有望推动智能体长会话应用普及，而闫俊杰给 M4 内部仅 50 分的评…&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
+这份报告的意义在于，它首次以路由平台的全局视角，将 AI 模型竞争从实验室评测拉到了真实调用层面。对开发者而言，厂商份额的可视化有助于选型决策；对行业而言，Token 消耗的爆发式增长与价格通缩并存，印证了 AI 推理经济正在进入规模驱动的新阶段，而近期联动松动则可能预示市场结构的分化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 Decisions API 以 1.5 美分完成 1440 次视频判断</title><link>https://todayforai.com/en/story/story-321659e1-2a8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-321659e1-2a8</guid>
 <pubDate>Wed, 09 Dec 2026 04:13:51 +0800</pubDate>
@@ -75,13 +75,13 @@ M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回�
 
 这一事件标志着 AI 驱动的漏洞发现正走向规模化。OpenAI 预计，随着攻击者同步获得类似能力，防守方抢先响应的窗口正在收窄。协同披露与修复流程的建立，或将成为应对 AI 时代安全挑战的新范式，推动安全行业从被动响应转向主动防御。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
-<item><title>Niantic 发布空间智能模型 Vega 重建真实世界提速 15 倍</title><link>https://todayforai.com/en/story/story-eb84219f-c38</link><guid isPermaLink="true">https://todayforai.com/en/story/story-eb84219f-c38</guid>
-<pubDate>Wed, 09 Dec 2026 03:19:10 +0800</pubDate>
-<description>&lt;p&gt;Niantic 分拆公司 Niantic Spatial 正式发布空间智能基础模型 Vega，可将照片、无人机影像与传感器数据快速转化为高精度真实世界三维地图，标准输入下重建速度较此前最优方法提升 15 倍，城市级街景重建提速超 500 倍。
+<item><title>MiniMax 开源 M4 模型 缓存成本骤降 99%</title><link>https://todayforai.com/en/story/story-01f55509-e53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-01f55509-e53</guid>
+<pubDate>Tue, 08 Dec 2026 15:53:47 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 于 12 月 3 日发布总参数 2.74 万亿的 M4 大模型，单 Token 激活 660 亿，支持百万 Token 上下文，并宣布权重将在安全评测后开源。创始人闫俊杰在 2026 伙伴日上复盘 M3 失利，称公司过去五个月重构组织与研发体系，重建约 80% 基础设施，将大规模强化学习系统吞吐提升五倍，M4 已重回国内开源模型智能前沿。
 
-Vega 的核心突破在于以真实数据为锚，规避生成式世界模型常见的空间幻觉，为机器人导航、现场巡检与水下测绘等具身应用提供准确空间表征。其能力继承自 Niantic 在 Pokémon Go 中积累的近十年真实世界数据经验，支持秒级构建视觉定位地图，并能在公制尺度上精确定位机器。例如，旧金山 150 亿高斯泼溅模型仅用一个周末建成，一分钟 360° 视频一分钟完成重建。
+M4 的核心技术突破是自研稀疏注意力 MSA2 与 SSD 级 KV 缓存系统 MFlashKV。MFlashKV 基于 PD 分离架构，让加速器直接对远端 NVMe SSD 中的 KV 缓存块发起异步读写，在解码侧动态加载，从而将 KV 缓存从昂贵的 HBM 大规模下沉至 SSD，存储成本降低约 99.4%（每 GB 成本从约 220 美元降至约 1.25 美元）。在 M4 真实回放测试中，768 并发下单个输出 Token 耗时中位数为 14.2ms，与全 HBM 方案持平，高并发下吞吐量甚至反超。该方案已完成对华为昇腾 950DT 的适配，使模型可在显存仅为 NVIDIA GB300 一半的华为芯片上运行，单芯片 1589 tokens/s、单用户 100 tokens/s，定价 0.8 美元/百万输入、3.1 美元/百万输出。
 
-Vega 的发布标志着空间智能赛道从生成式视频预测向真实数据驱动的范式转变，有望加速物理 AI 在机器人、自动驾驶与数字孪生等领域的落地，并进一步巩固 Niantic Spatial 在真实世界三维重建中的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;MIT Technology Review, Hacker News AI&lt;/p&gt;</description>
+M4 的发布标志着 MiniMax 在经历 M3 失利后通过体系化重构重回开源前沿，其将 KV 缓存卸载至 SSD 的创新大幅降低长上下文推理成本，削弱对 HBM 的依赖，并为国产算力适配提供新路径。MFlashKV 的开源有望推动智能体长会话应用普及，而闫俊杰给 M4 内部仅 50 分的评…&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, MiniMax 官方发布, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
