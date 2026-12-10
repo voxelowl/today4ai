@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 13:25:01 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 13:34:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>TSMC November Revenue Jumps 63.5% on AI Chip Demand</title><link>https://www.ithome.com/1/039/752.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/752.htm</guid>
+<pubDate>Thu, 10 Dec 2026 13:34:47 +0800</pubDate>
+<description>&lt;p&gt;TSMC reported November 2026 consolidated revenue of NT$561.9 billion, up 63.5% year over year, accelerating from October&amp;#x27;s 59.7% growth. Cumulative January-November revenue reached NT$5.05 trillion, up 45.3%, driven by AI server and HPC demand for 3nm and 5nm capacity as the company expands advanced-node and advanced-packaging capacity.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;台积电 11 月营收 5619 亿新台币 同比增长 63.5%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;台积电月度营收是观测 AI 算力需求与先进制程景气度的关键高频指标，63.5% 的同比增速直接反映 AI 芯片订单强度。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/039/752.htm">IT之家 · IT业界</source>
+<category>算力</category>
+<category>台积电</category>
+<category>先进制程</category>
+<category>AI 芯片</category>
+</item>
 <item><title>Open-Source Papercraft Skill Lets Coding Agents Build Paper-Craft Web Pages</title><link>https://x.com/dotey/status/2130896544782061884</link><guid isPermaLink="true">https://x.com/dotey/status/2130896544782061884</guid>
 <pubDate>Thu, 10 Dec 2026 13:25:01 +0800</pubDate>
 <description>&lt;p&gt;Shikhar, a creative engineer at AI cloud platform fal.ai, has open-sourced papercraft, an agent skill distilled from his viral web game papertrails. Installed into Claude Code, Cursor or Codex, it turns a single prompt into children&amp;#x27;s pop-up-book style interactive web pages, mini-games and 60fps short videos. Its key trick is computing cardstock textures, crease rebound and page-turn sounds entirely in code rather than calling image or video models, sidestepping both the non-interactive nature of video models and the cheap plastic look of AI-written 3D code. The project has reached 3,000 GitHub stars and installs via npx skills add xikhar/papercraft.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;papercraft 开源技能包让编程 Agent 生成纸雕互动网页&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一个可直接安装使用的开源 Agent 技能包，用代码化渲染替代生图与视频模型，思路对做互动内容与短视频的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 68/100&lt;/p&gt;</description>
@@ -12,6 +21,15 @@
 <category>创意编程</category>
 <category>three.js</category>
 </item>
+<item><title>iDroid Runs iOS User Space Natively on Android</title><link>https://github.com/tiann/iDroid</link><guid isPermaLink="true">https://github.com/tiann/iDroid</guid>
+<pubDate>Thu, 10 Dec 2026 12:39:10 +0800</pubDate>
+<description>&lt;p&gt;iDroid is an open-source project that runs the user space of unmodified iOS firmware, including launchd, backboardd and SpringBoard up to the Home Screen, natively on an Android device&amp;#x27;s arm64 CPU inside an ordinary app without root. A small program called ikernel stands in for the XNU kernel, trapping every guest svc instruction via a seccomp filter and answering BSD syscalls, Mach traps and IPC, kqueue and IOKit, with no CPU emulation or hypervisor. The project is a work in progress and ships no Apple software, downloading firmware from Apple&amp;#x27;s servers on-device.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;iDroid 在 Android 上原生运行 iOS 用户态&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以纯用户态内核替身实现跨系统固件原生运行，是移动系统与虚拟化领域少见的高难度工程实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/tiann/iDroid">Hacker News AI</source>
+<category>iOS</category>
+<category>Android</category>
+<category>系统虚拟化</category>
+<category>开源项目</category>
+</item>
 <item><title>US SAFE AI Act Draft Would Restrict Open-Weight Model Releases</title><link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link><guid isPermaLink="true">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
 <pubDate>Thu, 10 Dec 2026 12:24:35 +0800</pubDate>
 <description>&lt;p&gt;A draft US bill, the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (SAFE AI Act), has surfaced, proposing a federal AI oversight body (CAISI) and mandatory safety requirements for frontier AI development and deployment. Most notably, it could restrict the public release of open-weight models, a move that would directly reshape the open-source AI ecosystem if enacted.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国 SAFE AI 法案草案拟限制开源权重模型发布&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该草案首次将开源权重发布纳入联邦监管视野，对开源大模型生态与全球 AI 治理格局具有潜在深远影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 78/100&lt;/p&gt;</description>
@@ -20,6 +38,16 @@
 <category>开源模型</category>
 <category>美国立法</category>
 <category>AI 治理</category>
+</item>
+<item><title>MiniMax Open-Sources MFlashKV to Offload KV Cache to NVMe SSDs</title><link>https://x.com/Marktechpost/status/2130881084770722274</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2130881084770722274</guid>
+<pubDate>Thu, 10 Dec 2026 12:23:35 +0800</pubDate>
+<description>&lt;p&gt;MiniMax has open-sourced MFlashKV, an engine that keeps MiniMax-M4&amp;#x27;s KV cache on NVMe SSDs instead of GPU memory through model-storage co-design. Across 768 replayed agent sessions it reached 99.3% of all-HBM throughput (38.5K vs 38.8K tokens/s), and under a 25 ms median TPOT target it sustained 53.8K tokens/s, 1.39x all-HBM and 1.5-1.8x Janus. The trade-off is mandatory co-training: without retraining, 2-layer lookahead drops RULER-32K multi-key accuracy from 81.8% to 70.2%.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax 开源 MFlashKV 将 KV 缓存下沉至 NVMe SSD&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以模型与存储协同设计把 KV 缓存外置到 SSD，并给出可复现的吞吐与精度权衡数据，对长上下文推理成本有直接参考价值。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/Marktechpost/status/2130881084770722274">Marktechpost (@Marktechpost)</source>
+<category>MiniMax</category>
+<category>KV 缓存</category>
+<category>推理优化</category>
+<category>开源</category>
+<category>存储</category>
 </item>
 <item><title>Google Paper Says Quantum Network Could Crack Wallet Keys in 21 Seconds</title><link>https://x.com/rohanpaul_ai/status/2130878925244957168</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130878925244957168</guid>
 <pubDate>Thu, 10 Dec 2026 12:15:00 +0800</pubDate>
@@ -154,17 +182,17 @@
 <category>Meta</category>
 <category>开源</category>
 </item>
-<item><title>OpenAI Tests ChatGPT Dots Feature to Place Calls for Users</title><link>https://www.ithome.com/1/039/661.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/661.htm</guid>
+<item><title>OpenAI 测试 ChatGPT dots 代打电话</title><link>https://www.ithome.com/1/039/661.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/661.htm</guid>
 <pubDate>Thu, 10 Dec 2026 10:37:17 +0800</pubDate>
-<description>&lt;p&gt;OpenAI is testing a feature that lets ChatGPT&amp;#x27;s dots agent place outbound calls on users&amp;#x27; behalf, covering tasks such as booking restaurants, navigating customer-service menus or waiting on hold. Samir Ahmed, the OpenAI staffer leading dots, said the agent always identifies itself as an AI assistant during calls. Meta, Google and others already offer similar calling capabilities, though whether businesses will accept AI callers remains contested.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 测试 ChatGPT dots 代打电话&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体从屏幕走向真实电话网络的一步，涉及身份披露与企业接受度等落地关键问题。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 正小范围测试让 ChatGPT 中的智能体 dots 代表用户拨打外呼电话，可用于预约餐厅、应对客服菜单或长时间等待接通。负责该功能的员工 Samir Ahmed 强调，dot 在通话中会主动表明 AI 助手身份。Meta、谷歌等厂商已推出类似通话能力，但企业是否愿意接听 AI 来电仍存争议。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体从屏幕走向真实电话网络的一步，涉及身份披露与企业接受度等落地关键问题。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/661.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>OpenAI</category>
 <category>语音通话</category>
 </item>
-<item><title>OpenAI Unveils textGrain Watermarking for AI-Generated Text</title><link>https://www.ithome.com/1/039/655.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/655.htm</guid>
+<item><title>OpenAI 发布 textGrain 文本水印 抗改写能力提升</title><link>https://www.ithome.com/1/039/655.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/655.htm</guid>
 <pubDate>Thu, 10 Dec 2026 10:27:13 +0800</pubDate>
-<description>&lt;p&gt;OpenAI, with researchers from the University of Pennsylvania and Yale, released textGrain, a text watermarking method that models watermarking as an entropy-regularized optimal transport problem with a tunable diversity-loss budget β. It detects about 90% of unedited GPT-5.4 watermarked text and 47.26% after 20% random word deletion, outperforming SynthID-Text and TextSeal with negligible impact on task performance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发布 textGrain 文本水印 抗改写能力提升&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 公开文本水印新方法并给出抗改写与保真度实测数据，对 AI 内容溯源与安全治理有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 联合宾夕法尼亚大学与耶鲁大学发布文本水印方法 textGrain，将水印建模为熵正则化最优传输问题，通过 β 参数控制多样性损失。在 GPT-5.4 未编辑文本上检测率约 90%，随机删除 20% 单词后仍达 47.26%，优于 SynthID-Text 与 TextSeal，且对任务能力影响极小。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 公开文本水印新方法并给出抗改写与保真度实测数据，对 AI 内容溯源与安全治理有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/655.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>OpenAI</category>
@@ -241,34 +269,6 @@
 <category>Claude</category>
 <category>开发者工具</category>
 <category>AI 应用</category>
-</item>
-<item><title>英伟达补交 10-Q 披露遭三部门调查</title><link>https://www.ithome.com/1/039/614.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/614.htm</guid>
-<pubDate>Thu, 10 Dec 2026 09:24:34 +0800</pubDate>
-<description>&lt;p&gt;英伟达在延迟提交的 10-Q 季报中披露，正接受 SEC、司法部与商务部调查，审查范围涵盖客户关联、出口管制合规及 CEO 黄仁勋的个人关系与行为。公司同时承认高管辞职与复职事件暴露了治理重大缺陷，并警告出口管制违规可能带来重大罚款。自 10 月股价高点以来，英伟达已累计下跌 44%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部算力厂商同时遭三家监管机构调查，且涉及出口管制与治理缺陷，是影响 AI 供应链预期的关键产业事件。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/614.htm">IT之家 · IT业界</source>
-<category>英伟达</category>
-<category>监管调查</category>
-<category>出口管制</category>
-<category>AI 算力</category>
-</item>
-<item><title>OpenAI 多智能体将马自达风阻降低 9.3%</title><link>https://www.ithome.com/1/039/603.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/603.htm</guid>
-<pubDate>Thu, 10 Dec 2026 08:54:01 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 公布与马自达合作的首批成果：其内部未发布的 Astra 模型驱动多个 AI 智能体通过共享留言板协作，在仿真中重塑 2017 款马自达 CX-5，实现风阻预期降低 9.3%。研究还揭示单一部件优化会使整车风阻反升的局限，凸显多智能体协同的价值，但 OpenAI 未确认设计能否用于真实车辆。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体协作在真实工程仿真中取得可量化成果，并暴露单部件优化的反直觉陷阱，对关注 AI for Engineering 的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/603.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>OpenAI</category>
-<category>马自达</category>
-<category>AI for Engineering</category>
-<category>仿真优化</category>
-</item>
-<item><title>卡内基梅隆大学等提出 LOrE 让 9B 模型学会并行编排</title><link>https://x.com/rohanpaul_ai/status/2130826078146945073</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130826078146945073</guid>
-<pubDate>Thu, 10 Dec 2026 08:45:00 +0800</pubDate>
-<description>&lt;p&gt;卡内基梅隆大学、亚马逊与加州大学联合论文发现，思维链越长模型越倾向打磨已有想法而非探索新方向，且现有模型难以胜任编排者角色。作者提出 LOrE，先用合成委派样例训练编排器，再以多轮强化学习加探索奖励优化，使 Qwen3.5-9B 在 TCSBench 研究级证明题上从 11.1 提升至 34.2，27B 版本从 21.3 提升至 56.7。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工作把编排器与并行工作者的分工训练成可复用方法，并给出研究级证明题上的显著提升，对智能体系统设计有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2130826078146945073">Rohan Paul (@rohanpaul_ai)</source>
-<category>大模型</category>
-<category>智能体</category>
-<category>强化学习</category>
-<category>论文</category>
 </item>
 </channel>
 </rss>
