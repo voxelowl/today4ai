@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 18:04:07 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 19:08:13 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Alibaba&#x27;s Qwen Team Unveils Qwen-SVG for Unified Multimodal Generation</title><link>https://www.ithome.com/1/040/101.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/101.htm</guid>
+<pubDate>Thu, 10 Dec 2026 19:08:13 +0800</pubDate>
+<description>&lt;p&gt;Alibaba&amp;#x27;s Qwen team has proposed Qwen-SVG, a technical approach that uses structured SVG code to uniformly describe images, video, text, and audio, generating multimodal content through browser rendering and JavaScript decoding. The method replaces traditional latent-space mappings with explicit, interpretable code representations, making generated content readable, editable, and composable, though it remains at an early exploratory stage.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;通义千问发布 Qwen-SVG 用纯代码统一生成多模态内容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;通义千问提出以纯 SVG 代码统一多模态生成的新范式，具备可解释与可编辑的差异化价值，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/101.htm">IT之家 · 智能时代</source>
+<category>多模态生成</category>
+<category>通义千问</category>
+<category>SVG</category>
+<category>代码表征</category>
+</item>
 <item><title>ClickHouse Managed Postgres Adds Single-Standby Sync Replication</title><link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link><guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
 <pubDate>Thu, 10 Dec 2026 18:04:07 +0800</pubDate>
 <description>&lt;p&gt;ClickHouse Managed Postgres has opened public beta for single-standby synchronous high availability, using a lightweight WalListener component to fsync WAL before commit instead of a second full standby. ClickHouse says this delivers zero-data-loss cross-AZ guarantees at lower cost and capacity without slowing NVMe-backed Postgres.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ClickHouse 托管 Postgres 推出单备库同步复制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Postgres 高可用成本痛点的具体架构方案，给出了可验证的组件设计与资源占用细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -201,9 +210,9 @@
 <category>诉讼</category>
 <category>训练数据</category>
 </item>
-<item><title>Apple Open-Sources SimpleFold2 Transformer-Only Biomolecular Co-Folding Model</title><link>https://github.com/apple-aiml-research/ml-simplefold</link><guid isPermaLink="true">https://github.com/apple-aiml-research/ml-simplefold</guid>
+<item><title>苹果开源 SimpleFold2 纯 Transformer 实现全原子共折叠</title><link>https://github.com/apple-aiml-research/ml-simplefold</link><guid isPermaLink="true">https://github.com/apple-aiml-research/ml-simplefold</guid>
 <pubDate>Thu, 10 Dec 2026 14:20:01 +0800</pubDate>
-<description>&lt;p&gt;Apple researchers released SimpleFold2, a flow-matching biomolecular co-folding model built entirely from general-purpose transformer blocks that generates all-atom structures without AlphaFold-style pair representations, triangle updates, deep MSA encodings, or equivariant modules. Because every layer is ordinary attention or an MLP, it inherits modern transformer efficiency and scaling behavior, running on PyTorch GPUs and natively via MLX on Apple silicon.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;苹果开源 SimpleFold2 纯 Transformer 实现全原子共折叠&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以纯 Transformer 替代 AlphaFold 式专用结构模块，是 AI for Science 结构预测路线的重要简化与工程化尝试。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;苹果研究团队发布 SimpleFold2，一个完全由通用 Transformer 模块构建的流匹配生物分子共折叠模型，可生成全原子结构，无需 AlphaFold 式配对表示、三角更新、深度 MSA 编码或等变模块。由于每层仅为普通注意力或 MLP，模型继承了现代 Transformer 的效率与扩展特性，支持 PyTorch GPU 运行及 Apple 芯片上的原生 MLX 推理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以纯 Transformer 替代 AlphaFold 式专用结构模块，是 AI for Science 结构预测路线的重要简化与工程化尝试。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://github.com/apple-aiml-research/ml-simplefold">Hacker News AI</source>
 <category>AI for Science</category>
 <category>蛋白质结构预测</category>
@@ -227,6 +236,15 @@
 <category>开源项目</category>
 <category>创意编程</category>
 <category>three.js</category>
+</item>
+<item><title>Databricks 推出智能路由 编码成本降 50%</title><link>https://x.com/Yuchenj_UW/status/2130893960935530594</link><guid isPermaLink="true">https://x.com/Yuchenj_UW/status/2130893960935530594</guid>
+<pubDate>Thu, 10 Dec 2026 13:14:45 +0800</pubDate>
+<description>&lt;p&gt;Databricks 在 Unity AI Gateway 中推出 Smart Router，按任务自动在自托管开源模型与前沿闭源模型之间分流。官方称其内部编码基准追平或超越所有前沿模型，成本较 Opus 5.5 低 94%、任务失败率减少约 66%，生产环境编码智能体成本下降 50%，约 40% 编码任务被路由至开源模型。该路由已在 800 名工程师中大规模内部试用，不足 2% 的会话选择退出。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;模型路由是降低智能体成本的关键工程手段，该案例给出了成本、失败率与内部采用率等具体数据。&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW) · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://x.com/Yuchenj_UW/status/2130893960935530594">Yuchen Jin (@Yuchenj_UW)</source>
+<category>模型路由</category>
+<category>Databricks</category>
+<category>编码智能体</category>
+<category>成本优化</category>
 </item>
 <item><title>Meta Muse 月活 2600 万 留存率 32% 领跑个人智能体</title><link>https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</link><guid isPermaLink="true">https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</guid>
 <pubDate>Thu, 10 Dec 2026 12:44:23 +0800</pubDate>
@@ -254,25 +272,6 @@
 <category>开源模型</category>
 <category>美国立法</category>
 <category>AI 治理</category>
-</item>
-<item><title>MiniMax 开源 MFlashKV 将 KV 缓存下沉至 NVMe SSD</title><link>https://x.com/Marktechpost/status/2130881084770722274</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2130881084770722274</guid>
-<pubDate>Thu, 10 Dec 2026 12:23:35 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 开源了 MFlashKV 引擎，通过模型与存储协同设计，让 MiniMax-M4 把 KV 缓存放在 NVMe SSD 而非 GPU 显存中。在 768 个回放智能体会话上，其吞吐达到全 HBM 方案的 99.3%，在 25 ms 中位 TPOT 目标下更以 53.8K tokens/s 反超全 HBM 方案 1.39 倍。代价是模型需协同训练，未重训时 2 层预取会使 RULER-32K 多键准确率从 81.8% 降至 70.2%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以模型与存储协同设计把 KV 缓存外置到 SSD，并给出可复现的吞吐与精度权衡数据，对长上下文推理成本有直接参考价值。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · compute · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/Marktechpost/status/2130881084770722274">Marktechpost (@Marktechpost)</source>
-<category>MiniMax</category>
-<category>KV 缓存</category>
-<category>推理优化</category>
-<category>开源</category>
-<category>存储</category>
-</item>
-<item><title>谷歌论文称量子网络 21 秒可破解钱包私钥</title><link>https://x.com/rohanpaul_ai/status/2130878925244957168</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130878925244957168</guid>
-<pubDate>Thu, 10 Dec 2026 12:15:00 +0800</pubDate>
-<description>&lt;p&gt;谷歌一篇新论文估算，将 Shor 算法拆分到预先准备的量子机器集群上并行执行，可把比特币与以太坊所用椭圆曲线的私钥恢复时间从数分钟压缩到约 21 秒，快于多数区块链的交易确认速度。这使针对在途比特币支付的攻击成功率从约 61% 升至约 96%，作者据此建议钱包、TLS 与物联网等椭圆曲线密码体系尽快迁移到后量子密码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把量子攻击从理论时间表落到具体秒级与成功率数字，直接影响密码迁移决策，值得关注 AI 与算力安全的读者分配注意力。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 62/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2130878925244957168">Rohan Paul (@rohanpaul_ai)</source>
-<category>量子计算</category>
-<category>后量子密码</category>
-<category>区块链安全</category>
-<category>谷歌</category>
 </item>
 </channel>
 </rss>
