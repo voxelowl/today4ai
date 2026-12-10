@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 04:55:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 06:59:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Gemini Transcribe 双模型 价格降 36%</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
-<pubDate>Fri, 11 Dec 2026 04:55:33 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1 两款语音转文字模型，接替今年 8 月推出的 Gemini 3.5 Transcribe 系列。新模型在价格、时长和准确率上均有显著提升：录音转写每小时约 0.19 美元，实时转写约 0.38 美元，较上一代分别下降约 36% 和 29%；单文件转写时长上限从 1 小时放宽至 8 小时，速度提升约 30%。
+<pubDate>Fri, 11 Dec 2026 06:59:03 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，接替 8 月推出的 Gemini 3.5 Transcribe 系列。新模型在价格、时长和准确率上均有显著提升：录音转写每小时约 0.19 美元，实时转写约 0.38 美元，较上一代分别便宜约 36% 和 29%；单文件时长上限从 1 小时放宽至 8 小时，批处理速度提升约 30%。
 
-两款模型分工明确：Gemini Transcribe Live 1 面向实时流式语音智能体与电话通话场景，支持 88 种语言，在语音结束后 0.33 秒内返回结果，最终转写词错率从 4.00% 降至 2.58%，在 Artificial Analysis 流式榜单排名第三；Gemini Transcribe 1 面向长音频批量转写，支持词级时间戳和最多 8 人说话人分离，AA-WER 错误率从 2.60% 降至 2.18%，处理速度达 145 倍实时。两款模型均支持最多 1000 个自定义术语，并已通过 Gemini API 和 AI Studio 开放，同时集成进 Gemini 应用、YouTube 自动字幕和 Chrome。
+两款模型分别面向实时流式与长音频批量场景。Live 1 专为语音智能体和电话通话设计，在 Voice Arena 流式转写榜单排名第一，最终转写错误率从 4.00% 降至 2.58%，语音结束后 0.33 秒即可输出结果；Transcribe 1 支持最长 8 小时录音、词级时间戳和最多 8 位说话人分离，非流式词错误率降至 2.2%。两者均支持最多 1000 个自定义术语，覆盖 88 种和 93 种语言，开发者可通过 Gemini API 和 AI Studio 立即调用。
 
-尽管在英文场景表现优异，第三方评测显示中文准确率仍明显落后英文，普通话每 100 字错约 7 个，英语不到 3 个。此外，免费层数据会被用于改进谷歌产品。整体而言，谷歌通过大幅降价和提升长音频处理能力，进一步降低了语音转文字技术的使用门槛，加剧了与微软、ElevenLabs 等厂商的竞争。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, The Decoder, Rohan Paul (@rohanpaul_ai), The Verge AI&lt;/p&gt;</description>
+此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 AI Ultra 试点开放 7 款第三方智能体接入 Gemini 4</title><link>https://todayforai.com/en/story/story-8b47607d-a0a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8b47607d-a0a</guid>
 <pubDate>Thu, 10 Dec 2026 15:17:33 +0800</pubDate>
@@ -26,14 +26,6 @@
 报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，并首次同时纳入数据中心现场耗水与发电环节间接耗水。数据显示，发电环节耗水远超现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升，冷却方案选择会显著改变水与电的权衡。此外，3 月至 7 月单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总碳/水足迹，承诺自建数据中心将公开实际用水量。
 
 这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 环境成本讨论提供了可核对的基准。其披露的能耗下降趋势也表明，软件优化可在不牺牲性能的前提下显著降低推理环境成本，对行业可持续发展具有参考意义。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
-<pubDate>Thu, 10 Dec 2026 19:13:03 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布第三代图像生成模型 Nano Banana 3，首次实现图层级精准编辑能力。该模型可将图像拆分为独立图层，支持对任意对象进行单独选取、改色、换字体等操作，且不影响画面其他区域，同时新增透明背景、SVG 导出与多轮编辑一致性优化，即日起全球上线 Gemini 应用、谷歌搜索、AI Studio 及 Adobe、Figma 等第三方工具。
-
-综合多源信息，Nano Banana 3 的核心突破在于将专业设计流程中的图层概念引入 AI 图像生成，用户可像使用 Photoshop 一样对生成结果进行非破坏性编辑。模型还借助 Gemini 的通用世界知识提升人物与细节还原准确度，并支持自定义风格构建与跨图复用，显著减少多轮修改后的细节漂移。谷歌未沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族。
-
-此次发布标志着 AI 图像生成从“一次性生成”迈向“可编辑工作流”，直指专业图像编辑市场。通过接入谷歌搜索、Gemini 应用及 Adobe、Figma 等创作工具，Nano Banana 3 有望大幅降低设计门槛，同时加剧与 Midjourney、DALL-E 等竞品的竞争，推动 AI 创作工具向更精细、更可控的方向演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, Google AI Blog, The Verge AI, TechCrunch AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌企业版 Gemini 智能体上线 可调用 OpenAI 与 Anthropic 模型</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
 <pubDate>Thu, 10 Dec 2026 12:36:33 +0800</pubDate>
@@ -59,6 +51,14 @@ Anthropic 据此建议开发者将对齐治理前移至数据源头，在预训�
 
 这一系列披露加剧了市场对 AI 基建支出可持续性的担忧，英伟达股价自 10 月高点已累计下跌 44%。内控失效与多部门调查可能动摇投资者对 AI 龙头治理水平的信心，而出口管制风险与巨额担保承诺则给未来业绩蒙上阴影。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
+<pubDate>Thu, 10 Dec 2026 19:13:03 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布第三代图像生成模型 Nano Banana 3，首次实现图层级精准编辑能力。该模型可将图像拆分为独立图层，支持对任意对象进行单独选取、改色、换字体等操作，且不影响画面其他区域，同时新增透明背景、SVG 导出与多轮编辑一致性优化，即日起全球上线 Gemini 应用、谷歌搜索、AI Studio 及 Adobe、Figma 等第三方工具。
+
+综合多源信息，Nano Banana 3 的核心突破在于将专业设计流程中的图层概念引入 AI 图像生成，用户可像使用 Photoshop 一样对生成结果进行非破坏性编辑。模型还借助 Gemini 的通用世界知识提升人物与细节还原准确度，并支持自定义风格构建与跨图复用，显著减少多轮修改后的细节漂移。谷歌未沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族。
+
+此次发布标志着 AI 图像生成从“一次性生成”迈向“可编辑工作流”，直指专业图像编辑市场。通过接入谷歌搜索、Gemini 应用及 Adobe、Figma 等创作工具，Nano Banana 3 有望大幅降低设计门槛，同时加剧与 Midjourney、DALL-E 等竞品的竞争，推动 AI 创作工具向更精细、更可控的方向演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, Google AI Blog, The Verge AI, TechCrunch AI, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
 <item><title>通义千问发布 Qwen-SVG 用纯代码统一生成多模态内容</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
 <pubDate>Thu, 10 Dec 2026 20:50:21 +0800</pubDate>
 <description>&lt;p&gt;通义千问团队提出 Qwen-SVG 技术方案，用统一的 SVG 代码表征同时生成图像、视频、文字与音频，试图以显式、可解释的代码替代传统隐空间映射，从根本上缓解多模态语义对齐难题。该方案已给出可渲染的有声视频示例与源码，但目前仍处于初步探索阶段。
@@ -75,13 +75,13 @@ Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频
 
 从行业影响看，AlphaFold Kinome 将结构预测从单分子推进到通路与功能层面，拓展了 AI 在分子生物学中的应用边界。对于生命科学研究者而言，这意味着可以更高效地探索细胞信号传导的复杂逻辑；对于产业界，该模型可能加速新药研发中针对激酶通路的靶点验证与机制研究，进一步巩固 DeepMind 在 AI for Science 领域的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
 </item>
-<item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
-<pubDate>Fri, 11 Dec 2026 00:40:59 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 披露，多伦多大学天体物理学博士生 Nolan Koblischke 借助 Claude 模型，在公开的 TESS 望远镜影像数据中定位到一颗此前未被识别的矮行星候选体，其宽度约为冥王星的三分之一。从输入提示到完成候选体筛选，整个过程耗时不到五小时，且 Claude 自主编写了“移位叠加”图像对齐与合并程序，并自行选定银河系北部搜索区域。
+<item><title>Anthropic CEO 承认批准盗版书库训练模型</title><link>https://todayforai.com/en/story/story-65ce3393-62c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-65ce3393-62c</guid>
+<pubDate>Thu, 10 Dec 2026 14:34:13 +0800</pubDate>
+<description>&lt;p&gt;Anthropic CEO Dario Amodei 在音乐出版商诉讼的书面答复中承认，他本人批准通过 BT 种子获取盗版书库 LibGen，联合创始人 Benjamin Mann 随后于 2021 年 6 月下载约 500 万本盗版书籍。这一供述将 Anthropic 的训练数据来源争议推向法律责任层面，可能影响正在进行的版权诉讼走向。
 
-该发现随后与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证，凸显了 AI 挖掘公开档案数据的潜力。技术细节上，Claude 将主要算力用于去除星光干扰，并用真实图像中植入的模拟天体验证方法，核心算法借鉴了 MIT 团队的移位叠加技术。此前同类发现依赖 OSSOS、普林斯顿高等研究院和鲁宾天文台等专业巡天团队，而此次仅凭一条提示词和通用大模型即完成端到端流程。
+据音乐出版商 UMPG、Concord、ABKCO 等提交的第三版修订诉状，Amodei 于 2021 年 6 月讨论并批准 Mann 通过种子从 LibGen 下载约 500 万本书，诉状还提及 Amodei 在 OpenAI 时期提交过名为 register libgen 的代码改动。上述均为原告单方指控，法院尚未认定。Anthropic 此前已就作者集体诉讼支付 15 亿美元和解，此次指控直接指向 CEO 个人，并主张直接侵权、协助侵权及 DMCA 违规等多项救济。
 
-这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号), The Decoder&lt;/p&gt;</description>
+该案与 Bartz 案解封文件相互印证，可能对 Anthropic 及其他 AI 公司的版权诉讼产生外溢影响。若法院采信相关证据，不仅将加剧 Anthropic 的法律风险，也可能为整个 AI 行业训练数据来源的合法性审查树立重要先例，迫使企业重新审视数据获取流程。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
