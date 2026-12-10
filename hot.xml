@@ -3,21 +3,13 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Fri, 11 Dec 2026 04:55:33 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>谷歌发布 Gemini Transcribe 双模型 支持 88 语种实时转写</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
-<pubDate>Fri, 11 Dec 2026 03:29:32 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，分别面向实时流式场景与长音频批量转写。其中 Live 1 在语音结束后仅 0.33 秒即可输出结果，标准版单次可处理长达 8 小时的音频并返回词级时间戳，两款模型均支持最多 1000 个自定义术语以覆盖垂直领域行话，并已通过 Google AI Studio 与 Gemini API 向开发者开放。
+<item><title>谷歌发布 Gemini Transcribe 双模型 价格降 36%</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
+<pubDate>Fri, 11 Dec 2026 04:55:33 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1 两款语音转文字模型，接替今年 8 月推出的 Gemini 3.5 Transcribe 系列。新模型在价格、时长和准确率上均有显著提升：录音转写每小时约 0.19 美元，实时转写约 0.38 美元，较上一代分别下降约 36% 和 29%；单文件转写时长上限从 1 小时放宽至 8 小时，速度提升约 30%。
 
-综合多方信源，Live 1 针对实时语音智能体与 8kHz 电话通话优化，在嘈杂环境中保持高识别准确率，覆盖 88 种语言；Transcribe 1 则支持 15 分钟内最多 8 人说话人分离。第三方评测机构 Artificial Analysis 数据显示，Transcribe 1 的 AA-WER 错误率从 2.60% 降至 2.18%，处理速度达 145 倍实时，定价每千分钟 3.20 美元；Live 1 最终转写错误率从 4.00% 降至 2.58%，定价每千分钟 6.40 美元。两款模型已直接集成进 Gemini 应用，并上线 YouTube 自动字幕、Chrome 与 Google Antigravity。
+两款模型分工明确：Gemini Transcribe Live 1 面向实时流式语音智能体与电话通话场景，支持 88 种语言，在语音结束后 0.33 秒内返回结果，最终转写词错率从 4.00% 降至 2.58%，在 Artificial Analysis 流式榜单排名第三；Gemini Transcribe 1 面向长音频批量转写，支持词级时间戳和最多 8 人说话人分离，AA-WER 错误率从 2.60% 降至 2.18%，处理速度达 145 倍实时。两款模型均支持最多 1000 个自定义术语，并已通过 Gemini API 和 AI Studio 开放，同时集成进 Gemini 应用、YouTube 自动字幕和 Chrome。
 
-此次发布标志着谷歌在语音转写赛道的重要升级，长音频处理能力从上一版本的 1 小时提升至 8 小时，实时转写延迟低至 0.33 秒，将显著降低开发者构建语音智能体与批量转写服务的门槛。结合 Gemini 应用与 YouTube 等产品矩阵的深度集成，谷歌正加速将语音 AI 能力渗透至消费级与企业级市场，对 Whisper 等竞品形成直接压…&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Rohan Paul (@rohanpaul_ai), The Verge AI, Hacker News AI, Google DeepMind&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
-<pubDate>Thu, 10 Dec 2026 19:13:03 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布第三代图像生成模型 Nano Banana 3，首次实现图层级精准编辑能力。该模型可将图像拆分为独立图层，支持对任意对象进行单独选取、改色、换字体等操作，且不影响画面其他区域，同时新增透明背景、SVG 导出与多轮编辑一致性优化，即日起全球上线 Gemini 应用、谷歌搜索、AI Studio 及 Adobe、Figma 等第三方工具。
-
-综合多源信息，Nano Banana 3 的核心突破在于将专业设计流程中的图层概念引入 AI 图像生成，用户可像使用 Photoshop 一样对生成结果进行非破坏性编辑。模型还借助 Gemini 的通用世界知识提升人物与细节还原准确度，并支持自定义风格构建与跨图复用，显著减少多轮修改后的细节漂移。谷歌未沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族。
-
-此次发布标志着 AI 图像生成从“一次性生成”迈向“可编辑工作流”，直指专业图像编辑市场。通过接入谷歌搜索、Gemini 应用及 Adobe、Figma 等创作工具，Nano Banana 3 有望大幅降低设计门槛，同时加剧与 Midjourney、DALL-E 等竞品的竞争，推动 AI 创作工具向更精细、更可控的方向演进。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, Google AI Blog, The Verge AI, TechCrunch AI, 宝玉 (@dotey)&lt;/p&gt;</description>
+尽管在英文场景表现优异，第三方评测显示中文准确率仍明显落后英文，普通话每 100 字错约 7 个，英语不到 3 个。此外，免费层数据会被用于改进谷歌产品。整体而言，谷歌通过大幅降价和提升长音频处理能力，进一步降低了语音转文字技术的使用门槛，加剧了与微软、ElevenLabs 等厂商的竞争。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, The Decoder, Rohan Paul (@rohanpaul_ai), The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 AI Ultra 试点开放 7 款第三方智能体接入 Gemini 4</title><link>https://todayforai.com/en/story/story-8b47607d-a0a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8b47607d-a0a</guid>
 <pubDate>Thu, 10 Dec 2026 15:17:33 +0800</pubDate>
@@ -34,6 +26,14 @@
 报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，并首次同时纳入数据中心现场耗水与发电环节间接耗水。数据显示，发电环节耗水远超现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升，冷却方案选择会显著改变水与电的权衡。此外，3 月至 7 月单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总碳/水足迹，承诺自建数据中心将公开实际用水量。
 
 这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 环境成本讨论提供了可核对的基准。其披露的能耗下降趋势也表明，软件优化可在不牺牲性能的前提下显著降低推理环境成本，对行业可持续发展具有参考意义。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
+<pubDate>Thu, 10 Dec 2026 19:13:03 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布第三代图像生成模型 Nano Banana 3，首次实现图层级精准编辑能力。该模型可将图像拆分为独立图层，支持对任意对象进行单独选取、改色、换字体等操作，且不影响画面其他区域，同时新增透明背景、SVG 导出与多轮编辑一致性优化，即日起全球上线 Gemini 应用、谷歌搜索、AI Studio 及 Adobe、Figma 等第三方工具。
+
+综合多源信息，Nano Banana 3 的核心突破在于将专业设计流程中的图层概念引入 AI 图像生成，用户可像使用 Photoshop 一样对生成结果进行非破坏性编辑。模型还借助 Gemini 的通用世界知识提升人物与细节还原准确度，并支持自定义风格构建与跨图复用，显著减少多轮修改后的细节漂移。谷歌未沿用 Gemini 子型号命名，也未确认其是否属于 Gemini 4 家族。
+
+此次发布标志着 AI 图像生成从“一次性生成”迈向“可编辑工作流”，直指专业图像编辑市场。通过接入谷歌搜索、Gemini 应用及 Adobe、Figma 等创作工具，Nano Banana 3 有望大幅降低设计门槛，同时加剧与 Midjourney、DALL-E 等竞品的竞争，推动 AI 创作工具向更精细、更可控的方向演进。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, Google AI Blog, The Verge AI, TechCrunch AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌企业版 Gemini 智能体上线 可调用 OpenAI 与 Anthropic 模型</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
 <pubDate>Thu, 10 Dec 2026 12:36:33 +0800</pubDate>
@@ -75,13 +75,13 @@ Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频
 
 从行业影响看，AlphaFold Kinome 将结构预测从单分子推进到通路与功能层面，拓展了 AI 在分子生物学中的应用边界。对于生命科学研究者而言，这意味着可以更高效地探索细胞信号传导的复杂逻辑；对于产业界，该模型可能加速新药研发中针对激酶通路的靶点验证与机制研究，进一步巩固 DeepMind 在 AI for Science 领域的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
 </item>
-<item><title>Google 发布 Gemini Transcribe 1 语音模型 价格降 36%</title><link>https://todayforai.com/en/story/story-ab006f09-404</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ab006f09-404</guid>
-<pubDate>Fri, 11 Dec 2026 04:55:33 +0800</pubDate>
-<description>&lt;p&gt;Google 正式发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1 两款语音转文字模型，接替 8 月推出的 Gemini 3.5 Transcribe，即日起在 Gemini API 和 AI Studio 开放。录音转写每小时约 0.19 美元、实时转写约 0.38 美元，较上一代分别便宜约 36% 和 29%，单文件时长上限从 1 小时放宽到 8 小时，速度提升约 30%。
+<item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
+<pubDate>Fri, 11 Dec 2026 00:40:59 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 披露，多伦多大学天体物理学博士生 Nolan Koblischke 借助 Claude 模型，在公开的 TESS 望远镜影像数据中定位到一颗此前未被识别的矮行星候选体，其宽度约为冥王星的三分之一。从输入提示到完成候选体筛选，整个过程耗时不到五小时，且 Claude 自主编写了“移位叠加”图像对齐与合并程序，并自行选定银河系北部搜索区域。
 
-第三方评测显示，实时转写错词率 2.6% 在 Artificial Analysis 流式榜单排第 3，录音转写 2.2% 排第 8，落后微软 MAI-Transcribe-2.5 与 ElevenLabs Scribe v3。新模型支持 1000 个自定义词，并可同时开启时间戳与说话人区分；实时转写延迟从 0.40 秒降至 0.33 秒。不过中文准确率仍明显落后英文，普通话每 100 字错约 7 个，英语不到 3 个，中文场景仍需评估。免费层数据会被用于改进 Google 产品。
+该发现随后与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证，凸显了 AI 挖掘公开档案数据的潜力。技术细节上，Claude 将主要算力用于去除星光干扰，并用真实图像中植入的模拟天体验证方法，核心算法借鉴了 MIT 团队的移位叠加技术。此前同类发现依赖 OSSOS、普林斯顿高等研究院和鲁宾天文台等专业巡天团队，而此次仅凭一条提示词和通用大模型即完成端到端流程。
 
-此次发布以降价和长音频处理能力为核心卖点，进一步压低语音转写 API 的调用成本，对开发者而言意味着更长文件、更低成本与更丰富的定制功能。但中文场景的准确率短板和免费层数据使用政策，仍是企业选型时需权衡的因素。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
+这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号), The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
