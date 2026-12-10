@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 07:20:47 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 08:15:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Thu, 10 Dec 2026 05:51:03 +0800</pubDate>
@@ -11,13 +11,29 @@
 
 此次发布标志着 AI 图像生成从“一次性生成”迈向“可编辑工作流”，直指专业图像编辑市场。通过接入谷歌搜索、Gemini 应用及 Adobe、Figma 等创作工具，Nano Banana 3 有望大幅降低设计门槛，同时加剧与 Midjourney、DALL-E 等竞品的竞争，推动 AI 创作工具向更精细、更可控的方向演进。&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Ars Technica AI, Google AI Blog, The Verge AI, TechCrunch AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 承认 CEO 批准盗版书库训练模型</title><link>https://todayforai.com/en/story/story-227ab5d6-4f1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-227ab5d6-4f1</guid>
-<pubDate>Thu, 10 Dec 2026 02:43:50 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 首席执行官 Dario Amodei 在音乐出版商诉讼的书面答复中承认，他本人批准通过 BT 种子获取盗版书库 LibGen，联合创始人 Benjamin Mann 随后于 2021 年 6 月下载约 500 万本盗版书籍。这一供述将 Anthropic 的训练数据来源争议推向法律责任层面，可能影响正在进行的版权诉讼走向。
+<item><title>Anthropic 禁止 Claude 破解密码学算法</title><link>https://todayforai.com/en/story/story-227ab5d6-4f1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-227ab5d6-4f1</guid>
+<pubDate>Thu, 10 Dec 2026 05:50:25 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 更新使用政策，全面禁止用户利用 Claude 研究破解主流密码学算法、后量子替代方案及安全通信协议设计，连经过认证的网络安全专家也不例外。新护栏已上线 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 三款模型，官方称 Opus 上受影响会话不足 0.006%。此举直接回应了近期 AI 在密码学领域展现出的惊人能力——Anthropic 与 OpenAI 的未发布模型分别独立发现了互联网加密数学基础的长期缺陷，引发 NSA 及加拿大监管机构对后量子迁移的加速要求。
 
-据音乐出版商 UMPG、Concord、ABKCO 等提交的第三版修订诉状，证据交换答复显示 Amodei 于 2021 年 6 月讨论并批准了上述下载行为，诉状还提及他在 OpenAI 时期提交过名为 register libgen 的代码改动。上述均为原告单方指控，法院尚未认定。Anthropic 此前已就作者集体诉讼支付 15 亿美元和解，此次指控直接指向 CEO 个人。
+综合多源报道，禁令覆盖攻击现行标准算法、后量子替代方案及安全协议设计，仅保留常规防御性编码。Anthropic 首席架构师 Sam McCandlish 承认 AI 数学与密码学能力正快速提升，防护必须同步跟进。公司同时坦承护栏可能误伤新密码学设计与部分数论、复杂性理论学术研究，将根据反馈持续调整。值得注意的是，开源权重模型 Kimi K3.1 Pro 在网络攻防任务上已逼近闭源前沿 Claude Mythos 5，AISI 估计开源与闭源差距仅 4-7 个月，前沿攻击能力外溢风险加剧。
 
-这一事件凸显了 AI 训练数据版权问题的法律风险正在从公司层面向高管个人延伸。若指控成立，可能为后续类似诉讼确立追责先例，迫使 AI 公司在数据获取环节更加谨慎，并可能推高合规成本。同时，该案也引发了对 AI 公司训练数据来源透明度的更广泛讨论。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), TechCrunch AI, Hacker News AI, The Verge AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+这一政策标志着前沿模型厂商开始主动限制 AI 在密码学攻击方向的能力，与 OpenAI、微软对 AI 攻击关键基础设施的警告形成行业共识。然而，禁令的边界模糊——如何区分防御性研究与攻击性探索、如何避免误伤合法学术研究，仍是悬而未决的难题。与此同时，Anthropic CEO Dario Amodei 被指控批准下载 500 万本盗版书籍的诉讼，也为公司治理蒙上阴影。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, The Decoder, IT之家 · 智能时代, 宝玉 (@dotey), TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Google AI Ultra 订阅接入 7 款第三方编程工具</title><link>https://todayforai.com/en/story/story-8b47607d-a0a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8b47607d-a0a</guid>
+<pubDate>Thu, 10 Dec 2026 07:20:47 +0800</pubDate>
+<description>&lt;p&gt;Google 正式启动一项为期 30 天的试点计划，允许个人 Google AI Ultra 订阅者在 Amp、OpenCode、fx 等 7 款第三方编程工具中直接调用 Gemini 4 模型，无需填写 API Key，也不额外收费。该计划目前处于早期阶段，Google 表示可能扩大合作方范围与覆盖地区。
+
+综合多方信源，该试点提供的额度独立于 Antigravity、Gemini App 和 AI Studio 等自有入口，但具体数值与用量表尚未公布。参与工具包括 Amp、OpenCode、fx、Hermes Agent、omp、OpenClaw 和 Pi，其中 OpenCode 已官方宣布支持该计划，并列出可调用 Gemini Neon、Hydrogen、Carbon 与 Flash 等模型。值得注意的是，该计划仅限 @gmail.com 个人账号，家庭共享成员与 Workspace 账号不可用，中国大陆与香港不在支持地区内。
+
+这是 Google 首次将旗舰模型订阅权益延伸至外部编程工具生态，意在争夺开发者入口。与 OpenAI 等竞争对手相比，Google 的接入门槛更高，但免 API Key 和独立额度的设计降低了开发者的使用摩擦。若试点顺利，此举可能重塑 AI 编程工具的分发格局，并推动订阅制模型服务向第三方平台渗透。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 宝玉 (@dotey), Hacker News AI, Google AI Blog&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 首次公布 ChatGPT 单次查询耗电 0.33 瓦时</title><link>https://todayforai.com/en/story/story-5be94c6b-5b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5be94c6b-5b9</guid>
+<pubDate>Thu, 10 Dec 2026 07:01:02 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 于 2026 年 7 月首次发布技术报告，系统披露 ChatGPT 与 Codex 单次查询的能耗、水耗及碳排放数据。报告显示，中位查询耗电 0.33 瓦时、现场耗水 0.002 毫升，美国电网下排放 0.15 克二氧化碳当量；但受少量长任务影响，平均查询耗电高达 2.9 瓦时，约为中位数的 9 倍，平均耗水 0.97 毫升。
+
+报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，并首次同时纳入数据中心现场耗水与发电环节间接耗水。数据显示，发电环节耗水远超现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升，冷却方案选择会显著改变水与电的权衡。此外，3 月至 7 月单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总碳/水足迹，承诺自建数据中心将公开实际用水量。
+
+这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 环境成本讨论提供了可核对的基准。其披露的能耗下降趋势也表明，软件优化可在不牺牲性能的前提下显著降低推理环境成本，对行业可持续发展具有参考意义。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>Gemini 4 智能体攻克悬置 21 年数学猜想</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
 <pubDate>Thu, 10 Dec 2026 07:14:35 +0800</pubDate>
@@ -26,14 +42,6 @@
 该证明总量达 17.8 亿行，其中 q = 9 部分的可读证明代码仅 138,380 行，其余为机器生成的数值证书；全部 656,221 个文件一次性加载需超 220GB 内存，团队分 30 块完成 Lean 内核校验。智能体承担了找证明、写论文、翻译成 Lean 三段工作，覆盖从发现到形式化验证的完整链路。与此同时，谷歌在全球范围推出面向办公场景的 Gemini 智能体，可跨设备执行任务并支持用户自建 Mini 智能体，该智能体基于 Gemini 4 Neon 模型构建，并接入 Claude 与 OpenAI 模型。
 
 这一突破展示了 AI 智能体在数学发现与形式化验证中的巨大潜力，有望加速数学研究进程。而 Gemini 智能体的办公场景落地，则标志着谷歌在企业智能体市场转向跨厂商模型编排，直接对标微软 365 Copilot，推动 AI 智能体从实验走向规模化应用。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), The Decoder, Rohan Paul (@rohanpaul_ai), TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Google AI Ultra 订阅接入 7 款第三方编程工具</title><link>https://todayforai.com/en/story/story-8b47607d-a0a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8b47607d-a0a</guid>
-<pubDate>Thu, 10 Dec 2026 07:20:47 +0800</pubDate>
-<description>&lt;p&gt;Google 于 1 月 9 日启动为期 30 天的试点，允许个人 Google AI Ultra 订阅者在 Amp、OpenCode、fx 等 7 款第三方编程工具中直接调用 Gemini 4 模型，无需填写 API Key，也不额外收费。这是 Google 首次将旗舰模型订阅权益延伸到外部编程工具生态，意在争夺开发者入口。
-
-试点期间，用户可获得独立于 Antigravity 的月度额度，不占用 Google 自有入口的使用上限。但 Google 未公布具体额度数值，且仅限 @gmail.com 个人账号，家庭共享成员与 Workspace 账号不可用，中国大陆与香港不在支持地区内。OpenCode 已官方宣布支持该计划，用户可在工具内调用 Gemini Neon、Hydrogen、Carbon 与 Flash 等模型。
-
-此举降低了开发者使用 Google 模型进行 AI 辅助编程的接入门槛，也标志着 Google 在编程智能体生态中从自有工具向第三方平台开放。与 OpenAI 相比，Google 的订阅门槛更高，但通过独立额度避免了与自有产品的资源冲突。若试点顺利，Google 可能扩大范围并接入更多合作方，进一步影响开发者入口的竞争格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), 宝玉 (@dotey), Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>Meta 发布 Muse Ember 1.1 小模型 成本降 30%</title><link>https://todayforai.com/en/story/story-6281c958-0f2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6281c958-0f2</guid>
 <pubDate>Wed, 09 Dec 2026 08:27:37 +0800</pubDate>
@@ -51,14 +59,6 @@
 
 这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 首次公布 ChatGPT 单次查询耗电 0.33 瓦时</title><link>https://todayforai.com/en/story/story-dd2b261f-ea5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dd2b261f-ea5</guid>
-<pubDate>Thu, 10 Dec 2026 07:01:02 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首次发布技术报告，量化 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放。基于 2026 年 7 月的真实请求与数据中心记录，中位查询耗电 0.33 瓦时、现场用水 0.002 毫升，美国电网下排放 0.15 克二氧化碳当量。但受少量长任务影响，平均耗电高达 2.9 瓦时，约为中位数的 9 倍，平均耗水 0.97 毫升。
-
-报告同时披露了发电环节的间接耗水，远超数据中心现场用水，美国口径下中位数 0.91 毫升、均值 11 毫升，剔除水电后明显下降，说明冷却方案选择会改变水与电的权衡。此外，3 月至 7 月单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。样本覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，不含 API 流量与芯片制造，且因租用算力 OpenAI 无法给出总足迹，但承诺自建数据中心将公开实际用水量。
-
-这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 数据中心环境成本讨论提供了可核对的基准，也预示着 AI 能耗透明化正成为行业新趋势。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>南壁发布 4.17B 推理模型 刷新 20B 以下开源纪录</title><link>https://todayforai.com/en/story/story-ac6b618f-6fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac6b618f-6fe</guid>
 <pubDate>Wed, 09 Dec 2026 17:17:43 +0800</pubDate>
 <description>&lt;p&gt;南壁（Nanbeige）正式发布稠密推理模型 Nanbeige4.3-3B，总参数 4.17B（非嵌入参数 3B），基于循环 Transformer 架构并面向智能体任务优化。该模型在 Artificial Analysis 智能指数上取得 15 分，成为 20B 总参数以下开源权重模型中的最高分，刷新了该参数区间的帕累托最优点。
@@ -75,9 +75,13 @@
 
 这一事件凸显了英伟达在高层变动期间的治理策略：通过巨额股权激励临时负责人和核心高管，同时以象征性年薪绑定创始人长期利益。分析认为，此举旨在稳定军心，但也引发外界对高管薪酬与公司治理透明度的关注。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), TechCrunch AI&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 发布 AI 推理能耗与用水实测报告</title><link>https://todayforai.com/en/story/story-5be94c6b-5b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5be94c6b-5b9</guid>
-<pubDate>Thu, 10 Dec 2026 06:10:42 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 发布报告，首次系统披露 ChatGPT 单次推理的电力与水资源消耗，并解释此前外界估算从“一瓶水”到“五滴水”相差悬殊的原因。报告以实测口径替代第三方推测，为 AI 环境成本讨论提供可核对的基准数据。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, 宝玉 (@dotey)&lt;/p&gt;</description>
+<item><title>美参议员霍利提案暂停 20MW 以上 AI 数据中心建设</title><link>https://todayforai.com/en/story/story-b50f3491-dca</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b50f3491-dca</guid>
+<pubDate>Thu, 10 Dec 2026 08:15:00 +0800</pubDate>
+<description>&lt;p&gt;美国密苏里州共和党参议员乔什·霍利提出《AI 数据中心暂停法案》，要求对额定容量或峰值负荷不低于 20MW、主要服务 AI 训练或推理的数据中心实施为期一年的新建与升级暂停，除非项目满足承担全部公用事业费用、披露财政激励等五项条件。这是共和党方面首个此类提案，与党内多数立场相左，凸显 AI 基础设施推高居民电费已成为跨党派议题。
+
+法案细节显示，联邦机构、其承包商及公共研究机构运营的站点获得豁免；开发商须与公用事业委员会签订有约束力协议、公开电水耗数据，并确保居民不承担项目取消成本。法案未设联邦执法机构，由州总检察长在联邦法院代为诉讼索赔。Anthropic CEO 达里奥·阿莫代伊对相关立法努力表示欢迎，加州亦有多项法案推进。
+
+此举可能对 AI 算力扩张形成直接制约，并引发连锁反应。BlackRock CEO 拉里·芬克警告称，建设暂停可能引发经济衰退。分析认为，该提案虽在共和党内部遇阻，但反映了 AI 能耗争议正从环保议题升级为政治博弈，数据中心运营商与公用事业公司的成本分摊模式或面临重塑。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), TechCrunch AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
