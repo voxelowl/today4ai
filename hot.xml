@@ -33,7 +33,7 @@
 
 综合 Arena 与 Artificial Analysis 数据，Muse Ember 1.1 在 Agent Arena 真实用户任务评测中以 1125 分位列第 27，单任务中位成本 0.03 美元，为前 30 名中最低，比 Claude Haiku 5.5 便宜 84%、比 GPT-6 Luna 便宜 73%。其智能指数从 36 升至 41，编码智能体指数达 46 分，反超旗舰 Muse Wonder 的 44 分。API 定价为每百万输入 0.07 美元、输出 0.35 美元，256K 上下文的每 token 开销约等于前代 48K 水平，长上下文溢价被取消。不过，知识类评测仍是短板，AA-Omniscience 准确率仅 25%，幻觉率由 17.4% 升至 24.2%。
 
-该模型已上线 Muse Code、Meta Model API 与 OpenCode，12 月 15 日前免费开放。其以极低成本重塑了性价比帕累托前沿，对日常商业任务与智能体编码场景形成直接冲击，但绝对排名仍处中游，知识短板与幻觉风险需持续关注。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), OpenCode (@opencode), Arena.ai (@arena), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+该模型已上线 Muse Code、Meta Model API 与 OpenCode，12 月 15 日前免费开放。其以极低成本重塑了性价比帕累托前沿，对日常商业任务与智能体编码场景形成直接冲击，但绝对排名仍处中游，知识短板与幻觉风险需持续关注。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), OpenCode (@opencode), Arena.ai (@arena), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
 <pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
@@ -51,6 +51,14 @@
 
 这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 数据中心环境成本讨论提供了可核对的基准，也预示着 AI 能耗透明化正成为行业新趋势。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Google AI Ultra 订阅接入多款第三方编程智能体</title><link>https://todayforai.com/en/story/story-8b47607d-a0a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8b47607d-a0a</guid>
+<pubDate>Thu, 10 Dec 2026 06:39:30 +0800</pubDate>
+<description>&lt;p&gt;Google 正式启动试点，允许 AI Ultra 订阅用户在 Amp、OpenCode、Pi 等第三方编程智能体中直接调用 Gemini 4 模型，并获得独立于 Google Antigravity 的月度额度。这是 Google 首次将旗舰模型订阅权益延伸至外部编程工具生态，标志着其从封闭的模型服务向开放开发者入口的战略转变。
+
+综合多方信源，该试点覆盖 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等多款工具，用户可在其中调用 Gemini 4 及 Gemini Neon、Hydrogen、Carbon、Flash 等模型。独立额度设计不占用 Antigravity 的使用上限，降低了开发者接入门槛。Google 表示可能扩大试点范围并接入更多合作方，而 OpenCode 已官方宣布支持该计划，验证了生态合作的初步落地。
+
+此举对 AI 编程赛道影响深远：一方面，Google 通过订阅权益绑定第三方工具，直接与 GitHub Copilot、Cursor 等竞品争夺开发者入口；另一方面，开放旗舰模型至外部生态有助于提升 Gemini 在编程场景的渗透率，并可能推动订阅制成为 AI 模型商业化的主流模式。开发者将获得更灵活的模型选择，而工具厂商则需在模型集成与自身差异化之间寻找平衡。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;OpenCode (@opencode), Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>南壁发布 4.17B 推理模型 刷新 20B 以下开源纪录</title><link>https://todayforai.com/en/story/story-ac6b618f-6fe</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac6b618f-6fe</guid>
 <pubDate>Wed, 09 Dec 2026 17:17:43 +0800</pubDate>
 <description>&lt;p&gt;南壁（Nanbeige）正式发布稠密推理模型 Nanbeige4.3-3B，总参数 4.17B（非嵌入参数 3B），基于循环 Transformer 架构并面向智能体任务优化。该模型在 Artificial Analysis 智能指数上取得 15 分，成为 20B 总参数以下开源权重模型中的最高分，刷新了该参数区间的帕累托最优点。
@@ -58,14 +66,6 @@
 多源交叉验证显示，其 15 分明显领先 MiniCPM5-15B-A2.5B 的 11 分与 K2 Horizon 3.7B 的 8 分。在知识评测 AA-Omniscience 上，该模型净分为 -3，优于 Qwen3.8 27B 的 -6，准确率更高且幻觉率更低。不过代价同样突出：单任务输出 token 消耗高达 121k，显著高于同级小模型，推理成本偏高。模型仅支持文本输入输出。
 
 这一结果表明，小参数稠密模型通过架构创新仍可在智能体任务上逼近更大模型的表现，为端侧与低成本部署场景提供了新选项。但高 token 消耗意味着实际调用成本未必占优，开发者需在能力与开销之间权衡。对开源权重生态而言，20B 以下区间的竞争将进一步围绕“单位参数智能密度”展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 联合披露 AI 发现加密算法数学弱点</title><link>https://todayforai.com/en/story/story-ef2f6dfc-3b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ef2f6dfc-3b9</guid>
-<pubDate>Wed, 09 Dec 2026 11:12:15 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 与 Anthropic 罕见发布联合声明，确认各自研究人员在测试尚未发布的前沿模型时，独立发现现行互联网加密算法所依赖的底层数学存在长期弱点。两家公司已第一时间向美国政府报告，并配合协调披露节奏。声明强调，这些弱点一直存在，并非新攻击，不影响 NIST 后量子标准，对公众也不构成即时威胁。
-
-据多方交叉验证，NSA 于 12 月 2 日发布公告，要求国家安全系统立即加速向后量子密码迁移，并确认 OpenAI 与 Anthropic 正是公告所指的“前沿 SI 公司”。两家实验室已将自身系统迁移至后量子标准的计划从数年后提前至 2027 年上半年，关键系统更早切换。具体受影响算法未公开，但据安全专家 Schneier 引述可靠信源，ECC P-256 已被攻破，RSA-2048 未受影响。两家公司同时收紧了对最强模型的访问与安全防护，防止其被用于开发针对现有密码体系的新攻击。
-
-事件引发市场剧烈反应：网络安全与量子计算板块全线大涨，Cloudflare、CrowdStrike、Palo Alto Networks 单日涨幅均超 13%；比特币同期下跌超 10%。八大科技巨头苹果、谷歌、微软等罕见联署声明，呼吁升级加密体系。舆论将比特币异动与 AI 密码学突破混为一谈属技术误读，但 AI 将安全周期从百年压缩至二十年的警示值得重视。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Hacker News AI, TechCrunch AI, Simon Willison 博客, Anthropic AI (@AnthropicAI), 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌研究称 13 台量子计算机 21 秒可破解比特币私钥</title><link>https://todayforai.com/en/story/story-5303ac5b-61c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5303ac5b-61c</guid>
 <pubDate>Thu, 10 Dec 2026 05:04:49 +0800</pubDate>
