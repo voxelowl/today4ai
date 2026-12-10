@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 01:47:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 02:25:32 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Altman Says OpenAI Staff Shifted From Resisting AI to Managing Agent Teams</title><link>https://x.com/rohanpaul_ai/status/2131092970430681334</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131092970430681334</guid>
+<pubDate>Fri, 11 Dec 2026 02:25:32 +0800</pubDate>
+<description>&lt;p&gt;Sam Altman said that when OpenAI deployed AI to take over parts of employees&amp;#x27; jobs internally, staff initially resisted with anxiety and a sense of loss, then adapted quickly, handing disliked work to teams of agents and operating at a more strategic, creative level. The remarks offer a firsthand view of how human-agent division of labor evolves inside a large AI company.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Altman 称 OpenAI 员工从抵触 AI 转向管理智能体团队&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI CEO 首次具体描述内部智能体接管岗位后的员工心态与角色迁移路径，对关注智能体落地与组织变革的读者有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2131092970430681334">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>OpenAI</category>
+<category>人机协作</category>
+</item>
+<item><title>Google Launches Two Speech-to-Text Models Handling 8-Hour Audio</title><link>https://x.com/rohanpaul_ai/status/2131089990159655192</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131089990159655192</guid>
+<pubDate>Fri, 11 Dec 2026 02:13:42 +0800</pubDate>
+<description>&lt;p&gt;Google released two speech-to-text models: Gemini Transcribe Live 1 for real-time voice agents and phone calls, and Gemini Transcribe 1 for recordings up to 8 hours with word-level timestamps. Both let developers supply up to 1,000 custom terms for niche jargon, and Live 1 ranks first on Voice Arena for streaming. The previous version capped requests at 1 hour, or 30 minutes with timestamps enabled.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布两款语音转文字模型，单次可处理 8 小时音频&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将语音转写能力拆分为实时与长音频两条产品线，8 小时上限与自定义术语支持直接影响语音智能体与转写类应用的工程选型。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 74/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2131089990159655192">Rohan Paul (@rohanpaul_ai)</source>
+<category>语音转写</category>
+<category>谷歌</category>
+<category>Gemini</category>
+<category>语音智能体</category>
+</item>
+<item><title>GMI Cloud Launches Dedicated Inference on Private NVIDIA GPUs</title><link>https://x.com/rohanpaul_ai/status/2131088882834047431</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131088882834047431</guid>
+<pubDate>Fri, 11 Dec 2026 02:09:18 +0800</pubDate>
+<description>&lt;p&gt;GMI Cloud launched Dedicated Inference, giving enterprises private NVIDIA GPU capacity to run open models such as DeepSeek-V4.1-Flash-1017, eliminating cold starts, jitter and 529 errors caused by other tenants&amp;#x27; traffic on shared endpoints. The service runs in APAC or the US with serving software tuned to a single model, ensuring the first request of the day gets the same hardware as the thousandth.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GMI Cloud 推出独占推理 独享 NVIDIA GPU 跑开源模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是面向企业的独占推理托管服务发布，切中共享端点延迟不可控的真实痛点，但缺乏具体性能数据与定价细节。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 38/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2131088882834047431">Rohan Paul (@rohanpaul_ai)</source>
+<category>推理服务</category>
+<category>GPU 算力</category>
+<category>GMI Cloud</category>
+<category>开源模型</category>
+</item>
 <item><title>WarpBuild Launches Persistent Runners to Speed Up CI Builds</title><link>https://x.com/rohanpaul_ai/status/2131083442930717006</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131083442930717006</guid>
 <pubDate>Fri, 11 Dec 2026 01:47:41 +0800</pubDate>
 <description>&lt;p&gt;WarpBuild launched Persistent Runners for macOS and Linux, keeping the same cloud host and full disk state between jobs so each code push only redoes the changed work. The company reports builds after a code change run 1.6x to 4.8x faster than GitHub-hosted runners, cutting CI time and bills by 50% with a one-line change, aimed at coding agents that push far more often than humans.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;WarpBuild 推出持久化 Runner 让 CI 构建提速 4.8 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;CI 基础设施针对智能体高频推送做出实质优化，并给出可核对的加速区间与成本降幅。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · tools · signal 58/100&lt;/p&gt;</description>
@@ -55,6 +81,69 @@
 <category>Anthropic</category>
 <category>英伟达</category>
 <category>AI 治理</category>
+</item>
+<item><title>Amazon SageMaker AI Optimizer Adds Agent-Guided Data Preparation</title><link>https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</guid>
+<pubDate>Fri, 11 Dec 2026 01:09:29 +0800</pubDate>
+<description>&lt;p&gt;Amazon introduced the SageMaker AI optimizer, an agent-guided experience that turns a use case into evaluation criteria and links data preparation, evaluation, model customization, deployment and monitoring into one workflow. The post focuses on data preparation, the bottleneck teams hit when building high-quality fine-tuning datasets, and notes it works in SageMaker Studio or coding agents such as Claude, Codex and Kiro.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊 SageMaker AI 优化器上线数据准备智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是云厂商把智能体嵌入 MLOps 全流程的实质产品更新，对关注大模型微调与数据工程的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/">AWS Machine Learning Blog</source>
+<category>SageMaker</category>
+<category>数据准备</category>
+<category>智能体</category>
+<category>模型微调</category>
+<category>AWS</category>
+</item>
+<item><title>Hyland and AWS Enforce AI Agent Approvals with AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</guid>
+<pubDate>Fri, 11 Dec 2026 01:02:23 +0800</pubDate>
+<description>&lt;p&gt;Hyland and AWS designed and tested a prototype on Amazon Bedrock AgentCore that turns agent approval from a paper process into runtime enforcement. AgentCore Gateway places interceptor checkpoints in the agent&amp;#x27;s call path to verify approval status, permitted resource reach, and whether approval still holds after the agent changes. The pattern offers a reusable governance model for enterprise agent deployments that need auditability.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hyland 与 AWS 用 AgentCore 实现智能体审批强制执行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;企业级智能体治理是落地关键痛点，该文给出了基于 AgentCore Gateway 拦截器的具体强制执行方案，具备工程参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体治理</category>
+<category>Amazon Bedrock</category>
+<category>AWS</category>
+<category>企业合规</category>
+</item>
+<item><title>Google SynthID Detector Adds C2PA Credential Checks</title><link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</guid>
+<pubDate>Fri, 11 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google has updated SynthID Detector so uploaded images, video and audio are checked for both imperceptible SynthID watermarks and C2PA Content Credentials, spanning Google and partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen. Google Cloud also made its image-focused Verify AI API generally available, combining C2PA credentials with broader AI image detection in one API.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SynthID 检测器新增 C2PA 凭证识别&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 内容溯源与检测能力进入统一接口，对关注生成内容治理的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Google AI Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google AI Blog</source>
+<category>内容溯源</category>
+<category>水印检测</category>
+<category>Google Cloud</category>
+<category>C2PA</category>
+</item>
+<item><title>Google Playground Expands to 30 More Countries with 40 Languages</title><link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
+<pubDate>Fri, 11 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google is expanding Playground, its no-code AI game creation platform, from the U.S. to more than 30 countries including India, Canada and Argentina, with support for over 40 languages. Users can generate games by describing them in natural language, then share via link, compete on leaderboards or publish to the community, all in the browser.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google Playground 扩展至 30 多国并支持 40 种语言&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Google 无代码 AI 游戏创作平台的国际化扩张，属于产品落地进展，但缺乏技术细节与实质参数。&lt;/p&gt;&lt;p&gt;Google AI Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/">Google AI Blog</source>
+<category>Google</category>
+<category>AI 游戏</category>
+<category>无代码</category>
+<category>产品发布</category>
+</item>
+<item><title>Google Search Live Adds Real-Time Visual Responses via Gemini 4 Live</title><link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link><guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</guid>
+<pubDate>Fri, 11 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google has added on-screen visual responses to Search Live, powered by its new Gemini 4 Live model. While users talk, key details such as step-by-step instructions, comparisons and local store lists appear in real time alongside web links. The feature is rolling out in all supported AI Mode locations and languages on Android and iOS.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌搜索 Live 接入 Gemini 4 Live 支持实时视觉回答&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将新模型 Gemini 4 Live 直接落地到搜索语音交互，是 AI 搜索产品形态的一次实质升级。&lt;/p&gt;&lt;p&gt;Google AI Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google AI Blog</source>
+<category>AI 搜索</category>
+<category>多模态</category>
+<category>谷歌</category>
+<category>Gemini</category>
+</item>
+<item><title>GUESS Builds Shoppable Outfit Assistant on Amazon Bedrock</title><link>https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/</guid>
+<pubDate>Fri, 11 Dec 2026 00:52:43 +0800</pubDate>
+<description>&lt;p&gt;GUESS built a virtual styling assistant on Amazon Bedrock that parses natural-language requests like \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GUESS 用 Amazon Bedrock 打造可购穿搭助手&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了零售场景中 LLM 驱动的检索与组合式推荐架构，对做电商 Agent 落地有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/">AWS Machine Learning Blog</source>
+<category>Amazon Bedrock</category>
+<category>电商推荐</category>
+<category>检索增强</category>
+<category>GUESS</category>
+</item>
+<item><title>Cekura Launches CK-EQ Benchmark for Voice AI Emotional Intelligence</title><link>https://news.ycombinator.com/item?id=50840628</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50840628</guid>
+<pubDate>Fri, 11 Dec 2026 00:47:56 +0800</pubDate>
+<description>&lt;p&gt;Voice AI evaluation firm Cekura has added CK-EQ, an emotional intelligence benchmark, to its voice benchmark platform. It tests seven leading speech agents in high-stress scenarios with real callers rather than simulations, and human annotators score the conversations against a rubric. The benchmark complements its existing task-completion benchmark CK-Task, aiming to answer the selection question enterprises care about most: which voice model sounds and behaves more human.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cekura 推出语音 AI 情绪智能基准 CK-EQ&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为语音智能体选型提供了可复用的情绪智能评测维度，且采用真实通话录音而非合成数据，对关注语音 AI 落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=50840628">Hacker News AI</source>
+<category>语音 AI</category>
+<category>基准评测</category>
+<category>智能体</category>
 </item>
 <item><title>Claude Helps Researcher Spot Dwarf Planet Candidate in Public Data</title><link>https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/</link><guid isPermaLink="true">https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/</guid>
 <pubDate>Fri, 11 Dec 2026 00:40:59 +0800</pubDate>
@@ -136,27 +225,27 @@
 <category>英伟达</category>
 <category>融资</category>
 </item>
-<item><title>Amazon Plans Alexa-Powered Mobile Devices Starting in 2027</title><link>https://www.ithome.com/1/040/179.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/179.htm</guid>
+<item><title>亚马逊计划 2027 年推出 Alexa 驱动移动设备</title><link>https://www.ithome.com/1/040/179.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/179.htm</guid>
 <pubDate>Thu, 10 Dec 2026 22:56:05 +0800</pubDate>
-<description>&lt;p&gt;Amazon&amp;#x27;s devices and Alexa chief Panos Panay told Bloomberg the company plans to launch a range of Alexa+-powered portable mobile devices starting in 2027, bringing AI reasoning and task execution to mobile hardware. He expects Alexa to gain proactive demand-prediction capabilities between 2027 and 2029, with new smart glasses also possible. The plan marks Amazon&amp;#x27;s renewed push into mobile hardware after the Fire Phone failure, though product forms, specs and timelines remain undisclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊计划 2027 年推出 Alexa 驱动移动设备&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊高层首次明确 Alexa 驱动移动硬件的路线图，是观察 AI 助手向端侧硬件延伸的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 52/100&lt;/p&gt;</description>
+<description>&lt;p&gt;亚马逊设备与 Alexa 部门负责人 Panos Panay 向彭博社透露，公司计划自 2027 年起推出多款由 Alexa+ 驱动的便携式移动硬件，把 AI 推理与任务执行能力带到移动端。他预计 2027 至 2029 年间 Alexa 将逐步具备主动预测需求的能力，并可能推出新款智能眼镜。这是亚马逊在 Fire Phone 失败后再次进军移动硬件的重要信号，但具体产品形态、参数与时间表尚未公布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊高层首次明确 Alexa 驱动移动硬件的路线图，是观察 AI 助手向端侧硬件延伸的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 52/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/179.htm">IT之家 · 智能时代</source>
 <category>亚马逊</category>
 <category>Alexa</category>
 <category>智能硬件</category>
 <category>AI 助手</category>
 </item>
-<item><title>DeepMind Unveils AlphaFold Kinome to Predict Kinase Signaling Networks</title><link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link><guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+<item><title>AlphaFold Kinome 发布 预测激酶信号网络</title><link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link><guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
 <pubDate>Thu, 10 Dec 2026 22:04:16 +0800</pubDate>
-<description>&lt;p&gt;DeepMind introduced AlphaFold Kinome, a molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to coordinate cellular signaling networks. The model extends structure prediction from single proteins to pathway-level signaling, offering a new route to understanding disease mechanisms and marking a step from structure toward function and network modeling in the AlphaFold line.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AlphaFold Kinome 发布 预测激酶信号网络&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AlphaFold 系列首次把预测能力从单蛋白结构推进到激酶信号网络层面，对 AI for Science 读者具有高信息增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;DeepMind 发布 AlphaFold Kinome，这是基于 AlphaFold 3 构建的分子生物学模型，可预测激酶如何通过磷酸化开关蛋白，从而揭示细胞信号传递网络。该模型把结构预测从单一蛋白扩展到信号通路层面，有望加深对疾病机制的理解，是 AlphaFold 系列从结构走向功能与网络建模的重要一步。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AlphaFold 系列首次把预测能力从单蛋白结构推进到激酶信号网络层面，对 AI for Science 读者具有高信息增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Hacker News AI</source>
 <category>大模型</category>
 <category>AI for Science</category>
 <category>AlphaFold</category>
 <category>DeepMind</category>
 </item>
-<item><title>Decision Models for Agent Security: Gemini Leads as Clef Doubles Cost</title><link>https://latent.space/p/decision-models-security/</link><guid isPermaLink="true">https://latent.space/p/decision-models-security/</guid>
+<item><title>安全决策模型评测 Gemini 领先 Clef 成本翻倍</title><link>https://latent.space/p/decision-models-security/</link><guid isPermaLink="true">https://latent.space/p/decision-models-security/</guid>
 <pubDate>Thu, 10 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;A comparative study of decision models guarding agent tool calls finds Gemini leading overall, while Clef matches it on determinism against hard attacks at roughly 2.5x the cost. Swapping LLM judges for lightweight decision models cuts latency and spend, but probability shifts can flip decisions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;安全决策模型评测 Gemini 领先 Clef 成本翻倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次系统对比 Gemini、Clef、Jev 等安全决策模型在智能体工具调用防护中的表现与成本，对构建 Agent 安全护栏有直接参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一项针对智能体工具调用安全防护的对比研究显示，Gemini 在决策模型评测中整体领先，Clef 在强攻击场景下的确定性可与之匹敌，但成本高出约 2.5 倍。研究指出，用轻量决策模型替代 LLM 裁判可显著降低延迟与开销，但需警惕概率漂移导致决策翻转。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次系统对比 Gemini、Clef、Jev 等安全决策模型在智能体工具调用防护中的表现与成本，对构建 Agent 安全护栏有直接参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/decision-models-security/">Latent Space</source>
 <category>智能体安全</category>
 <category>决策模型</category>
@@ -164,104 +253,14 @@
 <category>Clef</category>
 <category>工具调用</category>
 </item>
-<item><title>Google&#x27;s Android XR Glasses Tested for a Week</title><link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link><guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+<item><title>谷歌 Android XR 眼镜上手一周实测</title><link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link><guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
 <pubDate>Thu, 10 Dec 2026 22:00:00 +0800</pubDate>
-<description>&lt;p&gt;A reporter spent a week wearing Google&amp;#x27;s first-generation Android XR smart glasses, built with Samsung, Warby Parker and Gentle Monster, testing Gemini voice assistance, a 12MP camera and navigation. The frames look stylish and integrate well with Google&amp;#x27;s apps, but Gemini frequently interrupted and gave wrong or late directions, showing the product still needs polish.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Android XR 眼镜上手一周实测&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首代 Android XR 眼镜的真实一周使用体验，揭示 Gemini 在可穿戴场景的能力与短板。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;记者佩戴谷歌与三星、Warby Parker 及 Gentle Monster 合作推出的首代 Android XR 智能眼镜一周，实测 Gemini 语音助手、12MP 摄像头与导航体验。结论是外观时尚、生态整合顺畅，但 Gemini 频繁插话、导航指路出错，产品成熟度仍待打磨。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首代 Android XR 眼镜的真实一周使用体验，揭示 Gemini 在可穿戴场景的能力与短板。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on">The Verge AI</source>
 <category>智能眼镜</category>
 <category>Android XR</category>
 <category>Gemini</category>
 <category>可穿戴设备</category>
-</item>
-<item><title>Longsys Deploys 30B-MoE Model Fully on Smartphones</title><link>https://www.ithome.com/1/040/145.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/145.htm</guid>
-<pubDate>Thu, 10 Dec 2026 21:19:32 +0800</pubDate>
-<description>&lt;p&gt;Longsys has adapted its end-side AI storage solution with major chipmakers including AMD and Qualcomm, enabling full deployment of a 30B-MoE model on smartphones. Tests on AI PC platforms show the architecture boosts model scale by about 3.2x and memory efficiency by roughly 200%, alongside new products such as AIDIMM and AILPBGA.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;江波龙实现 30B-MoE 模型手机端完整部署&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧大模型部署受限于存储与内存，江波龙给出可落地的存储架构方案并披露具体倍数指标，对关注端侧 AI 基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/145.htm">IT之家 · IT业界</source>
-<category>端侧 AI</category>
-<category>存储</category>
-<category>混合专家</category>
-<category>江波龙</category>
-</item>
-<item><title>Conduct Raises $100M at $1.35B Valuation for AI Code Modernization</title><link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
-<pubDate>Thu, 10 Dec 2026 21:00:00 +0800</pubDate>
-<description>&lt;p&gt;Conduct, founded by three former Palantir executives, has raised $100 million led by Iconiq at a $1.35 billion valuation, a 4.5x jump from its $300 million post-money mark six months ago. Rather than speeding up code writing, the startup targets legacy enterprise software, helping large companies determine what needs to change in decades-old systems, with annual contracts often worth millions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Conduct 融资 1 亿美元 估值达 13.5 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大额融资叠加差异化定位，反映 AI 编程赛道从“写代码”向“理解与改造遗留系统”延伸的产业趋势。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 74/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">TechCrunch AI</source>
-<category>AI 编程</category>
-<category>企业软件</category>
-<category>融资</category>
-<category>遗留系统</category>
-</item>
-<item><title>Qwen-SVG Unifies Vision Language and Audio Generation in Code</title><link>https://github.com/QwenLM/Qwen-SVG</link><guid isPermaLink="true">https://github.com/QwenLM/Qwen-SVG</guid>
-<pubDate>Thu, 10 Dec 2026 20:50:21 +0800</pubDate>
-<description>&lt;p&gt;Alibaba&amp;#x27;s Qwen team proposes Qwen-SVG, which generates vision, language and audio from a shared representation written entirely in code: images and videos use SVG path, linearGradient and animateTransform for shapes, light and motion, text uses text and path for multilingual glyphs, and audio uses cosine and band tags to store quantized cosine coefficients and noise. The approach aims to close the cross-modal semantic gap with an explicit, unified and interpretable representation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Qwen-SVG 用代码统一生成视觉语言音频&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以代码作为跨模态统一表示是少见且具解释性的技术路线，对多模态大模型研究有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://github.com/QwenLM/Qwen-SVG">Hacker News AI</source>
-<category>多模态</category>
-<category>Qwen</category>
-<category>代码表示</category>
-<category>SVG</category>
-</item>
-<item><title>Swiss Startup Turns 50,000 Neural Networks into Training Data</title><link>https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/</link><guid isPermaLink="true">https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/</guid>
-<pubDate>Thu, 10 Dec 2026 20:46:43 +0800</pubDate>
-<description>&lt;p&gt;Swiss startup Weight Space Labs proposes using 50,000 independently trained small neural networks as a data source to train a single AI model, bypassing reliance on large-scale human annotation or web corpora. The approach generates structured training signals from the weight space itself rather than extracting them from text. If validated, it could open a new path for synthetic data and model distillation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;瑞士初创用 5 万个神经网络生成训练数据&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;报道展示了一种以模型权重空间替代文本语料生成训练数据的新方法，对合成数据与训练范式研究有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/">The Decoder</source>
-<category>合成数据</category>
-<category>训练范式</category>
-<category>模型蒸馏</category>
-<category>瑞士初创</category>
-</item>
-<item><title>Kimi 将发首款 Flash 模型 支持国产芯片推理</title><link>https://www.ithome.com/1/040/134.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/134.htm</guid>
-<pubDate>Thu, 10 Dec 2026 20:39:53 +0800</pubDate>
-<description>&lt;p&gt;据晚点 LatePost 报道，月之暗面近期将发布首款 Flash 模型，已有体验版，且支持国产芯片推理。该模型定位为更快更便宜的小参数版本，目标是在保留 K3 能力的同时对标 DeepSeek 同类模型的性价比。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产芯片推理与降本路线是当前大模型竞争的关键变量，该消息具备实质行业增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/134.htm">IT之家 · 智能时代</source>
-<category>月之暗面</category>
-<category>Kimi</category>
-<category>Flash 模型</category>
-<category>国产芯片</category>
-<category>推理成本</category>
-</item>
-<item><title>orjson 曝未修复高危漏洞 日下载量达 800 万</title><link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link><guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-<pubDate>Thu, 10 Dec 2026 20:32:16 +0800</pubDate>
-<description>&lt;p&gt;Trail of Bits 与 OpenAI 独立发现 Python JSON 库 orjson 存在未修复的高危漏洞，序列化不可信数据时可导致任意代码执行，解析时也可被篡改读取结果。该库每日下载约 800 万次，直接依赖约 3000 个包、间接依赖约 1.7 万个包，维护者经多方联系仍未修复，且已发布两个未包含修复的新版本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及广泛使用的关键基础库未修复的代码执行漏洞，影响面覆盖数万依赖包，对开源供应链安全具有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 78/100&lt;/p&gt;</description>
-<source url="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">Hacker News AI</source>
-<category>开源安全</category>
-<category>供应链风险</category>
-<category>漏洞披露</category>
-<category>Python</category>
-</item>
-<item><title>黑森林实验室收购 Mimic 进军机器人</title><link>https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/</link><guid isPermaLink="true">https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/</guid>
-<pubDate>Thu, 10 Dec 2026 19:58:48 +0800</pubDate>
-<description>&lt;p&gt;以 FLUX 图像与视频模型闻名的 Black Forest Labs 宣布收购苏黎世机器人初创公司 mimic robotics，并成立机器人部门，计划自研硬件、在工厂部署完整机器人系统。超过 60 名来自 ETH Zurich、Google DeepMind 和特斯拉 Optimus 项目的专家将加入，双方此前合作的 FLUX-mimic 模型已用于奥迪测试部署，并在英伟达 RoboLab 实时模型榜单排名第一。公司还将以开放权重、API 和企业闭源产品三种形式发布面向机器人控制的 FLUX 模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名生成式视觉模型公司通过收购切入具身智能全栈，团队与落地进展具体，是 AI 与机器人融合的重要产业信号。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/">The Decoder</source>
-<category>具身智能</category>
-<category>机器人</category>
-<category>收购</category>
-<category>Black Forest Labs</category>
-</item>
-<item><title>小米 AI 眼镜 Pro 发布 售价 2799 元支持 4K 录制</title><link>https://www.ithome.com/1/040/115.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/115.htm</guid>
-<pubDate>Thu, 10 Dec 2026 19:52:49 +0800</pubDate>
-<description>&lt;p&gt;小米在发布会上推出 AI 眼镜 Pro，定位第一人称 Vlog 相机与随身 AI 入口，售价 2799 元、首发国补价 2379.15 元。硬件升级为 1/2.76 英寸大底传感器，进光量提升 69%，支持 4K 全场景录制、AI 自适应防抖与眼动追踪、AI 翻译等功能。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;小米发布带 4K 影像与 AI 交互的智能眼镜新品，是 AI 硬件落地形态的一次具体产品迭代。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/115.htm">IT之家 · 智能时代</source>
-<category>AI 硬件</category>
-<category>智能眼镜</category>
-<category>小米</category>
-</item>
-<item><title>苹果要求 CA 于 2027 年 3 月前弃用 P-256 密钥</title><link>https://www.ithome.com/1/040/114.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/114.htm</guid>
-<pubDate>Thu, 10 Dec 2026 19:48:09 +0800</pubDate>
-<description>&lt;p&gt;苹果更新根证书计划政策，要求证书颁发机构停止签发 ECDSA P-256 密钥证书，并从 2027 年 3 月 15 日起在 iPhone 和 Mac 上屏蔽相关 CA 证书。此举背景是 NSA 警告 AI 数学突破可能威胁现有加密体系，以及九家科技巨头联合承诺加速向后量子密码过渡。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;苹果以明确时间表推动 CA 弃用 P-256，叠加 NSA 对 AI 破解加密的警告，是密码学与 AI 安全交叉领域的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/114.htm">IT之家 · IT业界</source>
-<category>密码学</category>
-<category>苹果</category>
-<category>后量子密码</category>
-<category>AI 安全</category>
-</item>
-<item><title>英伟达组建 30 年情报老兵领衔内部情报团队</title><link>https://www.ithome.com/1/040/113.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/113.htm</guid>
-<pubDate>Thu, 10 Dec 2026 19:44:41 +0800</pubDate>
-<description>&lt;p&gt;英伟达正组建名为 GINS 的全球情报与国家安全团队，成员具备政府情报背景，负责评估产品、服务与客户的国家安全风险，并试图在调查记者发稿前提前发现并拦截敏感线索。该团队由一名拥有 30 年情报界经验的资深人士领导，目前正梳理与 Megaspeed 前高管黄乐关联的实体。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部算力公司首次公开设立情报团队以应对媒体与国安审查，折射 AI 芯片供应链合规压力升级。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/113.htm">IT之家 · IT业界</source>
-<category>英伟达</category>
-<category>国家安全</category>
-<category>供应链合规</category>
-<category>AI 芯片</category>
 </item>
 </channel>
 </rss>
