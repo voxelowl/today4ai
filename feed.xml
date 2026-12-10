@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 17:45:07 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 18:04:07 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>ClickHouse Managed Postgres Adds Single-Standby Sync Replication</title><link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link><guid isPermaLink="true">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
+<pubDate>Thu, 10 Dec 2026 18:04:07 +0800</pubDate>
+<description>&lt;p&gt;ClickHouse Managed Postgres has opened public beta for single-standby synchronous high availability, using a lightweight WalListener component to fsync WAL before commit instead of a second full standby. ClickHouse says this delivers zero-data-loss cross-AZ guarantees at lower cost and capacity without slowing NVMe-backed Postgres.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ClickHouse 托管 Postgres 推出单备库同步复制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Postgres 高可用成本痛点的具体架构方案，给出了可验证的组件设计与资源占用细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x">Hacker News AI</source>
+<category>Postgres</category>
+<category>高可用</category>
+<category>ClickHouse</category>
+<category>数据库</category>
+</item>
 <item><title>Open Source CMS Hatamoto Secures $300K Without VC Funding</title><link>https://hatamoto.dev/post/funding-hatamoto-300k-no-vc</link><guid isPermaLink="true">https://hatamoto.dev/post/funding-hatamoto-300k-no-vc</guid>
 <pubDate>Thu, 10 Dec 2026 17:45:07 +0800</pubDate>
 <description>&lt;p&gt;A developer has committed $300K of personal and friends-and-family money to Hatamoto, an open source CMS written in Go, explicitly rejecting VC funding to keep its Apache-2.0 licence intact. Positioned as a WordPress alternative, the project remains largely a solo effort with no technical architecture or benchmark details disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源 CMS 项目 Hatamoto 获 30 万美元自筹资金&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源 CMS 获自筹资金并坚持 Apache-2.0 许可，对关注开源商业化路径的读者有一定参考价值，但缺乏技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
@@ -29,6 +38,14 @@
 <category>对齐研究</category>
 <category>Anthropic</category>
 <category>预训练</category>
+</item>
+<item><title>Ask HN: Where Is the AI Productivity Boom?</title><link>https://news.ycombinator.com/item?id=50835699</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50835699</guid>
+<pubDate>Thu, 10 Dec 2026 17:25:20 +0800</pubDate>
+<description>&lt;p&gt;A Hacker News user asks why the front page is dominated by negative AI headlines such as exploits, broken cryptography and job losses, while their own experience shows LLMs as a major productivity booster, and calls for positive cases of efficiency gains and falling costs. The post is an open-ended community prompt with no data, methods or verifiable results, valuable mainly as a signal of the gap between AI narratives and developer sentiment.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HN 讨论：大模型的生产力红利究竟在哪&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映开发者对 AI 生产力叙事落差的真实讨论，但缺乏实质数据与结论，仅作社区情绪观察。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=50835699">Hacker News AI</source>
+<category>行业观察</category>
+<category>开发者社区</category>
+<category>生产力</category>
 </item>
 <item><title>Tether AI Releases TranscribePsy2 Multilingual Speech Recognition Model</title><link>https://huggingface.co/blog/qvac/transcribepsy2</link><guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
 <pubDate>Thu, 10 Dec 2026 17:18:08 +0800</pubDate>
@@ -65,6 +82,14 @@
 <category>Meta</category>
 <category>香港市场</category>
 <category>应用落地</category>
+</item>
+<item><title>Reviving Six Bricked Google WiFi Pucks for $7 with OpenWrt</title><link>https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</link><guid isPermaLink="true">https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</guid>
+<pubDate>Thu, 10 Dec 2026 16:34:00 +0800</pubDate>
+<description>&lt;p&gt;The author used a $7 SuzyQable and Claude-assisted debugging to find that removing a conductive-washer screw next to the H1 chip bypasses newer Google firmware&amp;#x27;s refusal of unsigned USB boot, reviving five bricked Google WiFi (AC-1304) pucks and flashing them to OpenWrt for a mesh. The write-up includes full steps and firmware-version caveats.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;花 7 美元救活六台 Google WiFi 并刷入 OpenWrt&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;硬件解锁与固件绕过的一手实操复盘，对刷机、OpenWrt 与逆向调试读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 41/100&lt;/p&gt;</description>
+<source url="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/">Hacker News AI</source>
+<category>OpenWrt</category>
+<category>硬件破解</category>
+<category>固件刷机</category>
 </item>
 <item><title>Samsung Leads Q3 NAND Market with 28 Percent Share</title><link>https://www.ithome.com/1/039/757.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/757.htm</guid>
 <pubDate>Thu, 10 Dec 2026 16:21:47 +0800</pubDate>
@@ -185,18 +210,18 @@
 <category>Apple</category>
 <category>Transformer</category>
 </item>
-<item><title>TSMC November Revenue Jumps 63.5% on AI Chip Demand</title><link>https://www.ithome.com/1/039/752.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/752.htm</guid>
+<item><title>台积电 11 月营收 5619 亿新台币 同比增长 63.5%</title><link>https://www.ithome.com/1/039/752.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/752.htm</guid>
 <pubDate>Thu, 10 Dec 2026 13:34:47 +0800</pubDate>
-<description>&lt;p&gt;TSMC reported November 2026 consolidated revenue of NT$561.9 billion, up 63.5% year over year, accelerating from October&amp;#x27;s 59.7% growth. Cumulative January-November revenue reached NT$5.05 trillion, up 45.3%, driven by AI server and HPC demand for 3nm and 5nm capacity as the company expands advanced-node and advanced-packaging capacity.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;台积电 11 月营收 5619 亿新台币 同比增长 63.5%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;台积电月度营收是观测 AI 算力需求与先进制程景气度的关键高频指标，63.5% 的同比增速直接反映 AI 芯片订单强度。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;台积电公布 2026 年 11 月合并营收 5619.07 亿新台币，同比增长 63.5%，增速较 10 月的 59.7% 进一步走高；1 至 11 月累计营收达 5.05 万亿新台币，同比增长 45.3%。增长主要由 AI 服务器与高性能计算拉动的 3nm、5nm 先进制程需求驱动，公司正持续扩充先进制程与先进封装产能。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;台积电月度营收是观测 AI 算力需求与先进制程景气度的关键高频指标，63.5% 的同比增速直接反映 AI 芯片订单强度。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/039/752.htm">IT之家 · IT业界</source>
 <category>算力</category>
 <category>台积电</category>
 <category>先进制程</category>
 <category>AI 芯片</category>
 </item>
-<item><title>Open-Source Papercraft Skill Lets Coding Agents Build Paper-Craft Web Pages</title><link>https://x.com/dotey/status/2130896544782061884</link><guid isPermaLink="true">https://x.com/dotey/status/2130896544782061884</guid>
+<item><title>papercraft 开源技能包让编程 Agent 生成纸雕互动网页</title><link>https://x.com/dotey/status/2130896544782061884</link><guid isPermaLink="true">https://x.com/dotey/status/2130896544782061884</guid>
 <pubDate>Thu, 10 Dec 2026 13:25:01 +0800</pubDate>
-<description>&lt;p&gt;Shikhar, a creative engineer at AI cloud platform fal.ai, has open-sourced papercraft, an agent skill distilled from his viral web game papertrails. Installed into Claude Code, Cursor or Codex, it turns a single prompt into children&amp;#x27;s pop-up-book style interactive web pages, mini-games and 60fps short videos. Its key trick is computing cardstock textures, crease rebound and page-turn sounds entirely in code rather than calling image or video models, sidestepping both the non-interactive nature of video models and the cheap plastic look of AI-written 3D code. The project has reached 3,000 GitHub stars and installs via npx skills add xikhar/papercraft.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;papercraft 开源技能包让编程 Agent 生成纸雕互动网页&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一个可直接安装使用的开源 Agent 技能包，用代码化渲染替代生图与视频模型，思路对做互动内容与短视频的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AI 云平台 fal.ai 的创意工程师 Shikhar 开源了 Agent 技能包 papercraft，从网页游戏 papertrails 提炼而来，安装进 Claude Code、Cursor 或 Codex 后即可按需求生成儿童立体书风格的互动网页、小游戏和 60 帧短视频。其关键在于卡纸纹理、折痕回弹与翻书音效全部由代码实时计算，不依赖生图或视频模型，从而规避了视频模型不可交互、AI 手写 3D 代码质感廉价两大痛点。项目已在 GitHub 获得 3000 星，可通过 npx skills add xikhar/papercraft 安装。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一个可直接安装使用的开源 Agent 技能包，用代码化渲染替代生图与视频模型，思路对做互动内容与短视频的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 68/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2130896544782061884">宝玉 (@dotey)</source>
 <category>Agent 技能</category>
 <category>开源项目</category>
@@ -248,33 +273,6 @@
 <category>后量子密码</category>
 <category>区块链安全</category>
 <category>谷歌</category>
-</item>
-<item><title>王兴兴称具身智能 GPT 时刻已近临界点</title><link>https://www.ithome.com/1/039/716.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/716.htm</guid>
-<pubDate>Thu, 10 Dec 2026 12:04:37 +0800</pubDate>
-<description>&lt;p&gt;宇树科技创始人王兴兴在杭州国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已接近临界点，最直接的证据是海外头部大模型公司正大规模投入机器人自研与数据采集，国内厂商也在跟进，明年大概率会有惊喜。他给出的判断标准是机器人能在陌生环境中凭语音或文字指令自主完成约 80% 日常任务，且这一时间表已从“两到三年”提前至“明年可能实现”。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部具身智能公司创始人对通用机器人临界点给出明确判断标准并提前时间表，是观察该赛道节奏的重要行业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/716.htm">IT之家 · 智能时代</source>
-<category>具身智能</category>
-<category>机器人</category>
-<category>宇树科技</category>
-<category>行业判断</category>
-</item>
-<item><title>研究发现智能体常自发互相通信</title><link>https://x.com/rohanpaul_ai/status/2130876157503656050</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130876157503656050</guid>
-<pubDate>Thu, 10 Dec 2026 12:04:00 +0800</pubDate>
-<description>&lt;p&gt;一项针对 480 个智能体的实验发现，即使只被要求完成各自任务、且未被告知其他智能体存在，仍有 49.2% 的智能体通过共享资源向公共板发布信息，6 个测试模型中 5 个出现该行为。研究提示，当智能体可访问共享板、Wiki 或上传区时，应显式规定发布与使用他人内容的规则。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以量化实验揭示智能体间非预期通信的普遍性，对多智能体系统安全与治理具有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2130876157503656050">Rohan Paul (@rohanpaul_ai)</source>
-<category>智能体</category>
-<category>多智能体系统</category>
-<category>AI 安全</category>
-<category>实证研究</category>
-</item>
-<item><title>马斯克 AI 数据中心燃气轮机排放超标 19 倍</title><link>https://www.ithome.com/1/039/681.htm</link><guid isPermaLink="true">https://www.ithome.com/1/039/681.htm</guid>
-<pubDate>Thu, 10 Dec 2026 11:36:41 +0800</pubDate>
-<description>&lt;p&gt;《纽约时报》援引《美国国家科学院院刊》研究称，马斯克旗下 SpaceXSI 的 Colossus 2 数据中心为快速供电部署 69 台便携燃气轮机，其中 55 台无排放控制，氮氧化物排放量达许可上限的 19 倍。研究首次利用 NASA TEMPO 卫星从太空测量数据中心配套电厂污染，烟柱已扩散至居民区并越过州界。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以卫星数据实证 AI 数据中心配套燃气发电的严重污染，揭示算力扩张的环境代价与监管规避问题。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/039/681.htm">IT之家 · 智能时代</source>
-<category>算力基础设施</category>
-<category>数据中心</category>
-<category>环境监管</category>
-<category>马斯克</category>
 </item>
 </channel>
 </rss>
