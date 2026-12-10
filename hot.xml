@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 10 Dec 2026 19:13:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 10 Dec 2026 22:04:16 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Nano Banana 3 图像模型 支持图层级精准编辑</title><link>https://todayforai.com/en/story/story-8f3d9566-633</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8f3d9566-633</guid>
 <pubDate>Thu, 10 Dec 2026 19:13:03 +0800</pubDate>
@@ -67,21 +67,21 @@ Anthropic 据此建议开发者将对齐治理前移至数据源头，在预训�
 
 这一政策标志着前沿模型厂商开始主动限制 AI 在密码学攻击方向的能力，与 OpenAI、微软对 AI 攻击关键基础设施的警告形成行业共识。然而，禁令的边界模糊——如何区分防御性研究与攻击性探索、如何避免误伤合法学术研究，仍是悬而未决的难题。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Simon Willison 博客, TechCrunch AI, Rohan Paul (@rohanpaul_ai), The Decoder, The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic CEO 承认批准盗版书库训练模型</title><link>https://todayforai.com/en/story/story-65ce3393-62c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-65ce3393-62c</guid>
-<pubDate>Thu, 10 Dec 2026 14:34:13 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO Dario Amodei 在音乐出版商诉讼的书面答复中承认，他本人批准通过 BT 种子获取盗版书库 LibGen，联合创始人 Benjamin Mann 随后于 2021 年 6 月下载约 500 万本盗版书籍。这一供述将 Anthropic 的训练数据来源争议推向法律责任层面，可能影响正在进行的版权诉讼走向。
+<item><title>通义千问发布 Qwen-SVG 用纯代码统一生成多模态内容</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
+<pubDate>Thu, 10 Dec 2026 20:50:21 +0800</pubDate>
+<description>&lt;p&gt;通义千问团队提出 Qwen-SVG 技术方案，用统一的 SVG 代码表征同时生成图像、视频、文字与音频，试图以显式、可解释的代码替代传统隐空间映射，从根本上缓解多模态语义对齐难题。该方案已给出可渲染的有声视频示例与源码，但目前仍处于初步探索阶段。
 
-据音乐出版商 UMPG、Concord、ABKCO 等提交的第三版修订诉状，Amodei 于 2021 年 6 月讨论并批准 Mann 通过种子从 LibGen 下载约 500 万本书，诉状还提及 Amodei 在 OpenAI 时期提交过名为 register libgen 的代码改动。上述均为原告单方指控，法院尚未认定。Anthropic 此前已就作者集体诉讼支付 15 亿美元和解，此次指控直接指向 CEO 个人，并主张直接侵权、协助侵权及 DMCA 违规等多项救济。
+Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频用 path、linearGradient、animateTransform 等标签绘制形状、光影与运动；文本用 text 与 path 排布多语言字形；音频则用 cosine 与 band 标签存储量化余弦系数和噪声，经 JavaScript 解码重建语音、音效与音乐。四个模块 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 分别负责不同模态，借助浏览器渲染与 CSS 动画实现可编辑的生成。
 
-该案与 Bartz 案解封文件相互印证，可能对 Anthropic 及其他 AI 公司的版权诉讼产生外溢影响。若法院采信相关证据，不仅将加剧 Anthropic 的法律风险，也可能为整个 AI 行业训练数据来源的合法性审查树立重要先例，迫使企业重新审视数据获取流程。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+该方案的核心价值在于用显式代码提升多模态生成的可解释性与可组合性，使内容可读、可编辑、可复用。然而受限于 SVG 的表达能力，其在复杂视觉与高保真音频生成上仍有明显天花板，距离替代主流隐空间生成模型尚需时日。但这一思路为多模态统一表示提供了新范式，可能启发更多基于结构化代码的生成研究。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Qwen 官方博客 (通义), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>Claude 五小时从公开数据中发现矮行星候选体</title><link>https://todayforai.com/en/story/story-66704bf8-646</link><guid isPermaLink="true">https://todayforai.com/en/story/story-66704bf8-646</guid>
-<pubDate>Wed, 09 Dec 2026 12:15:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 披露，多伦多大学天体物理学博士生 Nolan Koblischke 借助 Claude 模型，在公开的 TESS 望远镜影像数据中定位到一颗此前未被识别的矮行星候选体，其宽度约为冥王星的三分之一。从输入提示到完成候选体筛选，整个过程耗时不到五小时，且 Claude 自主编写了“移位叠加”图像对齐与合并程序，并自行选定银河系北部搜索区域。
+<item><title>DeepMind 发布 AlphaFold Kinome 预测激酶信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
+<pubDate>Thu, 10 Dec 2026 22:04:16 +0800</pubDate>
+<description>&lt;p&gt;DeepMind 正式发布 AlphaFold Kinome，这是基于 AlphaFold 3 构建的分子生物学模型，能够预测激酶如何通过磷酸化开关蛋白、协调细胞决策，从而揭示细胞内部的信号传递网络。该模型将 AlphaFold 的结构预测能力从单一蛋白质扩展到信号通路层面，标志着 AI 在分子生物学中的应用从静态结构解析迈向动态功能与网络建模。
 
-该发现随后与 MIT 团队独立发布的 TESS 海王星外天体清单中的 TESS TNO-2 相互印证，凸显了 AI 挖掘公开档案数据的潜力。技术细节上，Claude 将主要算力用于去除星光干扰，并用真实图像中植入的模拟天体验证方法，核心算法借鉴了 MIT 团队的移位叠加技术。此前同类发现依赖 OSSOS、普林斯顿高等研究院和鲁宾天文台等专业巡天团队，而此次仅凭一条提示词和通用大模型即完成端到端流程。
+根据 Google DeepMind 官方信息与 Hacker News 的报道，AlphaFold Kinome 的核心突破在于聚焦激酶介导的蛋白开关机制，通过预测磷酸化事件来重构细胞信号网络。研究成果已发表于 Science，体现了该工作在前沿学术界的认可度。多方信源一致强调，该模型有望加深对疾病机制的理解，为药物靶点发现和精准医疗提供新的计算工具。
 
-这一案例表明，大模型已能直接参与真实科学发现流程，而不仅是辅助写作或编程。对天文学界而言，AI 有望大幅降低数据挖掘门槛，加速从海量公开档案中筛选微弱信号；对 AI 行业来说，则展示了通用智能体在复杂科研任务中的自主规划与执行能力，为“AI 科学家”的落地提供了有力实证。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic AI (@AnthropicAI), 量子位 (微信公众号), Rohan Paul (@rohanpaul_ai), 机器之心 (微信公众号)&lt;/p&gt;</description>
+从行业影响看，AlphaFold Kinome 将结构预测从单分子推进到通路与功能层面，拓展了 AI 在分子生物学中的应用边界。对于生命科学研究者而言，这意味着可以更高效地探索细胞信号传导的复杂逻辑；对于产业界，该模型可能加速新药研发中针对激酶通路的靶点验证与机制研究，进一步巩固 DeepMind 在 AI for Science 领域的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
