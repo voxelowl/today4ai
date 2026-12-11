@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 17:36:51 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 18:00:06 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Tencent WeChat Open-Sources Omni-Modal Embedding Model WeMM-Embedding-Omni</title><link>https://www.ithome.com/1/040/675.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/675.htm</guid>
+<pubDate>Fri, 11 Dec 2026 18:00:06 +0800</pubDate>
+<description>&lt;p&gt;Tencent&amp;#x27;s WeChat Vision team has open-sourced WeMM-Embedding-Omni, a family of omni-modal embedding models that map text, images, visual documents, audio and video into a shared vector space, supporting joint audio-video encoding and interleaved text-media inputs. The largest 35B-A3B variant scores 65.4 on MMEB-v3, while the family leads audio and audio-visual baselines by nearly 10 points, with the smallest 0.9B model also competitive. Code and weights are released under Apache 2.0 on GitHub and Hugging Face for cross-modal retrieval and content matching.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微信开源全模态向量模型 WeMM-Embedding-Omni&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微信团队开源覆盖 0.9B 至 35B-A3B 五个尺寸的全模态嵌入模型，音视频联合编码与统一向量空间对跨模态检索有直接实用价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · opensource · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/675.htm">IT之家 · 智能时代</source>
+<category>多模态嵌入</category>
+<category>开源模型</category>
+<category>腾讯</category>
+<category>跨模态检索</category>
+</item>
 <item><title>AMD and ComfyUI Boost Video Generation Speed by 84% on Radeon AI PRO R9700</title><link>https://www.ithome.com/1/040/622.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/622.htm</guid>
 <pubDate>Fri, 11 Dec 2026 17:36:51 +0800</pubDate>
 <description>&lt;p&gt;AMD detailed its collaboration with ComfyUI and the open-source community, showing substantial speedups for the Radeon AI PRO R9700 professional GPU across video, image and music generation. ComfyUI 0.44.2 adds the ComfyKitchen Attention backend and benefits from AMD INT8 GEMM optimizations, cutting MiniMax H3 video generation from 5m20s to 2m54s, an 84% gain. Image and music workloads improved by 32-66% and 13-54% respectively.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AMD 联手 ComfyUI 视频生成提速 84%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AMD 与 ComfyUI 的软硬件协同优化给出了具体实测数据，对关注本地生成式 AI 推理性能的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
@@ -184,9 +193,9 @@
 <category>Anthropic</category>
 <category>风险评级</category>
 </item>
-<item><title>UC Berkeley Study Finds Coding Harness Cost Varies 5.1x for Same Model</title><link>https://x.com/rohanpaul_ai/status/2131214890916557012</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131214890916557012</guid>
+<item><title>伯克利实测编码智能体框架成本差达 5.1 倍</title><link>https://x.com/rohanpaul_ai/status/2131214890916557012</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131214890916557012</guid>
 <pubDate>Fri, 11 Dec 2026 10:30:00 +0800</pubDate>
-<description>&lt;p&gt;A UC Berkeley team benchmarked Claude Code, Codex and the open-source Pi harness across 8 models, 4 coding benchmarks and 7,092 runs, finding that for a fixed model the harness choice moves cost far more than success rate, by up to 5.1x. Ablations show Claude Fable 5 on Terminal-Bench 4.0 costs 2.1x more in Claude Code than in Pi with no detectable success gap, while enabling subagents in Codex raises cost 3.0x on Terminal-Bench 2.0 with no gain. The authors recommend evaluating harnesses on cost as well as success and starting lean.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;伯克利实测编码智能体框架成本差达 5.1 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以大规模受控实验量化编码框架对成本的放大效应，为智能体工程选型提供可复用的实证依据。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;加州大学伯克利分校团队在 4 个编码基准、8 个模型、7092 次运行上对比 Claude Code、Codex 与开源 Pi 三种编码框架，发现固定模型下框架选择对成本的影响远大于对成功率的影响，最高可达 5.1 倍。逐项消融显示，Claude Fable 5 在 Terminal-Bench 4.0 上使用 Claude Code 的成本是 Pi 的 2.1 倍但成功率无显著差异，Codex 开启子智能体后成本升至 3.0 倍同样未带来收益。作者建议同时以成本与成功率评估框架，并从精简配置起步。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以大规模受控实验量化编码框架对成本的放大效应，为智能体工程选型提供可复用的实证依据。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2131214890916557012">Rohan Paul (@rohanpaul_ai)</source>
 <category>智能体</category>
 <category>编码框架</category>
@@ -263,15 +272,6 @@
 <category>群晖</category>
 <category>对象存储</category>
 <category>数据基础设施</category>
-</item>
-<item><title>多伦多暂停大型数据中心建设许可一年</title><link>https://x.com/rohanpaul_ai/status/2131199792302735834</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131199792302735834</guid>
-<pubDate>Fri, 11 Dec 2026 09:30:00 +0800</pubDate>
-<description>&lt;p&gt;多伦多市议会决定暂停发放建筑面积超过 5000 平方米的数据中心建设许可，为期一年，并可能依据《安大略省规划法》延长至两年。该禁令仅适用于就业区，不涉及混合用途区域，现有设施扩建至该规模同样受限。此举反映北美核心城市正以规划手段收紧数据中心扩张，以应对电力与土地压力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;核心城市以规划手段限制数据中心扩张，直接影响算力基础设施选址与建设节奏。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 62/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2131199792302735834">Rohan Paul (@rohanpaul_ai)</source>
-<category>数据中心</category>
-<category>算力基础设施</category>
-<category>城市规划</category>
-<category>多伦多</category>
 </item>
 </channel>
 </rss>
