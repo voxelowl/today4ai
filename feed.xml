@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 22:20:04 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 22:47:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Tencent Cloud Urges Credential Rotation After HashiCorp Breach</title><link>https://www.ithome.com/1/040/766.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/766.htm</guid>
+<pubDate>Fri, 11 Dec 2026 22:47:04 +0800</pubDate>
+<description>&lt;p&gt;HashiCorp detected unauthorized activity in its CI system on December 5 and confirmed on December 9 that its HCP Terraform environment had been accessed, suspending the service; attackers may have obtained release signing keys, creating supply-chain risk. Tencent Cloud said its independently built Terraform Provider bypasses HashiCorp&amp;#x27;s CI and signing pipeline and remains intact, but customers managing Tencent Cloud resources via HCP Terraform must immediately rotate SecretId/SecretKey credentials and CAM role trust relationships and audit logs since December 5.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HashiCorp 遭入侵 腾讯云提示轮换 HCP Terraform 凭据&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部云厂商就真实供应链安全事件给出可执行的凭据轮换与加固指引，对使用 Terraform 的工程团队有直接处置价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/766.htm">IT之家 · IT业界</source>
+<category>供应链安全</category>
+<category>Terraform</category>
+<category>腾讯云</category>
+<category>HashiCorp</category>
+<category>凭据轮换</category>
+</item>
 <item><title>Energy Singularity&#x27;s Honghuang 70 Sets 19,835-Second Plasma Record</title><link>https://www.ithome.com/1/040/764.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/764.htm</guid>
 <pubDate>Fri, 11 Dec 2026 22:20:04 +0800</pubDate>
 <description>&lt;p&gt;Energy Singularity&amp;#x27;s all-high-temperature superconducting tokamak Honghuang 70 achieved a 19,835-second steady-state long-pulse plasma run, breaking Japan&amp;#x27;s TRIAM-1M record that stood for 23 years. It is the first time a commercial company&amp;#x27;s device has set this record, with simultaneous gains in plasma current and energy throughput, laying groundwork for the next-generation Honghuang 170.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;能量奇点洪荒 70 实现 19835 秒等离子体运行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;商业核聚变装置刷新世界纪录，验证全高温超导托卡马克长脉冲运行能力，对 AI for Science 与能源产业具有标志意义。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 72/100&lt;/p&gt;</description>
@@ -12,6 +22,15 @@
 <category>托卡马克</category>
 <category>高温超导</category>
 <category>AI for Science</category>
+</item>
+<item><title>HashiCorp Silent 44 Hours After Breach as Customers Told to Rotate Keys</title><link>https://twitter.com/GergelyOrosz/status/2131369752366821563</link><guid isPermaLink="true">https://twitter.com/GergelyOrosz/status/2131369752366821563</guid>
+<pubDate>Fri, 11 Dec 2026 21:44:03 +0800</pubDate>
+<description>&lt;p&gt;HashiCorp has issued no public update 44 hours after disclosing a breach, telling only some customers on calls that it does not know whether attackers remain inside its systems and advising them to rotate every key and secret. A full internal infrastructure redeployment is underway, with the public silence reportedly mandated by IBM.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HashiCorp 入侵事件 44 小时无公开通报&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;基础设施安全厂商自身遭入侵且状态不明，直接影响大量使用其密钥管理产品的团队。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://twitter.com/GergelyOrosz/status/2131369752366821563">Hacker News AI</source>
+<category>网络安全</category>
+<category>HashiCorp</category>
+<category>IBM</category>
+<category>事件响应</category>
 </item>
 <item><title>Xianyu Bans Overseas LLM Accounts and API Resale Trading</title><link>https://www.ithome.com/1/040/761.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/761.htm</guid>
 <pubDate>Fri, 11 Dec 2026 21:42:02 +0800</pubDate>
@@ -214,18 +233,18 @@
 <category>P2P</category>
 <category>去中心化</category>
 </item>
-<item><title>Critical Unpatched Flaws Found in orjson Used by vLLM and DSPy</title><link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
+<item><title>orjson 曝未修复严重漏洞 月下载 2.27 亿次</title><link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
 <pubDate>Fri, 11 Dec 2026 16:30:19 +0800</pubDate>
-<description>&lt;p&gt;Trail of Bits discovered critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to ship a patched release. With 227 million monthly downloads and dependents including vLLM, AutoGPT, Streamlit and DSPy, teams parsing untrusted JSON should remove it or migrate to the meteorjson fork now.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;orjson 曝未修复严重漏洞 月下载 2.27 亿次&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流 JSON 库曝出未修复严重漏洞且波及 vLLM 等大量 AI 项目，直接影响生产安全。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · opensource · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，且维护者未发布修复版本。该库月下载量达 2.27 亿次，vLLM、AutoGPT、Streamlit、DSPy 等均依赖它，处理不可信 JSON 的团队应立即移除或迁移至其 meteorjson 分支。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流 JSON 库曝出未修复严重漏洞且波及 vLLM 等大量 AI 项目，直接影响生产安全。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · opensource · signal 78/100&lt;/p&gt;</description>
 <source url="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Simon Willison 博客</source>
 <category>开源安全</category>
 <category>漏洞</category>
 <category>orjson</category>
 <category>依赖风险</category>
 </item>
-<item><title>Anthropic Ties Public Benefit Fund Growth to Stock Gains</title><link>https://x.com/rohanpaul_ai/status/2131304473427321319</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131304473427321319</guid>
+<item><title>Anthropic 设公益基金随股价增长扩容</title><link>https://x.com/rohanpaul_ai/status/2131304473427321319</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131304473427321319</guid>
 <pubDate>Fri, 11 Dec 2026 16:25:58 +0800</pubDate>
-<description>&lt;p&gt;Dario Amodei outlined how Anthropic plans to distribute the wealth it creates: a public benefit fund seeded with 5% of company equity that can grow by another 2% each time the stock rises 50%, plus a pledge by all seven co-founders to give away 80% of their personal wealth. The remarks respond to concerns about AI valuation and wealth concentration, though governance and execution details remain undisclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 设公益基金随股价增长扩容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 实验室首次给出与股权挂钩的财富分配机制，属产业治理层面的实质信号。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Dario Amodei 披露 Anthropic 的财富分配安排：公益基金初始持有公司 5% 股权，股价每上涨 50% 可再增持 2%；7 位联合创始人均承诺捐出个人 80% 财富。该表态回应了外界对 AI 公司巨额估值与财富集中问题的质疑，但具体治理与执行细节尚未公开。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 实验室首次给出与股权挂钩的财富分配机制，属产业治理层面的实质信号。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2131304473427321319">Rohan Paul (@rohanpaul_ai)</source>
 <category>Anthropic</category>
 <category>AI 治理</category>
@@ -257,26 +276,6 @@
 <category>字节跳动</category>
 <category>企业 AI 落地</category>
 <category>成本治理</category>
-</item>
-<item><title>SK 集团崔泰源称 AI 智能体将重塑存储芯片需求</title><link>https://www.ithome.com/1/040/497.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/497.htm</guid>
-<pubDate>Fri, 11 Dec 2026 15:05:32 +0800</pubDate>
-<description>&lt;p&gt;SK 集团会长崔泰源在与韩国央行行长申铉松讨论时表示，AI 智能体与人形机器人的兴起将从根本上改变存储芯片的使用方式，市场需求将保持强劲。他此前已提出把 SK 旗下所有子公司转型为 AI 企业，业务从 AI 半导体、基础设施和能源延伸至服务领域，构建“AI 飞轮”。崔泰源还称当前客户要货量接近原需求的两倍，没有存储芯片就无法生产 AI 芯片。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;SK 集团最高层对存储芯片需求与全面 AI 转型的公开表态，反映 AI 基础设施产业链的供需判断。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/497.htm">IT之家 · IT业界</source>
-<category>存储芯片</category>
-<category>SK 集团</category>
-<category>AI 智能体</category>
-<category>人形机器人</category>
-<category>AI 转型</category>
-</item>
-<item><title>英飞凌携手 CUMI 建印度最大碳化硅衬底厂</title><link>https://www.ithome.com/1/040/477.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/477.htm</guid>
-<pubDate>Fri, 11 Dec 2026 14:59:55 +0800</pubDate>
-<description>&lt;p&gt;英飞凌宣布以技术合作伙伴和关键客户身份，参与印度材料企业 CUMI 的碳化硅衬底晶圆厂建设，项目投资约 1.41 亿美元，有望获印度政府资助。英飞凌将提供晶体生长与专利冷分割技术，借此扩充多元化供应商网络，并服务电动车、可再生能源与 AI 数据中心等功率半导体需求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 数据中心供电链条上游的关键产能布局，涉及碳化硅衬底这一功率半导体瓶颈环节。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/477.htm">IT之家 · IT业界</source>
-<category>碳化硅</category>
-<category>功率半导体</category>
-<category>英飞凌</category>
-<category>印度制造</category>
-<category>AI 数据中心</category>
 </item>
 </channel>
 </rss>
