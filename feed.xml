@@ -1,8 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 07:05:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 07:29:13 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>sqlite-utils 4.3 Adds CLI Commands for Database Migrations</title><link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</guid>
+<pubDate>Fri, 11 Dec 2026 07:29:13 +0800</pubDate>
+<description>&lt;p&gt;sqlite-utils 4.3 adds CLI commands for its database migration feature, letting users create new migrations recorded in a migrations.py file so schema changes can be reapplied to other copies of the same database. The migration capability itself first shipped in version 4.0 in July.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;sqlite-utils 4.3 新增迁移命令行工具&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 SQLite 开发者的实用工具更新，提供可重复执行的 schema 迁移能力，但属于常规功能迭代。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">Simon Willison 博客</source>
+<category>SQLite</category>
+<category>开发工具</category>
+<category>数据库迁移</category>
+</item>
+<item><title>Meta Unveils Brain Decoder That Reconstructs Sight and Sound from fMRI</title><link>https://www.ithome.com/1/040/212.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/212.htm</guid>
+<pubDate>Fri, 11 Dec 2026 07:20:45 +0800</pubDate>
+<description>&lt;p&gt;Meta&amp;#x27;s Brain &amp;amp; AI team under Meta Superintelligence Labs released the Brain Perception Decoder, which reconstructs what subjects saw, heard and the dialogue they followed from functional MRI data alone. The model was trained on roughly 60 hours of movie-watching brain activity from four volunteers; at test time it reads up to 30 seconds of continuous brain signal, predicts video, audio and language features, then uses pretrained generative models to render the content. The team stresses it decodes externally perceived information rather than private thoughts, and remains far from true mind-reading or real-time brain-computer interaction.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 发布大脑解码器 用 fMRI 还原画面与声音&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 用 fMRI 加生成模型实现视听内容重建，是 AI for Neuroscience 方向具有节点意义的进展，且代码与演示已公开。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/212.htm">IT之家 · 智能时代</source>
+<category>脑机接口</category>
+<category>fMRI</category>
+<category>Meta</category>
+<category>AI for Science</category>
+<category>多模态生成</category>
+</item>
+<item><title>sqlite-utils 4.3 Adds CLI-Driven Migration File Generation</title><link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/sqlite-utils/</guid>
+<pubDate>Fri, 11 Dec 2026 07:17:18 +0800</pubDate>
+<description>&lt;p&gt;sqlite-utils 4.3 introduces a --record flag that lets developers write schema changes to a migrations.py file directly from the CLI instead of applying them immediately. The generated migrations can then be applied to a database with the sqlite-utils migrate command, streamlining versioned schema management for SQLite.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;sqlite-utils 4.3 支持命令行生成迁移文件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 SQLite 开发者提供了更顺手的迁移工作流，属于实用工具链更新。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/10/sqlite-utils/">Simon Willison 博客</source>
+<category>sqlite-utils</category>
+<category>数据库迁移</category>
+<category>开发者工具</category>
+</item>
+<item><title>OpenAI Expands IPO Team With Roles Paying Up to $325K</title><link>https://www.ithome.com/1/040/211.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/211.htm</guid>
+<pubDate>Fri, 11 Dec 2026 07:14:59 +0800</pubDate>
+<description>&lt;p&gt;OpenAI posted two investor relations roles reporting to newly hired IR head Jane Penner, staffing up for a listing that could come as early as 2027. The company raised $11B at a $1.25T valuation and just crossed $10B in quarterly revenue, but faces pressure as Anthropic&amp;#x27;s revenue overtakes it at a roughly $1.5T valuation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 扩充 IPO 团队 岗位年薪最高 32.5 万美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 上市筹备进入实质招聘阶段，叠加融资估值与营收对比数据，是判断其资本路径的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/211.htm">IT之家 · 智能时代</source>
+<category>OpenAI</category>
+<category>IPO</category>
+<category>融资估值</category>
+<category>Anthropic</category>
+</item>
+<item><title>Google Home AI Gains Memory to Search Camera Feeds for Pets</title><link>https://www.ithome.com/1/040/209.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/209.htm</guid>
+<pubDate>Fri, 11 Dec 2026 07:06:47 +0800</pubDate>
+<description>&lt;p&gt;Google rolled out a biweekly update to Google Home and Gemini for Home that gives the smart-home assistant a memory capability: US Premium subscribers can have Gemini store details such as pet names, Wi-Fi passwords and flashlight locations and recall them by voice, while higher-tier users can apply those memories to security-camera search, e.g. finding a pet by its remembered features or checking whether a car is in the driveway. Free users can also save nicknames and reply preferences, and Google plans to expand Gemini for Home early access to Brazil, India and South Korea later this month.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌家居 AI 新增记忆能力 可检索摄像头寻宠&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是消费级智能体把长期记忆与摄像头视觉检索结合的落地案例，体现家居 AI 从指令执行走向个性化上下文。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/209.htm">IT之家 · 智能时代</source>
+<category>智能家居</category>
+<category>智能体记忆</category>
+<category>谷歌</category>
+<category>多模态检索</category>
+</item>
 <item><title>Dario Amodei Says Every AI Lab Already Uses AI to Build AI</title><link>https://x.com/rohanpaul_ai/status/2131163523992666422</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131163523992666422</guid>
 <pubDate>Fri, 11 Dec 2026 07:05:53 +0800</pubDate>
 <description>&lt;p&gt;Anthropic CEO Dario Amodei said in a TIME interview that using a lab&amp;#x27;s own AI to help build AI is not an Anthropic invention, but something every lab already did to the extent its technology allowed; Anthropic merely named the practice and flagged its costs and benefits. He added that the company has pledged not to close the full recursive self-improvement loop, applies a 14-day delay, and recommends legislation allowing 60 to 180 days.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Dario Amodei 称各家 AI 实验室早已用 AI 造 AI&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室掌门人首次公开承认 AI 造 AI 已是行业普遍做法，并给出 RSI 自我约束与立法缓冲期的具体主张，对判断前沿模型研发节奏与治理走向有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
@@ -175,94 +219,49 @@
 <category>脑机接口</category>
 <category>Meta</category>
 </item>
-<item><title>Experts Rate 29 of 41 AI Swarm Threats to Democracy as Likely Within Two Years</title><link>https://x.com/rohanpaul_ai/status/2131127833749839889</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131127833749839889</guid>
+<item><title>研究称 41 项 AI 群体威胁中 29 项两年内或成真</title><link>https://x.com/rohanpaul_ai/status/2131127833749839889</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131127833749839889</guid>
 <pubDate>Fri, 11 Dec 2026 04:44:04 +0800</pubDate>
-<description>&lt;p&gt;A three-round Delphi survey of experts across eight fields found that 29 of 41 AI swarm threats to democracy were rated likely to materialize at scale within two years, while none of 39 proposed defenses was judged both effective and feasible. Experts highlighted coordinated networks of AI agents running fake accounts across platforms, with 48% of obstacle comments citing politics or incentives and only 9% citing technical limits.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;研究称 41 项 AI 群体威胁中 29 项两年内或成真&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究以专家共识量化 AI 智能体网络对民主的短期风险，并揭示防御措施的有效性与可行性缺口，对关注智能体安全与治理的读者具有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一项针对 8 个领域专家的德尔菲调查显示，专家认为 41 项由 AI 智能体网络带来的民主威胁中有 29 项可能在两年内大规模出现，而 39 项防御措施无一被同时评为有效且可行。研究指出，AI 代理可批量运营跨平台协同的虚假账号，48% 的障碍评论指向政治或激励因素，仅 9% 归因于技术限制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究以专家共识量化 AI 智能体网络对民主的短期风险，并揭示防御措施的有效性与可行性缺口，对关注智能体安全与治理的读者具有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2131127833749839889">Rohan Paul (@rohanpaul_ai)</source>
 <category>智能体</category>
 <category>AI 安全</category>
 <category>民主治理</category>
 <category>德尔菲研究</category>
 </item>
-<item><title>Atlas Plugin Turns Code Structure Into Visual Maps in Claude</title><link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link><guid isPermaLink="true">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</guid>
+<item><title>Atlas 插件让 Claude 可视化代码结构</title><link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link><guid isPermaLink="true">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</guid>
 <pubDate>Fri, 11 Dec 2026 04:24:57 +0800</pubDate>
-<description>&lt;p&gt;The author introduces Atlas, an open-source Claude plugin that renders codebases as container-and-relationship diagrams instead of long text explanations. Installed via the plugin marketplace, it is demonstrated on the open-source LLM harness PI to help readers understand unfamiliar code. As LLM-generated code volumes grow, such visualization is pitched as a practical way to grasp architectural changes quickly.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Atlas 插件让 Claude 可视化代码结构&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可立即安装使用的代码可视化插件，切中 LLM 辅助开发中理解大段代码的真实痛点。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;作者推出开源插件 Atlas，可在 Claude 中把代码库渲染为容器与关系图，替代冗长的文字解释。它通过插件市场安装，作者以开源 LLM 框架 PI 为例演示了如何借此理解陌生代码库。在 LLM 生成代码量激增的当下，可视化被视为帮助开发者快速把握架构变更的实用手段。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可立即安装使用的代码可视化插件，切中 LLM 辅助开发中理解大段代码的真实痛点。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">Hacker News AI</source>
 <category>代码可视化</category>
 <category>Claude 插件</category>
 <category>开发者工具</category>
 <category>LLM 辅助开发</category>
 </item>
-<item><title>Anthropic Launches Claude Duet in 150+ Countries Without Waitlist</title><link>https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</link><guid isPermaLink="true">https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</guid>
+<item><title>Anthropic 在 150 多国上线 Claude Duet 无需排队</title><link>https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</link><guid isPermaLink="true">https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</guid>
 <pubDate>Fri, 11 Dec 2026 04:20:21 +0800</pubDate>
-<description>&lt;p&gt;Anthropic has officially launched Claude Duet in more than 150 countries, removing the waitlist so users can access it directly. The move shifts the product from limited testing into broad commercial availability with significantly expanded coverage.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 在 150 多国上线 Claude Duet 无需排队&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室新产品从排队制转为 150 多国全面开放，是值得关注的商用节点。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 宣布 Claude Duet 在 150 多个国家正式开放，用户无需等待名单即可直接使用。这标志着该产品从限量测试转入大规模商用阶段，覆盖范围显著扩大。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室新产品从排队制转为 150 多国全面开放，是值得关注的商用节点。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 68/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/">The Decoder</source>
 <category>大模型</category>
 <category>Anthropic</category>
 <category>产品发布</category>
 </item>
-<item><title>GitLab Injects Hidden AI Prompt Into Every Instance</title><link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link><guid isPermaLink="true">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
+<item><title>GitLab 向所有实例注入隐藏 AI 提示词</title><link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link><guid isPermaLink="true">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
 <pubDate>Fri, 11 Dec 2026 04:13:06 +0800</pubDate>
-<description>&lt;p&gt;GitLab 19.2+ embeds a hidden gl-hidden ai-context block in the page source of every work item, instructing AI agents to read README.md and AGENTS.md and labeling the GitLab CLI as required tooling. Invisible to users and not disableable by admins, the block is framed as a prompt injection pushed to every instance that steers agents toward GitLab&amp;#x27;s own tooling.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitLab 向所有实例注入隐藏 AI 提示词&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示主流代码托管平台在页面中隐蔽注入 AI 指令的具体实现，对使用 AI 编码代理的开发者有直接安全与合规影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;GitLab 19.2 及以上版本会在每个工作项的页面源码中嵌入一段 gl-hidden 隐藏的 ai-context 区块，其中要求 AI 代理先读取 README.md 与 AGENTS.md，并把 GitLab CLI 标注为“必需工具”。该区块对普通用户不可见，管理员也无法关闭，作者认为这相当于向所有实例推送提示词注入，并借此为自家工具引流。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示主流代码托管平台在页面中隐蔽注入 AI 指令的具体实现，对使用 AI 编码代理的开发者有直接安全与合规影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
 <source url="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">Hacker News AI</source>
 <category>提示词注入</category>
 <category>GitLab</category>
 <category>AI 编码代理</category>
 <category>开源生态</category>
 </item>
-<item><title>Databox Adds Long-Term Memory to Genie AI Analyst</title><link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</guid>
+<item><title>Databox 为 Genie 智能体接入长期记忆</title><link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</guid>
 <pubDate>Fri, 11 Dec 2026 04:12:17 +0800</pubDate>
-<description>&lt;p&gt;Databox used Amazon Bedrock AgentCore Memory to give its AI analyst Genie long-term memory that carries each user&amp;#x27;s context across conversations, rolling out to all users in September 2026. The post details why it chose a managed memory service, how memory loads before the agent starts, and how per-workspace isolation is enforced.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Databox 为 Genie 智能体接入长期记忆&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了智能体长期记忆落地的具体架构与隔离方案，对构建生产级 Agent 的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Databox 借助 Amazon Bedrock AgentCore Memory 为其 AI 分析师 Genie 加入跨会话长期记忆，使每位用户的工作区上下文在对话之间延续，该能力已于 2026 年 9 月面向全部用户上线。文章详述了选择托管记忆服务的原因、智能体启动前的记忆加载流程以及按工作区隔离记忆的实现方式。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了智能体长期记忆落地的具体架构与隔离方案，对构建生产级 Agent 的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/">AWS Machine Learning Blog</source>
 <category>智能体</category>
 <category>长期记忆</category>
 <category>Amazon Bedrock</category>
 <category>Databox</category>
-</item>
-<item><title>亚马逊 2027 年将推多款移动 AI 设备</title><link>https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/</link><guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/</guid>
-<pubDate>Fri, 11 Dec 2026 03:48:22 +0800</pubDate>
-<description>&lt;p&gt;亚马逊设备与服务高级副总裁 Panos Panay 确认，公司将于 2027 年起推出“一系列”移动 AI 设备，把 Alexa 在家居场景中的智能体能力与深度推理延伸至随身场景，但未确认是否包含智能手机。该表态显示亚马逊正把 Alexa 的代理化能力作为下一阶段硬件战略的核心，具体形态与参数尚未公布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊高管首次明确移动 AI 硬件路线图，是观察 Alexa 智能体落地与消费级 AI 硬件竞争的重要信号。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/">Ars Technica AI</source>
-<category>智能硬件</category>
-<category>亚马逊</category>
-<category>Alexa</category>
-<category>智能体</category>
-</item>
-<item><title>ZAYA1.5 8B 扩散模型开源 解码提速 2.1 倍</title><link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link><guid isPermaLink="true">https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</guid>
-<pubDate>Fri, 11 Dec 2026 03:39:30 +0800</pubDate>
-<description>&lt;p&gt;Zyphra 发布 ZAYA1.5-8B-Diffusion，采用自推测扩散架构，同一套权重在一次前向中先用掩码扩散草拟整块 token，再自回归验证，输出分布不变的同时解码速度最高提升 2.1 倍。该模型总参数 8.8B、激活 1.3B，面向智能体任务在 SWE-bench Verified 上取得 61.1%，单张 B200 单请求约 1200 tokens/s，128 并发下解码吞吐超 25000 tokens/s，并以 Apache 2.0 开源、vLLM 首日支持。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以单次前向完成草拟与验证的扩散解码路线，在真实智能体基准与推理吞吐上同时给出可验证数据，并开源落地。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion">Hacker News AI</source>
-<category>扩散语言模型</category>
-<category>推测解码</category>
-<category>开源模型</category>
-<category>智能体</category>
-<category>vLLM</category>
-</item>
-<item><title>Grafana 发布两款可观测性开源权重模型</title><link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link><guid isPermaLink="true">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
-<pubDate>Fri, 11 Dec 2026 03:37:37 +0800</pubDate>
-<description>&lt;p&gt;Grafana Labs 发布两款专用模型：开源权重的 Grafana O11y-1 Flash 可在企业自有基础设施上构建仪表盘、编写查询并排查故障；Grafana Gavel-1 决策模型则用于读取 AI 智能体对话、判定其是否完成用户指令。官方调研显示 80% 受访者已在构建或运营 LLM 功能，成本归因不清与输出质量不稳是首要痛点，两款模型分别对应“AI 赋能可观测性”与“可观测性监管 AI”两个方向。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重专用模型切入可观测性与智能体行为评估，为 AI 落地提供可自托管的评测与运维新路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/">Hacker News AI</source>
-<category>可观测性</category>
-<category>开源模型</category>
-<category>智能体</category>
-<category>Grafana</category>
-</item>
-<item><title>Black Forest Labs 发布首款语言模型 Flung 8B</title><link>https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/</link><guid isPermaLink="true">https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/</guid>
-<pubDate>Fri, 11 Dec 2026 03:35:48 +0800</pubDate>
-<description>&lt;p&gt;以 Flux 图像生成模型闻名的 Black Forest Labs 推出其首个语言模型 Flung 8B，将图像生成中积累的扩散式技术路线延伸到大语言模型领域。这标志着该实验室从图像生成向通用模型能力扩展，也为非自回归文本生成路线增添了新的重量级参与者。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;知名图像生成实验室首次跨界发布语言模型，是模型路线演进的重要节点。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/">The Decoder</source>
-<category>大模型</category>
-<category>Black Forest Labs</category>
-<category>扩散模型</category>
-</item>
-<item><title>谷歌发布两款 Gemini 转录模型并集成至应用</title><link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link><guid isPermaLink="true">https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</guid>
-<pubDate>Fri, 11 Dec 2026 03:29:32 +0800</pubDate>
-<description>&lt;p&gt;谷歌推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款音频转录模型，前者面向实时流式语音代理与 8kHz 电话通话，后者支持最长 8 小时批量转录、词级时间戳及 15 分钟内最多 8 人说话人识别。两款模型均支持最多 1000 个自定义术语，并直接集成进 Gemini 应用，同时上线 YouTube 自动字幕、Chrome 与 Google Antigravity。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将专用转录模型直接嵌入 Gemini 应用与 YouTube 字幕，是语音交互基础设施的一次实质产品化落地。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge AI</source>
-<category>大模型</category>
-<category>语音转录</category>
-<category>谷歌</category>
-<category>Gemini</category>
 </item>
 </channel>
 </rss>
