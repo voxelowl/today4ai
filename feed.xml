@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 11 Dec 2026 15:41:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 11 Dec 2026 16:30:19 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Critical Unpatched Flaws Found in orjson Used by vLLM and DSPy</title><link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
+<pubDate>Fri, 11 Dec 2026 16:30:19 +0800</pubDate>
+<description>&lt;p&gt;Trail of Bits discovered critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to ship a patched release. With 227 million monthly downloads and dependents including vLLM, AutoGPT, Streamlit and DSPy, teams parsing untrusted JSON should remove it or migrate to the meteorjson fork now.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;orjson 曝未修复严重漏洞 月下载 2.27 亿次&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流 JSON 库曝出未修复严重漏洞且波及 vLLM 等大量 AI 项目，直接影响生产安全。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · opensource · signal 78/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Simon Willison 博客</source>
+<category>开源安全</category>
+<category>漏洞</category>
+<category>orjson</category>
+<category>依赖风险</category>
+</item>
+<item><title>Anthropic Ties Public Benefit Fund Growth to Stock Gains</title><link>https://x.com/rohanpaul_ai/status/2131304473427321319</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131304473427321319</guid>
+<pubDate>Fri, 11 Dec 2026 16:25:58 +0800</pubDate>
+<description>&lt;p&gt;Dario Amodei outlined how Anthropic plans to distribute the wealth it creates: a public benefit fund seeded with 5% of company equity that can grow by another 2% each time the stock rises 50%, plus a pledge by all seven co-founders to give away 80% of their personal wealth. The remarks respond to concerns about AI valuation and wealth concentration, though governance and execution details remain undisclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 设公益基金随股价增长扩容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 实验室首次给出与股权挂钩的财富分配机制，属产业治理层面的实质信号。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2131304473427321319">Rohan Paul (@rohanpaul_ai)</source>
+<category>Anthropic</category>
+<category>AI 治理</category>
+<category>财富分配</category>
+</item>
+<item><title>Software Cuts Per-Query Power 27% and Data-Center Water 49%</title><link>https://x.com/rohanpaul_ai/status/2131298691592167790</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2131298691592167790</guid>
+<pubDate>Fri, 11 Dec 2026 16:03:00 +0800</pubDate>
+<description>&lt;p&gt;From March to July, electricity per average query fell 27% and data-center water use fell 49%, driven mostly by software optimizations even as queries consumed more tokens. Water dropped nearly twice as fast because the savings compounded: each query needed fewer kWh, and each kWh needed about 30% less water.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;软件优化使单次查询耗电降 27% 耗水降 49%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该数据揭示软件优化对 AI 推理能效与水耗的实质影响，对关注算力基础设施成本的读者有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2131298691592167790">Rohan Paul (@rohanpaul_ai)</source>
+<category>算力基础设施</category>
+<category>能效</category>
+<category>数据中心</category>
+<category>推理成本</category>
+</item>
 <item><title>Instinct Launches Standalone App Ahead of WhatsApp Agent Removal</title><link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</guid>
 <pubDate>Fri, 11 Dec 2026 15:41:20 +0800</pubDate>
 <description>&lt;p&gt;Meta will remove general-purpose AI agents from WhatsApp on December 14, prompting Instinct to move its personal agent onto its own channels: RCS support launched in the U.S. this week, alongside an Android app and an iOS test build, with Telegram and Signal already available. Regulators in Europe, Brazil, and Turkey have moved to stop Meta from shutting out rival assistants, so service in those markets remains unaffected.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Instinct 抢在 WhatsApp 封禁前推出独立应用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;平台封禁与智能体多渠道迁移是 AI 助手生态竞争的关键动向，值得关注。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 62/100&lt;/p&gt;</description>
@@ -158,26 +184,26 @@
 <category>云厂商</category>
 <category>商业模式</category>
 </item>
-<item><title>Eight AI Models Show Distinct Styles Controlling Simulated Humanoid</title><link>https://x.com/ArtificialAnlys/status/2131213739164832076</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2131213739164832076</guid>
+<item><title>八大模型操控人形机器人风格迥异</title><link>https://x.com/ArtificialAnlys/status/2131213739164832076</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2131213739164832076</guid>
 <pubDate>Fri, 11 Dec 2026 10:25:26 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis had eight models control a simulated Unitree G1 humanoid in AA-Robotics-Sim and found sharply different agent working styles across labs: Gemini spent 86-88% of turns moving the robot or viewing camera frames with little note-taking, Claude spent 37-38% of turns writing or reading code and notes, and GPT fell in between with 53-77% on moving or looking and 10-21% on writing or reading. The results highlight a split between action-first and deliberation-first agent strategies in embodied tasks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;八大模型操控人形机器人风格迥异&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以回合分配比例量化不同模型在具身控制任务中的行为风格差异，对智能体评测与机器人应用有参考价值。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Artificial Analysis 在 AA-Robotics-Sim 仿真环境中让八个模型操控 Unitree G1 人形机器人，发现不同实验室的智能体行为风格差异显著：Gemini 有 86-88% 的回合用于移动机器人或查看摄像头画面，几乎不记笔记；Claude 有 37-38% 的回合用于读写代码与笔记；GPT 介于两者之间，53-77% 的回合用于移动或观察，10-21% 用于读写。该结果揭示了智能体在具身任务中“行动优先”与“思考优先”的策略分化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以回合分配比例量化不同模型在具身控制任务中的行为风格差异，对智能体评测与机器人应用有参考价值。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/ArtificialAnlys/status/2131213739164832076">Artificial Analysis (@ArtificialAnlys)</source>
 <category>智能体</category>
 <category>具身智能</category>
 <category>人形机器人</category>
 <category>模型评测</category>
 </item>
-<item><title>GaNren and CR Micro Complete First 6-Inch Gallium Oxide Tape-Out</title><link>https://www.ithome.com/1/040/279.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/279.htm</guid>
+<item><title>镓仁半导体联合华润微实现氧化镓 6 英寸量产流片</title><link>https://www.ithome.com/1/040/279.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/279.htm</guid>
 <pubDate>Fri, 11 Dec 2026 10:18:18 +0800</pubDate>
-<description>&lt;p&gt;Hangzhou GaNren Semiconductor and Wuxi CR Micro completed the world&amp;#x27;s first gallium oxide tape-out on a 6-inch silicon-based mass-production line, linking material growth, chip design and device fabrication. The milestone moves gallium oxide from university lab lines toward co-line manufacturing, offering a new material path for high-voltage power devices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;镓仁半导体联合华润微实现氧化镓 6 英寸量产流片&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;氧化镓首次跑通 6 英寸量产线流片，是功率半导体材料产业化的重要节点，对算力基础设施与电力电子供应链有实质影响。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;杭州镓仁半导体与无锡华润微电子在 6 英寸硅基量产线上完成全球首次氧化镓流片，打通了从材料生长、芯片设计到器件制造的全流程。这标志着氧化镓从高校实验线迈向可共线制造的产业化阶段，为高压功率器件提供了新的材料路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;氧化镓首次跑通 6 英寸量产线流片，是功率半导体材料产业化的重要节点，对算力基础设施与电力电子供应链有实质影响。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/279.htm">IT之家 · IT业界</source>
 <category>氧化镓</category>
 <category>功率半导体</category>
 <category>半导体材料</category>
 </item>
-<item><title>GLM-5.4 Lands on 12 API Endpoints with 6x Cost Spread</title><link>https://x.com/ArtificialAnlys/status/2131207591149936657</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2131207591149936657</guid>
+<item><title>GLM-5.4 上线 12 家 API 推理成本相差 6 倍</title><link>https://x.com/ArtificialAnlys/status/2131207591149936657</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2131207591149936657</guid>
 <pubDate>Fri, 11 Dec 2026 10:01:00 +0800</pubDate>
-<description>&lt;p&gt;Z.ai has not released GLM-5.4 weights, but the model is served through 12 inference providers worldwide, and Artificial Analysis measurements show roughly 7x spread in time per task and 6x in cost per task across them. Modal leads at 3.7 minutes per task and ~9s time to first answer token, versus 14 minutes and ~41s on Z AI&amp;#x27;s first-party API; cost differences are driven mainly by cache hit rates, with input tokens accounting for ~93% of task cost.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GLM-5.4 上线 12 家 API 推理成本相差 6 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次给出同一模型跨 12 家推理供应商的实测延迟与成本对比，对选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;智谱未开源 GLM-5.4 权重，但该模型已通过全球 12 家推理服务商提供 API 调用，Artificial Analysis 实测显示不同供应商的单任务耗时相差约 7 倍、单任务成本相差约 6 倍。Modal 以每任务 3.7 分钟和约 9 秒首字延迟领先，Z AI 官方 API 为 14 分钟与约 41 秒；成本差异主要由缓存命中率决定，输入 token 约占任务成本 93%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次给出同一模型跨 12 家推理供应商的实测延迟与成本对比，对选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/ArtificialAnlys/status/2131207591149936657">Artificial Analysis (@ArtificialAnlys)</source>
 <category>大模型</category>
 <category>推理服务</category>
@@ -245,32 +271,6 @@
 <category>AI 安全</category>
 <category>Anthropic</category>
 <category>前沿风险</category>
-</item>
-<item><title>大阪公寓地下室数据中心废热致自来水达 40℃</title><link>https://www.ithome.com/1/040/241.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/241.htm</guid>
-<pubDate>Fri, 11 Dec 2026 08:56:55 +0800</pubDate>
-<description>&lt;p&gt;日本大阪东淀川区一栋公寓楼的地下室数据中心自 2025 年 12 月投运后，废热自今年 5 月起明显外溢，导致同楼酒铺室温最高达 31℃、3 瓶葡萄酒瓶塞弹出，托儿中心自来水一度高达 40℃。该事件暴露出城市边缘小型数据中心在散热与选址上的现实治理缺口。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体案例揭示城市小型数据中心废热外溢对同楼商户与托幼机构的实际影响，为算力基础设施选址与散热治理提供一手事实。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/241.htm">IT之家 · IT业界</source>
-<category>数据中心</category>
-<category>废热治理</category>
-<category>算力基础设施</category>
-<category>日本</category>
-</item>
-<item><title>Amodei 称黄仁勋与扎克伯格误判 AI 本质</title><link>https://x.com/dotey/status/2131191299965407338</link><guid isPermaLink="true">https://x.com/dotey/status/2131191299965407338</guid>
-<pubDate>Fri, 11 Dec 2026 08:56:16 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO Dario Amodei 在访谈中直言，黄仁勋、扎克伯格等传统科技界人士把 AI 安全问题当成可修补的工程漏洞，低估了这项技术的不可预测本质。他同时批评科技行业过去二十年的行事方式造成巨大信任缺口，并披露创始人捐出 80% 财富、设立公益基金等安排。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 实验室掌门人公开点名批评芯片与社交巨头对 AI 本质的误读，是观察行业路线分歧与信任危机的一手观点。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2131191299965407338">宝玉 (@dotey)</source>
-<category>AI 安全</category>
-<category>Anthropic</category>
-<category>行业观点</category>
-<category>信任危机</category>
-</item>
-<item><title>英伟达股价回吐黄仁勋回归全部涨幅</title><link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/</guid>
-<pubDate>Fri, 11 Dec 2026 08:55:42 +0800</pubDate>
-<description>&lt;p&gt;英伟达周四收于 125.57 美元，较黄仁勋 11 月 23 日回归 CEO 当日仅高 4 美分，此前近 1 万亿美元的市值反弹已基本蒸发。公司同时披露出口管制罚款等新风险，其 neocloud 合作方 Nscale 因融资问题暂停西弗吉尼亚州大型数据中心建设，国会审查也才刚开始。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达市值反弹全面回吐并叠加出口合规与算力租赁客户融资风险，是观察 AI 算力产业链景气度的重要信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">TechCrunch AI</source>
-<category>英伟达</category>
-<category>AI 算力</category>
-<category>资本市场</category>
 </item>
 </channel>
 </rss>
