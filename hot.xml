@@ -27,6 +27,14 @@
 
 这份报告以实测口径替代第三方推测，解释了此前外界估算从“一瓶水”到“五滴水”差异巨大的方法论原因，为 AI 环境成本讨论提供了可核对的基准。其披露的能耗下降趋势也表明，软件优化可在不牺牲性能的前提下显著降低推理环境成本，对行业可持续发展具有参考意义。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>Artificial Analysis 发布日历管理智能体基准</title><link>https://todayforai.com/en/story/story-a8b639e1-3c8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a8b639e1-3c8</guid>
+<pubDate>Fri, 11 Dec 2026 03:44:15 +0800</pubDate>
+<description>&lt;p&gt;Artificial Analysis 正式推出 AA-CalendarBench，旨在评估 AI 智能体在真实高管日程管理场景中的可靠性。该基准包含 13 个充满日程冲突与重复预订的工作日场景，要求模型通过检索邮件、CRM、私人笔记等多源信息来消解冲突并管理日历与收件箱。
+
+评测在开源智能体框架 Stirrup 中运行，工具仿照 Google Calendar 与 Gmail 的 MCP 服务并附带编码 shell。每个场景重复运行 5 次，以 pass^5（五次全部通过的比例）衡量一致性，而非单次表现。结果显示，GPT-6.2 Astra、Claude Opus 5.5、Claude Fable 5.2 与 Claude Sonnet 5.5 均以 84.6% 的 pass^5 并列领先，而一致性比平均分更能拉开模型差距。此外，Muse Ember 1.1 (max) 以每任务 0.03 美元的成本通过 30.8% 的场景，成为五次全通过的最便宜模型。
+
+该基准的发布标志着智能体评测从单次任务能力转向多步任务的一致性，对开发者而言，这意味着需要更关注智能体在真实动态环境中的稳定表现。随着 AI 智能体在办公自动化领域的应用加深，此类基准将推动模型在可靠性与成本效益上的进一步优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
+</item>
 <item><title>谷歌企业版 Gemini 智能体上线 可调用 OpenAI 与 Anthropic 模型</title><link>https://todayforai.com/en/story/story-32bec3e2-f09</link><guid isPermaLink="true">https://todayforai.com/en/story/story-32bec3e2-f09</guid>
 <pubDate>Thu, 10 Dec 2026 12:36:33 +0800</pubDate>
 <description>&lt;p&gt;谷歌云正式面向全球企业开放通用工作智能体 Gemini Agent，并预览可独立承担团队职责的 Minis 子智能体。该平台首次在统一安全边界内集成 Gemini、Claude 与 OpenAI 模型，成为唯一集齐三大闭源模型家族的超大规模云厂商。Gemini Agent 嵌入 Workspace 并接入 Microsoft 365、Salesforce、Slack 等企业软件，可在云端持续执行多步骤任务，支持网页、移动端、命令行等多入口。
@@ -74,14 +82,6 @@ Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频
 根据 Google DeepMind 官方信息与 Hacker News 的报道，AlphaFold Kinome 的核心突破在于聚焦激酶介导的蛋白开关机制，通过预测磷酸化事件来重构细胞信号网络。研究成果已发表于 Science，体现了该工作在前沿学术界的认可度。多方信源一致强调，该模型有望加深对疾病机制的理解，为药物靶点发现和精准医疗提供新的计算工具。
 
 从行业影响看，AlphaFold Kinome 将结构预测从单分子推进到通路与功能层面，拓展了 AI 在分子生物学中的应用边界。对于生命科学研究者而言，这意味着可以更高效地探索细胞信号传导的复杂逻辑；对于产业界，该模型可能加速新药研发中针对激酶通路的靶点验证与机制研究，进一步巩固 DeepMind 在 AI for Science 领域的领先地位。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic CEO 承认批准盗版书库训练模型</title><link>https://todayforai.com/en/story/story-65ce3393-62c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-65ce3393-62c</guid>
-<pubDate>Thu, 10 Dec 2026 14:34:13 +0800</pubDate>
-<description>&lt;p&gt;Anthropic CEO Dario Amodei 在音乐出版商诉讼的书面答复中承认，他本人批准通过 BT 种子获取盗版书库 LibGen，联合创始人 Benjamin Mann 随后于 2021 年 6 月下载约 500 万本盗版书籍。这一供述将 Anthropic 的训练数据来源争议推向法律责任层面，可能影响正在进行的版权诉讼走向。
-
-据音乐出版商 UMPG、Concord、ABKCO 等提交的第三版修订诉状，Amodei 于 2021 年 6 月讨论并批准 Mann 通过种子从 LibGen 下载约 500 万本书，诉状还提及 Amodei 在 OpenAI 时期提交过名为 register libgen 的代码改动。上述均为原告单方指控，法院尚未认定。Anthropic 此前已就作者集体诉讼支付 15 亿美元和解，此次指控直接指向 CEO 个人，并主张直接侵权、协助侵权及 DMCA 违规等多项救济。
-
-该案与 Bartz 案解封文件相互印证，可能对 Anthropic 及其他 AI 公司的版权诉讼产生外溢影响。若法院采信相关证据，不仅将加剧 Anthropic 的法律风险，也可能为整个 AI 行业训练数据来源的合法性审查树立重要先例，迫使企业重新审视数据获取流程。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
