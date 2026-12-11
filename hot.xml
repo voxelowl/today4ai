@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 04:45:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 12 Dec 2026 05:22:41 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-0c8b55a6-03c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c8b55a6-03c</guid>
 <pubDate>Sat, 12 Dec 2026 04:45:53 +0800</pubDate>
@@ -9,7 +9,7 @@
 
 综合多个信源，GPT-6.3 Astra 在 Terminal-Bench 4.1 上取得 67.3% 的得分，单任务成本仅 4.40 美元，约为 Claude Fable 5.2 的十一分之一；在 Vals Code Migration 上创下 89.6% 新高，Vals Index 专业工作基准达 71.7% 领先。模型同步接入 ChatGPT 与 Codex，并通过 Responses API 和 Agents API 开放音视频理解能力。Codex 与 Responses API 新增持久化模式，单次请求可连续工作数小时乃至一天，在内部未解数学研究题上以 24 小时预算取得 78.5% 的成绩。OpenRouter 已上线该模型，提供标准与快速两种模式，服务速度较 GPT-6.2 Astra 提升 25%。
 
-GPT-6.3 Astra 的原生音视频理解能力将显著降低多模态应用开发门槛，推动 AI 在视频分析、创意设计、编程辅助等领域的落地。其低成本、高性能的特点可能加剧与 Claude、Gemini 等模型的竞争，并进一步巩固 OpenAI 在 AI 基础设施领域的领先地位。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), Hacker News AI, OpenRouter (@OpenRouter), OpenAI 官方博客, 宝玉 (@dotey)&lt;/p&gt;</description>
+GPT-6.3 Astra 的原生音视频理解能力将显著降低多模态应用开发门槛，推动 AI 在视频分析、创意设计、编程辅助等领域的落地。其低成本、高性能的特点可能加剧与 Claude、Gemini 等模型的竞争，并进一步巩固 OpenAI 在 AI 基础设施领域的领先地位。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), Hacker News AI, OpenRouter (@OpenRouter), OpenAI 官方博客, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini Transcribe 双模型 价格降 36%</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
 <pubDate>Fri, 11 Dec 2026 06:59:03 +0800</pubDate>
@@ -18,6 +18,14 @@ GPT-6.3 Astra 的原生音视频理解能力将显著降低多模态应用开发
 两款模型分别面向实时流式与长音频批量场景。Live 1 专为语音智能体和电话通话设计，在 Voice Arena 流式转写榜单排名第一，最终转写错误率从 4.00% 降至 2.58%，语音结束后 0.33 秒即可输出结果；Transcribe 1 支持最长 8 小时录音、词级时间戳和最多 8 位说话人分离，非流式词错误率降至 2.2%。两者均支持最多 1000 个自定义术语，覆盖 88 种和 93 种语言，开发者可通过 Gemini API 和 AI Studio 立即调用。
 
 此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 发布 GPT-6.3 Astra 并接入 Agent Arena</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
+<pubDate>Sat, 12 Dec 2026 03:14:36 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 正式发布新一代模型 GPT-6.3 Astra，在编程、视觉设计与专业工作场景全面刷新前沿水平，并同步上线 Agent Arena 与 Code Arena 供开发者实测。该模型在 Artificial Analysis 智能指数上以 64 分位列第二，仅落后榜首 Claude Fable 5.2 一分，但单任务成本仅 6.13 美元，约为对手的四分之一，输出 token 用量也少约 6 倍，展现出极高的性价比。
+
+技术细节方面，GPT-6.3 Astra 在 Terminal-Bench-Science 0.1 以 83% 的准确率居首，AA-Briefcase Elo 提升 113 分至 1755，编码与科学推理能力继续逼近头部。Agent Arena 基于全球用户数百万条长程真实智能体任务，允许模型调用网页搜索、文件系统与终端工具，并以因果追踪方法衡量相对平均模型的表现。定价维持 8/40 美元，超过 272K 输入 token 后按 16/60 美元阶梯计费。Plus、Pro 与 Business 用户即日起可用，同档位用量为 GPT-6.2 Astra 的 3 倍。
+
+此次发布标志着 OpenAI 在智能体评测与成本效率上同时发力，通过 Agent Arena 的真实任务生态与极具竞争力的定价策略，直接挑战 Anthropic 的领先地位。行业分析认为，GPT-6.3 Astra 的低成本高吞吐特性将加速智能体应用的大规模落地，并可能引发新一轮价格战与评测标准升级。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 发布 AlphaFold Kinome 预测激酶信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
 <pubDate>Fri, 11 Dec 2026 22:12:47 +0800</pubDate>
@@ -55,6 +63,10 @@ Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模�
 <pubDate>Fri, 11 Dec 2026 23:50:46 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 观察指出，中国头部实验室正改变开源节奏：MiniMax-M4、Kimi K3.1 Pro、Qwen4 Max、Step 5、GLM-5.4 等旗舰模型均先发布 API 版本、后放出权重，且权重发布时间较发布日滞后 10 天至约 3.5 周。同时，前沿开源权重的许可证从 MIT、Apache 2.0 等宽松条款转向带商业使用限制的自定义协议，仅 DeepSeek 仍以 MIT 发布 V4.1 Flash，小模型则继续维持宽松许可。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>微软 MAI-Code-2.1 登顶性价比前沿 单任务仅 0.34 美元</title><link>https://todayforai.com/en/story/story-47ef4745-3d6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47ef4745-3d6</guid>
+<pubDate>Sat, 12 Dec 2026 05:22:41 +0800</pubDate>
+<description>&lt;p&gt;微软 AI 的 MAI-Code-2.1 首次进入 Code Arena WebDev 榜单即获 1727 分，位列总榜第 13、实验室第 6，成为单任务中位成本 1 美元以下得分最高的模型。其单任务中位成本仅 0.34 美元，与 MiniMax-M4 相差 5 分而价格约为三分之一，并领先 Claude Sonnet 5.5、Gemini 4 Hydrogen 等更贵模型。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 上调风险评级 内部模型已能自我改进</title><link>https://todayforai.com/en/story/story-ede0f5a7-089</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ede0f5a7-089</guid>
 <pubDate>Fri, 11 Dec 2026 17:13:04 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 更新 8 月风险报告，将失准导致的灾难性风险从“极低”上调至“低”，并同步调整自动化 AI 研发的风险评估。公司明确表示，此次调整源于最新内部模型带来的评估变化，而非已确认的内部事故。
@@ -62,22 +74,6 @@ Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模�
 核心信号是模型开始具备自我改进式的研发能力。Anthropic 认为，最新内部模型已能参与自身改进，成为风险评级上调的直接依据。调整落在 Responsible Scaling Policy 框架下，涉及对齐、网络安全与透明度等议题，公司据此上调风险等级并调整防护措施。
 
 这一变动对 AI 安全治理具有实质影响。它首次将“模型自我改进”从理论讨论推向企业风险框架的实操层面，可能推动行业重新审视自动化研发的边界与防护标准。对开发者而言，这意味着未来模型迭代速度与安全评估的耦合将更紧密，监管与自律的平衡点也需重新校准。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News&lt;/p&gt;</description>
-</item>
-<item><title>Artificial Analysis 发布日历管理智能体基准</title><link>https://todayforai.com/en/story/story-a8b639e1-3c8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a8b639e1-3c8</guid>
-<pubDate>Fri, 11 Dec 2026 03:44:15 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis 正式推出 AA-CalendarBench，旨在评估 AI 智能体在真实高管日程管理场景中的可靠性。该基准包含 13 个充满日程冲突与重复预订的工作日场景，要求模型通过检索邮件、CRM、私人笔记等多源信息来消解冲突并管理日历与收件箱。
-
-评测在开源智能体框架 Stirrup 中运行，工具仿照 Google Calendar 与 Gmail 的 MCP 服务并附带编码 shell。每个场景重复运行 5 次，以 pass^5（五次全部通过的比例）衡量一致性，而非单次表现。结果显示，GPT-6.2 Astra、Claude Opus 5.5、Claude Fable 5.2 与 Claude Sonnet 5.5 均以 84.6% 的 pass^5 并列领先，而一致性比平均分更能拉开模型差距。此外，Muse Ember 1.1 (max) 以每任务 0.03 美元的成本通过 30.8% 的场景，成为五次全通过的最便宜模型。
-
-该基准的发布标志着智能体评测从单次任务能力转向多步任务的一致性，对开发者而言，这意味着需要更关注智能体在真实动态环境中的稳定表现。随着 AI 智能体在办公自动化领域的应用加深，此类基准将推动模型在可靠性与成本效益上的进一步优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 全球开放主动式智能体 Claude Duet</title><link>https://todayforai.com/en/story/story-4b5a8770-41f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4b5a8770-41f</guid>
-<pubDate>Fri, 11 Dec 2026 10:50:22 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 宣布其主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，面向全球 150 多个国家和地区开放，Pro、Max、Ultra 及 Team 订阅用户可直接使用。这标志着该产品从限量测试正式转入大规模商用阶段，成为首个全球全量开放的主动式 AI 工作智能体。
-
-Claude Duet 以独立应用形式登陆 iOS、Android、Mac 与网页端，默认搭载 Claude Opus 5.5，在云端拥有独立电脑和浏览器，可主动检查邮箱、日历和 Slack 并推进任务，即使设备关闭也能持续工作。正式版将审批请求减少约三分之一，敏感操作仍由独立安全分类器校验，在提升自动化效率的同时保留了关键安全护栏。
-
-此次全量开放意味着主动式智能体从概念验证走向大众市场，可能重塑知识工作者的日常协作方式。Anthropic 通过订阅制捆绑 Duet，降低了使用门槛，并借助云端独立环境实现全天候任务执行，为 AI 智能体的大规模商用树立了新标杆，预计将加剧与 OpenAI、Google 等对手在智能体赛道的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
