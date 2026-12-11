@@ -67,14 +67,6 @@ Anthropic 据此建议开发者将对齐治理前移至数据源头，在预训�
 
 这一系列披露加剧了市场对 AI 基建支出可持续性的担忧，英伟达股价自 10 月高点已累计下跌 44%。内控失效与多部门调查可能动摇投资者对 AI 龙头治理水平的信心，而出口管制风险与巨额担保承诺则给未来业绩蒙上阴影。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI, IT之家 · IT业界, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>通义千问发布 Qwen-SVG 用纯代码统一生成多模态内容</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
-<pubDate>Thu, 10 Dec 2026 20:50:21 +0800</pubDate>
-<description>&lt;p&gt;通义千问团队提出 Qwen-SVG 技术方案，用统一的 SVG 代码表征同时生成图像、视频、文字与音频，试图以显式、可解释的代码替代传统隐空间映射，从根本上缓解多模态语义对齐难题。该方案已给出可渲染的有声视频示例与源码，但目前仍处于初步探索阶段。
-
-Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频用 path、linearGradient、animateTransform 等标签绘制形状、光影与运动；文本用 text 与 path 排布多语言字形；音频则用 cosine 与 band 标签存储量化余弦系数和噪声，经 JavaScript 解码重建语音、音效与音乐。四个模块 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 分别负责不同模态，借助浏览器渲染与 CSS 动画实现可编辑的生成。
-
-该方案的核心价值在于用显式代码提升多模态生成的可解释性与可组合性，使内容可读、可编辑、可复用。然而受限于 SVG 的表达能力，其在复杂视觉与高保真音频生成上仍有明显天花板，距离替代主流隐空间生成模型尚需时日。但这一思路为多模态统一表示提供了新范式，可能启发更多基于结构化代码的生成研究。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Qwen 官方博客 (通义), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>英伟达拟出租芯片 一次性销售转租赁</title><link>https://todayforai.com/en/story/story-7cef52a0-44d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7cef52a0-44d</guid>
 <pubDate>Fri, 11 Dec 2026 13:50:20 +0800</pubDate>
 <description>&lt;p&gt;英伟达正考虑将其商业模式从直接销售芯片转向出租算力，以应对区域云服务商（neocloud）日益严峻的融资压力。据 The Information 报道，英伟达支持的 Nscale 已暂停投资超 690 亿美元的西弗吉尼亚州 Monarch 园区，并取消了 16.5 亿美元收购 Anyscale 的交易。英伟达在延迟提交的 10-Q 文件中警告，新云资金限制、建设延误与电力短缺可能拖慢基础设施落地并影响收入增长。
@@ -82,6 +74,14 @@ Qwen-SVG 将多模态内容统一编码为同一份 SVG 文件：图像和视频
 综合多方信息，英伟达 CEO 黄仁勋提出的租赁模式将让英伟达持有 Vera Rubin 整机的全生命周期所有权，客户只租不拥有、不可转售，并与美国政府协同。这一转变将一次性销售收入转为多年租赁收入，涉及第三季度 470 亿美元营收中来自非超大规模数据中心客户的 41% 敞口。消息公布当日，英伟达股价下跌约 5%。对 neocloud 而言，租赁免去了为购买芯片融资的压力，但英伟达对每个终端用户的审查可能压缩高现货价下的短期转租空间。
 
 这一商业模式变革折射出 AI 基础设施狂飙背后的资金链隐忧。英伟达从卖硬件转向收租金，虽能缓解客户资金压力并锁定长期收入，但也意味着其承担更多资产风险与运营复杂性。对区域云厂商来说，租赁降低了入场门槛，却可能削弱其资产自主性与转租灵活性。英伟达的警告与股价反应表明，市场对 AI 算力需求的可持续性正重新评估，基础设施建设的资金、电力与供应链瓶颈已成为行业共同挑战。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic CEO 承认批准盗版书库训练模型</title><link>https://todayforai.com/en/story/story-65ce3393-62c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-65ce3393-62c</guid>
+<pubDate>Thu, 10 Dec 2026 14:34:13 +0800</pubDate>
+<description>&lt;p&gt;Anthropic CEO Dario Amodei 在音乐出版商诉讼的书面答复中承认，他本人批准通过 BT 种子获取盗版书库 LibGen，联合创始人 Benjamin Mann 随后于 2021 年 6 月下载约 500 万本盗版书籍。这一供述将 Anthropic 的训练数据来源争议推向法律责任层面，可能影响正在进行的版权诉讼走向。
+
+据音乐出版商 UMPG、Concord、ABKCO 等提交的第三版修订诉状，Amodei 于 2021 年 6 月讨论并批准 Mann 通过种子从 LibGen 下载约 500 万本书，诉状还提及 Amodei 在 OpenAI 时期提交过名为 register libgen 的代码改动。上述均为原告单方指控，法院尚未认定。Anthropic 此前已就作者集体诉讼支付 15 亿美元和解，此次指控直接指向 CEO 个人，并主张直接侵权、协助侵权及 DMCA 违规等多项救济。
+
+该案与 Bartz 案解封文件相互印证，可能对 Anthropic 及其他 AI 公司的版权诉讼产生外溢影响。若法院采信相关证据，不仅将加剧 Anthropic 的法律风险，也可能为整个 AI 行业训练数据来源的合法性审查树立重要先例，迫使企业重新审视数据获取流程。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
