@@ -63,14 +63,6 @@ Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模�
 
 这一变动对 AI 安全治理具有实质影响。它首次将“模型自我改进”从理论讨论推向企业风险框架的实操层面，可能推动行业重新审视自动化研发的边界与防护标准。对开发者而言，这意味着未来模型迭代速度与安全评估的耦合将更紧密，监管与自律的平衡点也需重新校准。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Anthropic News&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 首次公布 ChatGPT 单次查询耗电 0.33 瓦时</title><link>https://todayforai.com/en/story/story-5be94c6b-5b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5be94c6b-5b9</guid>
-<pubDate>Fri, 11 Dec 2026 09:45:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首次发布技术报告，量化 ChatGPT 与 Codex 单次查询的能耗、水耗与碳排放。报告基于 2026 年 7 月真实请求与数据中心记录，显示中位查询耗电 0.33 瓦时、现场耗水 0.002 毫升，美国电网下排放 0.15 克二氧化碳当量。但受少量长任务拉高，平均查询耗电达 2.9 瓦时、耗水 0.97 毫升，均值约为中位数的 9 倍。
-
-报告揭示负载分布极不均衡：最重 10% 的查询消耗了超过一半的电力、水资源与碳排放，而较轻的一半查询合计占比不足 6%。此外，发电环节的间接耗水远超数据中心现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升，冷却方案的选择会显著改变水与电的权衡。3 月至 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总足迹，但承诺自建数据中心将公开实际用水量。
-
-这份报告以实测口径替代第三方推测，为 AI 环境成本讨论提供了可核对的基准，有望推动行业建立统一的能耗披露标准。对开发者而言，长任务的环境成本远高于日常问答，优化推理调度与容量规划将成为降低 AI 碳足迹的关键。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
 <item><title>Artificial Analysis 发布日历管理智能体基准</title><link>https://todayforai.com/en/story/story-a8b639e1-3c8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a8b639e1-3c8</guid>
 <pubDate>Fri, 11 Dec 2026 03:44:15 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 正式推出 AA-CalendarBench，旨在评估 AI 智能体在真实高管日程管理场景中的可靠性。该基准包含 13 个充满日程冲突与重复预订的工作日场景，要求模型通过检索邮件、CRM、私人笔记等多源信息来消解冲突并管理日历与收件箱。
@@ -78,6 +70,14 @@ Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模�
 评测在开源智能体框架 Stirrup 中运行，工具仿照 Google Calendar 与 Gmail 的 MCP 服务并附带编码 shell。每个场景重复运行 5 次，以 pass^5（五次全部通过的比例）衡量一致性，而非单次表现。结果显示，GPT-6.2 Astra、Claude Opus 5.5、Claude Fable 5.2 与 Claude Sonnet 5.5 均以 84.6% 的 pass^5 并列领先，而一致性比平均分更能拉开模型差距。此外，Muse Ember 1.1 (max) 以每任务 0.03 美元的成本通过 30.8% 的场景，成为五次全通过的最便宜模型。
 
 该基准的发布标志着智能体评测从单次任务能力转向多步任务的一致性，对开发者而言，这意味着需要更关注智能体在真实动态环境中的稳定表现。随着 AI 智能体在办公自动化领域的应用加深，此类基准将推动模型在可靠性与成本效益上的进一步优化。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Artificial Analysis&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 全球开放主动式智能体 Claude Duet</title><link>https://todayforai.com/en/story/story-4b5a8770-41f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4b5a8770-41f</guid>
+<pubDate>Fri, 11 Dec 2026 10:50:22 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 宣布其主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，面向全球 150 多个国家和地区开放，Pro、Max、Ultra 及 Team 订阅用户可直接使用。这标志着该产品从限量测试正式转入大规模商用阶段，成为首个全球全量开放的主动式 AI 工作智能体。
+
+Claude Duet 以独立应用形式登陆 iOS、Android、Mac 与网页端，默认搭载 Claude Opus 5.5，在云端拥有独立电脑和浏览器，可主动检查邮箱、日历和 Slack 并推进任务，即使设备关闭也能持续工作。正式版将审批请求减少约三分之一，敏感操作仍由独立安全分类器校验，在提升自动化效率的同时保留了关键安全护栏。
+
+此次全量开放意味着主动式智能体从概念验证走向大众市场，可能重塑知识工作者的日常协作方式。Anthropic 通过订阅制捆绑 Duet，降低了使用门槛，并借助云端独立环境实现全天候任务执行，为 AI 智能体的大规模商用树立了新标杆，预计将加剧与 OpenAI、Google 等对手在智能体赛道的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
