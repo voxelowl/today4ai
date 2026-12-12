@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 05:44:48 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 07:17:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Andrew Ng Warns AI Safety Rhetoric Is Being Weaponized Against Open Source</title><link>https://www.ithome.com/1/041/065.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/065.htm</guid>
+<pubDate>Sun, 13 Dec 2026 07:17:00 +0800</pubDate>
+<description>&lt;p&gt;Andrew Ng warned in a Stanford talk that politicians and legacy AI labs are invoking AI safety to enable regulatory capture and squeeze out open-weight competitors. His prediction was quickly borne out by the bipartisan TRACE Act, which would require GitHub and Hugging Face to verify the identity of users downloading models from outside the US, with fines up to $50,000 for platforms. Meanwhile, national security officials and top labs are reportedly discussing soft nationalization measures, including on-site safety officers and pre-release federal approval.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;吴恩达公开反对以安全名义打压开源 AI&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吴恩达罕见公开点名监管俘获，叠加 TRACE 法案与软性国有化讨论，是开源 AI 政策走向的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/065.htm">IT之家 · 智能时代</source>
+<category>开源 AI</category>
+<category>AI 监管</category>
+<category>吴恩达</category>
+<category>TRACE 法案</category>
+<category>AI 安全</category>
+</item>
+<item><title>OpenAI&#x27;s Internal Model Cracks Over Ten Longstanding Math Problems</title><link>https://www.ithome.com/1/041/063.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/063.htm</guid>
+<pubDate>Sun, 13 Dec 2026 07:08:05 +0800</pubDate>
+<description>&lt;p&gt;OpenAI announced that an unreleased internal model has solved more than ten long-standing open mathematical problems, including a new proof of the extended Riemann Hypothesis, with results reportedly verified in the Lean proof assistant. The most striking claim is a proof of Schanuel&amp;#x27;s Conjecture, though the work still awaits independent review by mathematicians and OpenAI has previously retracted announced results.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 内部模型攻克十余个数学难题&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型直接产出数学证明并形式化验证，是 AI for Science 的标志性事件，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/063.htm">IT之家 · 智能时代</source>
+<category>OpenAI</category>
+<category>数学推理</category>
+<category>AI for Science</category>
+<category>形式化验证</category>
+</item>
 <item><title>AI Audit Finds Dozens of Reused Images in Alzheimer&#x27;s Papers</title><link>https://science.caseyhandmer.com/alzheimers/</link><guid isPermaLink="true">https://science.caseyhandmer.com/alzheimers/</guid>
 <pubDate>Sun, 13 Dec 2026 05:44:48 +0800</pubDate>
 <description>&lt;p&gt;The author pointed a home-built science error discovery engine at Alzheimer&amp;#x27;s research and found obvious image recycling in 17 of the top 200 most-cited groups, at a token cost under $100. He argues roughly 90% of research errors remain undiscovered and makes the case for low-cost automated literature auditing.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 审计发现阿尔茨海默病论文数十处图像复用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极低成本用 AI 批量审计高被引论文并给出可核查的复用比例，是 AI for Science 落地的一个具体样本。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -209,18 +228,18 @@
 <category>虚拟化</category>
 <category>Mac OS</category>
 </item>
-<item><title>Egron Launches Open Source macOS Firewall with Per-Process Control</title><link>https://github.com/Azzurriii/egron</link><guid isPermaLink="true">https://github.com/Azzurriii/egron</guid>
+<item><title>Egron 开源 macOS 防火墙 逐进程管控网络连接</title><link>https://github.com/Azzurriii/egron</link><guid isPermaLink="true">https://github.com/Azzurriii/egron</guid>
 <pubDate>Sat, 12 Dec 2026 22:06:24 +0800</pubDate>
-<description>&lt;p&gt;Egron is an open-source macOS application firewall and network monitor written in Swift and SwiftUI, built on a Network Extension content filter to log and allow or deny inbound and outbound connections per process. It offers live connection monitoring, alert-mode blocking for unmatched traffic, and deterministic rule precedence across app, domain, IP range, port and protocol; core features are free, a one-time Pro purchase funds the project, and the code is AGPL-licensed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Egron 开源 macOS 防火墙 逐进程管控网络连接&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 macOS 的开源应用防火墙，展示了 Network Extension 内容过滤器的工程实践，对关注系统级网络管控与隐私工具的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Egron 是一款用 Swift 与 SwiftUI 编写的开源 macOS 应用防火墙与网络监控工具，基于 Network Extension 内容过滤器按进程记录并放行或拦截出入站连接。它提供实时连接监控、未匹配规则时的告警拦截，以及按应用、域名、IP 段、端口等维度匹配的确定性规则优先级；核心功能免费，Pro 版一次性买断用于支持项目，代码以 AGPL 开源。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 macOS 的开源应用防火墙，展示了 Network Extension 内容过滤器的工程实践，对关注系统级网络管控与隐私工具的开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/Azzurriii/egron">Hacker News AI</source>
 <category>开源</category>
 <category>macOS</category>
 <category>网络安全</category>
 <category>开发者工具</category>
 </item>
-<item><title>Tesla Poaches Samsung Chip Engineers with $200K Base Salaries</title><link>https://www.ithome.com/1/041/045.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/045.htm</guid>
+<item><title>特斯拉 20 万美元年薪挖角三星芯片工程师</title><link>https://www.ithome.com/1/041/045.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/045.htm</guid>
 <pubDate>Sat, 12 Dec 2026 21:38:45 +0800</pubDate>
-<description>&lt;p&gt;Tesla has hired experienced engineers away from Samsung&amp;#x27;s Texas fabs with roughly $200K base salaries plus stock options, about 70% above Samsung&amp;#x27;s comparable base pay and nearly double on total compensation. TSMC and several AI data center operators are competing for the same talent, underscoring how scarce 2nm ramp-up expertise has become a bottleneck for compute infrastructure buildout.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;特斯拉 20 万美元年薪挖角三星芯片工程师&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;芯片人才争夺直接映射 2nm 产能扩张与 AI 算力基建的落地节奏，具备行业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;特斯拉以约 20 万美元基本年薪加股票期权从三星得州工厂挖走资深工程师，底薪较三星同等资历高出近 70%，计入股权后总薪酬约为两倍。台积电与多家 AI 数据中心运营商同步加入抢人，反映 2nm 晶圆厂扩产周期中设备与良率人才的稀缺性正成为算力基建的关键瓶颈。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;芯片人才争夺直接映射 2nm 产能扩张与 AI 算力基建的落地节奏，具备行业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/045.htm">IT之家 · IT业界</source>
 <category>芯片制造</category>
 <category>人才流动</category>
@@ -255,24 +274,6 @@
 <category>编码智能体</category>
 <category>前端设计</category>
 <category>开源项目</category>
-</item>
-<item><title>DeepSeek Harness 0.3.0 候选版发布 支持 QQ 与飞书插件</title><link>https://www.ithome.com/1/041/036.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/036.htm</guid>
-<pubDate>Sat, 12 Dec 2026 20:31:45 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek Harness 发布 0.3.0-rc.1，这是 0.3.0 系列首个候选版本，汇总了自 v0.2.2-rc.5 以来的主要变化。新版本新增代码审阅页面、MCP 与 CLI 连接器管理、Web 远程连接和会话状态面板，并推出支持 QQ、Telegram、飞书和 Lark 的实验性即时通讯插件，前端升级至 React 19。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 DeepSeek 智能体开发框架的一次较大版本迭代，涉及插件生态、MCP 连接器与接口调整，对使用该框架的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/036.htm">IT之家 · IT业界</source>
-<category>智能体</category>
-<category>开发者工具</category>
-<category>MCP</category>
-<category>DeepSeek</category>
-<category>开源生态</category>
-</item>
-<item><title>海康威视终止分拆海康机器人上市</title><link>https://www.ithome.com/1/041/035.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/035.htm</guid>
-<pubDate>Sat, 12 Dec 2026 20:26:56 +0800</pubDate>
-<description>&lt;p&gt;海康威视董事会决定终止分拆控股子公司海康机器人至创业板上市，并撤回相关申请文件，同时承诺一个月内不再筹划重大资产重组。该分拆计划自 2021 年启动，2023 年 3 月获深交所受理，海康机器人主营机器视觉与移动机器人，2026 年 7 月移动机器人累计下线突破 20 万台。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及具身智能硬件龙头的资本路径变动，对关注机器人产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/035.htm">IT之家 · IT业界</source>
-<category>机器人</category>
-<category>资本市场</category>
-<category>海康威视</category>
 </item>
 </channel>
 </rss>
