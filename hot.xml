@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 19:01:38 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 01:24:57 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:33 +0800</pubDate>
@@ -17,7 +17,7 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 
 两款模型分别面向实时流式与长音频批量场景。Live 1 专为语音智能体和电话通话设计，在 Voice Arena 流式转写榜单排名第一，最终转写错误率从 4.00% 降至 2.58%，语音结束后 0.33 秒即可输出结果；Transcribe 1 支持最长 8 小时录音、词级时间戳和最多 8 位说话人分离，非流式词错误率降至 2.2%。两者均支持最多 1000 个自定义术语，覆盖 88 种和 93 种语言，开发者可通过 Gemini API 和 AI Studio 立即调用。
 
-此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 论文预测 2028 年 AI 脑力超人类</title><link>https://todayforai.com/en/story/story-d9bb6192-39b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d9bb6192-39b</guid>
 <pubDate>Sat, 12 Dec 2026 15:09:56 +0800</pubDate>
@@ -51,6 +51,14 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 
 这一成果标志着 AlphaFold 系列从静态结构预测迈向功能与网络建模的关键一步，为构建“虚拟细胞”奠定了基础。联合欧洲生物信息研究所（EMBL-EBI）开放数据，将加速全球科研人员对疾病机制的探索，推动 AI 在分子生物学和药物研发中的广泛应用。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), Hacker News AI, IT之家 · 智能时代, Google DeepMind, 量子位官网&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 首次公布 ChatGPT 单次查询耗电 0.33 瓦时</title><link>https://todayforai.com/en/story/story-5be94c6b-5b9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5be94c6b-5b9</guid>
+<pubDate>Sun, 13 Dec 2026 01:24:57 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 于 2026 年 7 月首次发布技术报告，系统披露 ChatGPT 与 Codex 单次查询的电力、水资源消耗及碳排放数据。报告显示，中位查询耗电 0.33 瓦时、现场耗水 0.002 毫升，美国电网下排放 0.15 克二氧化碳当量；但受少量长任务影响，平均查询耗电高达 2.9 瓦时，约为中位数的 9 倍，平均耗水 0.97 毫升。
+
+报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，但不含 API 流量与芯片制造。数据揭示负载最重的 10% 查询消耗了超过一半的电力、水与碳排放，而较轻的一半查询合计占比不足 6%。此外，发电环节耗水远超数据中心现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升。3 月至 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总足迹，承诺自建数据中心将公开实际用水量。
+
+该报告以实测口径替代第三方推测，为 AI 环境成本讨论提供可核对基准，并解释了此前估算差异巨大的原因。其披露方式可能推动行业建立更透明的资源核算标准，同时凸显推理调度与容量规划对降低环境足迹的关键作用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Verge AI, 宝玉 (@dotey), OpenAI 官方博客&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 11 月业绩全面未达标 仍推进 2027 年 IPO</title><link>https://todayforai.com/en/story/story-f2b86b1f-5c4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2b86b1f-5c4</guid>
 <pubDate>Sat, 12 Dec 2026 19:01:38 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 在 11 月的业绩几乎全面未达预期，企业产品销售额较目标低 42%，总营收环比仅增长 3%。据《华尔街日报》审阅的数据，该公司面向重要客户的销售额在 11 月大幅下滑，核心业务板块均未达标。
@@ -74,14 +82,6 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 捐赠覆盖 2022 至 2026 年出生的全部美国儿童，每年约 360 万人，股票将注入依据 2025 年税收与支出法案设立的税延投资账户“特朗普账户”。布朗此次捐出的股票约占其上市后所持 2.41 亿股的 8%。此举与 CEO 达里奥·阿莫代伊披露的财富分配方案相呼应：Anthropic 已设立占股 5% 的公共利益基金，股价每上涨 50% 可再增 2%，7 位联合创始人均承诺捐出 80% 的个人财富。
 
 这一捐赠是 AI 行业回应财富集中争议的最新动作，也延续了马斯克、戴尔等科技领袖通过“特朗普账户”向儿童赠股的趋势。分析认为，此类承诺有助于缓和公众对 AI 造富效应的批评，但实际效果仍取决于股票长期价值与账户机制的落地情况。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>京东 JoyAI App 公测 打通跨平台长线程任务</title><link>https://todayforai.com/en/story/story-ae1858ca-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ae1858ca-d36</guid>
-<pubDate>Sat, 12 Dec 2026 10:40:24 +0800</pubDate>
-<description>&lt;p&gt;京东正式开启 JoyAI App 公测，定位为可执行长线程复杂任务的个人 AI 助手。该应用一端接入京东零售、物流、外卖、健康、酒旅、家政等自有生态，另一端连接飞书、微信、邮件、滴滴、途牛等外部平台，用户无需切换 App 即可完成订票、订酒店、抢门票、电话订餐厅并整理纪要、下单购物等连续操作。
-
-在真实体验中，JoyAI 成功串联 12306、酒店、景区门票、餐厅电话预订和京东购物，全程未切换应用。其语音代理可代打电话订餐厅并自动生成通话纪要，充当用户数字分身。京东自有生态闭环构成核心优势，但官方尚未披露模型架构与量化指标，能力边界仍需更多验证。
-
-JoyAI 的公测标志着个人 Agent 从单点任务向跨平台长线程编排的跃迁。通过整合内外生态，京东试图在 AI 助手赛道建立差异化壁垒，推动智能体从信息查询工具升级为可托付复杂事务的数字代理，对开发者与产业格局具有实质影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 22:49:04 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 01:27:55 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI Misses November Revenue Targets as Growth Stalls</title><link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</guid>
+<pubDate>Sun, 13 Dec 2026 01:27:55 +0800</pubDate>
+<description>&lt;p&gt;OpenAI missed most of its November revenue targets, with enterprise product sales falling 42% short of goal and consumer subscriptions also undershooting, per the Wall Street Journal. Corporate revenue grew just 1% month-over-month versus 6% for consumer, which the report attributes to earlier price cuts and a lackluster GPT 6.2 launch, with the company now betting on the newly released GPT 6.3 Astra.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 11 月营收不及预期 企业产品缺口达 42%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司营收失速是判断行业景气度与模型商业化节奏的关键信号，值得持续关注 AI 的读者分配注意力。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch AI</source>
+<category>OpenAI</category>
+<category>营收</category>
+<category>商业化</category>
+<category>大模型</category>
+</item>
+<item><title>OpenAI Discloses Per-Query Energy and Water Use for ChatGPT</title><link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link><guid isPermaLink="true">https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</guid>
+<pubDate>Sun, 13 Dec 2026 01:24:57 +0800</pubDate>
+<description>&lt;p&gt;OpenAI published a technical report stating that a median ChatGPT query consumes 0.33 watt-hours of energy and 0.002 milliliters of water, offering rare per-query data on inference-stage resource use. The report explicitly concedes it measures individual queries rather than total data-center footprint or community-level impacts, drawing scrutiny over the scope of AI environmental disclosures.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 公布单次查询能耗 0.33 瓦时&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 首次公开推理能耗与耗水数据，虽口径有限，仍是观察 AI 基础设施环境成本的重要事实增量。&lt;/p&gt;&lt;p&gt;The Verge AI · compute · signal 38/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">The Verge AI</source>
+<category>算力基础设施</category>
+<category>OpenAI</category>
+<category>能耗</category>
+<category>数据中心</category>
+</item>
+<item><title>Home Assistant Patches Critical orjson Authentication Bypass</title><link>https://lwn.net/Articles/1113166/</link><guid isPermaLink="true">https://lwn.net/Articles/1113166/</guid>
+<pubDate>Sun, 13 Dec 2026 01:04:55 +0800</pubDate>
+<description>&lt;p&gt;Home Assistant released version 2026.12.2 to fix a critical flaw in the orjson module that lets remote attackers bypass authentication and access systems. Nabu Casa remote access has been disabled for all unpatched instances, yet sites installed via the deprecated core or supervised methods appear to have no update path.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Home Assistant 修复 orjson 认证绕过漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流开源智能家居平台的高危认证绕过漏洞及修复方案，对自托管用户有直接安全影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://lwn.net/Articles/1113166/">Hacker News AI</source>
+<category>开源</category>
+<category>安全漏洞</category>
+<category>智能家居</category>
+</item>
 <item><title>GitHub Breach Exposes 4,300 Internal Repos via Malicious VS Code Extension</title><link>https://www.ithome.com/1/041/049.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/049.htm</guid>
 <pubDate>Sat, 12 Dec 2026 22:49:04 +0800</pubDate>
 <description>&lt;p&gt;GitHub updated its investigation into the May 2026 security incident on Dec 10, confirming that attackers stole GitHub CLI OAuth credentials via a malicious VS Code extension, Nx Console, and ultimately exfiltrated about 4,300 internal repositories. The attackers also ran unauthorized GitHub Actions workflows in 11 internal repos. GitHub says no customer repositories were accessed, but some internal repos contained limited customer information, and all potentially exposed credentials have been rotated.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 遭供应链攻击 约 4300 个内部仓库被窃&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该事件暴露了开发者工具供应链与 CI/CD 凭据管理的系统性风险，对关注 AI 工程安全与平台治理的读者具有高参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 72/100&lt;/p&gt;</description>
@@ -205,27 +231,27 @@
 <category>本地推理</category>
 <category>Qwen</category>
 </item>
-<item><title>Yau Calls for Greater Basic Science Funding to Advance AI and Research</title><link>https://www.ithome.com/1/040/973.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/973.htm</guid>
+<item><title>丘成桐呼吁加大基础科学投入 让科学家与 AI 共同发展</title><link>https://www.ithome.com/1/040/973.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/973.htm</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:41 +0800</pubDate>
-<description>&lt;p&gt;Fields Medalist Shing-Tung Yau argued in a keynote that AI remains a tool for approaching truth faster, yet cannot pose valuable questions or achieve conceptual leaps. He urged academia and industry to fund basic science, domain-specific models and young talent, framing AI as China&amp;#x27;s chance to close the gap in mathematics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;丘成桐呼吁加大基础科学投入 让科学家与 AI 共同发展&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;顶尖数学家对 AI 能力边界与基础科学投入的公开判断，兼具观点价值与行业信号意义。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;菲尔兹奖得主丘成桐在演讲中主张 AI 仍是工具，其价值在于帮助研究者更快接近真理，但当前 AI 无法提出有价值的问题或实现观念跃迁。他呼吁产学研界加大对基础科学、专用模型与青年人才培养的投入，并把握中国数学借 AI 追赶的机会。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;顶尖数学家对 AI 能力边界与基础科学投入的公开判断，兼具观点价值与行业信号意义。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/973.htm">IT之家 · 智能时代</source>
 <category>基础科学</category>
 <category>AI for Science</category>
 <category>产学研</category>
 <category>数学</category>
 </item>
-<item><title>OpenAI Releases GPT-6.3 Astra with Time-Budget Aware Responses</title><link>https://www.ithome.com/1/040/972.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/972.htm</guid>
+<item><title>OpenAI 发布 GPT-6.3 Astra 支持按时间预算调节回答</title><link>https://www.ithome.com/1/040/972.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/972.htm</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:33 +0800</pubDate>
-<description>&lt;p&gt;OpenAI has released GPT-6.3 Astra, rolling out to paid ChatGPT and Codex tiers with unchanged API pricing versus the prior version. The model lets users steer response pace and output quality via time-budget prompts, adds native motion and audio perception, and introduces a persistent mode that can work autonomously for hours or over a day.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发布 GPT-6.3 Astra 支持按时间预算调节回答&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;旗舰模型迭代且引入时间预算控制与持续自主运行能力，对关注模型能力边界的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 ChatGPT 与 Codex 面向付费用户逐步开放，API 定价与上一代持平。该模型支持用户以时间指令调节响应节奏与输出质量，并首次具备动态与声音感知能力，持续模式可独立工作数小时至一天以上。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;旗舰模型迭代且引入时间预算控制与持续自主运行能力，对关注模型能力边界的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/972.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>OpenAI</category>
 <category>GPT-6.3 Astra</category>
 <category>API 定价</category>
 </item>
-<item><title>OpenAI Sets Up First China Subsidiary to Support Supply Chain</title><link>https://www.ithome.com/1/040/962.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/962.htm</guid>
+<item><title>OpenAI 在华设立供应链子公司</title><link>https://www.ithome.com/1/040/962.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/962.htm</guid>
 <pubDate>Sat, 12 Dec 2026 15:49:43 +0800</pubDate>
-<description>&lt;p&gt;OpenAI&amp;#x27;s first China entity, Aolian (Shanghai) Supply Chain Management, was registered in October 2026 with 500,000 yuan in subscribed capital and led by OpenAI&amp;#x27;s VP of tax and trade. A spokesperson said the unit supports sourcing specialized components from Chinese suppliers, aligning with OpenAI&amp;#x27;s hardware push after its $6.5B Jony Ive acquisition and reported deal to assemble a pocket AI device via Luxshare.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 在华设立供应链子公司&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 首次在华设立实体，透露其硬件供应链与制造布局的关键动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 在华首家实体“奥链（上海）供应链管理有限公司”于 2026 年 10 月成立，认缴资本 50 万元，由 OpenAI 税务与贸易副总裁担任法定代表人。OpenAI 发言人称此举是为从中国供应商采购专用零部件，与其硬件布局一致，此前已收购 Jony Ive 的硬件公司并将口袋 AI 设备组装交给立讯精密。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 首次在华设立实体，透露其硬件供应链与制造布局的关键动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/962.htm">IT之家 · IT业界</source>
 <category>OpenAI</category>
 <category>供应链</category>
@@ -248,33 +274,6 @@
 <category>Copilot</category>
 <category>AI 应用</category>
 <category>产品战略</category>
-</item>
-<item><title>马斯克预测智能体 Token 消耗 3 年内超人类千倍</title><link>https://www.ithome.com/1/040/952.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/952.htm</guid>
-<pubDate>Sat, 12 Dec 2026 15:15:58 +0800</pubDate>
-<description>&lt;p&gt;马斯克引用 a16z 基于 OpenRouter 的数据称，2 至 3 年内智能体消耗的 Token 量将达人类的 1000 倍。当前智能体类 API 密钥每周消耗约 203 万亿 Token，人类用户约 24.4 万亿，前者仅为后者的 8.3 倍，兑现预测还需差距再扩大约 120 倍。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 OpenRouter 实测 Token 消耗数据为锚点，给出智能体用量趋势的量化参照，对关注 Agent 生态的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/952.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>Token 消耗</category>
-<category>马斯克</category>
-<category>OpenRouter</category>
-</item>
-<item><title>Anthropic 推演 219 种情景 预警 2028 年 AI 超越人类专家</title><link>https://www.ithome.com/1/040/951.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/951.htm</guid>
-<pubDate>Sat, 12 Dec 2026 15:09:56 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 研究院发布报告，用内部 AECI 能力指数推演 219 种情景，全部显示 AI 进步正在加速，最快 2028 年底前后超越顶尖人类专家；算力更关键的情景中，94% 在 2028 年底前达到 300 点，中位时间为 2028 年 1 月。同期 Anthropic 因内部 Model 7 的表现，将下一代前沿模型预训练推迟至至少明年 1 月，并把自动化 AI 研究风险等级由低上调为不确定。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室用自建能力指数给出可检验的加速时间线，并同步调整预训练节奏与风险评级，是判断 AI 进展节奏的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/951.htm">IT之家 · 智能时代</source>
-<category>Anthropic</category>
-<category>AI 能力评估</category>
-<category>递归自我改进</category>
-<category>模型风险</category>
-</item>
-<item><title>阿里 Qwen-SVG 用纯代码统一生成图像视频与音频</title><link>https://www.qbitai.com/2026/12/516721.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516721.html</guid>
-<pubDate>Sat, 12 Dec 2026 14:51:10 +0800</pubDate>
-<description>&lt;p&gt;阿里 Qwen 团队推出 Qwen-SVG，以纯代码表征统一实现图像、视频、语言与音频四类内容的生成，无需调用外部音视频生成模型或嵌入现成素材。其中 CodeAudio 把语音合成、音乐与音效转化为 Coding 任务，演示中小熊动画的画面、动作、字幕与配音全部由代码生成，且同一台词可随场景切换语调。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把音频生成纳入纯代码表征的统一多模态路线，是值得关注的技术方向新尝试。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/516721.html">量子位官网</source>
-<category>大模型</category>
-<category>多模态生成</category>
-<category>阿里Qwen</category>
-<category>代码生成</category>
 </item>
 </channel>
 </rss>
