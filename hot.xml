@@ -35,6 +35,14 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 
 该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
 </item>
+<item><title>阿里 Qwen-SVG 用纯代码统一生成图像视频文字与声音</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
+<pubDate>Sat, 12 Dec 2026 14:51:10 +0800</pubDate>
+<description>&lt;p&gt;阿里 Qwen 团队（ATH 多模态生成实验室）发布 Qwen-SVG，首次以纯代码表征统一实现图像、视频、文字与音频四类内容的生成，无需调用外部音视频生成模型或嵌入现成素材。该方案将多模态生成拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四项能力，其中 CodeAudio 把人声、音乐与音效转化为代码生成任务，演示中小熊动画的画面、动作、字幕与配音全部由代码生成，且同一台词可随场景切换语调。
+
+技术细节上，Qwen-SVG 用 SVG 的 path、linearGradient、animateTransform 等标签绘制形状、光影与运动，用 text 与 path 排布多语言字形，用 cosine 与 band 标签存储量化余弦系数和噪声带，再经 JavaScript 解码重建语音、音效与音乐。该方案以显式、可解释的代码替代传统隐空间映射，试图从根源上弥合模态间的语义鸿沟，使生成内容可读、可编辑、可组合。
+
+行业影响方面，Qwen-SVG 将语音合成纳入 Coding 范式，拓展了多模态统一生成的技术路线，为设计、演示与前端开发等场景提供了新的生成范式。不过，受限于 SVG 的表达能力，该方案目前仍处于初步探索阶段，距离大规模商用尚有距离。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, Hacker News AI, The Decoder, Qwen 官方博客 (通义), 量子位 (微信公众号)&lt;/p&gt;</description>
+</item>
 <item><title>DeepMind 发布 AlphaFold Kinome 预测激酶信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
 <pubDate>Fri, 11 Dec 2026 22:12:47 +0800</pubDate>
 <description>&lt;p&gt;DeepMind 正式发布 AlphaFold Kinome，这是基于 AlphaFold 3 构建的分子生物学模型，首次将结构预测从单一蛋白质扩展到细胞信号通路层面。该模型能够预测激酶如何通过磷酸化开关蛋白，从而揭示细胞内部的信号传递网络，有望加深对疾病机制的理解。
@@ -67,17 +75,13 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 
 这一捐赠是 AI 行业回应财富集中争议的最新动作，也延续了马斯克、戴尔等科技领袖通过“特朗普账户”向儿童赠股的趋势。分析认为，此类承诺有助于缓和公众对 AI 造富效应的批评，但实际效果仍取决于股票长期价值与账户机制的落地情况。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>中国头部实验室旗舰模型转向延迟开源与商用限制</title><link>https://todayforai.com/en/story/story-22057a02-3d9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-22057a02-3d9</guid>
-<pubDate>Fri, 11 Dec 2026 23:50:46 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis 观察指出，中国头部实验室正改变开源节奏：MiniMax-M4、Kimi K3.1 Pro、Qwen4 Max、Step 5、GLM-5.4 等旗舰模型均先发布 API 版本、后放出权重，且权重发布时间较发布日滞后 10 天至约 3.5 周。同时，前沿开源权重的许可证从 MIT、Apache 2.0 等宽松条款转向带商业使用限制的自定义协议，仅 DeepSeek 仍以 MIT 发布 V4.1 Flash，小模型则继续维持宽松许可。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>阿里 Qwen-SVG 用纯代码统一生成图像视频文字与声音</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
-<pubDate>Sat, 12 Dec 2026 01:47:29 +0800</pubDate>
-<description>&lt;p&gt;阿里 Qwen 团队发布 Qwen-SVG，提出用统一的 SVG 代码表征同时生成图像、视频、文字与音频四类模态。该方案将多模态内容输出为可执行代码，无需调用外部音视频模型或嵌入现成素材，试图从根源上弥合模态间的语义鸿沟。
+<item><title>京东 JoyAI App 公测 打通跨平台长线程任务</title><link>https://todayforai.com/en/story/story-ae1858ca-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ae1858ca-d36</guid>
+<pubDate>Sat, 12 Dec 2026 10:40:24 +0800</pubDate>
+<description>&lt;p&gt;京东正式开启 JoyAI App 公测，定位为可执行长线程复杂任务的个人 AI 助手。该应用一端接入京东零售、物流、外卖、健康、酒旅、家政等自有生态，另一端连接飞书、微信、邮件、滴滴、途牛等外部平台，用户无需切换 App 即可完成订票、订酒店、抢门票、电话订餐厅并整理纪要、下单购物等连续操作。
 
-Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模块。图像和视频通过 SVG 的 path、linearGradient、animateTransform 等标签绘制形状、光影与运动；文本利用 text 与 path 元素排布多语言字形；音频则以 cosine 与 band 标签存储量化余弦系数和噪声，再经 JavaScript 解码重建语音、音效与音乐。整个方案以显式、可解释的代码替代传统隐空间映射，使生成内容可读、可编辑、可组合。
+在真实体验中，JoyAI 成功串联 12306、酒店、景区门票、餐厅电话预订和京东购物，全程未切换应用。其语音代理可代打电话订餐厅并自动生成通话纪要，充当用户数字分身。京东自有生态闭环构成核心优势，但官方尚未披露模型架构与量化指标，能力边界仍需更多验证。
 
-该工作把语音合成纳入 Coding 范式，拓展了多模态统一生成的技术路线，为设计、演示与前端开发等场景提供了新的生成范式。不过，受限于 SVG 的表达能力，目前仍处于初步探索阶段，但其“用代码统一多模态”的思路已为可解释多模态生成提供了新方向。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, Qwen 官方博客 (通义), 量子位 (微信公众号), IT之家 · 智能时代&lt;/p&gt;</description>
+JoyAI 的公测标志着个人 Agent 从单点任务向跨平台长线程编排的跃迁。通过整合内外生态，京东试图在 AI 助手赛道建立差异化壁垒，推动智能体从信息查询工具升级为可托付复杂事务的数字代理，对开发者与产业格局具有实质影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
