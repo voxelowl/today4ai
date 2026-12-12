@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 01:24:57 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 02:11:14 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:33 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 仅 24 天。该模型首次实现原生音视频理解，可直接将声音作为 Token 处理并联合编码视频帧，无需依赖外部转写与抽帧工具链，同时引入可维持约一天的持久运行模式，面向长时程智能体任务。API 价格保持不变（输入 8 美元/百万 Token、输出 40 美元/百万 Token），输出速度提升 25%，ChatGPT 与 Codex 付费用户的调用额度提升至前代三倍。
+<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 仅 24 天。该模型首次实现原生音视频理解，可直接将声音作为 Token 处理并联合编码视频帧，无需依赖外部转写与抽帧工具链，同时引入可维持约一天的持久运行模式，面向长时程智能体任务。API 定价与上代持平（输入 8 美元/百万 Token、输出 40 美元/百万 Token），速度提升 25%，ChatGPT 与 Codex 付费用户额度提升至前代三倍。
 
-综合多方信源，GPT-6.3 Astra 在 Terminal-Bench 4.1 智能体编程测试中得分 67.3%，超越 Gemini 4 Neon 与 Claude Fable 5.2，且单任务成本仅 4.40 美元，约为后者的十分之一。Artificial Analysis 智能指数为 64 分，仅落后 Claude Fable 5.2 一分，但单任务成本约 6.13 美元，远低于对手的 26.54 美元。模型在 Terminal-Bench-Science 0.1 上以 83% 居首，AA-Briefcase Elo 升至 1755。Codex 与 Responses API 新增持久化模式，单次请求可连续工作数小时乃至一天，在内部未解数学研究题上以 24 小时预算取得 78.5% 的成绩。
+官方基准显示，GPT-6.3 Astra 在 Terminal-Bench 4.1 智能体编程测试中得分 67.3%，超越 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本仅 4.40 美元，约为后者的十分之一。在 Vals Index 专业工作基准上以 71.7% 领先，但 AA 智能指数 64.0 略低于 Fable 5.2 的 64.8。模型已上线 ChatGPT、Codex，并通过 Responses API 与 Agents API 开放音视频理解能力，同步接入 Agent Arena 与 Code Arena 供实测。
 
-GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生理解上的关键进展，其高性价比与端到端能力有望降低复杂任务的处理门槛，并对 Claude Fable 5.2 等竞品构成直接压力…&lt;/p&gt;&lt;p&gt;13 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, The Verge AI, Arena.ai (@arena), 宝玉 (@dotey), OpenAI 官方博客, Hacker News AI&lt;/p&gt;</description>
+此次发布被视为 OpenAI 推进长时程智能体能力的关键一步，原生多模态感知与持久化模式有望显著降低复杂任务的分析成本与延迟，对编程、视觉设计、专业工作等场景带来实质效率提升。同时，OpenAI 承认迭代主因是 GPT-6.2 口碑不佳，战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型，行业竞争焦点进一步向性价比与端到端任务能力集中。&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Arena.ai (@arena), 新智元 (微信公众号), The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>谷歌发布 Gemini Transcribe 双模型 价格降 36%</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
-<pubDate>Fri, 11 Dec 2026 06:59:03 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，接替 8 月推出的 Gemini 3.5 Transcribe 系列。新模型在价格、时长和准确率上均有显著提升：录音转写每小时约 0.19 美元，实时转写约 0.38 美元，较上一代分别便宜约 36% 和 29%；单文件时长上限从 1 小时放宽至 8 小时，批处理速度提升约 30%。
+<item><title>OpenAI 11 月营收全面失守 企业产品缺口达 42%</title><link>https://todayforai.com/en/story/story-f2b86b1f-5c4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2b86b1f-5c4</guid>
+<pubDate>Sun, 13 Dec 2026 01:27:55 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 在 11 月遭遇营收全面失守。据《华尔街日报》报道，其企业产品销售额较内部目标低 42%，消费者订阅同样未达标，总营收环比仅增 3%。企业客户收入环比仅增 1%，GitHub、Jane Street、OpenRouter 等关键客户支出明显下滑，其中三大客户在 GPT-6.2 Astra 上的支出较前代骤降 95%。
 
-两款模型分别面向实时流式与长音频批量场景。Live 1 专为语音智能体和电话通话设计，在 Voice Arena 流式转写榜单排名第一，最终转写错误率从 4.00% 降至 2.58%，语音结束后 0.33 秒即可输出结果；Transcribe 1 支持最长 8 小时录音、词级时间戳和最多 8 位说话人分离，非流式词错误率降至 2.2%。两者均支持最多 1000 个自定义术语，覆盖 88 种和 93 种语言，开发者可通过 Gemini API 和 AI Studio 立即调用。
+报道将放缓归因于年内降价与 GPT-6.2 Astra 发布反响平淡。该模型被批不稳定、风格古怪，导致客户流失，OpenRouter 数据还显示其份额正被谷歌 Gemini 4 Neon 蚕食。OpenAI 已紧急推出间隔仅三周的 GPT-6.3 Astra 试图扭转局面，同时下调融资与估值目标，但仍计划在 2027 年上半年推进 IPO。
 
-此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+此次营收缺口暴露了 OpenAI 在企业市场的增长困境。降价策略未能换来预期收入，反而侵蚀利润；新一代模型反响不佳则直接打击客户信心。若 GPT-6.3 Astra 无法挽回颓势，OpenAI 的 IPO 前景与行业领导地位将面临更大挑战。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 论文预测 2028 年 AI 脑力超人类</title><link>https://todayforai.com/en/story/story-d9bb6192-39b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d9bb6192-39b</guid>
 <pubDate>Sat, 12 Dec 2026 15:09:56 +0800</pubDate>
@@ -43,6 +43,10 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 
 行业影响方面，Qwen-SVG 将语音合成纳入 Coding 范式，拓展了多模态统一生成的技术路线，为设计、演示与前端开发等场景提供了新的生成范式。不过，受限于 SVG 的表达能力，该方案目前仍处于初步探索阶段，距离大规模商用尚有距离。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, Hacker News AI, The Decoder, Qwen 官方博客 (通义), 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 内部模型产出 748 篇数学手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
+<pubDate>Sun, 13 Dec 2026 02:11:14 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 公开了一个仓库，收录其未具名内部模型在开放数学问题上生成的 748 篇手稿，归入 379 个论文族，其中部分结果附有 Lean 形式化验证，其余仍在核验中。OpenAI 明确将这些手稿定位为“原始研究数据”而非成熟论文，并把优先权与署名判定完全交给数学界。这是前沿模型直接冲击开放研究问题的重要信号，但多数结论尚未经过形式化或同行评审。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>DeepMind 发布 AlphaFold Kinome 绘制细胞信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
 <pubDate>Sat, 12 Dec 2026 07:40:00 +0800</pubDate>
 <description>&lt;p&gt;DeepMind 正式发布 AlphaFold Kinome，这是基于 AlphaFold 3 构建的分子生物学模型，首次将结构预测从单一蛋白质扩展到激酶介导的细胞信号网络层面。该模型能够预测激酶如何通过磷酸化开关蛋白，从而揭示细胞内部信号传递机制，有望加深对疾病的理解。
@@ -58,14 +62,6 @@ GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生�
 报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，但不含 API 流量与芯片制造。数据揭示负载最重的 10% 查询消耗了超过一半的电力、水与碳排放，而较轻的一半查询合计占比不足 6%。此外，发电环节耗水远超数据中心现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升。3 月至 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总足迹，承诺自建数据中心将公开实际用水量。
 
 该报告以实测口径替代第三方推测，为 AI 环境成本讨论提供可核对基准，并解释了此前估算差异巨大的原因。其披露方式可能推动行业建立更透明的资源核算标准，同时凸显推理调度与容量规划对降低环境足迹的关键作用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Verge AI, 宝玉 (@dotey), OpenAI 官方博客&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 11 月业绩全面未达标 仍推进 2027 年 IPO</title><link>https://todayforai.com/en/story/story-f2b86b1f-5c4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2b86b1f-5c4</guid>
-<pubDate>Sat, 12 Dec 2026 19:01:38 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 在 11 月的业绩几乎全面未达预期，企业产品销售额较目标低 42%，总营收环比仅增长 3%。据《华尔街日报》审阅的数据，该公司面向重要客户的销售额在 11 月大幅下滑，核心业务板块均未达标。
-
-业绩疲软的主因是上一代 GPT-6.2 Astra 模型发布表现不佳，被批不稳定、风格古怪。GitHub、Jane Street、OpenRouter 三大客户在该模型上的支出较前代骤降 95%，OpenRouter 数据还显示其份额正被谷歌 Gemini 4 Neon 蚕食。OpenAI 已紧急推出间隔仅三周的 GPT-6.3 Astra 试图扭转局面，同时下调了融资与估值目标。
-
-尽管业绩承压，OpenAI 仍计划在 2027 年上半年推进 IPO。这一系列动态凸显了生成式 AI 市场竞争加剧与商业化落地的挑战，头部客户对模型迭代的敏感度极高，OpenAI 需在技术稳定性和产品节奏上重新赢得信任。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>75 名密码学专家联名呼吁 OpenAI 与 Anthropic 开放模型</title><link>https://todayforai.com/en/story/story-9ea62620-629</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9ea62620-629</guid>
 <pubDate>Sat, 12 Dec 2026 14:07:39 +0800</pubDate>
