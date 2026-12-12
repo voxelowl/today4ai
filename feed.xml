@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 16:32:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 12 Dec 2026 17:16:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>ACE Music Open-Sources v1 Flash Music Model for 8GB GPUs</title><link>https://www.ithome.com/1/040/982.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/982.htm</guid>
+<pubDate>Sat, 12 Dec 2026 17:16:35 +0800</pubDate>
+<description>&lt;p&gt;ACE Music has open-sourced ACE Music v1 Flash, a locally optimized variant of v1 built on Qwen3.5 2B and reworked into a recurrent Transformer that streams full songs. It generates up to 10 minutes of 48 kHz stereo audio with vocals in 30 languages or instrumentals, runs on laptop GPUs with as little as 8GB VRAM, and delivers first audio in 4.4 seconds on an RTX 5090.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ACE Music v1 Flash 开源 8GB 显存可跑 10 分钟歌曲&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源音乐生成模型把长音频流式生成压到 8GB 显存可跑，对本地部署与音频生成生态有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 74/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/982.htm">IT之家 · 智能时代</source>
+<category>开源模型</category>
+<category>音乐生成</category>
+<category>本地推理</category>
+<category>Qwen</category>
+</item>
 <item><title>Yau Calls for Greater Basic Science Funding to Advance AI and Research</title><link>https://www.ithome.com/1/040/973.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/973.htm</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:41 +0800</pubDate>
 <description>&lt;p&gt;Fields Medalist Shing-Tung Yau argued in a keynote that AI remains a tool for approaching truth faster, yet cannot pose valuable questions or achieve conceptual leaps. He urged academia and industry to fund basic science, domain-specific models and young talent, framing AI as China&amp;#x27;s chance to close the gap in mathematics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;丘成桐呼吁加大基础科学投入 让科学家与 AI 共同发展&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;顶尖数学家对 AI 能力边界与基础科学投入的公开判断，兼具观点价值与行业信号意义。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
@@ -205,9 +214,9 @@
 <category>OpenAI</category>
 <category>模型战略</category>
 </item>
-<item><title>Fudan and Peking University Study Finds Readout Timing Shapes Looped Model Accuracy</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</guid>
+<item><title>复旦北大验证 32 个循环模型读出时机影响准确率</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</guid>
 <pubDate>Sat, 12 Dec 2026 10:30:00 +0800</pubDate>
-<description>&lt;p&gt;Researchers from Fudan University and Peking University systematically tested 32 looped Transformer models and found that reading out answers at the wrong point in the loop can reduce accuracy, with some settings correct on even rounds but dropping to zero after one extra loop. Using controlled tasks such as cumulative parity that allow step-by-step answer verification, the study shows that looped model reliability depends not only on extra computation but on when the internal state is read out.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;复旦北大验证 32 个循环模型读出时机影响准确率&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示了循环 Transformer 中读出时机对准确率的关键影响，为测试时计算路线提供了可复现的机制性证据。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · llm · signal 71/100&lt;/p&gt;</description>
+<description>&lt;p&gt;复旦大学与北京大学团队在 32 个循环 Transformer 上系统验证发现，模型在隐藏状态中完成计算后，若读出时机不当，额外循环反而会拉低准确率，甚至出现偶数轮正确、多算一轮即归零的现象。研究用累计奇偶性等可逐步核对答案的受控任务，把每轮内部计算摊开观察，指出循环模型的可靠性不仅取决于算力投入，更取决于何时读出答案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示了循环 Transformer 中读出时机对准确率的关键影响，为测试时计算路线提供了可复现的机制性证据。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · llm · signal 71/100&lt;/p&gt;</description>
 <source url="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3">量子位 (微信公众号)</source>
 <category>循环Transformer</category>
 <category>测试时计算</category>
@@ -258,14 +267,6 @@
 <category>TRACE 法案</category>
 <category>开源权重</category>
 <category>AI 立法</category>
-</item>
-<item><title>AI Era 上线 1700 年至今 AI 开源时间线</title><link>https://eraofai.org/</link><guid isPermaLink="true">https://eraofai.org/</guid>
-<pubDate>Sat, 12 Dec 2026 09:34:36 +0800</pubDate>
-<description>&lt;p&gt;AI Era 是一个在 Show HN 上发布的开放时间线项目，按年代梳理自 1703 年莱布尼茨二进制算术、1713 年伯努利大数定律直至当代 AI 的关键事件，并为每个节点附上分类与原始链接。它本身不产出新模型或新研究，价值在于把分散的 AI 历史节点整理成可检索、可引用的公共知识库。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 AI 读者的开源历史时间线，便于追溯概念源流与引用，但无技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
-<source url="https://eraofai.org/">Hacker News AI</source>
-<category>开源项目</category>
-<category>AI 历史</category>
-<category>知识库</category>
 </item>
 </channel>
 </rss>
