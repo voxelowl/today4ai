@@ -21,6 +21,15 @@
 <category>能耗</category>
 <category>数据中心</category>
 </item>
+<item><title>UK AI Security Institute Issues First Frontier Model Safety Playbook</title><link>https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/</link><guid isPermaLink="true">https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/</guid>
+<pubDate>Sun, 13 Dec 2026 01:18:55 +0800</pubDate>
+<description>&lt;p&gt;The UK AI Security Institute (AISI) has published its first three technical discussion drafts covering monitoring of high-risk internal uses of frontier AI systems, transparency into AI R&amp;amp;D automation, and risk documentation before high-stakes project milestones. AISI asks developers to make clear, testable safety claims backed by evidence, subject to independent expert and government review, and to be able to halt harmful behavior even when a system tries to evade oversight.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英国 AI 安全研究所发布首份前沿模型安全指南&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是英国官方 AI 安全机构首次系统性给出前沿模型开发的技术规范，对关注 AI 治理与合规的团队具有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">The Decoder</source>
+<category>AI 安全</category>
+<category>AI 治理</category>
+<category>前沿模型</category>
+<category>英国</category>
+</item>
 <item><title>Home Assistant Patches Critical orjson Authentication Bypass</title><link>https://lwn.net/Articles/1113166/</link><guid isPermaLink="true">https://lwn.net/Articles/1113166/</guid>
 <pubDate>Sun, 13 Dec 2026 01:04:55 +0800</pubDate>
 <description>&lt;p&gt;Home Assistant released version 2026.12.2 to fix a critical flaw in the orjson module that lets remote attackers bypass authentication and access systems. Nabu Casa remote access has been disabled for all unpatched instances, yet sites installed via the deprecated core or supervised methods appear to have no update path.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Home Assistant 修复 orjson 认证绕过漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流开源智能家居平台的高危认证绕过漏洞及修复方案，对自托管用户有直接安全影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -28,6 +37,16 @@
 <category>开源</category>
 <category>安全漏洞</category>
 <category>智能家居</category>
+</item>
+<item><title>Open Source Project Brings Atmospheric Projection to Tabletop Games</title><link>https://github.com/McFredward/TableTop-Beamer</link><guid isPermaLink="true">https://github.com/McFredward/TableTop-Beamer</guid>
+<pubDate>Sun, 13 Dec 2026 01:02:50 +0800</pubDate>
+<description>&lt;p&gt;TableTop-Beamer is an open-source hobby project that uses a ceiling-mounted short-throw projector to beam real-time animations onto physical board games, triggered room by room from a phone. In the Nemesis titles, a board camera can auto-align the projection, fire effects from the physical game state, and optionally power an AI-controlled Xeno Player.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;桌面桌游氛围投影开源项目&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将计算机视觉与投影映射结合到实体桌游场景，提供了可复用的开源实现与 AI 对手玩法，对具身交互与创意工具开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/McFredward/TableTop-Beamer">Hacker News AI</source>
+<category>开源项目</category>
+<category>投影映射</category>
+<category>计算机视觉</category>
+<category>桌游</category>
+<category>AI 智能体</category>
 </item>
 <item><title>GitHub Breach Exposes 4,300 Internal Repos via Malicious VS Code Extension</title><link>https://www.ithome.com/1/041/049.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/049.htm</guid>
 <pubDate>Sat, 12 Dec 2026 22:49:04 +0800</pubDate>
@@ -212,9 +231,9 @@
 <category>信息安全</category>
 <category>潘建伟</category>
 </item>
-<item><title>Meta and Nvidia Quadruple MoE Pretraining Throughput on Vera Rubin</title><link>https://www.ithome.com/1/040/991.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/991.htm</guid>
+<item><title>Meta 与英伟达将 MoE 预训练吞吐提升 4 倍</title><link>https://www.ithome.com/1/040/991.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/991.htm</guid>
 <pubDate>Sat, 12 Dec 2026 17:53:33 +0800</pubDate>
-<description>&lt;p&gt;Meta&amp;#x27;s PyTorch team and Nvidia jointly optimized the TorchTitan training stack, lifting pretraining throughput for an 816B-parameter MoE model 4x over the GB300 baseline on Vera Rubin NVL72, with half of the gain coming from pure software optimization and MXFP8 reaching 9,754 tokens per GPU per second. The changes are merged upstream in PyTorch, with the Muse Spark Open 816B benchmark recipe released.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 与英伟达将 MoE 预训练吞吐提升 4 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是大模型训练基础设施的重要工程进展，软件优化贡献一半加速，且改动已开源合入上游，对训练效率关注者价值高。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈，在 Vera Rubin NVL72 上把 8160 亿参数 MoE 模型的预训练吞吐相比 GB300 基线提升 4 倍，其中一半来自纯软件优化，MXFP8 下达到每 GPU 每秒 9754 token。相关改动已合入 PyTorch 上游，并公开了 Muse Spark Open 816B 的基准配方。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是大模型训练基础设施的重要工程进展，软件优化贡献一半加速，且改动已开源合入上游，对训练效率关注者价值高。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/991.htm">IT之家 · IT业界</source>
 <category>训练基础设施</category>
 <category>MoE</category>
@@ -222,9 +241,9 @@
 <category>英伟达</category>
 <category>Vera Rubin</category>
 </item>
-<item><title>ACE Music Open-Sources v1 Flash Music Model for 8GB GPUs</title><link>https://www.ithome.com/1/040/982.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/982.htm</guid>
+<item><title>ACE Music v1 Flash 开源 8GB 显存可跑 10 分钟歌曲</title><link>https://www.ithome.com/1/040/982.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/982.htm</guid>
 <pubDate>Sat, 12 Dec 2026 17:16:35 +0800</pubDate>
-<description>&lt;p&gt;ACE Music has open-sourced ACE Music v1 Flash, a locally optimized variant of v1 built on Qwen3.5 2B and reworked into a recurrent Transformer that streams full songs. It generates up to 10 minutes of 48 kHz stereo audio with vocals in 30 languages or instrumentals, runs on laptop GPUs with as little as 8GB VRAM, and delivers first audio in 4.4 seconds on an RTX 5090.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ACE Music v1 Flash 开源 8GB 显存可跑 10 分钟歌曲&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源音乐生成模型把长音频流式生成压到 8GB 显存可跑，对本地部署与音频生成生态有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;ACE Music 开源了音乐生成模型 ACE Music v1 Flash，这是 v1 专为本地推理训练的版本，基于 Qwen3.5 2B 改造为循环 Transformer，可流式生成整首歌曲。它支持最长 10 分钟 48 kHz 立体声、30 种语言演唱与纯音乐，最低可在 8GB 显存笔记本 GPU 上运行，RTX 5090 上 4.4 秒即可听到首段音频。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源音乐生成模型把长音频流式生成压到 8GB 显存可跑，对本地部署与音频生成生态有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/982.htm">IT之家 · 智能时代</source>
 <category>开源模型</category>
 <category>音乐生成</category>
@@ -257,23 +276,6 @@
 <category>供应链</category>
 <category>硬件</category>
 <category>在华布局</category>
-</item>
-<item><title>AI 冲击编程赛事 Advent of Code 参与人数腰斩</title><link>https://blog.peng.ly/advent-of-code-is-shrinking/</link><guid isPermaLink="true">https://blog.peng.ly/advent-of-code-is-shrinking/</guid>
-<pubDate>Sat, 12 Dec 2026 15:46:04 +0800</pubDate>
-<description>&lt;p&gt;编程解谜赛事 Advent of Code 2026 年首日获得星星的账号仅 11.9 万，较 2024 年的 22.5 万近乎腰斩。作者对比历年存档数据，并结合社区讨论指出，AI 编程助手让不少人不再需要靠这类练习来打磨技能，赛事热度下滑或成 AI 时代编程习惯变迁的一个缩影。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用历年存档数据量化 AI 对经典编程赛事参与度的冲击，是观察开发者行为变迁的独特行业信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://blog.peng.ly/advent-of-code-is-shrinking/">Hacker News AI</source>
-<category>AI 编程</category>
-<category>开发者生态</category>
-<category>行业观察</category>
-</item>
-<item><title>微软高管称 Copilot 不做外卖点单，聚焦财务与报税</title><link>https://www.ithome.com/1/040/956.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/956.htm</guid>
-<pubDate>Sat, 12 Dec 2026 15:30:00 +0800</pubDate>
-<description>&lt;p&gt;微软 Copilot 执行副总裁 Jacob Andreou 在 Fortune Brainstorm AI 大会上表示，Copilot 不追求成为 10 亿用户规模的消费级应用，也不打算覆盖订外卖、叫网约车等场景，而是聚焦财务规划、报税和健康管理。他透露微软已大幅收缩 Copilot 在自家产品中的入口植入，但使用强度翻倍，部分工作日使用量增至八倍。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软高管公开界定 Copilot 的产品边界与定位，并披露入口收缩但使用强度上升的运营数据，对判断微软 AI 消费战略有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/956.htm">IT之家 · 智能时代</source>
-<category>微软</category>
-<category>Copilot</category>
-<category>AI 应用</category>
-<category>产品战略</category>
 </item>
 </channel>
 </rss>
