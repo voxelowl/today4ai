@@ -3,13 +3,13 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Sat, 12 Dec 2026 07:32:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-0c8b55a6-03c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c8b55a6-03c</guid>
+<item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
 <pubDate>Sat, 12 Dec 2026 07:32:35 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式推出新一代旗舰模型 GPT-6.3 Astra，首次实现原生音视频感知，无需借助工具将视频拆解为静帧或音频转写为文字。该模型通过联合处理视频帧降低 token 消耗，在创意、编程、3D 建模与工程任务上性能提升，并已向 ChatGPT 与 Codex 的付费用户开放，调用额度提升至前代三倍。
+<description>&lt;p&gt;OpenAI 正式发布新一代旗舰模型 GPT-6.3 Astra，首次实现原生音视频理解能力，无需依赖外部转写或抽帧工具链，可直接将声音与视频帧作为 Token 联合处理。该模型在编程、视觉设计与专业工作场景中全面刷新前沿水平，并引入可维持约一天的持久运行模式，面向长时程智能体任务。
 
-综合多个信源，GPT-6.3 Astra 在 Terminal-Bench 4.1 上取得 67.3% 的得分，单任务成本仅 4.40 美元，约为 Claude Fable 5.2 的十一分之一；在 Vals Code Migration 上创下 89.6% 新高，Vals Index 专业工作基准达 71.7% 领先。模型同步接入 ChatGPT 与 Codex，并通过 Responses API 和 Agents API 开放音视频理解能力。Codex 与 Responses API 新增持久化模式，单次请求可连续工作数小时乃至一天，在内部未解数学研究题上以 24 小时预算取得 78.5% 的成绩。OpenRouter 已上线该模型，提供标准与快速两种模式，服务速度较 GPT-6.2 Astra 提升 25%。
+官方基准显示，GPT-6.3 Astra 在 Terminal-Bench 4.1 智能体编程测试中得分 67.3%，超越 Gemini 4 Neon 与 Claude Fable 5.2，且单任务成本仅 4.40 美元，约为后者的十分之一。API 定价维持每百万 Token 输入 8 美元、输出 40 美元不变，速度提升 25%。ChatGPT Plus、Pro、Business 用户用量提升至前代 3 倍，模型已上线 ChatGPT 与 Codex，并通过 Responses API 与 Agents API 开放音视频理解能力。第三方评测中，Artificial Analysis 智能指数为 64 分，略低于 Claude Fable 5.2 的 64.8 分，但输出 Token 消耗显著更低。
 
-GPT-6.3 Astra 的原生音视频理解能力将显著降低多模态应用开发门槛，推动 AI 在视频分析、创意设计、编程辅助等领域的落地。其低成本、高性能的特点可能加剧与 Claude、Gemini 等模型的竞争，并进一步巩固 OpenAI 在 AI 基础设施领域的领先地位。&lt;/p&gt;&lt;p&gt;11 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Rohan Paul (@rohanpaul_ai), Hacker News AI, OpenRouter (@OpenRouter), OpenAI 官方博客, 宝玉 (@dotey)&lt;/p&gt;</description>
+GPT-6.3 Astra 的发布标志着 OpenAI 在长时程智能体与多模态原生处理方向迈出关键一步，其低成本、高效率的特性有望降低智能体应用的门槛，加剧与 Anthropic、Google 等厂商在专业工作场景的竞争。&lt;/p&gt;&lt;p&gt;12 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenAI 官方博客, Artificial Analysis, Simon Willison 博客, Arena.ai (@arena), The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini Transcribe 双模型 价格降 36%</title><link>https://todayforai.com/en/story/story-fb27f179-e66</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb27f179-e66</guid>
 <pubDate>Fri, 11 Dec 2026 06:59:03 +0800</pubDate>
@@ -18,14 +18,6 @@ GPT-6.3 Astra 的原生音视频理解能力将显著降低多模态应用开发
 两款模型分别面向实时流式与长音频批量场景。Live 1 专为语音智能体和电话通话设计，在 Voice Arena 流式转写榜单排名第一，最终转写错误率从 4.00% 降至 2.58%，语音结束后 0.33 秒即可输出结果；Transcribe 1 支持最长 8 小时录音、词级时间戳和最多 8 位说话人分离，非流式词错误率降至 2.2%。两者均支持最多 1000 个自定义术语，覆盖 88 种和 93 种语言，开发者可通过 Gemini API 和 AI Studio 立即调用。
 
 此次发布进一步降低了语音转写成本，并提升了长音频处理能力，对开发者与企业客户构成直接吸引力。不过，第三方评测显示中文准确率仍明显落后英文（普通话每 100 字错约 7 个，英语不到 3 个），且免费层数据会被用于改进谷歌产品。新模型已集成至 Gemini 应用、YouTube 自动字幕、Chrome 等产品，标志着谷歌在语音转写赛道的持续加码。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), 宝玉 (@dotey), Google DeepMind, IT之家 · 智能时代, The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 发布 GPT-6.3 Astra 单任务成本仅对手四分之一</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
-<pubDate>Sat, 12 Dec 2026 05:12:51 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式发布新一代模型 GPT-6.3 Astra，在 Artificial Analysis 智能指数上以 64 分位列第二，仅落后榜首 Claude Fable 5.2 一分，但单任务成本约 6.13 美元，仅为对手 26.54 美元的四分之一，输出 token 用量也少约 6 倍。该模型在 Terminal-Bench-Science 0.1 以 83% 领先，AA-Briefcase Elo 提升 113 分至 1755，编程与科学推理能力继续逼近头部。
-
-官方将 GPT-6.3 Astra 定位为编程、视觉设计与专业工作场景的新前沿，并同步上线 Agent Arena 与 Code Arena 供实测。Agent Arena 基于全球用户数百万条长程真实智能体任务，允许模型调用网页搜索、文件系统与终端工具，并以因果追踪方法衡量相对平均模型的表现。Plus、Pro 与 Business 用户即日起可用，同档位用量为 GPT-6.2 Astra 的 3 倍。定价维持 8/40 美元，超过 272K 输入 token 的请求按 16/60 美元阶梯计费。
-
-尽管编码与部分推理基准仍落后于 Claude Fable 5.2，但 GPT-6.3 Astra 以极低的成本实现了接近顶级的智能水平，显著降低了智能体任务的部署门槛。Agent Arena 的接入也为开发者提供了更贴近真实场景的评测环境，有望加速智能体应用的落地与普及，进一步加剧头部模型厂商在性价比与生态上的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Arena.ai (@arena), Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 发布 AlphaFold Kinome 预测激酶信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
 <pubDate>Fri, 11 Dec 2026 22:12:47 +0800</pubDate>
@@ -74,6 +66,14 @@ Qwen-SVG 拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四个模�
 SynthID Detector 的检测范围从 Google 自有水印扩展至兼容 C2PA 标准，覆盖了 OpenAI、NVIDIA、Kakao、Apple 及新加入的 HeyGen 等合作方，并支持 Adobe、佳能、尼康、索尼等广泛工具与设备。Verify AI API 则可检查像素特征与 C2PA 元数据，包括加密签名、签名实体、模型名称与编辑历史，为开发者提供一站式内容真伪验证。
 
 此次更新标志着 AI 内容溯源从单一厂商水印走向行业标准协作，C2PA 生态的壮大将推动更透明的媒体创作与传播环境，对打击虚假信息、维护内容真实性具有重要意义。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Google AI Blog&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 全球开放主动式智能体 Claude Duet</title><link>https://todayforai.com/en/story/story-4b5a8770-41f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4b5a8770-41f</guid>
+<pubDate>Fri, 11 Dec 2026 10:50:22 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 宣布其主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，面向全球 150 多个国家和地区开放，Pro、Max、Ultra 及 Team 订阅用户可直接使用。这标志着该产品从限量测试正式转入大规模商用阶段，成为首个全球全量开放的主动式 AI 工作智能体。
+
+Claude Duet 以独立应用形式登陆 iOS、Android、Mac 与网页端，默认搭载 Claude Opus 5.5，在云端拥有独立电脑和浏览器，可主动检查邮箱、日历和 Slack 并推进任务，即使设备关闭也能持续工作。正式版将审批请求减少约三分之一，敏感操作仍由独立安全分类器校验，在提升自动化效率的同时保留了关键安全护栏。
+
+此次全量开放意味着主动式智能体从概念验证走向大众市场，可能重塑知识工作者的日常协作方式。Anthropic 通过订阅制捆绑 Duet，降低了使用门槛，并借助云端独立环境实现全天候任务执行，为 AI 智能体的大规模商用树立了新标杆，预计将加剧与 OpenAI、Google 等对手在智能体赛道的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
