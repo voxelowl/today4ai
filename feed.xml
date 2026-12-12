@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 18:20:18 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 12 Dec 2026 19:01:38 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI Reportedly Misses Nearly All November Targets, Still Eyes 2027 IPO</title><link>https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/</link><guid isPermaLink="true">https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/</guid>
+<pubDate>Sat, 12 Dec 2026 19:01:38 +0800</pubDate>
+<description>&lt;p&gt;Figures reviewed by The Wall Street Journal show OpenAI missed nearly all of its November quarterly targets, falling 42 percent short in enterprise and growing total revenue just 3 percent month over month. The weak launch of GPT-6.2 Astra was the main culprit: GitHub, Jane Street and OpenRouter together spent 95 percent less on it than on its predecessor, and OpenRouter data suggests share is shifting to Google&amp;#x27;s Gemini 4 Neon. OpenAI is betting on GPT-6.3 Astra, released only about three weeks later, to restore growth while still targeting an IPO in the first half of 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 据报 11 月业绩几乎全面未达标 仍瞄准 2027 年 IPO&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司营收大幅失准叠加 IPO 计划，是判断行业景气与竞争格局的关键商业信号。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 72/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/">The Decoder</source>
+<category>OpenAI</category>
+<category>IPO</category>
+<category>营收</category>
+<category>大模型竞争</category>
+</item>
+<item><title>SanDisk Cuts 2027 Consumer NAND Demand Outlook on Weak Devices</title><link>https://www.ithome.com/1/041/020.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/020.htm</guid>
+<pubDate>Sat, 12 Dec 2026 18:28:43 +0800</pubDate>
+<description>&lt;p&gt;SanDisk CEO David Goeckeler said at Barclays&amp;#x27; global technology conference that soft consumer electronics demand led the company to cut its 2027 consumer NAND bit-demand outlook from slight EB-level growth to flat or slightly down. AI-driven data center storage demand remains strong, with its largest hyperscaler still adding capacity. SanDisk has signed eight long-term agreements averaging about four years, covering roughly 50% of fiscal 2027 bit shipments, with new capacity due from the second half of 2028.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;闪迪下调 2027 年消费级 NAND 需求预期&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;存储大厂下调消费级 NAND 预期并披露长期协议结构，是观察 AI 数据中心需求与消费电子疲软分化的关键产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/020.htm">IT之家 · IT业界</source>
+<category>存储芯片</category>
+<category>NAND</category>
+<category>数据中心</category>
+<category>消费电子</category>
+</item>
 <item><title>lakeFS Mount Outperforms Mountpoint for Amazon S3 on MLPerf Storage</title><link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link><guid isPermaLink="true">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</guid>
 <pubDate>Sat, 12 Dec 2026 18:20:18 +0800</pubDate>
 <description>&lt;p&gt;lakeFS reports that its lakeFS Mount achieves higher performance than Mountpoint for Amazon S3 on the MLPerf Storage benchmark. The post frames the result around POSIX filesystem access, covering sequential reads, random access and caching, and recommends that applications rely on familiar filesystem APIs while lakeFS Mount handles data caching.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;lakeFS Mount 在 MLPerf Storage 基准上超越 S3 Mountpoint&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是数据湖文件系统挂载方案之间一次有基准支撑的性能对比，对使用 S3 兼容存储的 AI 数据管线读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -29,6 +47,16 @@
 <category>后量子密码</category>
 <category>信息安全</category>
 <category>潘建伟</category>
+</item>
+<item><title>Meta and Nvidia Quadruple MoE Pretraining Throughput on Vera Rubin</title><link>https://www.ithome.com/1/040/991.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/991.htm</guid>
+<pubDate>Sat, 12 Dec 2026 17:53:33 +0800</pubDate>
+<description>&lt;p&gt;Meta&amp;#x27;s PyTorch team and Nvidia jointly optimized the TorchTitan training stack, lifting pretraining throughput for an 816B-parameter MoE model 4x over the GB300 baseline on Vera Rubin NVL72, with half of the gain coming from pure software optimization and MXFP8 reaching 9,754 tokens per GPU per second. The changes are merged upstream in PyTorch, with the Muse Spark Open 816B benchmark recipe released.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 与英伟达将 MoE 预训练吞吐提升 4 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是大模型训练基础设施的重要工程进展，软件优化贡献一半加速，且改动已开源合入上游，对训练效率关注者价值高。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/991.htm">IT之家 · IT业界</source>
+<category>训练基础设施</category>
+<category>MoE</category>
+<category>PyTorch</category>
+<category>英伟达</category>
+<category>Vera Rubin</category>
 </item>
 <item><title>ACE Music Open-Sources v1 Flash Music Model for 8GB GPUs</title><link>https://www.ithome.com/1/040/982.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/982.htm</guid>
 <pubDate>Sat, 12 Dec 2026 17:16:35 +0800</pubDate>
@@ -198,27 +226,27 @@
 <category>开源模型</category>
 <category>代码智能体</category>
 </item>
-<item><title>Chinese Team Dawa Wins SIGGRAPH Asia Audience Award for Real-Time World Model</title><link>https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4</guid>
+<item><title>达瓦 ScenesAI 摘 SIGGRAPH Asia 观众选择奖</title><link>https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4</guid>
 <pubDate>Sat, 12 Dec 2026 12:17:00 +0800</pubDate>
-<description>&lt;p&gt;Chongqing-based Dawa Technology won the sole Audience Choice Award at SIGGRAPH Asia 2026&amp;#x27;s Real-Time Live! showcase with ScenesAI, a real-time world model that ran live on a single GPU and responded to human instructions, beating Runway, ByteDance and VAST Tripo on stage. The team also disclosed the underlying design behind its single-card real-time approach, framing world models as continuously evolving processes rather than one-off video outputs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;达瓦 ScenesAI 摘 SIGGRAPH Asia 观众选择奖&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;中国团队在顶级图形学现场实机对决中击败 Runway 等强手并公开单卡实时世界模型底层方案，具备技术增量与行业信号价值。&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号) · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;中国重庆团队达瓦科技在 SIGGRAPH Asia 2026 旗舰展演 Real-Time Live! 中，凭实时世界模型 ScenesAI 拿下今年唯一的 Audience Choice Award，同台对手包括 Runway、字节跳动与 VAST Tripo。ScenesAI 能在单卡上持续实时运行并响应人类指令，团队首度公开其底层实现思路，把世界模型从「生成一段视频」推向「持续演化的过程」。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;中国团队在顶级图形学现场实机对决中击败 Runway 等强手并公开单卡实时世界模型底层方案，具备技术增量与行业信号价值。&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号) · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4">机器之心 (微信公众号)</source>
 <category>世界模型</category>
 <category>实时生成</category>
 <category>SIGGRAPH Asia</category>
 <category>达瓦科技</category>
 </item>
-<item><title>Peking University DAGroup Unveils 27B PyRUA-Coder for Zero-Shot Dual-Arm Robot Control</title><link>https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa</guid>
+<item><title>北大 DAGroup 提出 PyRUA-Coder 27B 模型零样本操控双臂真机</title><link>https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa</guid>
 <pubDate>Sat, 12 Dec 2026 12:17:00 +0800</pubDate>
-<description>&lt;p&gt;Peking University&amp;#x27;s DAGroup introduces PyRUA-Coder, a 27B model that unifies action representation as code and, after pure simulation training, controls a dual-arm real robot zero-shot and in real time without teleoperation data or external visual prompts. Demos show it locating a wireless charger&amp;#x27;s center to place a phone smoothly and drawing a character on a whiteboard from a line sketch, a task absent from training. The work argues for reaching general embodied intelligence with less compute; paper at arXiv:2612.17172.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;北大 DAGroup 提出 PyRUA-Coder 27B 模型零样本操控双臂真机&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以统一代码动作表征实现纯仿真训练到真机零样本迁移，为具身智能降低数据与算力门槛提供了可验证的新范式。&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号) · agent · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;北京大学 DAGroup 提出 PyRUA-Coder，以统一代码动作表征让 27B 模型在纯仿真训练后零样本、实时操控双臂真机，无需遥操作数据或外部视觉提示。演示中模型自主定位无线充电器圆心并柔顺放置手机，还能依据线稿在白板上连贯作画，训练集未包含画画任务。该工作指向以更少算力换取通用具身智能的路线，论文编号 arXiv:2612.17172。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以统一代码动作表征实现纯仿真训练到真机零样本迁移，为具身智能降低数据与算力门槛提供了可验证的新范式。&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号) · agent · signal 74/100&lt;/p&gt;</description>
 <source url="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa">机器之心 (微信公众号)</source>
 <category>具身智能</category>
 <category>VLA</category>
 <category>零样本泛化</category>
 <category>北京大学</category>
 </item>
-<item><title>PlayStation CTO Says AI Can Ease Game Development Cost Crisis</title><link>https://www.ithome.com/1/040/882.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/882.htm</guid>
+<item><title>索尼 PlayStation CTO 称 AI 可缓解游戏开发成本危机</title><link>https://www.ithome.com/1/040/882.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/882.htm</guid>
 <pubDate>Sat, 12 Dec 2026 12:13:19 +0800</pubDate>
-<description>&lt;p&gt;Sony PlayStation CTO Luis Villegas said at a showcase event that PlayStation is tackling oversized, costly game projects on two fronts: adopting AI to boost creative output and cut repetitive work for staff and management, and pushing its studios to scale back project scope, questioning whether 200-300 hour games are worth it. He said teams are analyzing data to find the right balance in game size.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;索尼 PlayStation CTO 称 AI 可缓解游戏开发成本危机&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏平台 CTO 公开表态 AI 用于缓解 3A 开发成本危机，反映游戏产业对 AI 落地的真实诉求与规模收缩趋势。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;索尼 PlayStation CTO 路易斯·维列加斯在展示活动上表示，PlayStation 正从两方面应对游戏项目规模过大、成本高企的问题：一是引入 AI 提升创意产出效率，减少员工与管理层在重复性工作上的投入；二是推动旗下工作室主动缩减项目规模，重新评估 200 至 300 小时超长流程游戏是否值得。他称团队正在分析数据，寻找游戏规模的最佳平衡点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏平台 CTO 公开表态 AI 用于缓解 3A 开发成本危机，反映游戏产业对 AI 落地的真实诉求与规模收缩趋势。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/882.htm">IT之家 · 智能时代</source>
 <category>游戏开发</category>
 <category>索尼 PlayStation</category>
@@ -240,33 +268,6 @@
 <category>大模型</category>
 <category>OpenAI</category>
 <category>模型战略</category>
-</item>
-<item><title>复旦北大验证 32 个循环模型读出时机影响准确率</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3</guid>
-<pubDate>Sat, 12 Dec 2026 10:30:00 +0800</pubDate>
-<description>&lt;p&gt;复旦大学与北京大学团队在 32 个循环 Transformer 上系统验证发现，模型在隐藏状态中完成计算后，若读出时机不当，额外循环反而会拉低准确率，甚至出现偶数轮正确、多算一轮即归零的现象。研究用累计奇偶性等可逐步核对答案的受控任务，把每轮内部计算摊开观察，指出循环模型的可靠性不仅取决于算力投入，更取决于何时读出答案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示了循环 Transformer 中读出时机对准确率的关键影响，为测试时计算路线提供了可复现的机制性证据。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · llm · signal 71/100&lt;/p&gt;</description>
-<source url="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=3&amp;sn=5848e4ccb771c143730f350b6df19ce3">量子位 (微信公众号)</source>
-<category>循环Transformer</category>
-<category>测试时计算</category>
-<category>大模型推理</category>
-<category>复旦大学</category>
-<category>北京大学</category>
-</item>
-<item><title>端侧智能瓶颈从算力转向语义对齐</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=2&amp;sn=ef889950d7b795947152b0ba8c10cbb7</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=2&amp;sn=ef889950d7b795947152b0ba8c10cbb7</guid>
-<pubDate>Sat, 12 Dec 2026 10:30:00 +0800</pubDate>
-<description>&lt;p&gt;文章指出，随着云端 Token 成本快速下降，家庭 AI 的价值分水岭转移到“最后一米”的应用端，其成本由时延、功耗、隐私和带宽四项构成。作者提出能力、语义、时延功耗三把“剪刀差”，认为端侧智能的第一瓶颈不是算力，而是从“听清”到“听懂”的语义对齐。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对端侧 AI 瓶颈提出语义对齐这一结构性判断，适合关注家庭智能与边缘部署的读者。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=2&amp;sn=ef889950d7b795947152b0ba8c10cbb7">量子位 (微信公众号)</source>
-<category>端侧智能</category>
-<category>语义对齐</category>
-<category>家庭AI</category>
-</item>
-<item><title>京东 Personal Agent 打通订票订餐全流程</title><link>https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=1&amp;sn=28207ada8a3e63eddf62e5df6b767a93</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=1&amp;sn=28207ada8a3e63eddf62e5df6b767a93</guid>
-<pubDate>Sat, 12 Dec 2026 10:30:00 +0800</pubDate>
-<description>&lt;p&gt;京东 Personal Agent 在一次真实使用中，跨 12306、酒店、景区门票、餐厅电话预订和京东购物完成全流程代办，用户全程未切换 App。其亮点是打通京东生态与外部服务，并以语音代理代打电话、自动生成通话纪要。文章以第一人称体验为主，缺少模型、架构与量化指标，能力边界仍需更多验证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了个人 Agent 跨应用代办的真实链路与语音代打电话能力，对关注 Agent 落地形态的读者有参考价值。&lt;/p&gt;&lt;p&gt;量子位 (微信公众号) · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247969655&amp;idx=1&amp;sn=28207ada8a3e63eddf62e5df6b767a93">量子位 (微信公众号)</source>
-<category>智能体</category>
-<category>京东</category>
-<category>个人助理</category>
-<category>语音代理</category>
 </item>
 </channel>
 </rss>
