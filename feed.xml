@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 12 Dec 2026 17:16:35 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 12 Dec 2026 18:20:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>lakeFS Mount Outperforms Mountpoint for Amazon S3 on MLPerf Storage</title><link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link><guid isPermaLink="true">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</guid>
+<pubDate>Sat, 12 Dec 2026 18:20:18 +0800</pubDate>
+<description>&lt;p&gt;lakeFS reports that its lakeFS Mount achieves higher performance than Mountpoint for Amazon S3 on the MLPerf Storage benchmark. The post frames the result around POSIX filesystem access, covering sequential reads, random access and caching, and recommends that applications rely on familiar filesystem APIs while lakeFS Mount handles data caching.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;lakeFS Mount 在 MLPerf Storage 基准上超越 S3 Mountpoint&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是数据湖文件系统挂载方案之间一次有基准支撑的性能对比，对使用 S3 兼容存储的 AI 数据管线读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">Hacker News AI</source>
+<category>数据湖</category>
+<category>存储基准</category>
+<category>MLPerf</category>
+<category>对象存储</category>
+</item>
+<item><title>Astra 6.3 Builds a Full Pixel Game in One 15-Minute Prompt</title><link>https://news.ycombinator.com/item?id=50864361</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50864361</guid>
+<pubDate>Sat, 12 Dec 2026 18:19:00 +0800</pubDate>
+<description>&lt;p&gt;A developer used Astra 6.3 to generate Wickfall, a complete 2D pixel game, from a single prompt in 15 minutes on high reasoning effort with no dependencies, no image generation and fully procedural assets. The post proposes this as an anti-benchmaxxing benchmark recipe: bounded budget, single shot, no external libraries or MCPs, and a simple evaluation metric, arguing procedural media generation has advanced markedly in six months.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Astra 6.3 单次提示 15 分钟生成完整像素游戏&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一个可复用的单次提示游戏生成基准范式，并附有可试玩的实际产物，对关注模型真实能力的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=50864361">Hacker News AI</source>
+<category>大模型评测</category>
+<category>程序化生成</category>
+<category>游戏生成</category>
+<category>Astra</category>
+</item>
+<item><title>Pan Jianwei Warns Quantum Computers May Break Public-Key Crypto by 2035</title><link>https://www.ithome.com/1/040/999.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/999.htm</guid>
+<pubDate>Sat, 12 Dec 2026 18:06:13 +0800</pubDate>
+<description>&lt;p&gt;Speaking at the 2026 Quantum Technology and Industry Conference, Pan Jianwei laid out a timeline: large-scale quantum error correction by 2030 and a fault-tolerant universal quantum computer by 2035 that would pose a real threat to public-key cryptography, urging an early migration to post-quantum schemes. He also argued that AI is eroding the security foundations of post-quantum cryptography (PQC) and recommended a hybrid approach combining quantum secure communication with PQC.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;潘建伟：2035 年量子计算或威胁公钥密码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;院士级人物给出量子计算威胁公钥密码的明确时间表，并叠加 AI 冲击 PQC 的新变量，对安全与算力读者有直接决策价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/040/999.htm">IT之家 · 智能时代</source>
+<category>量子计算</category>
+<category>后量子密码</category>
+<category>信息安全</category>
+<category>潘建伟</category>
+</item>
 <item><title>ACE Music Open-Sources v1 Flash Music Model for 8GB GPUs</title><link>https://www.ithome.com/1/040/982.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/982.htm</guid>
 <pubDate>Sat, 12 Dec 2026 17:16:35 +0800</pubDate>
 <description>&lt;p&gt;ACE Music has open-sourced ACE Music v1 Flash, a locally optimized variant of v1 built on Qwen3.5 2B and reworked into a recurrent Transformer that streams full songs. It generates up to 10 minutes of 48 kHz stereo audio with vocals in 30 languages or instrumentals, runs on laptop GPUs with as little as 8GB VRAM, and delivers first audio in 4.4 seconds on an RTX 5090.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ACE Music v1 Flash 开源 8GB 显存可跑 10 分钟歌曲&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源音乐生成模型把长音频流式生成压到 8GB 显存可跑，对本地部署与音频生成生态有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 74/100&lt;/p&gt;</description>
@@ -198,17 +225,17 @@
 <category>AI 应用</category>
 <category>产业趋势</category>
 </item>
-<item><title>AI Squeezes Entry-Level Jobs, Costing US Economy $11.1 Billion a Year</title><link>https://www.ithome.com/1/040/839.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/839.htm</guid>
+<item><title>AI 冲击入门级岗位 美国经济年损 111 亿美元</title><link>https://www.ithome.com/1/040/839.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/839.htm</guid>
 <pubDate>Sat, 12 Dec 2026 10:46:12 +0800</pubDate>
-<description>&lt;p&gt;An analysis by the US Census Bureau&amp;#x27;s Center for Economic Studies finds that employment among Americans aged 22 to 24 in 2024 was about 159,000 below the pre-ChatGPT trend, as entry-level hiring keeps shrinking. IMPLAN estimates the missing wages at roughly $9.5 billion a year, translating into about $11.1 billion in lost GDP and some 79,500 additional jobs lost in retail, healthcare and food service. IMPLAN concedes economists still debate whether AI, slower growth or remote work is the main driver.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 冲击入门级岗位 美国经济年损 111 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以量化数据揭示 AI 对入门级就业与宏观经济的连锁冲击，为 AI 劳动力影响讨论提供可引用的估算口径。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;美国人口普查局经济研究中心分析显示，2024 年美国 22 至 24 岁劳动者就业人数较 ChatGPT 问世前的趋势水平减少约 15.9 万人，入门级岗位市场持续萎缩。IMPLAN 估算，这部分年轻人缺席使美国每年损失约 95 亿美元工资收入，并拖累 GDP 约 111 亿美元、额外流失约 7.95 万个零售与餐饮等岗位。IMPLAN 也承认，AI 重塑就业、经济放缓与远程办公影响三者孰为主因仍无定论。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以量化数据揭示 AI 对入门级就业与宏观经济的连锁冲击，为 AI 劳动力影响讨论提供可引用的估算口径。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/839.htm">IT之家 · 智能时代</source>
 <category>AI 就业影响</category>
 <category>宏观经济</category>
 <category>入门级岗位</category>
 </item>
-<item><title>Altman Says OpenAI Abandons Specialized Models for All-in-One AI</title><link>https://www.ithome.com/1/040/835.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/835.htm</guid>
+<item><title>奥尔特曼宣布 OpenAI 放弃专才模型路线</title><link>https://www.ithome.com/1/040/835.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/835.htm</guid>
 <pubDate>Sat, 12 Dec 2026 10:31:03 +0800</pubDate>
-<description>&lt;p&gt;At a press briefing following the launch of its GPT-6.3 Astra flagship model, OpenAI CEO Sam Altman said the company will stop building specialized models such as Codex or Sora and instead focus on a single general-purpose model that handles many tasks. ChatGPT and Codex lead Thibault Sottiaux added that general models can now handle nearly all tasks, crediting the integration of intelligence, efficiency and ease of use into one model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;奥尔特曼宣布 OpenAI 放弃专才模型路线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;奥尔特曼公开确认 OpenAI 放弃专用模型路线，是理解其模型战略走向的关键表态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 首席执行官萨姆·奥尔特曼在 GPT-6.3 Astra 发布后的记者会上明确表示，公司未来不再单独打造 Codex、Sora 这类专用模型，而是聚焦“一个模型包打天下”的通用路线。ChatGPT 与 Codex 负责人 Thibault Sottiaux 补充称，通用模型已能胜任几乎所有任务，这是把智能、效率与易用性整合进同一模型的结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;奥尔特曼公开确认 OpenAI 放弃专用模型路线，是理解其模型战略走向的关键表态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/040/835.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>OpenAI</category>
@@ -240,33 +267,6 @@
 <category>京东</category>
 <category>个人助理</category>
 <category>语音代理</category>
-</item>
-<item><title>OpenAI 发布 GPT-6.3 Astra 首次标注单任务成本</title><link>https://www.ithome.com/1/040/832.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/832.htm</guid>
-<pubDate>Sat, 12 Dec 2026 10:21:20 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 发布旗舰模型 GPT-6.3 Astra，首次在基准测试对比表中标注每项任务的预估成本，将跑分与价格直接并列。在专业工作、智能体编程、法律与金融分析等多项基准上，Astra 以更低或相当的成本领先 Claude Opus 5.5、Claude Fable 5.2 与 Gemini 4 Neon。API 定价维持每百万词元输入 8 美元、输出 40 美元，标准与快速模式提速 25%，订阅用户额度提升至上一代 3 倍。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部厂商首次把成本纳入基准对比，可能改变模型选型的评价口径，对关注落地成本的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/832.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>OpenAI</category>
-<category>基准测试</category>
-<category>推理成本</category>
-</item>
-<item><title>OpenAI 发布 GPT-6.3 Astra 时隔 24 天火速迭代</title><link>https://www.ithome.com/1/040/828.htm</link><guid isPermaLink="true">https://www.ithome.com/1/040/828.htm</guid>
-<pubDate>Sat, 12 Dec 2026 10:06:06 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新旗舰模型 GPT-6.3 Astra，距 GPT-6.2 上线仅 24 天。CEO 奥尔特曼在记者会上直言用户对 6.2 系列不满，新模型在编码、视觉设计与协作能力上均有提升，并首次支持音频与电脑操作等多模态上下文理解。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 旗舰模型火速迭代并公开承认前代口碑问题，涉及多模态上下文理解与通用路线战略转向，对关注大模型进展的读者具有高信息增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 85/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/040/828.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>OpenAI</category>
-<category>GPT-6.3</category>
-<category>多模态</category>
-</item>
-<item><title>美国 TRACE 法案要求开源模型下载者实名登记</title><link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link><guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</guid>
-<pubDate>Sat, 12 Dec 2026 09:57:00 +0800</pubDate>
-<description>&lt;p&gt;美国众议院周三提出的两党 TRACE 法案要求开源模型上传者出示政府身份证件，下载者则须提供姓名、国家、所属机构、经核验的邮箱与电话，命令行拉取权重同样纳入监管。该条款位于法案第 2 页与第 9 页，是本周开源权重监管争议的核心。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;法案直接改变开源模型分发与获取的合规门槛，对开源生态与开发者影响重大。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 68/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/">Latent Space</source>
-<category>开源监管</category>
-<category>TRACE 法案</category>
-<category>开源权重</category>
-<category>AI 立法</category>
 </item>
 </channel>
 </rss>
