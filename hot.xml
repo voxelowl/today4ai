@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 02:11:14 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 05:35:37 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:33 +0800</pubDate>
@@ -35,6 +35,10 @@
 
 该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 内部模型产出 748 篇数学手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
+<pubDate>Sun, 13 Dec 2026 05:35:37 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 公开了一个仓库，收录其未具名内部模型在开放数学问题上生成的 748 篇手稿，归入 379 个论文族，其中部分结果附有 Lean 形式化验证，其余仍在核验中。OpenAI 明确将这些手稿定位为“原始研究数据”而非成熟论文，并把优先权与署名判定完全交给数学界。这是前沿模型直接冲击开放研究问题的重要信号，但多数结论尚未经过形式化或同行评审。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>阿里 Qwen-SVG 用纯代码统一生成图像视频文字与声音</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
 <pubDate>Sat, 12 Dec 2026 14:51:10 +0800</pubDate>
 <description>&lt;p&gt;阿里 Qwen 团队（ATH 多模态生成实验室）发布 Qwen-SVG，首次以纯代码表征统一实现图像、视频、文字与音频四类内容的生成，无需调用外部音视频生成模型或嵌入现成素材。该方案将多模态生成拆分为 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio 四项能力，其中 CodeAudio 把人声、音乐与音效转化为代码生成任务，演示中小熊动画的画面、动作、字幕与配音全部由代码生成，且同一台词可随场景切换语调。
@@ -42,10 +46,6 @@
 技术细节上，Qwen-SVG 用 SVG 的 path、linearGradient、animateTransform 等标签绘制形状、光影与运动，用 text 与 path 排布多语言字形，用 cosine 与 band 标签存储量化余弦系数和噪声带，再经 JavaScript 解码重建语音、音效与音乐。该方案以显式、可解释的代码替代传统隐空间映射，试图从根源上弥合模态间的语义鸿沟，使生成内容可读、可编辑、可组合。
 
 行业影响方面，Qwen-SVG 将语音合成纳入 Coding 范式，拓展了多模态统一生成的技术路线，为设计、演示与前端开发等场景提供了新的生成范式。不过，受限于 SVG 的表达能力，该方案目前仍处于初步探索阶段，距离大规模商用尚有距离。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, Hacker News AI, The Decoder, Qwen 官方博客 (通义), 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 内部模型产出 748 篇数学手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
-<pubDate>Sun, 13 Dec 2026 02:11:14 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 公开了一个仓库，收录其未具名内部模型在开放数学问题上生成的 748 篇手稿，归入 379 个论文族，其中部分结果附有 Lean 形式化验证，其余仍在核验中。OpenAI 明确将这些手稿定位为“原始研究数据”而非成熟论文，并把优先权与署名判定完全交给数学界。这是前沿模型直接冲击开放研究问题的重要信号，但多数结论尚未经过形式化或同行评审。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>DeepMind 发布 AlphaFold Kinome 绘制细胞信号网络</title><link>https://todayforai.com/en/story/story-4a875d9f-a47</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4a875d9f-a47</guid>
 <pubDate>Sat, 12 Dec 2026 07:40:00 +0800</pubDate>
