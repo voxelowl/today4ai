@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 08:22:09 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 08:44:10 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Huawei&#x27;s Xu Zhijun Warns on AI Supply Capacity Risks</title><link>https://www.ithome.com/1/041/086.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/086.htm</guid>
+<pubDate>Sun, 13 Dec 2026 08:44:10 +0800</pubDate>
+<description>&lt;p&gt;Huawei rotating chairman Xu Zhijun outlined three challenges at its 2026 global supply partner conference: surging AI demand is straining key materials, advanced process nodes and equipment, requiring partners to prepare capacity and domestic substitutes in advance; export controls will keep China&amp;#x27;s semiconductor manufacturing behind for a long time, so joint innovation in architecture, materials and design is needed; and quality risks remain high for computing products and automotive components. The remarks signal Huawei&amp;#x27;s urgency around self-sufficiency in its Ascend compute supply chain.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华为徐直军警示 AI 关键供应产能风险&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;华为高层对 AI 算力供应链瓶颈与国产化替代的公开定调，是观察中国算力基础设施走向的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/086.htm">IT之家 · 智能时代</source>
+<category>华为</category>
+<category>算力</category>
+<category>供应链</category>
+<category>国产化替代</category>
+<category>昇腾</category>
+</item>
+<item><title>UK AISI Releases Draft Safety Guidelines for Frontier AI Development</title><link>https://www.ithome.com/1/041/085.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/085.htm</guid>
+<pubDate>Sun, 13 Dec 2026 08:42:07 +0800</pubDate>
+<description>&lt;p&gt;The UK AI Safety Institute (AISI) has published its first technical guidelines for safe frontier AI development, covering monitoring of high-risk internal use, transparency in automated AI research, and risk documentation before major project milestones; the draft is now open for public comment. The guidelines call for verifiable safety claims, monitoring that can catch models attempting to evade oversight, and a named accountable executive before large training runs. Anthropic, Google DeepMind and OpenAI gave feedback on early drafts, though AISI stressed this does not imply endorsement.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英国 AISI 发布前沿 AI 安全开发指南征求意见&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英国官方首次就前沿模型安全开发给出可操作的技术规范框架，且头部实验室参与反馈，对关注 AI 治理与合规的读者具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/085.htm">IT之家 · 智能时代</source>
+<category>AI 安全</category>
+<category>AI 治理</category>
+<category>前沿模型</category>
+<category>英国 AISI</category>
+</item>
 <item><title>OpenAI Details Codex Persistent Mode for Autonomous Multi-Step Tasks</title><link>https://www.ithome.com/1/041/080.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/080.htm</guid>
 <pubDate>Sun, 13 Dec 2026 08:22:09 +0800</pubDate>
 <description>&lt;p&gt;OpenAI detailed Codex&amp;#x27;s new Persistent Mode, launched alongside the GPT-6.3 Astra model, which lets the model iterate autonomously toward a goal over long runs without waiting for a new prompt at each step, and resume remaining work within the same run after acting on feedback. The feature is off by default, enabled via ChatGPT desktop settings, and may consume notably more tokens, hitting usage limits faster.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 详解 Codex 持续模式 支持自主多步执行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体自主执行能力的一次具体产品化落地，涉及新模型、交互机制与成本权衡，对关注 Agent 工程实践的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 74/100&lt;/p&gt;</description>
@@ -213,18 +232,18 @@
 <category>成本优化</category>
 <category>工程实践</category>
 </item>
-<item><title>Hacker Fixes IKEA Air Monitor via ESP32 Sensor Bus Hack</title><link>https://github.com/tuct/alpstuga-esphome</link><guid isPermaLink="true">https://github.com/tuct/alpstuga-esphome</guid>
+<item><title>极客用 ESP32 改写 IKEA 空气监测仪传感器</title><link>https://github.com/tuct/alpstuga-esphome</link><guid isPermaLink="true">https://github.com/tuct/alpstuga-esphome</guid>
 <pubDate>Sun, 13 Dec 2026 02:35:46 +0800</pubDate>
-<description>&lt;p&gt;A developer cracked open IKEA&amp;#x27;s ALPSTUGA air quality sensor and added a Seeed XIAO ESP32-C3 that writes a temperature offset directly to the Sensirion SEN63C over I²C, correcting a roughly 1.7°C reading bias while exposing all sensor values over Wi-Fi and Home Assistant. IKEA&amp;#x27;s stock firmware and Matter over Thread output keep working, making it a textbook hardware-reverse-engineering and smart-home retrofit.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;极客用 ESP32 改写 IKEA 空气监测仪传感器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了绕过厂商固件限制、直接操作传感器总线的完整硬件改造路径，对智能家居与嵌入式开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;开发者通过拆机在 IKEA ALPSTUGA 空气质量传感器内部加装 Seeed XIAO ESP32-C3，直接向 Sensirion SEN63C 的 I²C 总线写入温度偏移量，修正约 1.7°C 的读数偏差，同时把全部传感器数值接入 Wi-Fi 与 Home Assistant。原厂固件与 Matter over Thread 输出保持可用，属于典型的硬件逆向与智能家居改造实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了绕过厂商固件限制、直接操作传感器总线的完整硬件改造路径，对智能家居与嵌入式开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://github.com/tuct/alpstuga-esphome">Hacker News AI</source>
 <category>智能家居</category>
 <category>硬件改造</category>
 <category>ESPHome</category>
 <category>传感器</category>
 </item>
-<item><title>OpenAI Internal Model Produces 748 Math Manuscripts</title><link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link><guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
+<item><title>OpenAI 内部模型产出 748 篇数学手稿</title><link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link><guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
 <pubDate>Sun, 13 Dec 2026 02:11:14 +0800</pubDate>
-<description>&lt;p&gt;OpenAI has published a repository of 748 manuscripts, grouped into 379 families, generated by an unnamed internal model tackling open mathematics problems, with some results backed by Lean formalizations and others still under verification. OpenAI frames the manuscripts as raw research data rather than polished papers and defers entirely to the math community on credit and precedence. The release is a significant signal of frontier models attacking open research problems, though most claims remain unformalized or unreviewed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 内部模型产出 748 篇数学手稿&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型直接产出大规模数学研究手稿并部分形式化，是评估 AI 科研能力边界的关键事件。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 公开了一个仓库，收录其未具名内部模型在开放数学问题上生成的 748 篇手稿，归入 379 个论文族，其中部分结果附有 Lean 形式化验证，其余仍在核验中。OpenAI 明确将这些手稿定位为“原始研究数据”而非成熟论文，并把优先权与署名判定完全交给数学界。这是前沿模型直接冲击开放研究问题的重要信号，但多数结论尚未经过形式化或同行评审。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型直接产出大规模数学研究手稿并部分形式化，是评估 AI 科研能力边界的关键事件。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">Hacker News AI</source>
 <category>大模型</category>
 <category>数学推理</category>
@@ -256,24 +275,6 @@
 <category>QEMU</category>
 <category>确定性虚拟机</category>
 <category>测试基础设施</category>
-</item>
-<item><title>联发科 Wi-Fi 驱动曝出 WPA3 认证绕过漏洞</title><link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link><guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/12/5</guid>
-<pubDate>Sun, 13 Dec 2026 01:42:47 +0800</pubDate>
-<description>&lt;p&gt;安全研究者披露联发科专有 AP 驱动 mt_wifi 存在多处高危漏洞，包括 WPA2/WPA3 认证绕过、SAE 密钥恢复与预认证拒绝服务，影响 GL.iNet、华硕、小米、TP-Link 等品牌路由器的原厂固件。由于该驱动不使用 hostapd 而自行实现认证逻辑，多数设备难以打补丁，实际缓解路径是迁移到 OpenWrt 与开源 mt76 驱动。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及大量在售路由器的 Wi-Fi 认证安全，且给出可操作的迁移缓解方案，对基础设施与开源网络生态读者价值高。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 71/100&lt;/p&gt;</description>
-<source url="https://www.openwall.com/lists/oss-security/2026/12/12/5">Hacker News AI</source>
-<category>网络安全</category>
-<category>Wi-Fi</category>
-<category>联发科</category>
-<category>OpenWrt</category>
-</item>
-<item><title>OpenAI 11 月营收不及预期 企业产品缺口达 42%</title><link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</guid>
-<pubDate>Sun, 13 Dec 2026 01:27:55 +0800</pubDate>
-<description>&lt;p&gt;据《华尔街日报》报道，OpenAI 11 月多数营收目标未达成，企业产品销售额较目标低 42%，消费者订阅同样不及预期，企业客户收入环比仅增 1%、消费业务增 6%。报道将此归因于年内降价与 GPT 6.2 发布反响平淡，公司寄望新发布的 GPT 6.3 Astra 扭转局面。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司营收失速是判断行业景气度与模型商业化节奏的关键信号，值得持续关注 AI 的读者分配注意力。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch AI</source>
-<category>OpenAI</category>
-<category>营收</category>
-<category>商业化</category>
-<category>大模型</category>
 </item>
 </channel>
 </rss>
