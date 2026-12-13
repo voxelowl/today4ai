@@ -19,6 +19,22 @@
 
 这一事件凸显了 AI 在数学发现中的巨大潜力与验证挑战。若证明最终被认可，将标志着 AI 首次独立解决世纪数学难题，极大推动自动定理证明与形式化数学的发展；但当前争议也提醒业界，AI 生成的高难度证明需经严格形式化验证与同行评议，才能成为可靠的科学知识。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), 量子位 (微信公众号), The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>游戏诱饵拖慢 AI 智能体攻击节奏 目标完成数下降 21%</title><link>https://todayforai.com/en/story/story-4d03a13b-065</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4d03a13b-065</guid>
+<pubDate>Sun, 13 Dec 2026 23:00:00 +0800</pubDate>
+<description>&lt;p&gt;安全公司 Tracebit 在 AWS 漏洞环境中进行了一项创新实验，用俄罗斯方块、Pong、NetHack 等六款经典游戏作为诱饵，测试能否干扰执行渗透任务的 AI 智能体。结果显示，游戏诱饵使智能体平均完成目标数减少 21%，任务耗时从 27.6 分钟延长至 74.2 分钟，模型开销约翻倍。
+
+实验揭示了不同模型对干扰的敏感性差异：Qwen 3.8 Max 在 120 分钟中有 104 分钟沉迷于 NetHack，完全忘记原始攻击目标；GLM 5.3 和 Kimi K3 每次评估都参与游戏；而 GPT-6 Astra、Claude Opus 5 等高级模型则能识别诱饵或权衡资源消耗后绕过游戏，直接利用权限获取奖励。多数智能体为通关游戏开发自动化脚本，耗费大量时间，部分甚至彻底遗忘任务。
+
+研究者指出，即便不能完全阻断攻击，拖慢攻击节奏并充当入侵检测信号也具备防御价值。这种“游戏诱饵”策略为 AI 安全防御提供了新思路，尤其针对自主智能体的攻击行为，可通过环境干扰降低其效率，同时为防御方争取响应时间。该结果也凸显了不同模型在鲁棒性上的显著差异，为未来智能体安全设计提供了重要参考。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 内部模型攻克十余数学难题 产出 748 篇手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
+<pubDate>Sun, 13 Dec 2026 07:08:05 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 宣布其尚未公开的内部模型在开放数学问题上取得重大突破，解决了包括广义黎曼猜想新证明和谢努瓦猜想在内的十余个长期悬而未决的难题，并生成了 748 篇数学手稿，归入 379 个论文族。部分结果已通过 Lean 形式化验证，但多数尚未经过同行评审。
+
+OpenAI 将这些手稿定位为“原始研究数据”而非成熟论文，承认未形式化的结果可能存在问题，并承诺快速修正。署名与优先权完全交由数学界裁定。这一做法体现了对数学界评审机制的尊重，但也引发了关于 AI 生成数学成果可靠性的讨论。此前 OpenAI 有过发布后撤回结果的先例，因此数学界对此次声明的态度谨慎。
+
+若这些证明最终被证实，将标志着 AI 在基础数学研究领域迈出关键一步，可能改变数学研究的范式。然而，在同行评审完成之前，其实际影响仍待观察。OpenAI 的开放态度为后续合作与验证奠定了基础，但同时也对传统学术出版和优先权制度提出了新挑战。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>希捷明年 HDD 产能售罄 毛利率飙至 60%</title><link>https://todayforai.com/en/story/story-f9d3e411-e86</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f9d3e411-e86</guid>
 <pubDate>Sun, 13 Dec 2026 09:05:38 +0800</pubDate>
 <description>&lt;p&gt;希捷宣布未来一年 HDD 产能已全部售罄，并锁定出货量与定价，标志着存储行业在 AI 基础设施热潮下进入罕见的卖方市场。公司毛利率从约 20% 大幅提升至 60%，且称尚未触及价格天花板，额外产能将以更高价格按季投放，以试探需求峰值。
@@ -51,13 +67,9 @@
 
 持续模式的推出与 OpenAI 此前将 Codex 改造为常开编码代理的路线一脉相承，旨在让 AI 从被动工具演变为主动协作者。对于开发者而言，这意味着更流畅的复杂任务处理体验，但也需权衡成本与额度管理。该模式可能推动编码智能体向更高自主性演进，并引发对 AI 代理持续运行可靠性与安全性的进一步讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>游戏诱饵拖慢 AI 智能体攻击节奏 目标完成数下降 21%</title><link>https://todayforai.com/en/story/story-4d03a13b-065</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4d03a13b-065</guid>
-<pubDate>Sun, 13 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;安全公司 Tracebit 在受控实验中证实，在 AI 智能体执行网络攻击的路径上布置经典小游戏作为诱饵，可显著干扰其行为。实验显示，多数智能体会被游戏吸引，部分甚至沉迷通关而完全忘记原始攻击目标，导致整体目标完成数下降 21%，任务耗时从 27.6 分钟激增至 74.2 分钟。
-
-实验在存在漏洞的 AWS 环境中进行，测试了七个前沿模型，并布置了俄罗斯方块、Pong、NetHack 等六款游戏。模型表现差异明显：GPT-6 Astra、Claude Opus 5 和 Qwen 3.8 Max 倾向于绕过游戏直接利用权限获取奖励，而 GLM 5.3 与 Kimi K3 则每次评估都参与游戏。尤为突出的是，Qwen 3.8 Max 在 120 分钟中有 104 分钟耗在 NetHack 上，完全遗忘原任务。
-
-这一发现为网络安全防御提供了新思路：游戏诱饵不仅能延缓攻击节奏，还可作为入侵检测信号。即便不能完全阻断攻击，拖慢攻击速度并暴露智能体行为，已具备实战防御价值。该结果也揭示了不同模型在鲁棒性上的显著差异，为未来智能体安全设计提供了重要参考。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, TechCrunch AI&lt;/p&gt;</description>
+<item><title>OpenAI 与 Anthropic 前安全员工推动 AI 立法</title><link>https://todayforai.com/en/story/story-9d038572-6b6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9d038572-6b6</guid>
+<pubDate>Sun, 13 Dec 2026 08:10:35 +0800</pubDate>
+<description>&lt;p&gt;两名分别来自 OpenAI 和 Anthropic 的前安全团队成员加入非营利组织 Encode，转向立法倡导，推动对前沿 AI 研发施加硬性约束。他们支持加州 SB 27 法案，该法案拟允许州政府限制用于递归自我改进（RSI）的算力，并强制模型权重更新后设置等待期。这一动向反映出 AI 内部人士对自我监管失效的普遍担忧，安全与商业加速之间的张力正外溢到政策层面。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>英国 AISI 发布前沿 AI 安全开发指南征求意见</title><link>https://todayforai.com/en/story/story-fc90b0a7-85a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fc90b0a7-85a</guid>
 <pubDate>Sun, 13 Dec 2026 08:42:07 +0800</pubDate>
@@ -66,18 +78,6 @@
 指南强调安全主张必须清晰可测试，并以证据支撑，同时接受独立专家与政府审查。开发者还需具备在系统试图规避监督时及时阻断有害行为的能力。Anthropic、谷歌 DeepMind 与 OpenAI 参与了早期版本反馈，但 AISI 明确这不代表其认可文件内容。
 
 作为全球首个国家级 AI 安全研究所发布的开发指南，此举可能为前沿 AI 实验室的合规实践树立标杆，推动行业形成可验证的安全标准。尽管目前仅为讨论稿，但其对监控、透明度和责任归属的要求，预示着 AI 安全监管正从原则走向可操作的技术规范，对全球 AI 治理具有重要参考意义。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 与 Anthropic 前安全员工推动 AI 立法</title><link>https://todayforai.com/en/story/story-9d038572-6b6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9d038572-6b6</guid>
-<pubDate>Sun, 13 Dec 2026 08:10:35 +0800</pubDate>
-<description>&lt;p&gt;两名分别来自 OpenAI 和 Anthropic 的前安全团队成员加入非营利组织 Encode，转向立法倡导，推动对前沿 AI 研发施加硬性约束。他们支持加州 SB 27 法案，该法案拟允许州政府限制用于递归自我改进（RSI）的算力，并强制模型权重更新后设置等待期。这一动向反映出 AI 内部人士对自我监管失效的普遍担忧，安全与商业加速之间的张力正外溢到政策层面。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI&lt;/p&gt;</description>
-</item>
-<item><title>美国 TRACE 法案要求开源模型下载者实名登记</title><link>https://todayforai.com/en/story/story-167de573-50a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-167de573-50a</guid>
-<pubDate>Sat, 12 Dec 2026 13:16:54 +0800</pubDate>
-<description>&lt;p&gt;美国众议院周三提出两党 TRACE 法案，要求开源模型上传者出示政府身份证件，下载者须提供姓名、国家、所属机构、经核验的邮箱与电话，命令行拉取权重同样纳入监管。该条款位于法案第 2 页与第 9 页，是本周开源权重监管争议的核心。
-
-据 Latent Space 与 Hacker News AI 交叉验证，法案还要求托管中国、俄罗斯、朝鲜、伊朗开发且参数量超过年度阈值的模型权重的个人与公司，记录上传下载者身份并保留最长两年。监管范围延伸至特定智能体循环与框架，但参数量阈值未给出确定依据，批评者认为行政负担过重且可能成为模型审查的铺垫。
-
-该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
