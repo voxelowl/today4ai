@@ -3,14 +3,6 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Mon, 14 Dec 2026 03:06:06 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 发布 GPT-6.3 Astra 支持 24 小时长时任务</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
-<pubDate>Sun, 13 Dec 2026 11:52:06 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 仅 24 天，CEO 奥尔特曼直言迭代主因是用户对 6.2 系列不满。Astra 主打编程、视觉设计与专业工作的端到端能力，核心突破是长时任务处理：通过 Responses API 单轮任务最长可获得 24 小时独立思考时间，并在 Terminal-Bench 4.1 智能体编程测试中以 67.3% 的得分领先 Gemini 4 Neon 与 Claude Fable 5.2。
-
-技术细节上，Astra 首次实现原生音视频感知，将声音与视频帧作为 Token 直接处理，省去转录与抽帧环节，可捕捉语调变化与音画同步关系，显著降低 token 消耗与分析成本。成本优势同样突出：单任务成本仅 4.40 美元，约为 Claude Fable 5.2 的十一分之一，API 定价维持每百万 token 输入 8 美元、输出 40 美元不变，速度提升 25%。Plus、Pro、Business 订阅用户在 Work 和 Codex 中的用量提升至 3 倍。在内部未解数学研究题上，以 24 小时预算取得 78.5% 的成绩。
-
-行业影响方面，Astra 的发布标志着 OpenAI 战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型。其长时程智能体能力与极致性价比将加剧与 Anthropic、谷歌的竞争，推动 AI 智能体从短任务向全天候自主工作演进，为开发者与企业带来更高效、低成本的端到端解决方案。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Latent Space, The Verge AI, Simon Willison 博客&lt;/p&gt;</description>
-</item>
 <item><title>OpenAI 公开 12 篇手稿 宣称 AI 证明扩展黎曼猜想</title><link>https://todayforai.com/en/story/story-a22b6f19-e13</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a22b6f19-e13</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 在 GitHub 一次性发布 12 篇数学手稿，宣称一款尚未发布的神秘模型对扩展黎曼猜想、abc 猜想等多项世纪难题给出证明，并同步开源近 20 万行 Lean 形式化代码。其中 145 页核心论文声称经典黎曼猜想仅为扩展版本的特例，MIT 数学家已用 192 核云服务器完成机器验证并全部通过。
@@ -18,6 +10,14 @@
 技术路线上，OpenAI 以 Stepanov 方法为基础，引入位置化张量、几何张量泛函与 Dwork 分裂函数，将有限域曲线思想推广到数域，与 Anthropic 数学家此前基于 Theta Lifts 的方案截然不同。证明代码约 1081 个模块、199,784 行 Lean，仅依赖 Mathlib。但需注意，机器检查仅确认证明与 OpenAI 挑战文件中的陈述一致，这些陈述是否忠实对应论文原始命题仍是独立问题。
 
 数学界反应两极：一方面，形式化验证通过是重要里程碑；另一方面，有数学家尖锐批评该证明更像“超人类 AI 生成的迷幻梦境”，而非严谨数学成果。OpenAI 已邀请包括诺奖得主在内的外部专家核查其 AI 在数学、物理等领域的产出，本次争议凸显 AI 数学证明的可验证性仍是核心挑战。若成果最终获认可，将标志着 AI 在最高难度数学推理上取得突破，并推动形式化验证成为 AI 能力评估的新标准。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 新智元 (微信公众号), 量子位官网, 量子位 (微信公众号), The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 发布 GPT-6.3 Astra 支持 24 小时长时任务</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
+<pubDate>Sun, 13 Dec 2026 11:52:06 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 仅 24 天，CEO 奥尔特曼直言迭代主因是用户对 6.2 系列不满。Astra 主打编程、视觉设计与专业工作的端到端能力，核心突破是长时任务处理：通过 Responses API 单轮任务最长可获得 24 小时独立思考时间，并在 Terminal-Bench 4.1 智能体编程测试中以 67.3% 的得分领先 Gemini 4 Neon 与 Claude Fable 5.2。
+
+技术细节上，Astra 首次实现原生音视频感知，将声音与视频帧作为 Token 直接处理，省去转录与抽帧环节，可捕捉语调变化与音画同步关系，显著降低 token 消耗与分析成本。成本优势同样突出：单任务成本仅 4.40 美元，约为 Claude Fable 5.2 的十一分之一，API 定价维持每百万 token 输入 8 美元、输出 40 美元不变，速度提升 25%。Plus、Pro、Business 订阅用户在 Work 和 Codex 中的用量提升至 3 倍。在内部未解数学研究题上，以 24 小时预算取得 78.5% 的成绩。
+
+行业影响方面，Astra 的发布标志着 OpenAI 战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型。其长时程智能体能力与极致性价比将加剧与 Anthropic、谷歌的竞争，推动 AI 智能体从短任务向全天候自主工作演进，为开发者与企业带来更高效、低成本的端到端解决方案。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Latent Space, The Verge AI, Simon Willison 博客&lt;/p&gt;</description>
 </item>
 <item><title>游戏诱饵拖慢 AI 智能体攻击节奏 目标完成数下降 21%</title><link>https://todayforai.com/en/story/story-4d03a13b-065</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4d03a13b-065</guid>
 <pubDate>Sun, 13 Dec 2026 23:00:00 +0800</pubDate>
