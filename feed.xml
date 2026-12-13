@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 03:15:52 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 14 Dec 2026 03:33:17 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic Survey of 490,000 Users Finds AI Safety Is Top Request</title><link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</guid>
+<pubDate>Mon, 14 Dec 2026 03:33:17 +0800</pubDate>
+<description>&lt;p&gt;Anthropic published a qualitative survey of 490,074 Claude and Claude Code users, billed as the largest qualitative study ever conducted. The most common request users made of Anthropic concerned AI safety, and respondents reported growing positivity toward AI in 2026, diverging from increasingly negative public sentiment in the US. Anthropic acknowledged self-selection bias, noting the sample reflects only its own platform users rather than the general public.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 调查 49 万用户 安全成 Claude 用户首要诉求&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是头部模型厂商首次以近 50 万用户规模披露用户对 AI 安全与产品方向的真实诉求，对理解用户侧态度与行业舆论分化有参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch AI</source>
+<category>Anthropic</category>
+<category>AI 安全</category>
+<category>用户调研</category>
+<category>行业趋势</category>
+</item>
 <item><title>Anthropic Survey Finds 215,000 Users Worry About AI Overreliance</title><link>https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/</link><guid isPermaLink="true">https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/</guid>
 <pubDate>Mon, 14 Dec 2026 03:15:52 +0800</pubDate>
 <description>&lt;p&gt;Anthropic surveyed 490,074 Claude users across 180 countries, and 215,038 raised AI overreliance unprompted. Of those, 62% had already observed signs of overreliance in themselves or others, with losing independent thinking cited as the top concern.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 调查 21.5 万用户担忧过度依赖 AI&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大规模用户调查首次量化 AI 依赖焦虑，对理解 AI 社会影响有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
@@ -221,9 +230,9 @@
 <category>代码生成</category>
 <category>猎豹移动</category>
 </item>
-<item><title>SenseTime Hybrid Inference Cuts Premium GPU Use by 80%</title><link>https://www.qbitai.com/2026/12/516849.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516849.html</guid>
+<item><title>商汤异构混推方案 国产卡性价比达海外 3 倍</title><link>https://www.qbitai.com/2026/12/516849.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516849.html</guid>
 <pubDate>Sun, 13 Dec 2026 14:52:53 +0800</pubDate>
-<description>&lt;p&gt;SenseTime&amp;#x27;s large-scale computing CTO Xuan Shanming detailed the company&amp;#x27;s 10,000-GPU Token factory at MEET2027: a heterogeneous PD-disaggregated architecture that runs Prefill mostly on domestic accelerators and Decode on premium GPUs, reaching equivalent token throughput with only 20% of the high-end compute. Measured at real procurement prices, domestic cards deliver 2-3x the cost-performance of mainstream overseas solutions. Linear and sparse attention cut KV cache for million-token contexts from roughly 100GB to about 1GB, enabling cross-datacenter PD disaggregation, with super-node and Attention/FFN disaggregation next.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;商汤异构混推方案 国产卡性价比达海外 3 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出国产算力替代的具体架构、量化收益与演进路线，对关注推理基础设施的读者有实操参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;商汤大装置 CTO 宣善明在 MEET2027 大会上披露万卡级 Token 工厂的工程实践：采用混合异构 PD 分离架构，Prefill 主要跑国产卡、Decode 用高阶卡，仅需原来 20% 的高阶算力即可实现同等 Token 产能；按实际采购价测算，国产卡性价比可达海外主流方案的 2 至 3 倍。线性与稀疏 Attention 将百万级上下文的 KV Cache 从约 100GB 压到约 1GB，使跨数据中心 PD 分离成为可能，下一步将推进超节点与 Attention/FFN 分离。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出国产算力替代的具体架构、量化收益与演进路线，对关注推理基础设施的读者有实操参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/516849.html">量子位官网</source>
 <category>算力基础设施</category>
 <category>推理优化</category>
@@ -264,15 +273,6 @@
 <category>开源生态</category>
 <category>算力</category>
 <category>MindSpore</category>
-</item>
-<item><title>昆仑万维方汉：AI 短剧月流水近 1 亿美元</title><link>https://www.qbitai.com/2026/12/516815.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/516815.html</guid>
-<pubDate>Sun, 13 Dec 2026 12:00:17 +0800</pubDate>
-<description>&lt;p&gt;昆仑万维董事长兼 CEO 方汉在量子位 MEET2027 大会上披露，公司短剧月产量已从去年约 20 部提升至 200 部以上，最新单月流水接近 1 亿美元，AI 原生化率达 95%，短剧业务 ARR 突破 4 亿美元。他认为 AI 大幅拉低制作、翻译与配音成本，短剧有望成为全球第四大视听形态，并以“发行与制片从第一天就长在一起”定义 AI 版奈飞。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出中国 AI 短剧出海的具体产量、流水与 ARR 数据，是观察 AI 内容生产商业化的可量化样本。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/516815.html">量子位官网</source>
-<category>AI 短剧</category>
-<category>内容生产</category>
-<category>文化出海</category>
-<category>昆仑万维</category>
 </item>
 </channel>
 </rss>
