@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 15:31:42 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 16:51:38 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Seer Robotics Cofounder Says Embodied AI Must Ship to Real Sites First</title><link>https://www.ithome.com/1/041/190.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/190.htm</guid>
+<pubDate>Sun, 13 Dec 2026 16:51:38 +0800</pubDate>
+<description>&lt;p&gt;At the GEIA embodied AI and humanoid robotics innovation week, Seer Robotics cofounder Ye Yangsheng argued the industry should stop waiting for an embodied AI \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;仙工智能叶杨笙：具身智能应先行落地真实场景&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是具身智能落地路径的行业观点，提出工程落地与数据回流优先于等待模型拐点，但缺少具体方案与数据支撑。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 38/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/190.htm">IT之家 · 智能时代</source>
+<category>具身智能</category>
+<category>人形机器人</category>
+<category>行业观点</category>
+</item>
+<item><title>MiniMax Adds DeepSeek Flash to M Plan, Cutting Token Costs by 72%</title><link>https://www.ithome.com/1/041/188.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/188.htm</guid>
+<pubDate>Sun, 13 Dec 2026 16:34:13 +0800</pubDate>
+<description>&lt;p&gt;MiniMax has added a self-hosted DeepSeek-V4.1-Flash model to its M Plan subscription, pairing it with its own M4 in a coordinator-worker setup that the company says cuts token costs by about 72% versus running M4 alone while tripling completed task volume. MiniMax also reports 5% higher prefill and 15% higher decode throughput after optimizing the open-source DeepInfer inference engine for its workloads.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MiniMax M Plan 接入 DeepSeek Flash 模型，Token 成本降 72%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是国产模型厂商在订阅产品中引入第三方模型并给出明确成本与吞吐数据的工程实践，对关注 Agent 成本结构的开发者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/188.htm">IT之家 · 智能时代</source>
+<category>MiniMax</category>
+<category>DeepSeek</category>
+<category>Agent</category>
+<category>推理优化</category>
+<category>订阅服务</category>
+</item>
 <item><title>Samsung Weighs 300 Billion Won Investment in Rebellions</title><link>https://www.ithome.com/1/041/175.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/175.htm</guid>
 <pubDate>Sun, 13 Dec 2026 15:31:42 +0800</pubDate>
 <description>&lt;p&gt;Samsung Electronics is negotiating an investment of roughly 300 billion won (about $200 million) in Korean AI chip designer Rebellions through its US entity, a deal that could value the startup at around 5 trillion won. The two already cooperate on manufacturing, with Rebellions&amp;#x27; data-center NPUs built on Samsung foundry processes, so the move would extend the relationship into equity. Terms and final amounts remain undecided.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星拟向 Rebellions 投资 3000 亿韩元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三星拟入股本土 AI 芯片新锐，反映大厂围绕 NPU 供应链的资本卡位。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
@@ -49,6 +67,15 @@
 <category>内存安全</category>
 <category>C++</category>
 <category>开发者工具</category>
+</item>
+<item><title>Rust Rebuild of VS Code Cuts Memory to 199 MiB</title><link>https://github.com/rokartur/rscode</link><guid isPermaLink="true">https://github.com/rokartur/rscode</guid>
+<pubDate>Sun, 13 Dec 2026 12:45:00 +0800</pubDate>
+<description>&lt;p&gt;RSCode rebuilds VS Code 1.150.0 as a native Rust application on GPUI, with the workbench, editor and services in Rust while extensions run unchanged in VS Code&amp;#x27;s own extension host on Bun. Its benchmark shows a 1.9 s ready time and 199 MiB peak memory when opening the 21,627-file VS Code source, well ahead of upstream VS Code and Zed. It is a port rather than a fork, shipping for macOS and Linux with Windows in progress.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Rust 重写 VS Code 内存降至 199 MiB&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;用 Rust 重写主流编辑器并给出可复现的性能与内存对比，对关注开发工具与原生性能的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/rokartur/rscode">Hacker News AI</source>
+<category>开发工具</category>
+<category>Rust</category>
+<category>VS Code</category>
+<category>性能优化</category>
 </item>
 <item><title>Huawei Ascend Open Source Code Tops 35 Million Lines</title><link>https://www.ithome.com/1/041/126.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/126.htm</guid>
 <pubDate>Sun, 13 Dec 2026 12:38:53 +0800</pubDate>
@@ -175,18 +202,18 @@
 <category>前沿模型</category>
 <category>英国 AISI</category>
 </item>
-<item><title>OpenAI Details Codex Persistent Mode for Autonomous Multi-Step Tasks</title><link>https://www.ithome.com/1/041/080.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/080.htm</guid>
+<item><title>OpenAI 详解 Codex 持续模式 支持自主多步执行</title><link>https://www.ithome.com/1/041/080.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/080.htm</guid>
 <pubDate>Sun, 13 Dec 2026 08:22:09 +0800</pubDate>
-<description>&lt;p&gt;OpenAI detailed Codex&amp;#x27;s new Persistent Mode, launched alongside the GPT-6.3 Astra model, which lets the model iterate autonomously toward a goal over long runs without waiting for a new prompt at each step, and resume remaining work within the same run after acting on feedback. The feature is off by default, enabled via ChatGPT desktop settings, and may consume notably more tokens, hitting usage limits faster.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 详解 Codex 持续模式 支持自主多步执行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体自主执行能力的一次具体产品化落地，涉及新模型、交互机制与成本权衡，对关注 Agent 工程实践的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 详解 Codex 新增的“持续模式”，该模式随 GPT-6.3 Astra 模型推出，允许模型围绕既定目标长时间自主迭代，无需每步等待新提示词，并可在同一次运行中完成反馈修正与剩余任务。该模式默认关闭，需在 ChatGPT 桌面应用设置中开启，代价是可能显著消耗更多 Token、更快触及额度上限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体自主执行能力的一次具体产品化落地，涉及新模型、交互机制与成本权衡，对关注 Agent 工程实践的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 74/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/080.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>OpenAI</category>
 <category>Codex</category>
 <category>自主执行</category>
 </item>
-<item><title>Ex-OpenAI and Anthropic Safety Staff Push for Frontier AI Laws</title><link>https://www.ithome.com/1/041/079.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/079.htm</guid>
+<item><title>OpenAI 与 Anthropic 前安全员工推动 AI 立法</title><link>https://www.ithome.com/1/041/079.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/079.htm</guid>
 <pubDate>Sun, 13 Dec 2026 08:10:35 +0800</pubDate>
-<description>&lt;p&gt;Two former safety staffers from OpenAI and Anthropic have joined the nonprofit Encode to push for legislation constraining frontier AI development. They back California&amp;#x27;s SB 27, which would let the state limit compute used for recursive self-improvement (RSI) and impose waiting periods after model weight changes. The move reflects growing insider concern that self-regulation has failed, pushing the safety-versus-speed tension into the policy arena.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 前安全员工推动 AI 立法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映前沿实验室安全人员外流与 AI 立法博弈的最新动向，对关注 AI 治理的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;两名分别来自 OpenAI 和 Anthropic 的前安全团队成员加入非营利组织 Encode，转向立法倡导，推动对前沿 AI 研发施加硬性约束。他们支持加州 SB 27 法案，该法案拟允许州政府限制用于递归自我改进（RSI）的算力，并强制模型权重更新后设置等待期。这一动向反映出 AI 内部人士对自我监管失效的普遍担忧，安全与商业加速之间的张力正外溢到政策层面。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映前沿实验室安全人员外流与 AI 立法博弈的最新动向，对关注 AI 治理的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/079.htm">IT之家 · 智能时代</source>
 <category>AI 治理</category>
 <category>AI 安全</category>
@@ -194,9 +221,9 @@
 <category>OpenAI</category>
 <category>Anthropic</category>
 </item>
-<item><title>Anthropic Curbs AI Cryptography Research as 200 Experts Push Back</title><link>https://www.ithome.com/1/041/077.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/077.htm</guid>
+<item><title>Anthropic 限制密码学研究 200 余名专家联名反对</title><link>https://www.ithome.com/1/041/077.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/077.htm</guid>
 <pubDate>Sun, 13 Dec 2026 08:01:49 +0800</pubDate>
-<description>&lt;p&gt;Anthropic updated its Claude usage policy to bar answers to cryptography-related math questions, with OpenAI reportedly adding similar limits, prompting roughly 200 cryptography experts and academics to sign an open letter demanding restored access for qualified researchers. UC Berkeley&amp;#x27;s Corrigan-Gibbs warns that removing these tools just as new cryptography is most needed could let malicious actors exploit open-source models against flaws researchers can no longer detect or patch.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 限制密码学研究 200 余名专家联名反对&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室收紧模型滥用边界与安全研究自由之间的冲突，直接牵动 AI 安全治理与密码学生态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 更新 Claude 用户政策，禁止回答密码学相关数学问题，OpenAI 亦被指增加类似限制，约 200 名密码学专家与学者联名公开信要求恢复合格研究人员的访问权限。伯克利副教授 Corrigan-Gibbs 警告，在急需新型密码学的时刻剥夺研究工具，最坏情形是恶意者利用开源模型攻击研究人员无法检测和修补的漏洞。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室收紧模型滥用边界与安全研究自由之间的冲突，直接牵动 AI 安全治理与密码学生态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/077.htm">IT之家 · 智能时代</source>
 <category>AI 安全</category>
 <category>Anthropic</category>
@@ -247,35 +274,6 @@
 <category>昇腾</category>
 <category>Kimi</category>
 <category>国产算力</category>
-</item>
-<item><title>吴恩达公开反对以安全名义打压开源 AI</title><link>https://www.ithome.com/1/041/065.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/065.htm</guid>
-<pubDate>Sun, 13 Dec 2026 07:17:00 +0800</pubDate>
-<description>&lt;p&gt;吴恩达在斯坦福演讲中警告，政客与传统 AI 实验室正以“AI 安全”为名推动监管俘获，实质是排挤开源竞争者。这一判断随后被《TRACE 法案》印证，该法案要求 GitHub、Hugging Face 对境外模型下载者实名核验，并对违规平台处以最高 5 万美元罚款。与此同时，美国国安官员与头部实验室正私下讨论派驻安全官员、发布前联邦审批等“软性国有化”安排。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吴恩达罕见公开点名监管俘获，叠加 TRACE 法案与软性国有化讨论，是开源 AI 政策走向的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/065.htm">IT之家 · 智能时代</source>
-<category>开源 AI</category>
-<category>AI 监管</category>
-<category>吴恩达</category>
-<category>TRACE 法案</category>
-<category>AI 安全</category>
-</item>
-<item><title>OpenAI 内部模型攻克十余个数学难题</title><link>https://www.ithome.com/1/041/063.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/063.htm</guid>
-<pubDate>Sun, 13 Dec 2026 07:08:05 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 宣布其尚未公开发布的内部模型解决了包括广义黎曼猜想新证明在内的十多个长期悬而未决的数学问题，并称结果已在 Lean 中完成形式化验证。最令数学界震动的是对谢努瓦猜想的证明，但相关结论仍待同行数学家独立审阅，且 OpenAI 此前有过发布后撤回的先例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型直接产出数学证明并形式化验证，是 AI for Science 的标志性事件，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/063.htm">IT之家 · 智能时代</source>
-<category>OpenAI</category>
-<category>数学推理</category>
-<category>AI for Science</category>
-<category>形式化验证</category>
-</item>
-<item><title>OpenAI 数学证明通过 Lean 形式化验证</title><link>https://math.mit.edu/~drew/erh/</link><guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
-<pubDate>Sun, 13 Dec 2026 06:48:46 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 的数学项目 openai/math 提交了针对广义黎曼假设（ERH）等难题的 Lean 形式化证明，第三方检查器在 192 核机器上对全部挑战逐项验证，结果全部通过。证明代码约 1081 个模块、近 20 万行 Lean，仅依赖 Mathlib。需注意，检查只确认证明与 OpenAI 挑战文件中的陈述一致，这些陈述是否忠实对应论文原始命题仍是独立问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 系统产出的大规模形式化数学证明首次通过独立 Lean 检查，是 AI for Math 的标志性节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://math.mit.edu/~drew/erh/">Hacker News AI</source>
-<category>形式化数学</category>
-<category>Lean</category>
-<category>OpenAI</category>
-<category>黎曼假设</category>
-<category>AI for Science</category>
 </item>
 </channel>
 </rss>
