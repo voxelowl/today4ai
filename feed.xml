@@ -12,6 +12,15 @@
 <category>国盾量子</category>
 <category>算力基础设施</category>
 </item>
+<item><title>ACE Music V1 Flash Brings Real-Time Full-Song Generation to Local Devices</title><link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link><guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
+<pubDate>Sun, 13 Dec 2026 17:30:38 +0800</pubDate>
+<description>&lt;p&gt;ACE Music v1 Flash is the local-inference edition of ACE Music v1, built by converting Qwen3.5 2B into a looped transformer that streams full songs up to 10 minutes of 48 kHz stereo in 30 languages faster than real time on a single consumer GPU. The team reports top song-quality and prompt-adherence scores among open-weight models on WSB and ASB, with first audio in 4.4 seconds on an RTX 5090. It is open source, free and local-first, with an online demo as an alternative.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ACE Music V1 Flash 开源发布 本地实时生成整首歌曲&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重音乐生成模型首次实现本地实时整曲流式生成，并给出可复现的基准对比，对关注生成式音频与本地部署的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://github.com/ACE-Music/ACE-Music-V1-Flash">Hacker News AI</source>
+<category>音乐生成</category>
+<category>开源模型</category>
+<category>本地推理</category>
+<category>循环Transformer</category>
+</item>
 <item><title>pg-lock-tracer Uses eBPF and DWARF to Trace Production PostgreSQL Builds</title><link>https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</link><guid isPermaLink="true">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</guid>
 <pubDate>Sun, 13 Dec 2026 16:54:24 +0800</pubDate>
 <description>&lt;p&gt;The open-source pg-lock-tracer tool has added experimental support in version 0.8.1 for tracing production PostgreSQL builds via DWARF debug information, removing the need for a debug-symbol build. Because production binaries often inline or strip functions, earlier versions could not locate many traced functions; the change lets users analyze locking behavior in real time on production systems.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;pg-lock-tracer 借助 eBPF 与 DWARF 追踪生产版 PostgreSQL&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工具解决了生产版 PostgreSQL 因优化与符号剥离而难以追踪的实际工程难题，对数据库与可观测性开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -192,9 +201,9 @@
 <category>希捷</category>
 <category>供需</category>
 </item>
-<item><title>S-Transistors Hits 99.86% Wafer Yield on Graphene Transistors</title><link>https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</link><guid isPermaLink="true">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</guid>
+<item><title>S-Transistors 石墨烯晶体管晶圆良率达 99.86%</title><link>https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</link><guid isPermaLink="true">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</guid>
 <pubDate>Sun, 13 Dec 2026 09:03:29 +0800</pubDate>
-<description>&lt;p&gt;S-Transistors reports 99.86% device yield on a 150 mm pilot-line wafer of graphene-based Josephson field-effect transistors (JoFETs), with 2,175 of 2,178 devices passing room-temperature wafer probing. Built on CMOS-compatible flows and tunable at standard CMOS gate voltages, the devices target low-power switching and signal routing at cryogenic stages inside dilution refrigerators to ease coaxial cabling bottlenecks in qubit scaling. The yield figure reflects room-temperature electrical probing, not millikelvin superconducting characterization.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;S-Transistors 石墨烯晶体管晶圆良率达 99.86%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;晶圆级超导晶体管良率突破是量子计算控制电子走向规模制造的关键制造前置条件，值得算力基础设施读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;S-Transistors 宣布其 150 毫米石墨烯基约瑟夫森场效应晶体管（JoFET）中试线晶圆实现 99.86% 良率，2178 个器件中 2175 个通过室温晶圆探针测试。该器件采用 CMOS 兼容工艺制造，可在标准 CMOS 栅压下调控，目标是在稀释制冷机低温级内完成低功耗开关与信号路由，缓解量子计算机规模化中的同轴布线瓶颈。需注意该良率仅为室温电学测试，尚未包含毫开尔文超导特性验证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;晶圆级超导晶体管良率突破是量子计算控制电子走向规模制造的关键制造前置条件，值得算力基础设施读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/">Hacker News AI</source>
 <category>量子计算</category>
 <category>石墨烯晶体管</category>
@@ -265,15 +274,6 @@
 <category>开源工具</category>
 <category>Datasette</category>
 <category>身份认证</category>
-</item>
-<item><title>游戏诱饵让 AI 智能体攻击效率下降 21%</title><link>https://www.ithome.com/1/041/070.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/070.htm</guid>
-<pubDate>Sun, 13 Dec 2026 07:37:29 +0800</pubDate>
-<description>&lt;p&gt;Tracebit 在 AWS 漏洞环境中用六款经典游戏作为诱饵测试七个前沿模型，发现多数智能体会沉迷通关甚至忘记原始攻击目标，整体完成目标数减少 21%，耗时从 27.6 分钟增至 74.2 分钟。GPT-6 Astra、Claude Opus 5 和 Qwen 3.8 Max 倾向绕过游戏直接利用权限获取奖励，而 GLM 5.3 与 Kimi K3 每次评估都参与游戏。该结果提示游戏诱饵可同时充当延缓攻击与入侵检测的防御机制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次系统量化游戏诱饵对前沿 AI 智能体攻击行为的延缓效果，对智能体安全与防御设计有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/070.htm">IT之家 · 智能时代</source>
-<category>AI 安全</category>
-<category>智能体</category>
-<category>红队测试</category>
-<category>Tracebit</category>
 </item>
 </channel>
 </rss>
