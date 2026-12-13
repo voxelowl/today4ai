@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 12:38:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 13:21:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Safe C++ Debuts Compile Time Memory Safety Checker</title><link>https://safe-c-project.github.io/</link><guid isPermaLink="true">https://safe-c-project.github.io/</guid>
+<pubDate>Sun, 13 Dec 2026 13:21:47 +0800</pubDate>
+<description>&lt;p&gt;The Safe C and Safe C++ project released a compile-time memory safety checker that accepts a checkable subset of ISO C and C++, banning raw new/delete, pointer arithmetic and dangling references, and flagging anything it cannot prove safe with suggested fixes. It runs as a CI static check without changing existing builds or compilers, backed by evidence including real CVEs, NIST Juliet and Lean proofs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Safe C++ 编译器级内存安全检查工具发布&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 C/C++ 内存安全提供可落地的编译期检查方案，对关注系统级工程与安全的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://safe-c-project.github.io/">Hacker News AI</source>
+<category>内存安全</category>
+<category>C++</category>
+<category>开发者工具</category>
+</item>
 <item><title>Huawei Ascend Open Source Code Tops 35 Million Lines</title><link>https://www.ithome.com/1/041/126.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/126.htm</guid>
 <pubDate>Sun, 13 Dec 2026 12:38:53 +0800</pubDate>
 <description>&lt;p&gt;Huawei held its 2026 Ascend Open Source Software Conference in Beijing, reporting that the CANN community has surpassed 35 million lines of open-source code with more than 50% contributed by external developers, and that Ascend now works with over 90 mainstream open-source communities in native co-development. Model vendors including MiniMax and Kimi disclosed joint results with 15% to 30% higher training throughput, and the partners plan to co-build MindSpore 3.0 and target 10T-scale model pre-training.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;昇腾开源代码超 3500 万行 外部贡献过半&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;昇腾披露开源代码量、外部贡献比例与模型厂商实测吞吐提升，是国产算力生态进展的实质信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
@@ -193,9 +201,9 @@
 <category>AI for Science</category>
 <category>形式化验证</category>
 </item>
-<item><title>OpenAI Math Proofs Pass Lean Formal Verification Checks</title><link>https://math.mit.edu/~drew/erh/</link><guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
+<item><title>OpenAI 数学证明通过 Lean 形式化验证</title><link>https://math.mit.edu/~drew/erh/</link><guid isPermaLink="true">https://math.mit.edu/~drew/erh/</guid>
 <pubDate>Sun, 13 Dec 2026 06:48:46 +0800</pubDate>
-<description>&lt;p&gt;OpenAI&amp;#x27;s openai/math project submitted Lean formalizations covering the Extended Riemann Hypothesis for Dedekind zeta functions, GRH for primitive Dirichlet characters, and Hecke and Artin L-functions. Independent checkers ran every challenge on a 192-core machine and all passed. The proof spans roughly 1,081 modules and about 199,784 lines of Lean built only on Mathlib. The checks confirm the proofs match OpenAI&amp;#x27;s challenge statements; whether those statements faithfully restate the original paper claims remains a separate, unsettled question.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 数学证明通过 Lean 形式化验证&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 系统产出的大规模形式化数学证明首次通过独立 Lean 检查，是 AI for Math 的标志性节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 的数学项目 openai/math 提交了针对广义黎曼假设（ERH）等难题的 Lean 形式化证明，第三方检查器在 192 核机器上对全部挑战逐项验证，结果全部通过。证明代码约 1081 个模块、近 20 万行 Lean，仅依赖 Mathlib。需注意，检查只确认证明与 OpenAI 挑战文件中的陈述一致，这些陈述是否忠实对应论文原始命题仍是独立问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 系统产出的大规模形式化数学证明首次通过独立 Lean 检查，是 AI for Math 的标志性节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
 <source url="https://math.mit.edu/~drew/erh/">Hacker News AI</source>
 <category>形式化数学</category>
 <category>Lean</category>
@@ -265,16 +273,6 @@
 <category>AI 安全</category>
 <category>网络攻防</category>
 <category>Tracebit</category>
-</item>
-<item><title>OiaPeda 单文件点唱机实现家庭 Wi-Fi 多人点歌</title><link>https://github.com/victorcarrico/oiapeda</link><guid isPermaLink="true">https://github.com/victorcarrico/oiapeda</guid>
-<pubDate>Sun, 13 Dec 2026 03:07:04 +0800</pubDate>
-<description>&lt;p&gt;OiaPeda 是一个仅含单个 Python 文件与纯网页的家庭点唱机项目，连接音箱的电脑负责播放，其他人在手机上搜索 YouTube、添加歌曲并投票决定播放顺序，全程无需登录。项目零依赖、无数据库、无云账号与 API 密钥，并附带离线单元测试覆盖队列规则与 YouTube 解析。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向家庭场景的轻量自托管音乐协作工具，零依赖单文件实现，对想快速搭建局域网点歌系统的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://github.com/victorcarrico/oiapeda">Hacker News AI</source>
-<category>自托管工具</category>
-<category>家庭网络</category>
-<category>Python</category>
-<category>YouTube</category>
-<category>开源项目</category>
 </item>
 </channel>
 </rss>
