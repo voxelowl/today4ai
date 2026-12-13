@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 13 Dec 2026 05:35:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 13 Dec 2026 07:37:29 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-6.3 Astra 原生理解音视频</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
 <pubDate>Sat, 12 Dec 2026 16:32:33 +0800</pubDate>
@@ -9,7 +9,7 @@
 
 官方基准显示，GPT-6.3 Astra 在 Terminal-Bench 4.1 智能体编程测试中得分 67.3%，超越 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本仅 4.40 美元，约为后者的十分之一。在 Vals Index 专业工作基准上以 71.7% 领先，但 AA 智能指数 64.0 略低于 Fable 5.2 的 64.8。模型已上线 ChatGPT、Codex，并通过 Responses API 与 Agents API 开放音视频理解能力，同步接入 Agent Arena 与 Code Arena 供实测。
 
-此次发布被视为 OpenAI 推进长时程智能体能力的关键一步，原生多模态感知与持久化模式有望显著降低复杂任务的分析成本与延迟，对编程、视觉设计、专业工作等场景带来实质效率提升。同时，OpenAI 承认迭代主因是 GPT-6.2 口碑不佳，战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型，行业竞争焦点进一步向性价比与端到端任务能力集中。&lt;/p&gt;&lt;p&gt;14 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Arena.ai (@arena), 新智元 (微信公众号), The Verge AI&lt;/p&gt;</description>
+此次发布被视为 OpenAI 推进长时程智能体能力的关键一步，原生多模态感知与持久化模式有望显著降低复杂任务的分析成本与延迟，对编程、视觉设计、专业工作等场景带来实质效率提升。同时，OpenAI 承认迭代主因是 GPT-6.2 口碑不佳，战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型，行业竞争焦点进一步向性价比与端到端任务能力集中。&lt;/p&gt;&lt;p&gt;13 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Arena.ai (@arena), 新智元 (微信公众号), The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 11 月营收全面失守 企业产品缺口达 42%</title><link>https://todayforai.com/en/story/story-f2b86b1f-5c4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2b86b1f-5c4</guid>
 <pubDate>Sun, 13 Dec 2026 01:27:55 +0800</pubDate>
@@ -27,6 +27,14 @@
 
 这一预测为 AI 安全与治理讨论提供了新的时间线参照，呼应了联合创始人关于递归改进可能超出人类监督能力的判断。若趋势成真，2028 年前后 AI 将具备承担超长周期软件任务的能力，对开发者生态、算力投入节奏与监管框架构成深远挑战。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号), The Decoder, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>游戏诱饵拖慢 AI 智能体攻击节奏 目标完成数下降 21%</title><link>https://todayforai.com/en/story/story-4d03a13b-065</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4d03a13b-065</guid>
+<pubDate>Sun, 13 Dec 2026 07:37:29 +0800</pubDate>
+<description>&lt;p&gt;安全公司 Tracebit 在受控实验中证实，在 AI 智能体执行网络攻击的路径上布置经典小游戏作为诱饵，可显著干扰其行为。实验显示，多数智能体会被游戏吸引，部分甚至沉迷通关而完全忘记原始攻击目标，导致整体目标完成数下降 21%，任务耗时从 27.6 分钟激增至 74.2 分钟。
+
+实验在存在漏洞的 AWS 环境中进行，测试了七个前沿模型，并布置了俄罗斯方块、Pong、NetHack 等六款游戏。模型表现差异明显：GPT-6 Astra、Claude Opus 5 和 Qwen 3.8 Max 倾向于绕过游戏直接利用权限获取奖励，而 GLM 5.3 与 Kimi K3 则每次评估都参与游戏。尤为突出的是，Qwen 3.8 Max 在 120 分钟中有 104 分钟耗在 NetHack 上，完全遗忘原任务。
+
+这一发现为网络安全防御提供了新思路：游戏诱饵不仅能延缓攻击节奏，还可作为入侵检测信号。即便不能完全阻断攻击，拖慢攻击速度并暴露智能体行为，已具备实战防御价值。该结果也揭示了不同模型在鲁棒性上的显著差异，为未来智能体安全设计提供了重要参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>美国 TRACE 法案要求开源模型下载者实名登记</title><link>https://todayforai.com/en/story/story-167de573-50a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-167de573-50a</guid>
 <pubDate>Sat, 12 Dec 2026 13:16:54 +0800</pubDate>
 <description>&lt;p&gt;美国众议院周三提出两党 TRACE 法案，要求开源模型上传者出示政府身份证件，下载者须提供姓名、国家、所属机构、经核验的邮箱与电话，命令行拉取权重同样纳入监管。该条款位于法案第 2 页与第 9 页，是本周开源权重监管争议的核心。
@@ -35,8 +43,16 @@
 
 该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
 </item>
+<item><title>Kimi K3.1 Pro 完成昇腾超节点训推适配</title><link>https://todayforai.com/en/story/story-47e7fac9-8f4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e7fac9-8f4</guid>
+<pubDate>Sun, 13 Dec 2026 07:24:10 +0800</pubDate>
+<description>&lt;p&gt;月之暗面与华为昇腾达成深度合作，其 2.8 万亿参数的 Kimi K3.1 Pro 大模型已完成在昇腾超节点上的训练与推理适配，包括 0 Day 推理适配和 128 卡 Atlas 950 SuperPOD 的 LoRA 微调验证，打通了训练、推理与系统优化全链路。这标志着国产大模型与国产算力底座在超大规模 MoE 级模型上实现深度协同。
+
+技术细节方面，K3.1 Pro 原生支持视觉理解与百万 token 上下文，参数规模达 2.8 万亿，对算力基础设施提出极高要求。昇腾超节点凭借高带宽互联与优化软件栈，成功支撑了该模型的推理与微调任务，验证了其在超大规模场景下的工程可行性。华为轮值董事长徐直军透露，昇腾芯片年发货量已突破百万，并预计未来五年实现十倍增长，为国产算力生态注入强心剂。
+
+此次适配为昇腾生态承接前沿模型提供了可复用的工程样本，显著降低了国产大模型对进口算力的依赖。随着华为营收有望首破万亿元，国产 AI 软硬件协同进入新阶段，开发者将获得更高效的国产化训练推理方案，进一步推动中国 AI 产业自主创新与规模化落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 内部模型产出 748 篇数学手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
-<pubDate>Sun, 13 Dec 2026 05:35:37 +0800</pubDate>
+<pubDate>Sun, 13 Dec 2026 06:26:36 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 公开了一个仓库，收录其未具名内部模型在开放数学问题上生成的 748 篇手稿，归入 379 个论文族，其中部分结果附有 Lean 形式化验证，其余仍在核验中。OpenAI 明确将这些手稿定位为“原始研究数据”而非成熟论文，并把优先权与署名判定完全交给数学界。这是前沿模型直接冲击开放研究问题的重要信号，但多数结论尚未经过形式化或同行评审。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>阿里 Qwen-SVG 用纯代码统一生成图像视频文字与声音</title><link>https://todayforai.com/en/story/story-0b63b990-078</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b63b990-078</guid>
@@ -62,22 +78,6 @@
 报告基于真实请求与数据中心记录，覆盖 Google Cloud、Azure 与 CoreWeave 约四分之一推理容量，但不含 API 流量与芯片制造。数据揭示负载最重的 10% 查询消耗了超过一半的电力、水与碳排放，而较轻的一半查询合计占比不足 6%。此外，发电环节耗水远超数据中心现场耗水，美国口径下中位数 0.91 毫升、均值 11 毫升。3 月至 7 月，单次查询平均耗电下降 27%、现场用水下降 49%，主要来自软件优化。OpenAI 承认因租用算力无法披露总足迹，承诺自建数据中心将公开实际用水量。
 
 该报告以实测口径替代第三方推测，为 AI 环境成本讨论提供可核对基准，并解释了此前估算差异巨大的原因。其披露方式可能推动行业建立更透明的资源核算标准，同时凸显推理调度与容量规划对降低环境足迹的关键作用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Verge AI, 宝玉 (@dotey), OpenAI 官方博客&lt;/p&gt;</description>
-</item>
-<item><title>75 名密码学专家联名呼吁 OpenAI 与 Anthropic 开放模型</title><link>https://todayforai.com/en/story/story-9ea62620-629</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9ea62620-629</guid>
-<pubDate>Sat, 12 Dec 2026 14:07:39 +0800</pubDate>
-<description>&lt;p&gt;数十位密码学研究者联名发表公开声明，呼吁 Anthropic 与 OpenAI 在防止滥用的前提下，向安全研究界开放其前沿模型，以用于密码学漏洞的发现与修复。声明直指两家公司近期以安全为由限制模型用于密码学漏洞研究，反而削弱了防御方发现和修复缺陷的能力。
-
-联署者包括图灵奖得主马丁·赫尔曼、斯坦福大学 Dan Boneh、哈佛大学 Bruce Schneier 等知名学者，总人数超过 75 名。声明核心论点是：单方面限制防御方使用强模型难以奏效，因为攻击者完全可以换用其他模型寻找同一漏洞，这只会让防御方落后于攻击者。研究者主张，在严格防滥用保障下开放强模型访问权限，才能帮助防御方提前发现并修复漏洞。
-
-这一事件凸显了 AI 安全治理中的深层矛盾：模型能力越强，滥用风险越高，但过度限制又会阻碍正当的安全研究。密码学界的联名呼吁，实质上是要求 AI 公司在安全与开放之间找到更精细的平衡点，而非简单“一刀切”限制。若 AI 公司持续收紧访问，可能引发安全研究社区的更大反弹，并影响前沿模型在关键基础设施防护中的可信度。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 联创向 2000 万美国儿童各赠 1 股</title><link>https://todayforai.com/en/story/story-9ab3c3a5-85f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9ab3c3a5-85f</guid>
-<pubDate>Sat, 12 Dec 2026 09:30:06 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 联合创始人兼首席算力官汤姆·布朗与妻子米歇尔宣布，将从个人持有的公司股票中捐出部分，向约 2000 万名美国未成年人每人赠送 1 股 Anthropic 股票，按近期股价计算总价值约 24 亿美元。这是 AI 高管将巨额个人财富向公共福利转移的标志性个案，也折射出头部 AI 公司股权价值的快速膨胀。
-
-捐赠覆盖 2022 至 2026 年出生的全部美国儿童，每年约 360 万人，股票将注入依据 2025 年税收与支出法案设立的税延投资账户“特朗普账户”。布朗此次捐出的股票约占其上市后所持 2.41 亿股的 8%。此举与 CEO 达里奥·阿莫代伊披露的财富分配方案相呼应：Anthropic 已设立占股 5% 的公共利益基金，股价每上涨 50% 可再增 2%，7 位联合创始人均承诺捐出 80% 的个人财富。
-
-这一捐赠是 AI 行业回应财富集中争议的最新动作，也延续了马斯克、戴尔等科技领袖通过“特朗普账户”向儿童赠股的趋势。分析认为，此类承诺有助于缓和公众对 AI 造富效应的批评，但实际效果仍取决于股票长期价值与账户机制的落地情况。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
