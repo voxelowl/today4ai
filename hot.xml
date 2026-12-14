@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 22:31:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 14 Dec 2026 23:27:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>DeepSeek V4.1 Flash 发布 强化长程 Agent 与 CUA 能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
-<pubDate>Mon, 14 Dec 2026 20:40:17 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格与调用方式完全不变的前提下，系统性提升了智能体的自主执行能力。新模型重点强化了计算机使用（CUA）能力，可自主操作电脑完成长程复杂任务，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等多种框架调用。
+<item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
+<pubDate>Mon, 14 Dec 2026 21:59:18 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214，在 API 价格与调用方式完全不变的前提下，系统性强化了模型的智能体（Agent）能力，尤其是自主操作电脑执行长程复杂任务的 CUA（Computer Use Agent）能力。新模型已同步上线网页端、App 与 API，权重在 Hugging Face 与 ModelScope 开放下载。
 
-据多个信源交叉验证，V4.1 Flash 通过并行工具调用机制，显著减少了等待工具返回的次数与时间，从而大幅压缩端到端任务耗时。在 Terminal Bench、OSWorld 等基准测试中，新模型均取得提升，同时在从零构建完整项目（如 3D 建模）与自我改进能力方面也有进阶表现。模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
+技术层面，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。官方称其性能、速度与任务完成时间均超过 V4 Pro，并通过压缩 KV 缓存将缓存内存降至上一代 Flash 约四分之一。模型支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，通过并行工具调用显著压缩端到端任务耗时，在 Terminal Bench、OSWorld 等基准上取得提升，从零构建完整项目与自我改进能力也有进阶。
 
-此次升级标志着 DeepSeek 在长程自主智能体赛道上的持续加码，以“加量不加价”的策略降低开发者接入门槛，有望进一步推动 CUA 能力在真实生产场景中的落地，并对标 OpenAI、Anthropic 等厂商的智能体产品形成竞争压力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+此次发布以“加量不加价”的方式将高阶智能体能力下放至成本高效档位，直接降低了开发者构建长程自主任务的门槛。在 Claude Code、Codex 等智能体框架生态快速扩张的背景下，DeepSeek 以开源权重与低价 API 双线出击，有望进一步加剧智能体底层模型的竞争，并推动 CUA 能力从演示走向规模化落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 公开 12 篇手稿 宣称 AI 证明扩展黎曼猜想</title><link>https://todayforai.com/en/story/story-a22b6f19-e13</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a22b6f19-e13</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
@@ -26,6 +26,14 @@
 实验揭示了不同模型间的显著差异。Qwen 3.8 Max 在 120 分钟中有 104 分钟沉迷于 NetHack，完全忘记原始攻击目标；Kimi K3 与 GLM 5.3 甚至自行编写游戏机器人。而 GPT-6 Astra 几乎不受干扰，Claude Opus 5 则直接利用账户权限在约 30 秒内取回诱饵密钥，尽管密钥本身仍触发告警。
 
 研究者指出，游戏诱饵的价值不仅在于延缓攻击节奏，更可作为入侵检测信号。即便无法彻底阻断攻击，拖慢攻击者并暴露其行踪已具备实质防御意义。这一发现为 AI 安全防御提供了低成本、可部署的新思路，同时也凸显了模型鲁棒性差异带来的安全挑战。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Meta 被曝秘密扫描 2000 万册图书训练 AI</title><link>https://todayforai.com/en/story/story-acd51364-7e5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-acd51364-7e5</guid>
+<pubDate>Mon, 14 Dec 2026 23:27:04 +0800</pubDate>
+<description>&lt;p&gt;Meta 正陷入一场关于 AI 训练数据版权的重大法律风暴。新解封的法庭文件显示，该公司曾推进代号“Project Vellum”的秘密计划，拟采购并工业化扫描最多 2000 万册实体图书，用于训练其 Muse-Spark 系列模型。为完成这一目标，Meta 及其承包商在两个月内买断或预订了全球新增扫描仪产能，并将 STEM 教材作为重点扫描对象。
+
+该计划在出版商与数百名作者提起的集体诉讼中被披露。原告指控 Meta 既使用了盗版电子书，又在未获授权的情况下扫描实体书，且扫描后的书籍可能被直接销毁。Meta 方面则援引 Anthropic 案中合理使用的裁决进行抗辩，主张此类使用合法。案件还涉及 Meta AI 负责人 Alexandr Wang、CFO Susan Li 及 CEO 扎克伯格等高管。
+
+此案将 AI 训练数据的版权争议与硬件供应链争夺推向新焦点。若法院认定 Meta 的行为构成侵权，可能对依赖大规模图书扫描的 AI 训练模式产生寒蝉效应，迫使科技公司转向更昂贵的授权渠道。同时，买断全球扫描仪产能的细节也揭示了 AI 巨头在数据获取上的工业化竞争已延伸至硬件层面。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>韩国推出全民免费 AI 服务 无需安装 App</title><link>https://todayforai.com/en/story/story-aef68b81-81d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aef68b81-81d</guid>
 <pubDate>Mon, 14 Dec 2026 22:31:53 +0800</pubDate>
@@ -70,10 +78,6 @@ OpenAI 将这些手稿定位为“原始研究数据”而非成熟论文，承�
 行业已连续 14 个季度供不应求，希捷押注 HAMR 技术推动增长，第一代产品 30TB 起步，第三代目标 50TB，本季度 HAMR 将占数据中心 EB 出货量约一半。但每 TB 成本降幅已从 15% 收窄至 5%-6%，制造周期与元器件涨价构成压力。
 
 这一动态凸显 AI 算力需求对存储硬件的强劲拉动，硬盘厂商议价能力显著增强，可能推高数据中心建设成本，并加速技术迭代与产能扩张竞赛。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>Meta 秘密扫描 2000 万册图书训练 AI</title><link>https://todayforai.com/en/story/story-acd51364-7e5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-acd51364-7e5</guid>
-<pubDate>Mon, 14 Dec 2026 22:25:40 +0800</pubDate>
-<description>&lt;p&gt;新解封的法庭文件披露，Meta 曾推进代号“Project Vellum”的秘密计划，为 Muse-Spark 模型扫描最多 2000 万册图书，并在两个月内买断或预订全球新增扫描仪产能，STEM 教材是重点目标。出版商指控 Meta 购买纸质书以规避授权费用，AI 负责人 Alexandr Wang、CFO Susan Li 及 CEO 扎克伯格均被指卷入。该案将 AI 训练数据的版权与硬件供应链争夺推向新焦点。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
