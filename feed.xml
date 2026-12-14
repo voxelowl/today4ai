@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 08:34:02 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 14 Dec 2026 09:54:29 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>PhysiClaw Uses Robotic Arm and Stylus to Physically Operate an iPhone</title><link>https://github.com/physiclaw/PhysiClaw</link><guid isPermaLink="true">https://github.com/physiclaw/PhysiClaw</guid>
+<pubDate>Mon, 14 Dec 2026 09:54:29 +0800</pubDate>
+<description>&lt;p&gt;PhysiClaw is a physical phone agent that watches the screen through a camera and taps and swipes with a stylus, requiring no on-device install, ADB cable, or app OAuth access. Users send natural-language tasks such as ordering food, shopping, or booking a ride via WhatsApp; the runtime wakes the agent on scheduled tasks or new messages and asks for confirmation before sensitive actions like payments. The core idea is to bypass apps without public APIs and automation detection through physical touch.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;PhysiClaw 用机械臂与触控笔物理操作 iPhone&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以物理触控替代 API 与 ADB 的手机智能体思路新颖，直面无公开接口应用的自动化难题，具备可复现的开源工程细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.com/physiclaw/PhysiClaw">Hacker News AI</source>
+<category>智能体</category>
+<category>具身智能</category>
+<category>手机自动化</category>
+</item>
+<item><title>Anthropic CEO Says AI Models Remain Poorly Understood</title><link>https://www.ithome.com/1/041/338.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/338.htm</guid>
+<pubDate>Mon, 14 Dec 2026 09:23:01 +0800</pubDate>
+<description>&lt;p&gt;In a 60 Minutes interview, Anthropic CEO Dario Amodei said the industry trains large models by feeding massive data and letting them self-organize, without fully understanding how they work, likening AI development to growing plants rather than designing bridges. He called for an industry-wide safety consensus and insisted core powers such as democratic decision-making must stay with humans.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;阿莫迪坦言 AI 模型机理不可知&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司 CEO 公开承认模型机理不可知并阐述安全治理立场，对理解前沿实验室的路线判断有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/338.htm">IT之家 · 智能时代</source>
+<category>AI 安全</category>
+<category>Anthropic</category>
+<category>模型可解释性</category>
+</item>
 <item><title>Blood Debuts as Memory-Safe Language Up to 1.8x Faster Than Rust</title><link>https://blood-lang.org/</link><guid isPermaLink="true">https://blood-lang.org/</guid>
 <pubDate>Mon, 14 Dec 2026 08:34:02 +0800</pubDate>
 <description>&lt;p&gt;Blood is a new memory-safe systems programming language whose ripgrep-compatible implementation bgrep outperforms the Rust version by 1.15x to 1.99x across search workloads and 3.26x on compressed files, while shipping a 1.87x smaller binary. Functions declare the services they use, letting tests swap the filesystem or clock at compile time, and the compiler caches checks per function for millisecond-level rechecks. The compiler ships alongside the language reference next week.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Blood 语言发布 内存安全且比 Rust 快 1.8 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以可复现基准直接对标 Rust，并给出编译期依赖替换与增量检查等具体机制，值得关注底层工具链演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -199,27 +215,27 @@
 <category>Qwen</category>
 <category>隐私</category>
 </item>
-<item><title>Developer Builds 144 km² Hometown Open World by Voice with Codex</title><link>https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</link><guid isPermaLink="true">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</guid>
+<item><title>开发者用语音指挥 Codex 造出 144 km² 家乡开放世界</title><link>https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</link><guid isPermaLink="true">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</guid>
 <pubDate>Sun, 13 Dec 2026 22:14:38 +0800</pubDate>
-<description>&lt;p&gt;A Polish developer used OpenAI Codex, largely through voice commands, to build a playable 144 km² open-world map of his hometown Kudowa-Zdrój in about three weeks for roughly $100, including letting his daughters walk to their grandparents&amp;#x27; house in-game. The first-hand account illustrates the ceiling and workflow of AI-assisted game development, though the middle of the article is truncated, limiting implementation details and verification.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开发者用语音指挥 Codex 造出 144 km² 家乡开放世界&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以真实项目实测展示语音驱动 Codex 构建大型开放世界的可行性与成本量级，对关注 AI 辅助开发的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一位波兰开发者借助 OpenAI Codex，几乎全程用语音指令在约三周内把家乡 Kudowa-Zdrój 做成 144 km² 的可玩开放世界，成本约 100 美元，并让女儿在游戏中步行抵达祖父母家。文章以亲身实践展示了 AI 辅助游戏开发的上限与工作流，但正文中段被截断，具体实现细节与验证数据有限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以真实项目实测展示语音驱动 Codex 构建大型开放世界的可行性与成本量级，对关注 AI 辅助开发的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">Hacker News AI</source>
 <category>Codex</category>
 <category>AI 辅助开发</category>
 <category>游戏生成</category>
 <category>语音交互</category>
 </item>
-<item><title>Microsoft Product Lead Says Agents Will End the React Era</title><link>https://www.ithome.com/1/041/245.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/245.htm</guid>
+<item><title>微软产品负责人称智能体将终结 React 时代</title><link>https://www.ithome.com/1/041/245.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/245.htm</guid>
 <pubDate>Sun, 13 Dec 2026 21:15:19 +0800</pubDate>
-<description>&lt;p&gt;Nicolas Bustamante, a Microsoft product lead for Outlook and the Copilot AI feed, declared \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软产品负责人称智能体将终结 React 时代&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是个人观点引发的技术路线争论，但背后有 Copilot 运行时 Rust 重写等真实工程数据支撑，对关注前端与智能体编程趋势的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;微软 Outlook 与 Copilot AI 信息流产品负责人 Bustamante 在 X 上宣称“RIP React”，认为智能体编程兴起后，React 依赖庞大开发者生态形成的护城河将被侵蚀，智能体将转向运行时更轻的 Solid 与内存更省的 Rust，并预言 2027 年软件将被 Rust 与 Solid 重写。但微软官方从未宣布弃用 React，Teams 网页框架仍用 React，微软还是 React 基金会创始白金会员；报道同时列举 Copilot 运行时 Rust 重写后内存从 1383MB 降至 126MB、Discord 推出 Rust 版 Phoenix 等“大重写”实例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是个人观点引发的技术路线争论，但背后有 Copilot 运行时 Rust 重写等真实工程数据支撑，对关注前端与智能体编程趋势的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/245.htm">IT之家 · 智能时代</source>
 <category>前端框架</category>
 <category>智能体编程</category>
 <category>Rust</category>
 <category>React</category>
 </item>
-<item><title>Math Professor Calls OpenAI Riemann Proof a Superhuman AI Dream</title><link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link><guid isPermaLink="true">https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</guid>
+<item><title>数学家称 OpenAI 黎曼猜想证明如超人类 AI 的迷幻梦</title><link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link><guid isPermaLink="true">https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
-<description>&lt;p&gt;A mathematics professor sharply dismissed OpenAI&amp;#x27;s newly unveiled extended Riemann hypothesis proof as a psychedelic dream conjured by a superhuman AI rather than rigorous mathematics. The remark follows OpenAI&amp;#x27;s move to have outside experts, including a Nobel laureate, verify AI-generated proofs in math, computer science and physics, underscoring that verifiability remains the central issue for AI mathematics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;数学家称 OpenAI 黎曼猜想证明如超人类 AI 的迷幻梦&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 OpenAI 用 AI 攻克黎曼猜想级数学难题及学界质疑，是前沿模型推理能力与可验证性的关键信号。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一位数学教授对 OpenAI 新公布的扩展黎曼猜想证明给出尖锐评价，称其更像超人类 AI 生成的迷幻梦境而非严谨数学成果。此前 OpenAI 已邀请包括诺奖得主在内的外部专家核查其 AI 在数学、计算机科学与物理领域产出的证明，本次争议显示 AI 数学证明的可验证性仍是核心问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 OpenAI 用 AI 攻克黎曼猜想级数学难题及学界质疑，是前沿模型推理能力与可验证性的关键信号。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder</source>
 <category>大模型</category>
 <category>OpenAI</category>
@@ -251,24 +267,6 @@
 <category>操作系统</category>
 <category>国盾量子</category>
 <category>算力基础设施</category>
-</item>
-<item><title>ACE Music V1 Flash 开源发布 本地实时生成整首歌曲</title><link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link><guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
-<pubDate>Sun, 13 Dec 2026 17:30:38 +0800</pubDate>
-<description>&lt;p&gt;ACE Music v1 Flash 是 ACE Music v1 面向本地推理的版本，基于 Qwen3.5 2B 改造为循环 Transformer，可在单张消费级显卡上以快于播放的速度流式生成最长 10 分钟、48 kHz 立体声、30 种语言的整首歌曲。官方称其在 WSB 与 ASB 基准的开放权重模型中歌曲质量与提示词遵循度最高，RTX 5090 上首段音频仅需 4.4 秒。模型开源免费、本地优先，同时提供在线试用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重音乐生成模型首次实现本地实时整曲流式生成，并给出可复现的基准对比，对关注生成式音频与本地部署的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://github.com/ACE-Music/ACE-Music-V1-Flash">Hacker News AI</source>
-<category>音乐生成</category>
-<category>开源模型</category>
-<category>本地推理</category>
-<category>循环Transformer</category>
-</item>
-<item><title>LG Display 将展人形机器人专用面部显示屏</title><link>https://www.ithome.com/1/041/194.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/194.htm</guid>
-<pubDate>Sun, 13 Dec 2026 17:03:59 +0800</pubDate>
-<description>&lt;p&gt;LG Display 宣布将于 CES 2027 展示全球首款专为人形机器人打造的 Real-Face Display，可通过纯软件控制呈现逼真面部表情并集成眼球追踪，以降低恐怖谷效应。该产品目前仅为展会预告，尚无具体参数、量产计划或客户信息。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;人形机器人交互硬件的新方向值得关注，但内容仅为展会预告，缺乏参数与落地细节。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/194.htm">IT之家 · 智能时代</source>
-<category>人形机器人</category>
-<category>显示屏</category>
-<category>LG Display</category>
-<category>CES 2027</category>
 </item>
 </channel>
 </rss>
