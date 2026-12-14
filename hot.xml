@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 01:01:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 01:12:31 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
 <pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
@@ -10,6 +10,14 @@
 据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
 
 此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>谷歌发布 Gemini Agent 支持后台多任务托管</title><link>https://todayforai.com/en/story/story-a5dfb5cf-8ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a5dfb5cf-8ea</guid>
+<pubDate>Tue, 15 Dec 2026 01:12:31 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式推出 Gemini Agent，将多轮对话、摄像头与屏幕共享、后台任务托管整合进同一段连续会话，用户挂断后智能体仍可继续执行任务。该产品移动端免费开放，覆盖 70 多种语言，标志着谷歌在消费级 AI 智能体领域迈出关键一步。
+
+综合多方信息，Gemini Agent 在独立标签页中提供单一对话线程，可跨会话继承上下文，并接入日历、Gmail、Drive 等应用完成商品调研、监控、下单与邮件处理。其主动式提醒覆盖日程冲突、未付账单和紧急邮件，默认保持安静直到出现关键事项。在发消息、改日历、预订或支付等敏感操作前，智能体强制要求用户确认，兼顾自动化与安全。
+
+该产品对标 Instinct 与 OpenAI 的 Dot，但谷歌智能体产品线日益重叠，用户难以分辨各代理的定位与可用范围。Gemini Agent 的发布加剧了消费级 AI 助手竞争，推动智能体从被动响应向主动服务演进，同时其后台托管能力为移动端多任务处理树立新标杆。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 公开 12 篇手稿 宣称 AI 证明扩展黎曼猜想</title><link>https://todayforai.com/en/story/story-a22b6f19-e13</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a22b6f19-e13</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
@@ -70,14 +78,6 @@ Agent 标签页主打跨应用操作与多步骤任务执行，并复用 Gemini 
 据 Latent Space 与 Hacker News AI 交叉验证，法案还要求托管中国、俄罗斯、朝鲜、伊朗开发且参数量超过年度阈值的模型权重的个人与公司，记录上传下载者身份并保留最长两年。监管范围延伸至特定智能体循环与框架，但参数量阈值未给出确定依据，批评者认为行政负担过重且可能成为模型审查的铺垫。
 
 该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 调查 49 万用户 超两成主动担忧 AI 依赖</title><link>https://todayforai.com/en/story/story-6a3ead9b-fdd</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6a3ead9b-fdd</guid>
-<pubDate>Mon, 14 Dec 2026 07:19:33 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 对全球 180 个国家的约 49 万名 Claude 用户进行了一项大规模调查，结果显示，有 21.5 万人在未被直接问及的情况下主动提出了对 AI 依赖的担忧，占比超过四成。这一非诱导性反馈表明，AI 依赖问题已从学术讨论进入普通用户的自觉意识，成为 AI 普及过程中不可忽视的隐忧。
-
-调查进一步揭示，在主动提及依赖问题的用户中，62% 表示已在自己或他人身上观察到过度依赖的迹象，其中 30% 仅在自己身上发现，22% 仅在他人身上看到。用户最普遍的担忧是丧失独立思考能力，其次是对人际关系的影响。这些数据与 The Decoder 的报道相互印证，凸显了用户对认知自主性的真实焦虑。值得注意的是，AI 公司存在加深用户依赖的经济动机，这使得用户的自发担忧更具现实意义。
-
-此次调查是 AI 行业首次针对依赖问题的大规模用户心声收集，为开发者与监管者敲响了警钟。随着 AI 助手日益渗透日常生活，如何在提升便利性的同时保护用户的认知自主性，将成为产品设计、伦理规范乃至公共政策的核心议题。Anthropic 主动披露这一结果，或推动行业建立更透明的依赖评估与干预机制。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
