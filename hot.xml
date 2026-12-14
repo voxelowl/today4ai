@@ -27,14 +27,6 @@
 
 此次调查是 AI 行业首次针对依赖问题的大规模用户心声收集，为开发者与监管者敲响了警钟。随着 AI 助手日益渗透日常生活，如何在提升便利性的同时保护用户的认知自主性，将成为产品设计、伦理规范乃至公共政策的核心议题。Anthropic 主动披露这一结果，或推动行业建立更透明的依赖评估与干预机制。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 发布 GPT-6.3 Astra 支持 24 小时长时任务</title><link>https://todayforai.com/en/story/story-2a8a9aca-1ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2a8a9aca-1ff</guid>
-<pubDate>Sun, 13 Dec 2026 11:52:06 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 于 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，距上一代 GPT-6.2 仅 24 天，CEO 奥尔特曼直言迭代主因是用户对 6.2 系列不满。Astra 主打编程、视觉设计与专业工作的端到端能力，核心突破是长时任务处理：通过 Responses API 单轮任务最长可获得 24 小时独立思考时间，并在 Terminal-Bench 4.1 智能体编程测试中以 67.3% 的得分领先 Gemini 4 Neon 与 Claude Fable 5.2。
-
-技术细节上，Astra 首次实现原生音视频感知，将声音与视频帧作为 Token 直接处理，省去转录与抽帧环节，可捕捉语调变化与音画同步关系，显著降低 token 消耗与分析成本。成本优势同样突出：单任务成本仅 4.40 美元，约为 Claude Fable 5.2 的十一分之一，API 定价维持每百万 token 输入 8 美元、输出 40 美元不变，速度提升 25%。Plus、Pro、Business 订阅用户在 Work 和 Codex 中的用量提升至 3 倍。在内部未解数学研究题上，以 24 小时预算取得 78.5% 的成绩。
-
-行业影响方面，Astra 的发布标志着 OpenAI 战略转向通用模型路线，不再专注 Codex、Sora 等高度专业化模型。其长时程智能体能力与极致性价比将加剧与 Anthropic、谷歌的竞争，推动 AI 智能体从短任务向全天候自主工作演进，为开发者与企业带来更高效、低成本的端到端解决方案。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), The Decoder, Latent Space, The Verge AI, Simon Willison 博客&lt;/p&gt;</description>
-</item>
 <item><title>OpenAI 内部模型攻克十余数学难题 产出 748 篇手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
 <pubDate>Sun, 13 Dec 2026 07:08:05 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 宣布其尚未公开的内部模型在开放数学问题上取得重大突破，解决了包括广义黎曼猜想新证明和谢努瓦猜想在内的十余个长期悬而未决的难题，并生成了 748 篇数学手稿，归入 379 个论文族。部分结果已通过 Lean 形式化验证，但多数尚未经过同行评审。
@@ -70,6 +62,10 @@ OpenAI 将这些手稿定位为“原始研究数据”而非成熟论文，承�
 <item><title>实测显示 Superpowers 技能拖累强模型表现</title><link>https://todayforai.com/en/story/story-8a0ed053-e73</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8a0ed053-e73</guid>
 <pubDate>Sun, 13 Dec 2026 11:53:26 +0800</pubDate>
 <description>&lt;p&gt;开发者 Randal Olson 用 42 个真实 issue 在 Codex 上对比三个模型有无 Superpowers 插件的表现，结果最强的 Sol 解决率从 65.5% 降至 54.8%，单 issue 中位成本从 0.75 美元涨到 2.19 美元，只有最弱的 Luna 从 27.4% 提升到 34.5%。作者结合自身 /pipeline 技能日志中 3,787 次规则违规拦截，认为强模型已能自行推断做法，额外技能文本反而增加负担。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>研究称大模型每 15 天生成一个公开互联网体量文本</title><link>https://todayforai.com/en/story/story-8cfd2c37-83a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8cfd2c37-83a</guid>
+<pubDate>Mon, 14 Dec 2026 03:06:06 +0800</pubDate>
+<description>&lt;p&gt;SID Research 发布研究估算，截至 2026 年 12 月，大模型累计生成的输出 token 约为人类全部数字文本的 1.7 倍，相当于每 15 天就产出与可索引公开互联网等量的文本。论文公开了按年累加的人类私有文本、公开网页文本与模型输出 token 的测算方法，并汇总了多家厂商的月度 token 吞吐数据，据此讨论合成数据泛滥的潜在影响。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
