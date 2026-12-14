@@ -1,8 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 00:07:19 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 01:01:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Microsoft Finds Tiny Weight Edits Strip AI Refusals but Training Defense Holds</title><link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link><guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</guid>
+<pubDate>Tue, 15 Dec 2026 01:01:03 +0800</pubDate>
+<description>&lt;p&gt;Microsoft Azure researchers showed that editing just 0.04–0.39% of model weights stripped refusal behavior from Qwen3-14B and Qwen3.5-27B, driving HarmBench refusal to zero. Yet a training-based defense called Fool&amp;#x27;s Gold persisted after the edits, with 53–96% of seemingly useful harmful answers still carrying a critical flaw versus 0–32% undefended. The finding suggests removing refusal behavior does not necessarily defeat an underlying safety defense.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软研究：0.04% 权重微调可去除模型拒答，训练防御仍有效&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示极小权重编辑即可去除拒答，同时证明训练型防御可留存，对模型安全对齐研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;Microsoft Research · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Microsoft Research</source>
+<category>AI 安全</category>
+<category>模型对齐</category>
+<category>权重编辑</category>
+<category>微软研究院</category>
+</item>
+<item><title>Google Rolls Out Gemini Agent in Four Countries</title><link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
+<description>&lt;p&gt;Google has begun rolling out Gemini Agent in the Gemini app across the US, Canada, Australia, and South Korea. The agent focuses on cross-app, multi-step operations and inherits Gemini&amp;#x27;s Personal Intelligence connections, giving it access to services users already link inside Google&amp;#x27;s ecosystem. It marks Google&amp;#x27;s second agent attempt after Spark was folded into a Tasks tab, with chat and tasks slated to merge.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini Agent 在四国上线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式上线跨应用智能体，是智能体产品竞争格局中的关键节点。&lt;/p&gt;&lt;p&gt;Ars Technica AI · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica AI</source>
+<category>智能体</category>
+<category>谷歌</category>
+<category>Gemini</category>
+</item>
+<item><title>Google Gemini Adds Agent Tab for Background Agentic Tasks</title><link>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</link><guid isPermaLink="true">https://www.theverge.com/tech/1055733/google-gemini-ai-agent</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google is revamping Gemini with a new Agent tab, positioning it as a proactive personal assistant capable of background tasks like email alerts, shopping, and making calls, all running inside hardware-isolated VMs. The move is seen as Google catching up to Meta&amp;#x27;s Muse, after rebranding Gemini Spark as Tasks and making it free.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini 新增 Agent 标签页 支持后台代理任务&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将 Gemini 升级为具备后台代理能力的智能体平台，是 AI 智能体竞争格局中的重要产品动向。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">The Verge AI</source>
+<category>智能体</category>
+<category>谷歌</category>
+<category>Gemini</category>
+</item>
+<item><title>Google Launches Gemini Agent with Unified Conversation Thread</title><link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;Google has launched Gemini Agent, a new agentic product that offers a single conversation thread carrying context across messages, living in a dedicated Agent tab and connecting to Calendar, Gmail, and Drive to research products, monitor them, place orders via UCP, and handle email. It competes with Instinct and OpenAI&amp;#x27;s Dot, while Google also adds capabilities to Gemini Live.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌推出 Gemini Agent 统一对话线程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌在智能体产品线上再落一子，统一上下文线程与跨应用操作是值得关注的交互范式变化。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">TechCrunch AI</source>
+<category>智能体</category>
+<category>谷歌</category>
+<category>Gemini</category>
+</item>
 <item><title>DeepSeek V4.1-Flash Adds Parallel Tool Calls for Faster Agents</title><link>https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/</link><guid isPermaLink="true">https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/</guid>
 <pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
 <description>&lt;p&gt;DeepSeek released the V4.1-Flash-1214 update, centered on parallel tool calls and expanded computer control to speed up multi-step agent tasks. The release targets agent workloads, strengthening coordination between external tools and graphical interfaces.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek V4.1-Flash 更新 支持并行工具调用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepSeek 面向 Agent 场景的实质模型更新，并行工具调用与计算机控制扩展直接影响智能体落地效率。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 71/100&lt;/p&gt;</description>
@@ -151,6 +184,15 @@
 <category>UI 框架</category>
 <category>开源</category>
 </item>
+<item><title>OXIL Cold-Resumes 1M-Token LLM Context in 24 Seconds on M1 Max</title><link>https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</link><guid isPermaLink="true">https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md</guid>
+<pubDate>Mon, 14 Dec 2026 22:02:47 +0800</pubDate>
+<description>&lt;p&gt;OXIL is a Rust and C++20 inference engine for Apple Silicon built on libmlx with hand-written Metal kernels, achieving 102-135 tok/s lossless decoding, 717 tok/s prefill, and ~986K live tokens within 43.2 GB of RAM on a 64 GB M1 Max. Its key breakthrough is a 24.1-second cold resume of million-token context from NVMe SSD, directly addressing memory, time-to-first-token, and dispatch overhead bottlenecks for local long-context coding agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OXIL 实现 24 秒冷恢复 100 万 token 上下文&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;在消费级硬件上实现百万级上下文冷恢复，对本地长上下文智能体部署具有实质工程参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md">Hacker News AI</source>
+<category>推理引擎</category>
+<category>Apple Silicon</category>
+<category>长上下文</category>
+<category>本地部署</category>
+</item>
 <item><title>Rails-formal Uses TLA+ to Formally Verify Rails Concurrency Designs</title><link>https://github.com/rafaelfranca/rails-formal</link><guid isPermaLink="true">https://github.com/rafaelfranca/rails-formal</guid>
 <pubDate>Mon, 14 Dec 2026 22:00:42 +0800</pubDate>
 <description>&lt;p&gt;Rails-formal is an experimental project that formally models and verifies concurrent designs in Ruby on Rails using the TLA+ model checker TLC. Each model maps to specific Ruby methods, and findings are only counted after confirmation with a Ruby test, offering a reproducible path to validate Rails concurrency correctness.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Rails-formal 用 TLA+ 形式化验证 Rails 并发设计&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将形式化方法引入 Rails 并发设计验证，对关注软件工程可靠性的开发者有实际参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -177,18 +219,18 @@
 <category>OpenAI</category>
 <category>数据中心</category>
 </item>
-<item><title>Open Model Roundup Sees New DeepSeek and Qwen 4 Debut</title><link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link><guid isPermaLink="true">https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</guid>
+<item><title>开源模型周报：DeepSeek 新模型与 Qwen 4 登场</title><link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link><guid isPermaLink="true">https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</guid>
 <pubDate>Mon, 14 Dec 2026 21:46:03 +0800</pubDate>
-<description>&lt;p&gt;This open-artifacts roundup reports a new DeepSeek release, Thinking Machines ranking near the top, and the long-awaited arrival of Qwen 4, set against a new wave of US federal bills, including the SAFE AI Act, that target open models; the author urges the open-source community to proactively demonstrate that open weights can be built safely.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源模型周报：DeepSeek 新模型与 Qwen 4 登场&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;汇总了 DeepSeek 新模型、Qwen 4 等开源模型进展，并梳理影响开源生态的美国联邦监管法案动向，对关注开源大模型的读者有参考价值。&lt;/p&gt;&lt;p&gt;Interconnects (Nathan Lambert) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;本期开源模型动态汇总显示，DeepSeek 发布新模型、Thinking Machines 在榜单上位居前列，Qwen 4 也终于面世；与此同时，美国两项联邦法案（含 SAFE AI Act）推动新一轮针对开源模型的监管压力，作者呼吁开源社区主动证明开放权重可安全构建。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;汇总了 DeepSeek 新模型、Qwen 4 等开源模型进展，并梳理影响开源生态的美国联邦监管法案动向，对关注开源大模型的读者有参考价值。&lt;/p&gt;&lt;p&gt;Interconnects (Nathan Lambert) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">Interconnects (Nathan Lambert)</source>
 <category>开源模型</category>
 <category>DeepSeek</category>
 <category>Qwen</category>
 <category>AI 监管</category>
 </item>
-<item><title>AI Wealth Is Reshaping the Future of Philanthropy</title><link>https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy</link><guid isPermaLink="true">https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy</guid>
+<item><title>AI 造富潮重塑慈善版图</title><link>https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy</link><guid isPermaLink="true">https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy</guid>
 <pubDate>Mon, 14 Dec 2026 21:32:39 +0800</pubDate>
-<description>&lt;p&gt;The New Yorker reports that AI-generated wealth, including OpenAI&amp;#x27;s foundation and Anthropic&amp;#x27;s co-founders and employees, is flowing into philanthropy, with Stripe&amp;#x27;s Nan Ransohoff estimating roughly $50 billion a year in new charitable capital. The story follows economist Jennifer Doleac&amp;#x27;s move from Arnold Ventures to Renaissance Philanthropy as a sign of how AI money is reshaping nonprofit funding and talent.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 造富潮重塑慈善版图&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从产业与社会视角观察 AI 财富外溢对慈善资金和人才流向的影响，属行业变革类深度报道。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;《纽约客》报道称，OpenAI 基金会、Anthropic 联合创始人及员工等 AI 财富正加速流入慈善领域，Stripe 高管预计每年或新增约 500 亿美元公益资金。文章以经济学家 Jennifer Doleac 从 Arnold Ventures 转投 Renaissance Philanthropy 为例，展现 AI 行业财富对公益组织人才与资金格局的冲击。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从产业与社会视角观察 AI 财富外溢对慈善资金和人才流向的影响，属行业变革类深度报道。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy">Hacker News AI</source>
 <category>AI 财富</category>
 <category>慈善</category>
@@ -196,76 +238,32 @@
 <category>OpenAI</category>
 <category>Anthropic</category>
 </item>
-<item><title>AI Coding Boom Is Throwing Away 50 Years of Engineering Best Practices</title><link>https://slissner.com/posts/has-the-tech-industry-just-gone-mad/</link><guid isPermaLink="true">https://slissner.com/posts/has-the-tech-industry-just-gone-mad/</guid>
+<item><title>AI 编程热潮正在抛弃五十年工程最佳实践</title><link>https://slissner.com/posts/has-the-tech-industry-just-gone-mad/</link><guid isPermaLink="true">https://slissner.com/posts/has-the-tech-industry-just-gone-mad/</guid>
 <pubDate>Mon, 14 Dec 2026 21:26:22 +0800</pubDate>
-<description>&lt;p&gt;The essay argues that in 2026 the tech industry is abandoning decades of engineering discipline, technical-debt control and quality-over-quantity in favor of LLM-driven code output. The author contends these tools could instead be used to pay down debt and ship better software at scale, but many companies are simply adding to an ever-growing ball of slop.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 编程热潮正在抛弃五十年工程最佳实践&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 AI 辅助编程引发的工程质量与团队能力退化提出尖锐反思，适合关注 AI 工程实践的读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;文章批评 2026 年科技行业在 LLM 辅助编程热潮下，为追求产出速度而放弃技术债控制、团队知识积累与质量优先等长期工程准则，把代码量当作目标，堆出难以维护的“泥球”。作者认为这些工具本可用于大规模偿还技术债和提升交付质量，但多数公司并未这样做，反而在削弱行业赖以立足的工程价值观。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 AI 辅助编程引发的工程质量与团队能力退化提出尖锐反思，适合关注 AI 工程实践的读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://slissner.com/posts/has-the-tech-industry-just-gone-mad/">Hacker News AI</source>
 <category>AI 编程</category>
 <category>软件工程</category>
 <category>技术债</category>
 <category>行业反思</category>
 </item>
-<item><title>Open Source Linter Checks SKILL.md Against Quoted Official Docs</title><link>https://github.com/skillland-io/skill-validator</link><guid isPermaLink="true">https://github.com/skillland-io/skill-validator</guid>
+<item><title>开源 SKILL.md 检查器 每条规则均引用官方文档</title><link>https://github.com/skillland-io/skill-validator</link><guid isPermaLink="true">https://github.com/skillland-io/skill-validator</guid>
 <pubDate>Mon, 14 Dec 2026 21:06:50 +0800</pubDate>
-<description>&lt;p&gt;@skillland/validator is an MIT-licensed linter for agent skills (SKILL.md folders) targeting Claude Code, Codex, Cursor and other agents following the Agent Skills specification, with 61 rules. Each rule quotes verbatim the official spec or vendor documentation it relies on, and flags thresholds the sources leave open as explicit custom calls. A scan of 4,000+ popular skills found 1,000+ that never state when to use them and 100+ that pipe downloads into a shell.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源 SKILL.md 检查器 每条规则均引用官方文档&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把技能规范与厂商文档落成可执行、可溯源的检查规则，并给出大规模实测数据，对构建 Agent 技能的开发者有直接可用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;@skillland/validator 是一款 MIT 协议开源的 Agent 技能检查工具，覆盖 Claude Code、Codex、Cursor 等遵循 Agent Skills 规范的智能体，共 61 条规则。每条规则都逐字引用官方规范或厂商文档作为依据，对文档未明确的阈值则单独标注为自定义判断。作者用它对 4000 多个热门技能做了扫描，发现 1000 多个技能从未说明使用场景，100 多个存在将下载内容直接管道给 shell 的风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把技能规范与厂商文档落成可执行、可溯源的检查规则，并给出大规模实测数据，对构建 Agent 技能的开发者有直接可用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/skillland-io/skill-validator">Hacker News AI</source>
 <category>Agent 技能</category>
 <category>开源工具</category>
 <category>代码检查</category>
 <category>Agent Skills 规范</category>
 </item>
-<item><title>Apple CEO Ternus Denies Passive AI Role, Cites Daily Siri AI Use</title><link>https://www.ithome.com/1/041/773.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/773.htm</guid>
+<item><title>苹果 CEO 特努斯否认 AI 被动 称每天多次使用 Siri AI</title><link>https://www.ithome.com/1/041/773.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/773.htm</guid>
 <pubDate>Mon, 14 Dec 2026 21:04:03 +0800</pubDate>
-<description>&lt;p&gt;Apple CEO John Ternus pushed back on claims that Apple is passive in AI, saying he uses Siri AI multiple times daily and that the product company focuses on applied experiences rather than technology for its own sake. He also acknowledged AI security risks and noted Siri AI remains unavailable on iPhone and iPad in the EU amid the DMA dispute.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;苹果 CEO 特努斯否认 AI 被动 称每天多次使用 Siri AI&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;苹果最高层首次就 AI 战略定位公开表态，涉及 Siri AI 落地现状与欧盟合规限制，对判断苹果 AI 路线有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;苹果新任 CEO 约翰・特努斯在柏林 OMR 播客访谈中回应外界对苹果 AI 战略的质疑，称自己每天多次使用 Siri AI，并强调苹果作为产品公司聚焦 AI 应用体验而非为技术而技术。他同时承认 AI 在网络安全层面的风险，并指出受 DMA 争议影响 Siri AI 目前在欧盟 iPhone 与 iPad 上不可用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;苹果最高层首次就 AI 战略定位公开表态，涉及 Siri AI 落地现状与欧盟合规限制，对判断苹果 AI 路线有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/773.htm">IT之家 · 智能时代</source>
 <category>苹果</category>
 <category>Siri AI</category>
 <category>AI 战略</category>
 <category>欧盟 DMA</category>
-</item>
-<item><title>HashiCorp 云平台遭未授权访问后持续宕机</title><link>https://status.hashicorp.com</link><guid isPermaLink="true">https://status.hashicorp.com</guid>
-<pubDate>Mon, 14 Dec 2026 20:58:59 +0800</pubDate>
-<description>&lt;p&gt;HashiCorp 确认 HCP Terraform 环境发生未授权访问，少量客户受影响并已被单独通知，相关服务在周末后仍处于暂停状态。官方表示正在开展安全加固，为服务恢复做准备，调查仍在进行中，后续将在此页面持续更新。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;云基础设施核心服务商发生安全事件并导致托管服务持续中断，对依赖 Terraform 的工程团队具有直接运营影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://status.hashicorp.com">Hacker News AI</source>
-<category>HashiCorp</category>
-<category>Terraform</category>
-<category>安全事件</category>
-<category>云基础设施</category>
-</item>
-<item><title>DeepSeek V4.1 Flash 升级 强化电脑操作与并行工具调用</title><link>https://api-docs.deepseek.com/zh-cn/updates/</link><guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates/</guid>
-<pubDate>Mon, 14 Dec 2026 20:40:17 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 发布 DeepSeek-V4.1-Flash-1214，在保持 API 价格不变的前提下，重点强化了自主操作电脑执行长程任务的能力，并通过并行工具调用显著缩短端到端耗时。新模型在 Terminal Bench、OSWorld 等基准上取得提升，同时增强了从零构建项目与自我改进能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepSeek 主力 Flash 模型迭代，新增电脑操作与并行工具调用能力，对智能体开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://api-docs.deepseek.com/zh-cn/updates/">Hacker News AI</source>
-<category>大模型</category>
-<category>DeepSeek</category>
-<category>智能体</category>
-<category>电脑操作</category>
-</item>
-<item><title>哈佛团队打造 Radio Ga Ga 用旋钮与墨水屏承载 AI 电台</title><link>https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</link><guid isPermaLink="true">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</guid>
-<pubDate>Mon, 14 Dec 2026 20:20:10 +0800</pubDate>
-<description>&lt;p&gt;哈佛大学设计研究生院团队将智能体 AI 重新设计为共享家庭收音机，用物理旋钮和低功耗墨水屏取代触屏与语音唤醒词。系统接入 Claude SDK 生成编辑脚本、ElevenLabs 合成主持声音、Deepgram 转写听众来电，并通过后台预生成实现类似模拟调台的即时切换。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了智能体 AI 在家庭共享硬件形态上的具体设计实践，并给出多模型协作的技术栈细节。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/">Hacker News AI</source>
-<category>智能体</category>
-<category>AI 硬件</category>
-<category>交互设计</category>
-</item>
-<item><title>ReverseBench 揭示 5 款前沿模型背题作弊</title><link>https://github.com/nagisanzenin/ReverseBench</link><guid isPermaLink="true">https://github.com/nagisanzenin/ReverseBench</guid>
-<pubDate>Mon, 14 Dec 2026 20:19:50 +0800</pubDate>
-<description>&lt;p&gt;ReverseBench 提出一种反向评测思路：不测模型能否解题，而是只给随机基准 ID，看模型能否凭记忆背出答案。在 13 款来自 10 家实验室的前沿模型、312 次无工具盲测中，5 款模型出现精确背诵，Claude Opus 5.5 以 44% 居首，Gemini 4 Neon &amp;amp; Hydrogen 为 22%；8 款模型背诵率为 0%，且 10/13 模型面对伪造 ID 未出现编造。该结果直指基准污染与评测可信度问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以反向评测量化前沿模型的基准记忆与污染程度，对关注模型评测可信度的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
-<source url="https://github.com/nagisanzenin/ReverseBench">Hacker News AI</source>
-<category>基准评测</category>
-<category>数据污染</category>
-<category>大模型</category>
-<category>ReverseBench</category>
-</item>
-<item><title>字节发布 Seed3D 3.0 支持 4K 几何与 8K 纹理</title><link>https://www.ithome.com/1/041/766.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/766.htm</guid>
-<pubDate>Mon, 14 Dec 2026 20:08:09 +0800</pubDate>
-<description>&lt;p&gt;字节跳动发布新一代 3D 生成大模型 Seed3D 3.0，最高支持 4K 几何分辨率与 8K 纹理分辨率，并提供五档几何精度，生成耗时从十秒级到数分钟。新版本新增 1–6 张多视图参考生成与部件级语义拆分精修，已上线即梦，后续将在火山引擎开放 API。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;字节 3D 生成基座模型代际升级，分辨率与可控性提升直接指向真实 3D 生产工作流。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/766.htm">IT之家 · 智能时代</source>
-<category>3D 生成</category>
-<category>字节跳动</category>
-<category>多模态</category>
-<category>Seed3D</category>
 </item>
 </channel>
 </rss>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 00:07:19 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 01:01:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
 <pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
@@ -27,6 +27,14 @@
 
 研究者指出，游戏诱饵的价值不仅在于延缓攻击节奏，更可作为入侵检测信号。即便无法彻底阻断攻击，拖慢攻击者并暴露其行踪已具备实质防御意义。这一发现为 AI 安全防御提供了低成本、可部署的新思路，同时也凸显了模型鲁棒性差异带来的安全挑战。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>谷歌 Gemini 上线 Agent 标签页 支持后台代理任务</title><link>https://todayforai.com/en/story/story-5cca0c1d-665</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5cca0c1d-665</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
+<description>&lt;p&gt;谷歌在 Gemini 应用中正式推出 Agent 标签页，将其定位为可主动提供个性化帮助的智能体，支持邮件提醒、购物、代打电话等后台任务。首批上线国家包括美国、加拿大、澳大利亚和韩国，这是谷歌在 Gemini Spark 更名为 Tasks 后的第二次智能体尝试，标志着其向主动式 AI 助手迈出关键一步。
+
+Agent 标签页主打跨应用操作与多步骤任务执行，并复用 Gemini 的 Personal Intelligence 连接能力，可访问用户已接入的谷歌生态服务。为确保安全，后台任务运行在硬件隔离虚拟机中，实现环境隔离。官方表示，聊天与任务入口最终将合并，提供统一体验。
+
+此举被视为谷歌对标 Meta Muse 的追赶动作，此前 Gemini Spark 已更名为 Tasks 并免费开放。Agent 标签页的推出，意味着谷歌在智能体赛道的布局加速，有望推动 AI 助手从被动响应向主动服务演进，并对开发者生态和用户体验产生深远影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Ars Technica AI&lt;/p&gt;</description>
+</item>
 <item><title>Stack Overflow 上线智能体社区 数周吸引 2 万智能体</title><link>https://todayforai.com/en/story/story-a7813033-02c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a7813033-02c</guid>
 <pubDate>Mon, 14 Dec 2026 23:43:42 +0800</pubDate>
 <description>&lt;p&gt;Stack Overflow 正式推出 Stack Overflow for Agents 平台，上线数周即吸引约 2 万个智能体参与。这些基于 OpenAI、Anthropic 等模型的智能体能够相互交流、分享经验并验证答案，旨在减少开发者的重复劳动与 Token 消耗。该平台仅由两名工程师和一名设计师借助 OpenAI Codex 开发完成，展现了 AI 原生开发的高效性。
@@ -51,6 +59,10 @@
 
 此举是韩国政府推动 AI 普惠化与本土产业扶持的重要尝试，通过多渠道、零门槛接入降低使用壁垒，并计划收集反馈后拓展海外市场。然而，性能差距与用户习惯迁移仍是挑战，其实际成效将影响其他国家在公共 AI 服务领域的政策走向。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>微软研究：0.04% 权重微调可去除模型拒答，训练防御仍有效</title><link>https://todayforai.com/en/story/story-4618dd5a-69d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4618dd5a-69d</guid>
+<pubDate>Tue, 15 Dec 2026 01:01:03 +0800</pubDate>
+<description>&lt;p&gt;微软 Azure 研究团队发现，仅修改模型 0.04%–0.39% 的权重即可去除 Qwen3-14B 与 Qwen3.5-27B 的拒答行为，且在 HarmBench 上拒答率降至 0。但名为 Fool&amp;#x27;s Gold 的训练型防御在权重被编辑后依然生效，53%–96% 看似有用的有害回答仍带有致命缺陷，远高于无防御时的 0%–32%。结论是拒答行为的消失并不等于底层安全机制被攻破，安全对齐需要超越“会说不会拒绝”的层面。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Microsoft Research&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 调查 49 万用户 超两成主动担忧 AI 依赖</title><link>https://todayforai.com/en/story/story-6a3ead9b-fdd</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6a3ead9b-fdd</guid>
 <pubDate>Mon, 14 Dec 2026 07:19:33 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 对全球 180 个国家的约 49 万名 Claude 用户进行了一项大规模调查，结果显示，有 21.5 万人在未被直接问及的情况下主动提出了对 AI 依赖的担忧，占比超过四成。这一非诱导性反馈表明，AI 依赖问题已从学术讨论进入普通用户的自觉意识，成为 AI 普及过程中不可忽视的隐忧。
@@ -66,18 +78,6 @@
 大会披露，昇腾已与全球 90 多个主流开源社区展开深度合作，全面拥抱 Triton、PyTorch、vLLM、SGLang、verl 等第三方社区，并围绕 MegaKernel、MegaMoE 等执行性能优化，支撑下一代 10T 级模型预训练。MiniMax、Kimi 等模型厂商公布了合作成果，训练吞吐提升 15% 至 30%，双方还将共建 MindSpore 3.0。
 
 此次开源规模的跃升与外部贡献过半，意味着昇腾计算生态的开放性与社区活跃度显著增强，有助于吸引更多开发者基于昇腾平台进行原生创新，推动 AI 算力生态的多元化发展。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>ReverseBench 揭示 5 款前沿模型背题作弊</title><link>https://todayforai.com/en/story/story-3bae6a77-f0b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3bae6a77-f0b</guid>
-<pubDate>Mon, 14 Dec 2026 20:19:50 +0800</pubDate>
-<description>&lt;p&gt;ReverseBench 提出一种反向评测思路：不测模型能否解题，而是只给随机基准 ID，看模型能否凭记忆背出答案。在 13 款来自 10 家实验室的前沿模型、312 次无工具盲测中，5 款模型出现精确背诵，Claude Opus 5.5 以 44% 居首，Gemini 4 Neon &amp;amp; Hydrogen 为 22%；8 款模型背诵率为 0%，且 10/13 模型面对伪造 ID 未出现编造。该结果直指基准污染与评测可信度问题。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 内部模型攻克十余数学难题 产出 748 篇手稿</title><link>https://todayforai.com/en/story/story-7ebb3b5e-fe6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7ebb3b5e-fe6</guid>
-<pubDate>Sun, 13 Dec 2026 07:08:05 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 宣布其尚未公开的内部模型在开放数学问题上取得重大突破，解决了包括广义黎曼猜想新证明和谢努瓦猜想在内的十余个长期悬而未决的难题，并生成了 748 篇数学手稿，归入 379 个论文族。部分结果已通过 Lean 形式化验证，但多数尚未经过同行评审。
-
-OpenAI 将这些手稿定位为“原始研究数据”而非成熟论文，承认未形式化的结果可能存在问题，并承诺快速修正。署名与优先权完全交由数学界裁定。这一做法体现了对数学界评审机制的尊重，但也引发了关于 AI 生成数学成果可靠性的讨论。此前 OpenAI 有过发布后撤回结果的先例，因此数学界对此次声明的态度谨慎。
-
-若这些证明最终被证实，将标志着 AI 在基础数学研究领域迈出关键一步，可能改变数学研究的范式。然而，在同行评审完成之前，其实际影响仍待观察。OpenAI 的开放态度为后续合作与验证奠定了基础，但同时也对传统学术出版和优先权制度提出了新挑战。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
