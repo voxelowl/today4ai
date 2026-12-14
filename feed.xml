@@ -1,8 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 04:43:21 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 05:54:14 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>LangChain Launches Polly AI Agent Engineer for LangSmith</title><link>https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer</link><guid isPermaLink="true">https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer</guid>
+<pubDate>Tue, 15 Dec 2026 05:54:14 +0800</pubDate>
+<description>&lt;p&gt;LangChain launched Polly in beta inside LangSmith, an AI assistant that debugs, analyzes and improves agents by parsing complex traces and spotting failure patterns across hundreds of steps. The company frames it as a partner to engineering judgment rather than a replacement, and notes Polly became part of LangSmith Engine as of December 2026.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 推出 AI 智能体工程师 Polly&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流智能体工程平台把 AI 调试能力内嵌进开发闭环，反映 agent 可观测性与自优化这一明确产品方向。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer">LangChain Blog</source>
+<category>智能体</category>
+<category>LangChain</category>
+<category>开发者工具</category>
+</item>
+<item><title>pqsniff Ships 560 KB Passive Sniffer for Post-Quantum Handshakes</title><link>https://github.com/xydac/pqsniff</link><guid isPermaLink="true">https://github.com/xydac/pqsniff</guid>
+<pubDate>Tue, 15 Dec 2026 04:59:53 +0800</pubDate>
+<description>&lt;p&gt;pqsniff is a passive handshake logger for Linux routers (including OpenWrt) that parses the cleartext portions of TLS, QUIC and SSH handshakes to report which key-exchange groups were offered and selected, flagging post-quantum hybrids such as X25519MLKEM768 and mlkem768x25519-sha256. It ships as a single ~560 KB static binary with no libpcap or tcpdump dependency, using 0.15% of one CPU core and about 0.5 MB of memory on a home router, emitting one JSON line per connection.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;pqsniff 发布 560 KB 单文件嗅探后量子握手&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极低开销把后量子迁移从配置清单变成可观测数据，对关注加密演进与网络底座的读者有直接实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/xydac/pqsniff">Hacker News AI</source>
+<category>后量子加密</category>
+<category>网络安全</category>
+<category>开源工具</category>
+<category>OpenWrt</category>
+</item>
+<item><title>LangChain Details the Runtime Powering Production Deep Agents</title><link>https://www.langchain.com/blog/runtime-behind-production-deep-agents</link><guid isPermaLink="true">https://www.langchain.com/blog/runtime-behind-production-deep-agents</guid>
+<pubDate>Tue, 15 Dec 2026 04:46:36 +0800</pubDate>
+<description>&lt;p&gt;LangChain published a conceptual guide breaking down the runtime infrastructure needed to run long-horizon agents in production, covering durable execution, memory, multi-tenancy, human-in-the-loop, and observability. It argues durable execution underpins everything else, and notes Deep Agents is MIT licensed, exposes agents via open protocols like MCP and A2A, and keeps memory in the user&amp;#x27;s own PostgreSQL for model-agnostic, portable deployments.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 详解生产级深度智能体运行时底座&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向智能体工程化落地的架构指南，清晰界定生产运行时与 harness 的职责边界，对构建长时运行智能体的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/runtime-behind-production-deep-agents">LangChain Blog</source>
+<category>智能体</category>
+<category>运行时</category>
+<category>LangChain</category>
+<category>持久化执行</category>
+<category>MCP</category>
+</item>
+<item><title>LangChain Publishes Agent Evaluation Readiness Checklist</title><link>https://www.langchain.com/blog/agent-evaluation-readiness-checklist</link><guid isPermaLink="true">https://www.langchain.com/blog/agent-evaluation-readiness-checklist</guid>
+<pubDate>Tue, 15 Dec 2026 04:44:52 +0800</pubDate>
+<description>&lt;p&gt;LangChain engineer Victor Moreira published an agent evaluation readiness checklist as a practical follow-up to the earlier post on agent observability powering evaluation. The checklist advises starting with the simplest end-to-end evals to get a baseline, then adding complexity only when evidence shows simpler approaches miss real failures, covering production traffic sampling, manual trace exploration, versioning prompts and tool definitions, and feeding production failures back into datasets.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 发布智能体评估就绪清单&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为智能体评估提供可落地的分步清单，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/agent-evaluation-readiness-checklist">LangChain Blog</source>
+<category>智能体</category>
+<category>评估</category>
+<category>LangChain</category>
+<category>可观测性</category>
+</item>
 <item><title>MacBook Motion Sensor Recovers 87.9% of Typed Characters</title><link>https://github.com/ds-kimi/keytremor</link><guid isPermaLink="true">https://github.com/ds-kimi/keytremor</guid>
 <pubDate>Tue, 15 Dec 2026 04:43:21 +0800</pubDate>
 <description>&lt;p&gt;The keytremor project exploits the built-in accelerometer and gyroscope in Apple Silicon MacBooks to read keystroke vibrations at 800 times per second without any permission prompt, training a small neural network to reconstruct typed text. On unseen typing sessions it recovers 87.9% of characters and guesses 68% of keys correctly on the first try (versus 3% blind guessing), with just 3 minutes of typing unlocking a demo game. The project also implements jamming defenses, though these remain unmeasured against retrained attackers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MacBook 运动传感器可还原 87.9% 击键内容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了一种无需权限的侧信道攻击，将普通硬件传感器转化为击键记录器，对 AI 安全与隐私保护具有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 72/100&lt;/p&gt;</description>
@@ -29,6 +65,15 @@
 <category>智能体</category>
 <category>英伟达</category>
 <category>企业服务</category>
+</item>
+<item><title>LangChain Details How It Builds Evals for Deep Agents</title><link>https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</link><guid isPermaLink="true">https://www.langchain.com/blog/how-we-build-evals-for-deep-agents</guid>
+<pubDate>Tue, 15 Dec 2026 04:36:52 +0800</pubDate>
+<description>&lt;p&gt;LangChain published a blog detailing how it builds evaluation suites for Deep Agents, its open-source, model-agnostic agent harness. The post covers sourcing data, designing metrics, and running well-scoped targeted experiments, framing each eval as a vector that shapes agent behavior through prompt and tool-description tweaks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 公开 Deep Agents 评测构建方法论&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 LangChain 的一手工程实践，系统拆解智能体评测的数据来源、指标设计与迭代方法，对构建可靠智能体的团队具有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">LangChain Blog</source>
+<category>智能体</category>
+<category>评测</category>
+<category>LangChain</category>
+<category>开源</category>
 </item>
 <item><title>OpenAI Launches Skydive to Let ChatGPT Control Computers via Live Video</title><link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link><guid isPermaLink="true">https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</guid>
 <pubDate>Tue, 15 Dec 2026 04:08:32 +0800</pubDate>
@@ -178,87 +223,47 @@
 <category>小模型</category>
 <category>开发者工具</category>
 </item>
-<item><title>Hugging Face Surpasses 3 Million Public Models</title><link>https://ngrok.com/blog/open-weight-models</link><guid isPermaLink="true">https://ngrok.com/blog/open-weight-models</guid>
+<item><title>Hugging Face 公开模型突破 300 万</title><link>https://ngrok.com/blog/open-weight-models</link><guid isPermaLink="true">https://ngrok.com/blog/open-weight-models</guid>
 <pubDate>Tue, 15 Dec 2026 01:23:32 +0800</pubDate>
-<description>&lt;p&gt;Hugging Face now lists over 3 million public models, roughly triple the count from two years ago, reflecting rapid growth in the open-weight model ecosystem. The article also clarifies that open-weight models release only weights, while open source AI additionally requires training code and data, which few labs disclose.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hugging Face 公开模型突破 300 万&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放权重模型生态规模的最新量级数据，对关注开源 AI 格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Hugging Face 公开模型数量已突破 300 万，约为两年前的三倍，显示开放权重模型生态正快速扩张。文章同时厘清开放权重与开源 AI 的差异：前者只发布权重，后者还要求公开训练代码与数据，而目前极少有实验室满足后者。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放权重模型生态规模的最新量级数据，对关注开源 AI 格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
 <source url="https://ngrok.com/blog/open-weight-models">Hacker News AI</source>
 <category>开源模型</category>
 <category>Hugging Face</category>
 <category>开放权重</category>
 </item>
-<item><title>Google Launches Gemini Agent with Background Task Handoff</title><link>https://gemini.google/overview/agent/</link><guid isPermaLink="true">https://gemini.google/overview/agent/</guid>
+<item><title>谷歌发布 Gemini Agent 支持后台多任务托管</title><link>https://gemini.google/overview/agent/</link><guid isPermaLink="true">https://gemini.google/overview/agent/</guid>
 <pubDate>Tue, 15 Dec 2026 01:12:31 +0800</pubDate>
-<description>&lt;p&gt;Google has launched Gemini Agent, merging multi-turn chat, camera and screen sharing, and background task handoff into a single continuous conversation that keeps running after the user hangs up. It offers proactive morning briefs, schedule-conflict and unpaid-bill alerts, and requires explicit user confirmation before sending messages, editing calendars, booking, or paying, free on mobile in 70+ languages.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini Agent 支持后台多任务托管&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将智能体能力直接嵌入消费级 Gemini 入口，涉及后台任务托管与支付前确认等关键交互设计，对智能体落地形态有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌正式推出 Gemini Agent，将多轮对话、摄像头与屏幕共享、后台任务托管整合进同一段连续会话，用户挂断后智能体仍可继续执行。该智能体具备主动式晨间简报、日程冲突与未付账单提醒等能力，并在发消息、改日历、预订或支付前强制要求用户确认，移动端免费开放且覆盖 70 多种语言。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将智能体能力直接嵌入消费级 Gemini 入口，涉及后台任务托管与支付前确认等关键交互设计，对智能体落地形态有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://gemini.google/overview/agent/">Hacker News AI</source>
 <category>智能体</category>
 <category>谷歌</category>
 <category>Gemini</category>
 <category>消费级 AI</category>
 </item>
-<item><title>Microsoft Finds Tiny Weight Edits Strip AI Refusals but Training Defense Holds</title><link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link><guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</guid>
+<item><title>微软研究：0.04% 权重微调可去除模型拒答，训练防御仍有效</title><link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link><guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</guid>
 <pubDate>Tue, 15 Dec 2026 01:01:03 +0800</pubDate>
-<description>&lt;p&gt;Microsoft Azure researchers showed that editing just 0.04–0.39% of model weights stripped refusal behavior from Qwen3-14B and Qwen3.5-27B, driving HarmBench refusal to zero. Yet a training-based defense called Fool&amp;#x27;s Gold persisted after the edits, with 53–96% of seemingly useful harmful answers still carrying a critical flaw versus 0–32% undefended. The finding suggests removing refusal behavior does not necessarily defeat an underlying safety defense.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软研究：0.04% 权重微调可去除模型拒答，训练防御仍有效&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示极小权重编辑即可去除拒答，同时证明训练型防御可留存，对模型安全对齐研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;Microsoft Research · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;微软 Azure 研究团队发现，仅修改模型 0.04%–0.39% 的权重即可去除 Qwen3-14B 与 Qwen3.5-27B 的拒答行为，且在 HarmBench 上拒答率降至 0。但名为 Fool&amp;#x27;s Gold 的训练型防御在权重被编辑后依然生效，53%–96% 看似有用的有害回答仍带有致命缺陷，远高于无防御时的 0%–32%。结论是拒答行为的消失并不等于底层安全机制被攻破，安全对齐需要超越“会说不会拒绝”的层面。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示极小权重编辑即可去除拒答，同时证明训练型防御可留存，对模型安全对齐研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;Microsoft Research · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Microsoft Research</source>
 <category>AI 安全</category>
 <category>模型对齐</category>
 <category>权重编辑</category>
 <category>微软研究院</category>
 </item>
-<item><title>Firms Should Invest in Proprietary Data as AI Models Evolve</title><link>https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</guid>
+<item><title>模型持续进化下企业应投资自有数据与评测</title><link>https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</guid>
 <pubDate>Tue, 15 Dec 2026 01:00:57 +0800</pubDate>
-<description>&lt;p&gt;NVIDIA&amp;#x27;s Nemotron Labs blog argues that as foundation models improve every few months, the real differentiator is how well a company adapts them to its own data, tasks and workflows. Firms should therefore invest in proprietary knowledge, evaluations and workflows, which compound over model generations, and use open models to retain control over capability, cost and risk.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;模型持续进化下企业应投资自有数据与评测&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出企业级 AI 落地的投资优先级判断，但属于厂商博客的观点阐述，缺乏具体数据与方法细节。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达 Nemotron Labs 博客指出，模型每隔数月就会升级，但能否用好更强模型取决于企业将自有数据、评测与工作流适配到模型的能力。因此企业最值得投入的是这些可随模型迭代不断增值的资产，并借助开放模型在能力、成本与风险上获得更多控制权。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出企业级 AI 落地的投资优先级判断，但属于厂商博客的观点阐述，缺乏具体数据与方法细节。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/">NVIDIA Blog</source>
 <category>企业AI</category>
 <category>开放模型</category>
 <category>英伟达</category>
 </item>
-<item><title>Microsoft MAI Transcribe 2.5 Powers 10 Million Clinical Conversations Monthly</title><link>https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</link><guid isPermaLink="true">https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</guid>
+<item><title>微软 MAI Transcribe 2.5 每月处理千万次临床对话</title><link>https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</link><guid isPermaLink="true">https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</guid>
 <pubDate>Tue, 15 Dec 2026 01:00:12 +0800</pubDate>
-<description>&lt;p&gt;Microsoft released MAI Transcribe 2.5 and integrated it into its Dragon Copilot clinical assistant, powering roughly 10 million medical conversations per month. The release is framed as a new frontier in speech recognition, though no accuracy, latency, or architecture details were disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软 MAI Transcribe 2.5 每月处理千万次临床对话&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;医疗语音识别模型迭代并进入千万级月调用规模，对关注 AI 落地与语音技术路线的读者有参考价值。&lt;/p&gt;&lt;p&gt;Microsoft AI · MAI · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;微软发布 MAI Transcribe 2.5，并将其接入 Dragon Copilot 临床语音助手，支撑每月约 1000 万次医疗对话转写。该版本被定位为语音识别的新前沿，但原文未披露具体识别准确率、延迟或模型架构等参数。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;医疗语音识别模型迭代并进入千万级月调用规模，对关注 AI 落地与语音技术路线的读者有参考价值。&lt;/p&gt;&lt;p&gt;Microsoft AI · MAI · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/">Microsoft AI · MAI</source>
 <category>语音识别</category>
 <category>医疗 AI</category>
 <category>微软</category>
-</item>
-<item><title>谷歌 Gemini Agent 在四国上线</title><link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
-<description>&lt;p&gt;谷歌在 Gemini 应用中正式上线 Gemini Agent，首批覆盖美国、加拿大、澳大利亚和韩国。该智能体主打跨应用操作与多步骤任务执行，并直接复用 Gemini 的 Personal Intelligence 连接能力，可访问用户已接入的谷歌生态服务。这是谷歌在 Spark 收缩为 Tasks 之后的第二次智能体尝试，官方称聊天与任务入口最终将合并。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式上线跨应用智能体，是智能体产品竞争格局中的关键节点。&lt;/p&gt;&lt;p&gt;Ars Technica AI · agent · signal 72/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica AI</source>
-<category>智能体</category>
-<category>谷歌</category>
-<category>Gemini</category>
-</item>
-<item><title>谷歌 Gemini 新增 Agent 标签页 支持后台代理任务</title><link>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</link><guid isPermaLink="true">https://www.theverge.com/tech/1055733/google-gemini-ai-agent</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:00 +0800</pubDate>
-<description>&lt;p&gt;谷歌为 Gemini 推出全新 Agent 标签页，将其定位为可主动提供个性化帮助的智能体，支持邮件提醒、购物、代打电话等后台任务，任务在硬件隔离虚拟机中运行。此举被视为对标 Meta Muse 的追赶动作，此前 Gemini Spark 已更名为 Tasks 并免费开放。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将 Gemini 升级为具备后台代理能力的智能体平台，是 AI 智能体竞争格局中的重要产品动向。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">The Verge AI</source>
-<category>智能体</category>
-<category>谷歌</category>
-<category>Gemini</category>
-</item>
-<item><title>谷歌推出 Gemini Agent 统一对话线程</title><link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:00 +0800</pubDate>
-<description>&lt;p&gt;谷歌发布 Gemini Agent，在独立 Agent 标签页中提供单一对话线程，可跨会话继承上下文，并接入日历、Gmail、Drive 等应用完成商品调研、监控、下单与邮件处理。该产品对标 Instinct 与 OpenAI 的 Dot，同时谷歌为 Gemini Live 增加新能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌在智能体产品线上再落一子，统一上下文线程与跨应用操作是值得关注的交互范式变化。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">TechCrunch AI</source>
-<category>智能体</category>
-<category>谷歌</category>
-<category>Gemini</category>
-</item>
-<item><title>美国 TRACE 法案拟要求开源模型下载实名</title><link>https://osaidefense.org/campaigns/stop-the-trace-act/</link><guid isPermaLink="true">https://osaidefense.org/campaigns/stop-the-trace-act/</guid>
-<pubDate>Tue, 15 Dec 2026 00:32:17 +0800</pubDate>
-<description>&lt;p&gt;美国众议员 Gottheimer 与 Moolenaar 于 2026 年 12 月 9 日提出 H.R. 11301《TRACE 法案》，要求托管“受涵盖 AI 模型”的站点在下载前收集姓名、国家、所属机构、经验证的邮箱与电话，上传者还需提供政府身份证件。法案覆盖“受关注外国实体”的模型及其微调、合并、量化衍生版本，并授权商务部随时设定规模门槛与指定模型，目前仍在众议院能源与商业委员会审议，尚未成为法律。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该法案直接触及开源模型分发与下载实名化的监管边界，对开源生态与开发者选择有实质影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://osaidefense.org/campaigns/stop-the-trace-act/">Hacker News AI</source>
-<category>开源模型</category>
-<category>AI 监管</category>
-<category>政策法规</category>
-</item>
-<item><title>DeepSeek V4.1-Flash 更新 支持并行工具调用</title><link>https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/</link><guid isPermaLink="true">https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/</guid>
-<pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 发布 V4.1-Flash-1214 更新，核心是让智能体支持并行工具调用，并扩展计算机控制能力，从而显著加快多步任务执行。该版本面向 Agent 场景优化，强化模型对外部工具与图形界面的协同操作。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepSeek 面向 Agent 场景的实质模型更新，并行工具调用与计算机控制扩展直接影响智能体落地效率。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 71/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">The Decoder</source>
-<category>大模型</category>
-<category>DeepSeek</category>
-<category>智能体</category>
 </item>
 </channel>
 </rss>
