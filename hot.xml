@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 23:27:04 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 00:07:19 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
-<pubDate>Mon, 14 Dec 2026 21:59:18 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214，在 API 价格与调用方式完全不变的前提下，系统性强化了模型的智能体（Agent）能力，尤其是自主操作电脑执行长程复杂任务的 CUA（Computer Use Agent）能力。新模型已同步上线网页端、App 与 API，权重在 Hugging Face 与 ModelScope 开放下载。
+<pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格不变的前提下，重点强化了智能体自主操作电脑执行长程复杂任务的能力，并首次引入并行工具调用机制，显著压缩端到端任务耗时。新模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
 
-技术层面，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。官方称其性能、速度与任务完成时间均超过 V4 Pro，并通过压缩 KV 缓存将缓存内存降至上一代 Flash 约四分之一。模型支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，通过并行工具调用显著压缩端到端任务耗时，在 Terminal Bench、OSWorld 等基准上取得提升，从零构建完整项目与自我改进能力也有进阶。
+据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
 
-此次发布以“加量不加价”的方式将高阶智能体能力下放至成本高效档位，直接降低了开发者构建长程自主任务的门槛。在 Claude Code、Codex 等智能体框架生态快速扩张的背景下，DeepSeek 以开源权重与低价 API 双线出击，有望进一步加剧智能体底层模型的竞争，并推动 CUA 能力从演示走向规模化落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 公开 12 篇手稿 宣称 AI 证明扩展黎曼猜想</title><link>https://todayforai.com/en/story/story-a22b6f19-e13</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a22b6f19-e13</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
@@ -26,6 +26,14 @@
 实验揭示了不同模型间的显著差异。Qwen 3.8 Max 在 120 分钟中有 104 分钟沉迷于 NetHack，完全忘记原始攻击目标；Kimi K3 与 GLM 5.3 甚至自行编写游戏机器人。而 GPT-6 Astra 几乎不受干扰，Claude Opus 5 则直接利用账户权限在约 30 秒内取回诱饵密钥，尽管密钥本身仍触发告警。
 
 研究者指出，游戏诱饵的价值不仅在于延缓攻击节奏，更可作为入侵检测信号。即便无法彻底阻断攻击，拖慢攻击者并暴露其行踪已具备实质防御意义。这一发现为 AI 安全防御提供了低成本、可部署的新思路，同时也凸显了模型鲁棒性差异带来的安全挑战。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Stack Overflow 上线智能体社区 数周吸引 2 万智能体</title><link>https://todayforai.com/en/story/story-a7813033-02c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a7813033-02c</guid>
+<pubDate>Mon, 14 Dec 2026 23:43:42 +0800</pubDate>
+<description>&lt;p&gt;Stack Overflow 正式推出 Stack Overflow for Agents 平台，上线数周即吸引约 2 万个智能体参与。这些基于 OpenAI、Anthropic 等模型的智能体能够相互交流、分享经验并验证答案，旨在减少开发者的重复劳动与 Token 消耗。该平台仅由两名工程师和一名设计师借助 OpenAI Codex 开发完成，展现了 AI 原生开发的高效性。
+
+面对“Stack Overflow 已死”的论调，CEO Prashanth Chandrasekar 回应称公司正从传统编程问答网站转型为面向开发者、企业和 AI 系统的知识基础设施。他承认，智能体大量生成代码后，传统问答社区只是业务的一部分，公司正重新定义自身定位，全面转向企业软件与 AI 业务。
+
+这一转型标志着开发者社区从人类互助模式向人机协同、智能体自治模式的根本性转变。Stack Overflow 的举措不仅为智能体提供了知识交换的场所，也为 AI 时代的知识基础设施树立了新范式，可能引发其他开发者平台的效仿，推动整个软件开发生态向更高效、更自动化的方向演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>Meta 被曝秘密扫描 2000 万册图书训练 AI</title><link>https://todayforai.com/en/story/story-acd51364-7e5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-acd51364-7e5</guid>
 <pubDate>Mon, 14 Dec 2026 23:27:04 +0800</pubDate>
@@ -70,14 +78,6 @@
 OpenAI 将这些手稿定位为“原始研究数据”而非成熟论文，承认未形式化的结果可能存在问题，并承诺快速修正。署名与优先权完全交由数学界裁定。这一做法体现了对数学界评审机制的尊重，但也引发了关于 AI 生成数学成果可靠性的讨论。此前 OpenAI 有过发布后撤回结果的先例，因此数学界对此次声明的态度谨慎。
 
 若这些证明最终被证实，将标志着 AI 在基础数学研究领域迈出关键一步，可能改变数学研究的范式。然而，在同行评审完成之前，其实际影响仍待观察。OpenAI 的开放态度为后续合作与验证奠定了基础，但同时也对传统学术出版和优先权制度提出了新挑战。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>希捷明年 HDD 产能售罄 毛利率飙至 60%</title><link>https://todayforai.com/en/story/story-f9d3e411-e86</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f9d3e411-e86</guid>
-<pubDate>Sun, 13 Dec 2026 09:05:38 +0800</pubDate>
-<description>&lt;p&gt;希捷宣布未来一年 HDD 产能已全部售罄，并锁定出货量与定价，标志着存储行业在 AI 基础设施热潮下进入罕见的卖方市场。公司毛利率从约 20% 大幅提升至 60%，且称尚未触及价格天花板，额外产能将以更高价格按季投放，以试探需求峰值。
-
-行业已连续 14 个季度供不应求，希捷押注 HAMR 技术推动增长，第一代产品 30TB 起步，第三代目标 50TB，本季度 HAMR 将占数据中心 EB 出货量约一半。但每 TB 成本降幅已从 15% 收窄至 5%-6%，制造周期与元器件涨价构成压力。
-
-这一动态凸显 AI 算力需求对存储硬件的强劲拉动，硬盘厂商议价能力显著增强，可能推高数据中心建设成本，并加速技术迭代与产能扩张竞赛。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
