@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 01:12:31 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 02:11:14 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌发布 Gemini Agent 支持后台多任务托管</title><link>https://todayforai.com/en/story/story-5cca0c1d-665</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5cca0c1d-665</guid>
+<pubDate>Tue, 15 Dec 2026 01:12:31 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式推出 Gemini Agent，将多轮对话、摄像头与屏幕共享、后台任务托管整合进同一段连续会话，用户挂断后智能体仍可继续执行任务。该智能体首批在美国、加拿大、澳大利亚和韩国上线，移动端免费开放并覆盖 70 多种语言。
+
+Gemini Agent 以独立标签页形式呈现，提供单一对话线程，可跨会话继承上下文，并接入日历、Gmail、Drive 等谷歌生态应用，完成商品调研、监控、下单与邮件处理等跨应用多步骤操作。其主动式提醒覆盖日程冲突、未付账单和紧急邮件，默认保持安静直到出现关键事项。在发消息、改日历、预订或支付等敏感操作前，智能体强制要求用户确认，后台任务运行在硬件隔离虚拟机中以确保安全。
+
+此举被视为谷歌在 Spark 收缩为 Tasks 之后的第二次智能体尝试，直接对标 Meta Muse、Instinct 与 OpenAI 的 Dot。谷歌智能体产品线日益重叠，官方称聊天与任务入口最终将合并，用户需时间适应各代理的定位与可用范围。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, Ars Technica AI&lt;/p&gt;</description>
+</item>
 <item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
 <pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
 <description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格不变的前提下，重点强化了智能体自主操作电脑执行长程复杂任务的能力，并首次引入并行工具调用机制，显著压缩端到端任务耗时。新模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
@@ -10,14 +18,6 @@
 据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
 
 此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Gemini Agent 支持后台多任务托管</title><link>https://todayforai.com/en/story/story-a5dfb5cf-8ea</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a5dfb5cf-8ea</guid>
-<pubDate>Tue, 15 Dec 2026 01:12:31 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式推出 Gemini Agent，将多轮对话、摄像头与屏幕共享、后台任务托管整合进同一段连续会话，用户挂断后智能体仍可继续执行任务。该产品移动端免费开放，覆盖 70 多种语言，标志着谷歌在消费级 AI 智能体领域迈出关键一步。
-
-综合多方信息，Gemini Agent 在独立标签页中提供单一对话线程，可跨会话继承上下文，并接入日历、Gmail、Drive 等应用完成商品调研、监控、下单与邮件处理。其主动式提醒覆盖日程冲突、未付账单和紧急邮件，默认保持安静直到出现关键事项。在发消息、改日历、预订或支付等敏感操作前，智能体强制要求用户确认，兼顾自动化与安全。
-
-该产品对标 Instinct 与 OpenAI 的 Dot，但谷歌智能体产品线日益重叠，用户难以分辨各代理的定位与可用范围。Gemini Agent 的发布加剧了消费级 AI 助手竞争，推动智能体从被动响应向主动服务演进，同时其后台托管能力为移动端多任务处理树立新标杆。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 公开 12 篇手稿 宣称 AI 证明扩展黎曼猜想</title><link>https://todayforai.com/en/story/story-a22b6f19-e13</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a22b6f19-e13</guid>
 <pubDate>Sun, 13 Dec 2026 19:22:52 +0800</pubDate>
@@ -35,13 +35,13 @@
 
 研究者指出，游戏诱饵的价值不仅在于延缓攻击节奏，更可作为入侵检测信号。即便无法彻底阻断攻击，拖慢攻击者并暴露其行踪已具备实质防御意义。这一发现为 AI 安全防御提供了低成本、可部署的新思路，同时也凸显了模型鲁棒性差异带来的安全挑战。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>谷歌 Gemini 上线 Agent 标签页 支持后台代理任务</title><link>https://todayforai.com/en/story/story-5cca0c1d-665</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5cca0c1d-665</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
-<description>&lt;p&gt;谷歌在 Gemini 应用中正式推出 Agent 标签页，将其定位为可主动提供个性化帮助的智能体，支持邮件提醒、购物、代打电话等后台任务。首批上线国家包括美国、加拿大、澳大利亚和韩国，这是谷歌在 Gemini Spark 更名为 Tasks 后的第二次智能体尝试，标志着其向主动式 AI 助手迈出关键一步。
+<item><title>苹果 CEO 特努斯称每天多次使用 Siri AI</title><link>https://todayforai.com/en/story/story-96063847-aa2</link><guid isPermaLink="true">https://todayforai.com/en/story/story-96063847-aa2</guid>
+<pubDate>Tue, 15 Dec 2026 01:37:01 +0800</pubDate>
+<description>&lt;p&gt;苹果 CEO 约翰·特努斯在柏林 OMR 播客访谈中正面回应外界对苹果 AI 进展缓慢的质疑，明确否认苹果在 AI 领域扮演被动角色。他透露自己每天多次使用 Siri AI，并强调苹果作为产品公司的核心逻辑是让技术服务于用户体验，而非为技术而技术。
 
-Agent 标签页主打跨应用操作与多步骤任务执行，并复用 Gemini 的 Personal Intelligence 连接能力，可访问用户已接入的谷歌生态服务。为确保安全，后台任务运行在硬件隔离虚拟机中，实现环境隔离。官方表示，聊天与任务入口最终将合并，提供统一体验。
+综合多家信源，特努斯的表态呈现三个关键信息：其一，苹果希望自家设备成为各类 AI 工具的最佳载体，包括第三方 AI 服务，而非封闭自守；其二，安全与隐私被列为苹果推进 AI 的核心方向，他同时承认 AI 在漏洞发现等网络安全层面存在风险；其三，受欧盟 DMA 争议影响，Siri AI 目前在欧盟 iPhone 与 iPad 上仍不可用，暴露出监管摩擦对苹果 AI 落地的现实制约。
 
-此举被视为谷歌对标 Meta Muse 的追赶动作，此前 Gemini Spark 已更名为 Tasks 并免费开放。Agent 标签页的推出，意味着谷歌在智能体赛道的布局加速，有望推动 AI 助手从被动响应向主动服务演进，并对开发者生态和用户体验产生深远影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Ars Technica AI&lt;/p&gt;</description>
+此番表态折射出苹果在生成式 AI 竞赛中的差异化路径：不追求参数与跑分领先，而是依托硬件入口与隐私壁垒，将 AI 能力嵌入既有产品体验。对开发者而言，苹果设备作为第三方 AI 工具载体的定位可能带来新的分发机会；对行业格局而言，苹果能否以“最佳载体”策略后来居上，仍取决于 Siri AI 的实质进化速度与全球监管环境的松紧。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Stack Overflow 上线智能体社区 数周吸引 2 万智能体</title><link>https://todayforai.com/en/story/story-a7813033-02c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a7813033-02c</guid>
 <pubDate>Mon, 14 Dec 2026 23:43:42 +0800</pubDate>
@@ -50,6 +50,14 @@ Agent 标签页主打跨应用操作与多步骤任务执行，并复用 Gemini 
 面对“Stack Overflow 已死”的论调，CEO Prashanth Chandrasekar 回应称公司正从传统编程问答网站转型为面向开发者、企业和 AI 系统的知识基础设施。他承认，智能体大量生成代码后，传统问答社区只是业务的一部分，公司正重新定义自身定位，全面转向企业软件与 AI 业务。
 
 这一转型标志着开发者社区从人类互助模式向人机协同、智能体自治模式的根本性转变。Stack Overflow 的举措不仅为智能体提供了知识交换的场所，也为 AI 时代的知识基础设施树立了新范式，可能引发其他开发者平台的效仿，推动整个软件开发生态向更高效、更自动化的方向演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Verge AI&lt;/p&gt;</description>
+</item>
+<item><title>字节发布 Seed3D 3.0 支持 4K 几何与 8K 纹理</title><link>https://todayforai.com/en/story/story-0533526c-053</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0533526c-053</guid>
+<pubDate>Tue, 15 Dec 2026 02:11:14 +0800</pubDate>
+<description>&lt;p&gt;字节跳动正式发布新一代 3D 生成大模型 Seed3D 3.0，在几何与纹理精度上实现重大突破，最高支持 4K 几何分辨率与 8K 纹理分辨率，并面向工业设计、物理仿真等生产流程提供五档精度选择，生成耗时从十秒级到数分钟不等。
+
+该模型新增 1–6 张多视图参考生成功能，可约束几何与纹理，显著提升侧面、背面结构还原能力；同时增强复杂物体的语义拆分与遮挡补全，支持对选定部件单独精修。模型还能将复杂物体拆分为可独立编辑的水密部件，供 AI 智能体添加质量、摩擦与关节，生成机器人测试用仿真模型。字节称在 120 名专业人士的内部测试中，该模型在几何与纹理两项上均优于对比模型，但人脸、微小文字与低多边形模型仍是短板。
+
+Seed3D 3.0 已上线即梦平台，后续将在火山引擎开放 API。此举标志着 3D 生成技术从实验性工具向生产级应用迈出关键一步，有望大幅降低工业设计、游戏开发与机器人仿真等领域的 3D 内容创作门槛，推动 AI 生成 3D 资产在专业工作流中的规模化落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Meta 被曝秘密扫描 2000 万册图书训练 AI</title><link>https://todayforai.com/en/story/story-acd51364-7e5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-acd51364-7e5</guid>
 <pubDate>Mon, 14 Dec 2026 23:27:04 +0800</pubDate>
@@ -70,14 +78,6 @@ Agent 标签页主打跨应用操作与多步骤任务执行，并复用 Gemini 
 <item><title>微软研究：0.04% 权重微调可去除模型拒答，训练防御仍有效</title><link>https://todayforai.com/en/story/story-4618dd5a-69d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4618dd5a-69d</guid>
 <pubDate>Tue, 15 Dec 2026 01:01:03 +0800</pubDate>
 <description>&lt;p&gt;微软 Azure 研究团队发现，仅修改模型 0.04%–0.39% 的权重即可去除 Qwen3-14B 与 Qwen3.5-27B 的拒答行为，且在 HarmBench 上拒答率降至 0。但名为 Fool&amp;#x27;s Gold 的训练型防御在权重被编辑后依然生效，53%–96% 看似有用的有害回答仍带有致命缺陷，远高于无防御时的 0%–32%。结论是拒答行为的消失并不等于底层安全机制被攻破，安全对齐需要超越“会说不会拒绝”的层面。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Microsoft Research&lt;/p&gt;</description>
-</item>
-<item><title>美国 TRACE 法案要求开源模型下载者实名登记</title><link>https://todayforai.com/en/story/story-167de573-50a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-167de573-50a</guid>
-<pubDate>Tue, 15 Dec 2026 00:32:17 +0800</pubDate>
-<description>&lt;p&gt;美国众议院周三提出两党 TRACE 法案，要求开源模型上传者出示政府身份证件，下载者须提供姓名、国家、所属机构、经核验的邮箱与电话，命令行拉取权重同样纳入监管。该条款位于法案第 2 页与第 9 页，是本周开源权重监管争议的核心。
-
-据 Latent Space 与 Hacker News AI 交叉验证，法案还要求托管中国、俄罗斯、朝鲜、伊朗开发且参数量超过年度阈值的模型权重的个人与公司，记录上传下载者身份并保留最长两年。监管范围延伸至特定智能体循环与框架，但参数量阈值未给出确定依据，批评者认为行政负担过重且可能成为模型审查的铺垫。
-
-该法案若通过，将重塑开源模型分发生态，提高托管平台合规成本，并可能限制公开可用模型的获取，引发开发者社区对创新与监管平衡的持续争论。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Latent Space&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
