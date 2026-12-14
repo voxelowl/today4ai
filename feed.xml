@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 07:33:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 14 Dec 2026 08:25:12 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>MIT CADR Lisp Machine Emulator Runs in the Browser</title><link>https://stass.github.io/webcadr/</link><guid isPermaLink="true">https://stass.github.io/webcadr/</guid>
+<pubDate>Mon, 14 Dec 2026 08:25:12 +0800</pubDate>
+<description>&lt;p&gt;A developer has ported the MIT CADR Lisp machine to the browser at microinstruction-level fidelity, rewriting it in C from hardware documentation and compiling to WebAssembly that runs the original boot PROM and microcode 323 to boot System 100.0 or 304.0. Every change is bit-for-bit validated against the established usim simulator, and the page offers a precompiled microcode fast path.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MIT CADR Lisp 机器模拟器登陆浏览器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以微指令级精度在浏览器中复现经典 Lisp 机器，工程方法与逐位验证值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://stass.github.io/webcadr/">Hacker News AI</source>
+<category>Lisp 机器</category>
+<category>WebAssembly</category>
+<category>模拟器</category>
+<category>开源</category>
+</item>
+<item><title>Azure Storage Outage Hits Multiple Global Regions</title><link>https://www.ithome.com/1/041/290.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/290.htm</guid>
+<pubDate>Mon, 14 Dec 2026 08:20:39 +0800</pubDate>
+<description>&lt;p&gt;Microsoft Azure Storage became unavailable across the Americas, Europe, Asia-Pacific, and Middle East &amp;amp; Africa after a memory corruption in the host agent RDAgent began around 23:30 Beijing time on Dec 13. Microsoft paused standard deployments and has begun rolling out a validated recovery procedure that restores affected servers without a full reboot.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Azure 存储故障波及全球多地域&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部云厂商存储底座发生跨地域故障，直接影响依赖 Azure 的 AI 训练与推理业务连续性。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/041/290.htm">IT之家 · IT业界</source>
+<category>云计算</category>
+<category>Azure</category>
+<category>存储故障</category>
+<category>基础设施</category>
+</item>
+<item><title>Shot-scraper Adds Video Recording to Help Agents Capture Their Work</title><link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
+<pubDate>Mon, 14 Dec 2026 07:45:15 +0800</pubDate>
+<description>&lt;p&gt;Simon Willison added a video command to his shot-scraper CLI, which records a video while executing a YAML-defined sequence of actions against a website. The format is designed for agents to write after reading the --help output, letting them record videos of their own web interactions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;shot-scraper 新增视频录制功能 助智能体记录操作过程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为智能体提供可自我编写、可录制操作过程的实用工具能力，对关注 Agent 工程实践的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">Simon Willison 博客</source>
+<category>开发者工具</category>
+<category>智能体</category>
+<category>shot-scraper</category>
+</item>
 <item><title>AI Screening Flags 500 Papers for Fabricated Random-Number Data</title><link>https://www.ithome.com/1/041/280.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/280.htm</guid>
 <pubDate>Mon, 14 Dec 2026 07:33:20 +0800</pubDate>
 <description>&lt;p&gt;Research-integrity startup Blacklight screened over one million papers for random-number fingerprints and found 500 whose experimental data can be reproduced exactly with default seeds in tools like NumPy, including 20 in Nature and one co-authored by a Nobel laureate with 150 reproducible data points. Blacklight estimates over 1% of empirical papers may contain such data, while cautioning this does not necessarily prove deliberate fraud.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 筛查发现 500 篇论文涉嫌伪造实验数据&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以可复现的随机数指纹为证据，大规模揭示 AI 时代科研数据可信度问题，对关注 AI for Science 的读者具有实质警示价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 78/100&lt;/p&gt;</description>
@@ -200,26 +226,26 @@
 <category>管理学</category>
 <category>学术研究</category>
 </item>
-<item><title>Kingsoft Office CEO Says AI Slide Writing Adds Little Enterprise Value</title><link>https://www.ithome.com/1/041/225.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/225.htm</guid>
+<item><title>金山办公 CEO 称员工用 AI 写 PPT 对企业价值有限</title><link>https://www.ithome.com/1/041/225.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/225.htm</guid>
 <pubDate>Sun, 13 Dec 2026 18:27:40 +0800</pubDate>
-<description>&lt;p&gt;Kingsoft Office CEO Zhang Qingyuan told the China Entrepreneur annual conference that individual AI use cases such as writing slides and documents diverge from enterprise priorities, which center on efficiency, revenue growth, cost reduction, controllability, operability and security. He argued that AI products marketed mainly as slide-writing helpers deliver limited value to enterprises and must prove impact inside real business workflows.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;金山办公 CEO 称员工用 AI 写 PPT 对企业价值有限&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自头部办公软件厂商 CEO 的一线观察，点出个人 AI 体验与企业级落地之间的诉求错位，对判断 AI 办公产品走向有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;金山办公 CEO 章庆元在中国企业家年会上指出，员工个人用 AI 写 PPT、写文档的体验与企业诉求存在错位，企业真正关心的是提效增收、降本以及可控、可运营、安全。他认为当前市场上主打“帮你写 PPT”的 AI 产品对企业价值并不大，AI 需在业务中真正产生作用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自头部办公软件厂商 CEO 的一线观察，点出个人 AI 体验与企业级落地之间的诉求错位，对判断 AI 办公产品走向有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/225.htm">IT之家 · 智能时代</source>
 <category>AI 办公</category>
 <category>企业级 AI</category>
 <category>金山办公</category>
 </item>
-<item><title>QuantumCTek Releases ez-Q OS Quantum Computing Operating System</title><link>https://www.ithome.com/1/041/211.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/211.htm</guid>
+<item><title>国盾量子发布 ez-Q OS 量子计算操作系统</title><link>https://www.ithome.com/1/041/211.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/211.htm</guid>
 <pubDate>Sun, 13 Dec 2026 17:34:30 +0800</pubDate>
-<description>&lt;p&gt;QuantumCTek unveiled ez-Q OS, a domestic quantum computing operating system, at the 2026 Quantum Technology and Industry Conference, with technology originating from USTC. The system spans auto-calibration, real-time feedback control, measurement, task scheduling and electronics control, reducing a basic qubit-flip-and-measure operation to just two commands while supporting multi-machine resource scheduling and multi-user collaboration. Beta versions have already been used by China Telecom Quantum Group and Zhejiang University.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;国盾量子发布 ez-Q OS 量子计算操作系统&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;量子计算软件栈的国产化进展，操作系统层降低实验门槛并支持多机协同，对算力基础设施读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，技术源自中国科学技术大学。该系统覆盖自动校准、实时反馈控制、实验测量、任务调度与电子学控制，可将“翻转量子比特再测量”这类基础操作简化为 2 条指令，并支持多台量子计算整机的资源调度与多用户协同。内测版本已在中电信量子集团、浙江大学等机构应用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;量子计算软件栈的国产化进展，操作系统层降低实验门槛并支持多机协同，对算力基础设施读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/041/211.htm">IT之家 · IT业界</source>
 <category>量子计算</category>
 <category>操作系统</category>
 <category>国盾量子</category>
 <category>算力基础设施</category>
 </item>
-<item><title>ACE Music V1 Flash Brings Real-Time Full-Song Generation to Local Devices</title><link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link><guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
+<item><title>ACE Music V1 Flash 开源发布 本地实时生成整首歌曲</title><link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link><guid isPermaLink="true">https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
 <pubDate>Sun, 13 Dec 2026 17:30:38 +0800</pubDate>
-<description>&lt;p&gt;ACE Music v1 Flash is the local-inference edition of ACE Music v1, built by converting Qwen3.5 2B into a looped transformer that streams full songs up to 10 minutes of 48 kHz stereo in 30 languages faster than real time on a single consumer GPU. The team reports top song-quality and prompt-adherence scores among open-weight models on WSB and ASB, with first audio in 4.4 seconds on an RTX 5090. It is open source, free and local-first, with an online demo as an alternative.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ACE Music V1 Flash 开源发布 本地实时生成整首歌曲&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重音乐生成模型首次实现本地实时整曲流式生成，并给出可复现的基准对比，对关注生成式音频与本地部署的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;ACE Music v1 Flash 是 ACE Music v1 面向本地推理的版本，基于 Qwen3.5 2B 改造为循环 Transformer，可在单张消费级显卡上以快于播放的速度流式生成最长 10 分钟、48 kHz 立体声、30 种语言的整首歌曲。官方称其在 WSB 与 ASB 基准的开放权重模型中歌曲质量与提示词遵循度最高，RTX 5090 上首段音频仅需 4.4 秒。模型开源免费、本地优先，同时提供在线试用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重音乐生成模型首次实现本地实时整曲流式生成，并给出可复现的基准对比，对关注生成式音频与本地部署的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://github.com/ACE-Music/ACE-Music-V1-Flash">Hacker News AI</source>
 <category>音乐生成</category>
 <category>开源模型</category>
@@ -243,33 +269,6 @@
 <category>PostgreSQL</category>
 <category>可观测性</category>
 <category>开源工具</category>
-</item>
-<item><title>仙工智能叶杨笙：具身智能应先行落地真实场景</title><link>https://www.ithome.com/1/041/190.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/190.htm</guid>
-<pubDate>Sun, 13 Dec 2026 16:51:38 +0800</pubDate>
-<description>&lt;p&gt;仙工智能联合创始人叶杨笙在 GEIA 具身智能与人形机器人创新周上提出，行业不应被动等待具身智能的“ChatGPT 时刻”，而应先把模型能力转化为真实作业能力。他强调竞争焦点不只在模型本身，还在于底层控制、现场响应、长程规划与数据回流的工程落地能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是具身智能落地路径的行业观点，提出工程落地与数据回流优先于等待模型拐点，但缺少具体方案与数据支撑。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/190.htm">IT之家 · 智能时代</source>
-<category>具身智能</category>
-<category>人形机器人</category>
-<category>行业观点</category>
-</item>
-<item><title>MiniMax M Plan 接入 DeepSeek Flash 模型，Token 成本降 72%</title><link>https://www.ithome.com/1/041/188.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/188.htm</guid>
-<pubDate>Sun, 13 Dec 2026 16:34:13 +0800</pubDate>
-<description>&lt;p&gt;MiniMax 为 M Plan 订阅引入自部署的 DeepSeek-V4.1-Flash 模型，与自有 M4 组成协调者加执行者的混合架构，官方称常见基础研发任务下 Token 成本较 M4 单独运行降低约 72%，完成量扩大约 3 倍。同时 MiniMax 基于 DeepSeek 开源推理引擎 DeepInfer 做负载优化，Prefill 吞吐提升 5%、Decode 吞吐提升 15%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是国产模型厂商在订阅产品中引入第三方模型并给出明确成本与吞吐数据的工程实践，对关注 Agent 成本结构的开发者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/188.htm">IT之家 · 智能时代</source>
-<category>MiniMax</category>
-<category>DeepSeek</category>
-<category>Agent</category>
-<category>推理优化</category>
-<category>订阅服务</category>
-</item>
-<item><title>三星拟向 Rebellions 投资 3000 亿韩元</title><link>https://www.ithome.com/1/041/175.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/175.htm</guid>
-<pubDate>Sun, 13 Dec 2026 15:31:42 +0800</pubDate>
-<description>&lt;p&gt;三星电子正通过其美国法人洽谈向韩国 AI 芯片设计公司 Rebellions 投资约 3000 亿韩元（约 15 亿元人民币），交易若落地将把 Rebellions 估值推高至约 5 万亿韩元。双方此前已在晶圆代工环节合作，Rebellions 的数据中心 NPU 由三星代工生产，此次投资意味着合作关系从制造延伸至股权层面。具体投资方式与金额尚未最终确定。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三星拟入股本土 AI 芯片新锐，反映大厂围绕 NPU 供应链的资本卡位。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/175.htm">IT之家 · 智能时代</source>
-<category>AI 芯片</category>
-<category>三星</category>
-<category>Rebellions</category>
-<category>投融资</category>
 </item>
 </channel>
 </rss>
