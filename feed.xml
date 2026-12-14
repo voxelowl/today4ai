@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 14 Dec 2026 08:25:12 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 14 Dec 2026 08:34:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Blood Debuts as Memory-Safe Language Up to 1.8x Faster Than Rust</title><link>https://blood-lang.org/</link><guid isPermaLink="true">https://blood-lang.org/</guid>
+<pubDate>Mon, 14 Dec 2026 08:34:02 +0800</pubDate>
+<description>&lt;p&gt;Blood is a new memory-safe systems programming language whose ripgrep-compatible implementation bgrep outperforms the Rust version by 1.15x to 1.99x across search workloads and 3.26x on compressed files, while shipping a 1.87x smaller binary. Functions declare the services they use, letting tests swap the filesystem or clock at compile time, and the compiler caches checks per function for millisecond-level rechecks. The compiler ships alongside the language reference next week.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Blood 语言发布 内存安全且比 Rust 快 1.8 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以可复现基准直接对标 Rust，并给出编译期依赖替换与增量检查等具体机制，值得关注底层工具链演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://blood-lang.org/">Hacker News AI</source>
+<category>编程语言</category>
+<category>内存安全</category>
+<category>Rust</category>
+<category>编译器</category>
+</item>
 <item><title>MIT CADR Lisp Machine Emulator Runs in the Browser</title><link>https://stass.github.io/webcadr/</link><guid isPermaLink="true">https://stass.github.io/webcadr/</guid>
 <pubDate>Mon, 14 Dec 2026 08:25:12 +0800</pubDate>
 <description>&lt;p&gt;A developer has ported the MIT CADR Lisp machine to the browser at microinstruction-level fidelity, rewriting it in C from hardware documentation and compiling to WebAssembly that runs the original boot PROM and microcode 323 to boot System 100.0 or 304.0. Every change is bit-for-bit validated against the established usim simulator, and the page offers a precompiled microcode fast path.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MIT CADR Lisp 机器模拟器登陆浏览器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以微指令级精度在浏览器中复现经典 Lisp 机器，工程方法与逐位验证值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -217,9 +226,9 @@
 <category>数学推理</category>
 <category>AI for Science</category>
 </item>
-<item><title>Stanford and Northeastern Researchers Apply Management Science to AI Agent Teams</title><link>https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/</link><guid isPermaLink="true">https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/</guid>
+<item><title>斯坦福等团队用管理学理论指导智能体团队设计</title><link>https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/</link><guid isPermaLink="true">https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/</guid>
 <pubDate>Sun, 13 Dec 2026 18:41:16 +0800</pubDate>
-<description>&lt;p&gt;Researchers at Stanford and Northeastern University argue that multi-agent systems run into organizational problems similar to those faced by human teams, and that decades of management research can inform how agent teams are designed and governed. Early findings were published as a research report by the Agent Sciences Research Initiative (ASRI), and the work remains at an early exploratory stage without full experimental detail.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;斯坦福等团队用管理学理论指导智能体团队设计&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为多智能体协作引入管理学视角，是智能体系统设计的新思路，值得关注其后续实验进展。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;斯坦福与东北大学的研究者提出，多智能体协作面临的问题与人类组织高度相似，可借用数十年管理学研究成果来指导智能体团队的设计与治理。相关早期发现已由 Agent Sciences Research Initiative（ASRI）以研究报告形式发布，目前仍处于早期探索阶段，尚未给出完整实验数据。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为多智能体协作引入管理学视角，是智能体系统设计的新思路，值得关注其后续实验进展。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/">The Decoder</source>
 <category>智能体</category>
 <category>多智能体协作</category>
@@ -260,15 +269,6 @@
 <category>显示屏</category>
 <category>LG Display</category>
 <category>CES 2027</category>
-</item>
-<item><title>pg-lock-tracer 借助 eBPF 与 DWARF 追踪生产版 PostgreSQL</title><link>https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</link><guid isPermaLink="true">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</guid>
-<pubDate>Sun, 13 Dec 2026 16:54:24 +0800</pubDate>
-<description>&lt;p&gt;开源工具 pg-lock-tracer 自 0.8.1 版本起实验性支持通过 DWARF 调试信息追踪生产版 PostgreSQL 构建，无需再依赖带调试符号的编译版本。此前生产构建中的函数常被内联或剥离，导致锁追踪工具无法定位目标函数，这一改动让用户能在真实生产环境中实时分析数据库锁行为。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工具解决了生产版 PostgreSQL 因优化与符号剥离而难以追踪的实际工程难题，对数据库与可观测性开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">Hacker News AI</source>
-<category>eBPF</category>
-<category>PostgreSQL</category>
-<category>可观测性</category>
-<category>开源工具</category>
 </item>
 </channel>
 </rss>
