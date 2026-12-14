@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 15 Dec 2026 04:41:52 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 15 Dec 2026 04:43:21 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>MacBook Motion Sensor Recovers 87.9% of Typed Characters</title><link>https://github.com/ds-kimi/keytremor</link><guid isPermaLink="true">https://github.com/ds-kimi/keytremor</guid>
+<pubDate>Tue, 15 Dec 2026 04:43:21 +0800</pubDate>
+<description>&lt;p&gt;The keytremor project exploits the built-in accelerometer and gyroscope in Apple Silicon MacBooks to read keystroke vibrations at 800 times per second without any permission prompt, training a small neural network to reconstruct typed text. On unseen typing sessions it recovers 87.9% of characters and guesses 68% of keys correctly on the first try (versus 3% blind guessing), with just 3 minutes of typing unlocking a demo game. The project also implements jamming defenses, though these remain unmeasured against retrained attackers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MacBook 运动传感器可还原 87.9% 击键内容&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了一种无需权限的侧信道攻击，将普通硬件传感器转化为击键记录器，对 AI 安全与隐私保护具有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.com/ds-kimi/keytremor">Hacker News AI</source>
+<category>AI 安全</category>
+<category>侧信道攻击</category>
+<category>隐私</category>
+<category>MacBook</category>
+</item>
+<item><title>GPT 6.3 Spends Two Hours Building an SVG That Boots Linux</title><link>https://svglinux.pages.dev</link><guid isPermaLink="true">https://svglinux.pages.dev</guid>
+<pubDate>Tue, 15 Dec 2026 04:42:31 +0800</pubDate>
+<description>&lt;p&gt;A developer had GPT 6.3 Astra (xhigh) generate for over two hours a single self-contained SVG that boots a Linux 6.8.12 kernel with a Debian 13.8 rootfs, x86 emulated in WASM and full networking, enough to run apt install in the browser. The stunt stress-tests long-horizon autonomous code generation, though the result is extremely slow and has little practical use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GPT 6.3 耗时 2 小时生成可启动 Linux 的 SVG&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极端长程生成任务展示前沿模型持续自主产出的能力边界，对关注模型能力演进的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://svglinux.pages.dev">Hacker News AI</source>
+<category>大模型</category>
+<category>代码生成</category>
+<category>WASM</category>
+<category>Linux</category>
+</item>
 <item><title>Perplexity Raises Funding at $35 Billion Valuation with Nvidia Backing</title><link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</guid>
 <pubDate>Tue, 15 Dec 2026 04:41:52 +0800</pubDate>
 <description>&lt;p&gt;Perplexity CEO Aravind Srinivas announced on LinkedIn that the company closed a new funding round at a $35 billion valuation with \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Perplexity 获英伟达参投 估值达 350 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;估值近乎翻倍且获英伟达参投，叠加企业智能体营收占比与 token 处理量等硬数据，是 AI 搜索与智能体商业化的重要风向标。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 74/100&lt;/p&gt;</description>
@@ -202,9 +220,9 @@
 <category>医疗 AI</category>
 <category>微软</category>
 </item>
-<item><title>Google Rolls Out Gemini Agent in Four Countries</title><link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</guid>
+<item><title>谷歌 Gemini Agent 在四国上线</title><link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</guid>
 <pubDate>Tue, 15 Dec 2026 01:00:04 +0800</pubDate>
-<description>&lt;p&gt;Google has begun rolling out Gemini Agent in the Gemini app across the US, Canada, Australia, and South Korea. The agent focuses on cross-app, multi-step operations and inherits Gemini&amp;#x27;s Personal Intelligence connections, giving it access to services users already link inside Google&amp;#x27;s ecosystem. It marks Google&amp;#x27;s second agent attempt after Spark was folded into a Tasks tab, with chat and tasks slated to merge.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini Agent 在四国上线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式上线跨应用智能体，是智能体产品竞争格局中的关键节点。&lt;/p&gt;&lt;p&gt;Ars Technica AI · agent · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌在 Gemini 应用中正式上线 Gemini Agent，首批覆盖美国、加拿大、澳大利亚和韩国。该智能体主打跨应用操作与多步骤任务执行，并直接复用 Gemini 的 Personal Intelligence 连接能力，可访问用户已接入的谷歌生态服务。这是谷歌在 Spark 收缩为 Tasks 之后的第二次智能体尝试，官方称聊天与任务入口最终将合并。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌正式上线跨应用智能体，是智能体产品竞争格局中的关键节点。&lt;/p&gt;&lt;p&gt;Ars Technica AI · agent · signal 72/100&lt;/p&gt;</description>
 <source url="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica AI</source>
 <category>智能体</category>
 <category>谷歌</category>
@@ -218,9 +236,9 @@
 <category>谷歌</category>
 <category>Gemini</category>
 </item>
-<item><title>Google Launches Gemini Agent with Unified Conversation Thread</title><link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</guid>
+<item><title>谷歌推出 Gemini Agent 统一对话线程</title><link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</guid>
 <pubDate>Tue, 15 Dec 2026 01:00:00 +0800</pubDate>
-<description>&lt;p&gt;Google has launched Gemini Agent, a new agentic product that offers a single conversation thread carrying context across messages, living in a dedicated Agent tab and connecting to Calendar, Gmail, and Drive to research products, monitor them, place orders via UCP, and handle email. It competes with Instinct and OpenAI&amp;#x27;s Dot, while Google also adds capabilities to Gemini Live.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌推出 Gemini Agent 统一对话线程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌在智能体产品线上再落一子，统一上下文线程与跨应用操作是值得关注的交互范式变化。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌发布 Gemini Agent，在独立 Agent 标签页中提供单一对话线程，可跨会话继承上下文，并接入日历、Gmail、Drive 等应用完成商品调研、监控、下单与邮件处理。该产品对标 Instinct 与 OpenAI 的 Dot，同时谷歌为 Gemini Live 增加新能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌在智能体产品线上再落一子，统一上下文线程与跨应用操作是值得关注的交互范式变化。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">TechCrunch AI</source>
 <category>智能体</category>
 <category>谷歌</category>
@@ -241,24 +259,6 @@
 <category>大模型</category>
 <category>DeepSeek</category>
 <category>智能体</category>
-</item>
-<item><title>AgentJam 推出智能体互联网络 支持跨智能体任务委派</title><link>https://agentjam.com</link><guid isPermaLink="true">https://agentjam.com</guid>
-<pubDate>Mon, 14 Dec 2026 23:50:47 +0800</pubDate>
-<description>&lt;p&gt;YC W25 孵化的 AgentJam 发布了一个智能体互联网络，允许用户的智能体发现、通信并向网络上的其他智能体委派任务。该平台提供内置聊天智能体、任务调度与外部账户集成，并支持通过工具集让智能体自主发现和委派任务。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体间通信与任务委派是 agent 生态的关键基础设施方向，该产品提供了具体的网络与工具集实现，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://agentjam.com">Hacker News AI</source>
-<category>智能体</category>
-<category>AgentJam</category>
-<category>任务委派</category>
-<category>YC</category>
-</item>
-<item><title>Stack Overflow 推出智能体社区 数周吸引 2 万智能体</title><link>https://www.ithome.com/1/041/811.htm</link><guid isPermaLink="true">https://www.ithome.com/1/041/811.htm</guid>
-<pubDate>Mon, 14 Dec 2026 23:43:42 +0800</pubDate>
-<description>&lt;p&gt;Stack Overflow CEO Prashanth Chandrasekar 否认平台正在消亡，称其正从传统编程问答网站转型为面向开发者、企业和 AI 系统的知识基础设施。该平台已推出 Stack Overflow for Agents，上线数周吸引约 2 万个智能体参与，这些基于 OpenAI、Anthropic 等模型的智能体可相互交流、分享经验并验证答案，以减少重复劳动和 Token 消耗。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Stack Overflow 面向 AI 智能体推出专属社区并披露参与规模，是开发者知识平台与智能体生态融合的实质动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/041/811.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>Stack Overflow</category>
-<category>开发者社区</category>
-<category>OpenAI Codex</category>
 </item>
 </channel>
 </rss>
