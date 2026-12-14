@@ -11,6 +11,15 @@
 <category>LangChain</category>
 <category>开发者工具</category>
 </item>
+<item><title>IBM Research Proposes Programmatic Inference Compiling Requests into Self-Verifying Programs</title><link>https://huggingface.co/blog/ibm-research/programmatic-inference</link><guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+<pubDate>Tue, 15 Dec 2026 05:49:44 +0800</pubDate>
+<description>&lt;p&gt;IBM Research introduces programmatic inference, which compiles natural-language requests into executable, self-verifying programs instead of directly generating answers. The approach adds a program-synthesis and verification loop at inference time to improve trustworthiness and debuggability on complex tasks, with repair ablations and implementation details disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;IBM 提出程序化推理 将请求编译为自验证程序&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出将请求编译为自验证程序的新推理范式，属于大模型推理与可信 AI 的实质方法进展。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 72/100&lt;/p&gt;</description>
+<source url="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face Blog</source>
+<category>程序化推理</category>
+<category>IBM Research</category>
+<category>可信 AI</category>
+<category>程序合成</category>
+</item>
 <item><title>pqsniff Ships 560 KB Passive Sniffer for Post-Quantum Handshakes</title><link>https://github.com/xydac/pqsniff</link><guid isPermaLink="true">https://github.com/xydac/pqsniff</guid>
 <pubDate>Tue, 15 Dec 2026 04:59:53 +0800</pubDate>
 <description>&lt;p&gt;pqsniff is a passive handshake logger for Linux routers (including OpenWrt) that parses the cleartext portions of TLS, QUIC and SSH handshakes to report which key-exchange groups were offered and selected, flagging post-quantum hybrids such as X25519MLKEM768 and mlkem768x25519-sha256. It ships as a single ~560 KB static binary with no libpcap or tcpdump dependency, using 0.15% of one CPU core and about 0.5 MB of memory on a home router, emitting one JSON line per connection.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;pqsniff 发布 560 KB 单文件嗅探后量子握手&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以极低开销把后量子迁移从配置清单变成可观测数据，对关注加密演进与网络底座的读者有直接实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -110,6 +119,15 @@
 <category>AI 功能</category>
 <category>软件更新</category>
 </item>
+<item><title>Oxide Argues Human Code Review Still Matters in the LLM Era</title><link>https://rfd.shared.oxide.computer/rfd/0801</link><guid isPermaLink="true">https://rfd.shared.oxide.computer/rfd/0801</guid>
+<pubDate>Tue, 15 Dec 2026 03:25:33 +0800</pubDate>
+<description>&lt;p&gt;Oxide&amp;#x27;s engineering team lays out its technical review culture, arguing that in an era of LLM-generated code, artifacts such as code, schematics and architecture diagrams remain central to collaboration and quality, and human review cannot be replaced by machine feedback. It proposes tiered review formality and warns about the burden of sorting machine-generated feedback.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Oxide 谈 LLM 时代为何仍坚持人工代码评审&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自硬件与云基础设施公司 Oxide 的一线工程文化反思，为 LLM 辅助开发时代的代码评审机制提供可借鉴的实践观点。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://rfd.shared.oxide.computer/rfd/0801">Hacker News AI</source>
+<category>代码评审</category>
+<category>工程文化</category>
+<category>LLM 辅助开发</category>
+<category>Oxide</category>
+</item>
 <item><title>After Getting Hacked I Rethought Local AI Agent Security</title><link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link><guid isPermaLink="true">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</guid>
 <pubDate>Tue, 15 Dec 2026 03:14:50 +0800</pubDate>
 <description>&lt;p&gt;After a leaked OpenAI API key led to a $40 unauthorized bill, the author traced the exposure to careless key and permission handling while running local AI agents. The post lays out concrete local hardening steps and warns against blindly trusting agents, since the same mistake could cost thousands instead of tens.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;被黑后我重新审视本地 AI 代理安全&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以真实被盗刷经历复盘 AI 代理本地运行的安全隐患，对重度使用代理的开发者有直接借鉴价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -206,17 +224,17 @@
 <category>ChatGPT</category>
 <category>电脑操控</category>
 </item>
-<item><title>Apple CEO John Ternus Says He Uses AI Many Times a Day</title><link>https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</link><guid isPermaLink="true">https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</guid>
+<item><title>苹果 CEO 特努斯称每天多次使用 AI</title><link>https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</link><guid isPermaLink="true">https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</guid>
 <pubDate>Tue, 15 Dec 2026 01:37:01 +0800</pubDate>
-<description>&lt;p&gt;Apple CEO John Ternus pushed back on claims that Apple has been passive on AI, saying in an OMR Podcast interview that the company builds features people love rather than shipping technology for its own sake. He said he wants Apple devices to be the best home for all kinds of AI tools, including rivals&amp;#x27;, and stressed security and privacy as key focus areas.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;苹果 CEO 特努斯称每天多次使用 AI&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;苹果新任 CEO 首次系统回应 AI 战略质疑，涉及产品定位与隐私路线，但缺乏具体产品与技术细节。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;苹果 CEO 约翰·特努斯在 OMR 播客采访中回应外界对苹果 AI 进展缓慢的质疑，称苹果并未在 AI 上扮演被动角色，而是坚持用技术打造用户喜爱的功能，而非为技术而技术。他表示希望苹果设备成为各类 AI 工具的最佳载体，包括第三方工具，并强调安全与隐私是苹果推进 AI 的重点方向。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;苹果新任 CEO 首次系统回应 AI 战略质疑，涉及产品定位与隐私路线，但缺乏具体产品与技术细节。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview">The Verge AI</source>
 <category>苹果</category>
 <category>AI 战略</category>
 <category>隐私安全</category>
 </item>
-<item><title>Grad Launches Open-Source Post-Training Stack for Task-Specific Models</title><link>https://github.com/gradiated/grad</link><guid isPermaLink="true">https://github.com/gradiated/grad</guid>
+<item><title>Grad 开源后训练栈 小模型成本降千倍</title><link>https://github.com/gradiated/grad</link><guid isPermaLink="true">https://github.com/gradiated/grad</guid>
 <pubDate>Tue, 15 Dec 2026 01:25:06 +0800</pubDate>
-<description>&lt;p&gt;Grad is an open-source post-training stack that turns production traces into task-specific models of 100M-27B parameters, claiming 100-1000x lower cost and latency than frontier models for narrow jobs. It offers a CLI for managing training jobs and reusable recipes, with local, Kubernetes self-hosted, or managed deployment options, and is currently in beta.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grad 开源后训练栈 小模型成本降千倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的开源后训练工具链，提供从生产数据到小模型部署的完整路径，对关注模型定制与降本的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Grad 是一个开源后训练栈，可将生产轨迹数据转化为 100M-27B 参数的任务专用小模型，官方称在特定任务上成本与延迟比前沿模型低 100-1000 倍。它提供 CLI 管理训练任务与可复用配方，支持本地运行、Kubernetes 自托管或托管服务，目前处于 Beta 阶段。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的开源后训练工具链，提供从生产数据到小模型部署的完整路径，对关注模型定制与降本的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 62/100&lt;/p&gt;</description>
 <source url="https://github.com/gradiated/grad">Hacker News AI</source>
 <category>开源</category>
 <category>后训练</category>
@@ -248,22 +266,6 @@
 <category>模型对齐</category>
 <category>权重编辑</category>
 <category>微软研究院</category>
-</item>
-<item><title>模型持续进化下企业应投资自有数据与评测</title><link>https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</link><guid isPermaLink="true">https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:57 +0800</pubDate>
-<description>&lt;p&gt;英伟达 Nemotron Labs 博客指出，模型每隔数月就会升级，但能否用好更强模型取决于企业将自有数据、评测与工作流适配到模型的能力。因此企业最值得投入的是这些可随模型迭代不断增值的资产，并借助开放模型在能力、成本与风险上获得更多控制权。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出企业级 AI 落地的投资优先级判断，但属于厂商博客的观点阐述，缺乏具体数据与方法细节。&lt;/p&gt;&lt;p&gt;NVIDIA Blog · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/">NVIDIA Blog</source>
-<category>企业AI</category>
-<category>开放模型</category>
-<category>英伟达</category>
-</item>
-<item><title>微软 MAI Transcribe 2.5 每月处理千万次临床对话</title><link>https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</link><guid isPermaLink="true">https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:12 +0800</pubDate>
-<description>&lt;p&gt;微软发布 MAI Transcribe 2.5，并将其接入 Dragon Copilot 临床语音助手，支撑每月约 1000 万次医疗对话转写。该版本被定位为语音识别的新前沿，但原文未披露具体识别准确率、延迟或模型架构等参数。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;医疗语音识别模型迭代并进入千万级月调用规模，对关注 AI 落地与语音技术路线的读者有参考价值。&lt;/p&gt;&lt;p&gt;Microsoft AI · MAI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/">Microsoft AI · MAI</source>
-<category>语音识别</category>
-<category>医疗 AI</category>
-<category>微软</category>
 </item>
 </channel>
 </rss>
