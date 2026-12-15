@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 02:49:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 05:51:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
 <pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
@@ -18,6 +18,14 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 综合多方信源，Lyria 4 的核心能力包括：提示词控制的音轨编辑（可替换配器、保留人声做翻唱或切换曲风）、风格转换、多语种歌词翻译，以及将单曲时长上限从 3 分钟提升至 5 分钟。模型内置版权过滤，拒绝模仿指定艺人，仅将其作为宽泛风格参考。即日起，Lyria 4 在 Google Flow Music、Google AI Studio、Gemini API 与 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，并通过 Gemini API 与 AI Studio 向开发者开放。
 
 Lyria 4 的发布标志着音乐生成模型从“一次性生成”迈向“可迭代编辑”的新阶段。其分轨编辑与局部重写能力大幅降低了音乐制作的门槛，使非专业用户也能像专业制作人一样精细调整作品。同时，通过 API 开放给开发者，有望催生更多音乐创作工具与工作流，对数字音乐产业、内容创作生态及版权管理带来深远影响。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI, Google DeepMind, Ars Technica AI&lt;/p&gt;</description>
+</item>
+<item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
+<pubDate>Wed, 16 Dec 2026 05:34:10 +0800</pubDate>
+<description>&lt;p&gt;英伟达正式发布其首个决策模型 Nemotron 3.5 Decision，以 80 亿参数、开放权重、可定制的姿态切入一个由 TypeSafe AI 的 Jev 于今年 9 月开创的新兴赛道。该模型专为智能体在每一步中快速完成工具选择、安全检查、相关性判断等有限选项决策而设计，旨在替代大模型处理简单重复的概率评估任务，从而显著降低智能体推理延迟与成本。
+
+多方信源交叉验证了该模型的性能与采用情况。Artificial Analysis 数据显示，Nemotron 3.5 Decision 在决策指数上得分 66，与 Base Labs 的 Elephant 9B 并列 10B 以下开源决策模型第一，并追平 TypeSafe Jev 1.14、Gemini Decision 1 等闭源模型；其单任务平均耗时仅 98ms，约为受测决策模型中位延迟 206ms 的一半，速度排名第四。模型支持 128k 上下文，采用 OpenMDW 1.1 开放权重许可。市场渗透方面，决策模型品类在 OpenRouter 上的请求占比已超 20%，在 Vercel AI 网关更占据全部模型请求的四分之一。CrowdStrike、SAP、ServiceNow、Harvey、Writer 等企业已确认采用该模型。
+
+此举标志着英伟达正从算力基础设施向模型层延伸，以开源策略抢占智能体工作流中的关键决策节点。决策模型作为大模型与智能体之间的“轻量级裁判”，有望成为智能体架构的标准组件，而英伟达的入局将加速这一品类的标准化与普及，并对闭源决策模型形成价格与生态双重压力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客, Artificial Analysis, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>Gemini 4 助力科学家加速量子物理与酶工程研究</title><link>https://todayforai.com/en/story/story-30126b78-4d5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-30126b78-4d5</guid>
 <pubDate>Wed, 16 Dec 2026 01:53:30 +0800</pubDate>
@@ -38,14 +46,6 @@ Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话�
 据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
 
 此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代, DeepSeek API 发布公告, 机器之心 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;英伟达正式发布其首个决策模型 Nemotron 3.5 Decision，这是一个 8B 参数的开源模型，专为智能体在每一步中快速完成工具选择、安全检查和相关性判断等有限选项决策而设计。该模型旨在降低智能体推理延迟与成本，并已在 OpenRouter 上推动决策模型请求量占比超过 20%，成为文本模型之外最受欢迎的模型类型。
-
-据 Artificial Analysis 评测，Nemotron 3.5 Decision 在决策指数上得分 66，与 Base Labs 的 Elephant 9B 并列 10B 以下开源决策模型第一，并追平 TypeSafe Jev 1.14 与 Gemini Decision 1 等闭源模型。其单任务平均耗时仅 98ms，约为全部受测决策模型中位延迟 206ms 的一半，速度位列第四。模型采用 OpenMDW 1.1 开放权重许可，支持 128k 上下文。
-
-该模型的发布标志着智能体专用决策模型赛道的竞争升温。英伟达通过开源策略和高效推理性能，为开发者提供了低成本、低延迟的决策层解决方案，有望推动智能体在复杂工作流中的规模化部署，并进一步巩固其在 AI 基础设施领域的影响力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客, Artificial Analysis&lt;/p&gt;</description>
 </item>
 <item><title>谷歌分析 6000 万次交互 揭示 AI 普及格局</title><link>https://todayforai.com/en/story/story-d171971e-95c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d171971e-95c</guid>
 <pubDate>Tue, 15 Dec 2026 23:46:22 +0800</pubDate>
@@ -71,13 +71,9 @@ Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话�
 
 这一事件凸显了 AI 热潮对公共数字基础设施的隐性冲击。维基百科作为全球最大的开源知识库，其运营成本激增可能迫使其调整资源分配，甚至影响服务稳定性。同时，这也为其他依赖自建基础设施的非营利组织敲响警钟，在 AI 算力争夺战中，如何平衡成本与隐私保护成为亟待解决的难题。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Ars Technica AI&lt;/p&gt;</description>
 </item>
-<item><title>苹果推迟 Siri 音频回顾功能 继续打磨</title><link>https://todayforai.com/en/story/story-bd6ae4d3-bf0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bd6ae4d3-bf0</guid>
-<pubDate>Tue, 15 Dec 2026 07:05:34 +0800</pubDate>
-<description>&lt;p&gt;苹果公司确认推迟 Siri Recap 与 Live Rewind 两项音频智能功能的公开发布，这两项功能原计划随 27.3 版软件更新上线，旨在让 Apple Watch 具备持续监听与回溯能力。苹果表示需要继续打磨并回应社区反馈，功能将保留在开发者与公测版本中，而非放弃开发。
-
-综合多方信源，Siri Recap 与 Live Rewind 属于 Audio Intelligence 套件，可借助 Apple Watch 录制并转写实时音频，生成摘要或回看转写内容。然而实测暴露出一些问题，例如 Recap 误将 TikTok 广播音频当作对话摘要，Live Rewind 的提示音在嘈杂环境易被忽略。与此同时，27.3 更新仍扩大了 Siri AI 的应用范围，新增繁体中文、挪威语、土耳其语和越南语支持，并将应用内操作能力扩展至日历、邮件、健康等苹果自有应用，同时覆盖 HomePod mini 2 与 iPad 相机应用。
-
-此次推迟表明苹果在 AI 功能落地上一贯的谨慎态度，优先确保体验成熟而非匆忙上线。对开发者而言，功能保留在测试版中意味着可以继续适配和反馈；对行业来说，苹果在音频智能领域的步伐放缓，可能给竞争对手留下追赶窗口，但也凸显了可穿戴设备持续监听功能在准确性与隐私方面的挑战。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
+<item><title>Manifest 融资 6000 万美元 开源智能体评测平台 Harbor 全面开放</title><link>https://todayforai.com/en/story/story-0c5ef33f-1e6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0c5ef33f-1e6</guid>
+<pubDate>Wed, 16 Dec 2026 05:51:03 +0800</pubDate>
+<description>&lt;p&gt;Manifest 联合创始人 Alex Shaw 披露，团队在 Terminal-Bench 基础上打造的智能体评测平台 Harbor 已向所有人开放，并同步完成 6000 万美元种子轮融资。Harbor 以沙箱执行加验证器判定的任务范式，让高校实验室与前沿实验室共用同一套评测工具，平台周处理量已达 600T+ tokens。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Latent Space&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
