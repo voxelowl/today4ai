@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 02:00:31 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 02:12:17 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Google 发布 Lyria 4 音乐生成模型</title><link>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/</link><guid isPermaLink="true">https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/</guid>
+<item><title>谷歌 Lyria 4 先规划歌曲结构再生成</title><link>https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music</guid>
+<pubDate>Wed, 16 Dec 2026 02:12:17 +0800</pubDate>
+<description>&lt;p&gt;谷歌发布音乐生成模型 Lyria 4，首次引入“先结构后生成”的工作流：先生成带时间戳的歌曲大纲（前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此生成音频，用户可针对特定段落、乐器或歌词局部修改而无需重生成整首。新模型还支持提示词控制的音轨编辑、风格转换与多语种歌词翻译，单曲时长上限从 3 分钟提升至 5 分钟，即日起在 Google Flow Music、Gemini API、AI Studio 及 Gemini 应用向 Ultra 订阅用户开放。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;音乐生成模型首次采用结构化先规划再生成的范式，并开放局部编辑与 API 能力，对关注多模态生成的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music">The Verge AI</source>
+<category>音乐生成</category>
+<category>多模态</category>
+<category>Google</category>
+<category>Gemini API</category>
+</item>
+<item><title>NVIDIA Unveils Kumo Tabular Language Prediction Model</title><link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link><guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:53 +0800</pubDate>
+<description>&lt;p&gt;NVIDIA and Kumo-Labs released a Tabular Language Prediction model that reframes tabular data as a language modeling task, giving LLMs in-context learning ability on tables without per-dataset training. Columns and cells are serialized into text prompts so the model infers schema and target-column relationships from a few examples at inference time.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达发布 Kumo 表格语言预测模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将表格预测统一进 LLM 上下文学习范式，是表格机器学习与基础模型融合的实质性方法进展。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 74/100&lt;/p&gt;</description>
+<source url="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">Hugging Face Blog</source>
+<category>大模型</category>
+<category>表格数据</category>
+<category>上下文学习</category>
+<category>英伟达</category>
+</item>
+<item><title>Google Unveils Lyria 4 Music Generation Model</title><link>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/</link><guid isPermaLink="true">https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/</guid>
 <pubDate>Wed, 16 Dec 2026 02:00:31 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 发布 Lyria 4 音乐生成模型，可生成最长五分钟的高质量音频，并支持迭代编辑与文件上传融合。该模型声称能先规划节拍、主歌、配器与风格再生成音符，同时内置版权过滤并拒绝模仿指定艺人。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Google 在音乐生成方向的重要模型迭代，涉及结构化生成与版权约束设计，值得关注生成式音频进展的读者了解。&lt;/p&gt;&lt;p&gt;Ars Technica AI · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google DeepMind has released Lyria 4, a music-generation model that can produce up to five minutes of high-quality audio with iterative editing and file-upload integration. It purportedly plans beats, verses, instrumentation and styling before generating notes, while built-in filters block copyrighted duplication and refuse to imitate named artists.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 发布 Lyria 4 音乐生成模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Google 在音乐生成方向的重要模型迭代，涉及结构化生成与版权约束设计，值得关注生成式音频进展的读者了解。&lt;/p&gt;&lt;p&gt;Ars Technica AI · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/">Ars Technica AI</source>
 <category>大模型</category>
 <category>Google DeepMind</category>
@@ -216,18 +234,18 @@
 <category>英伟达</category>
 <category>出口管制</category>
 </item>
-<item><title>Google Opens Gemini Live Agent Features to Free Users Worldwide</title><link>https://www.ithome.com/1/042/492.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/492.htm</guid>
+<item><title>谷歌向全球免费用户开放 Gemini Live 智能体功能</title><link>https://www.ithome.com/1/042/492.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/492.htm</guid>
 <pubDate>Tue, 15 Dec 2026 23:03:48 +0800</pubDate>
-<description>&lt;p&gt;Google has upgraded Gemini Live into a voice agent that can run multiple tasks in parallel and is rolling it out free to Android and iOS users worldwide. Users can delegate several tasks in one continuous voice session while tasks keep running in the background across Google services and the web, with progress reported via notifications. The feature is not yet available in the EEA, UK, Switzerland, or Nigeria.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌向全球免费用户开放 Gemini Live 智能体功能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌把多任务并行、后台持续执行与跨应用操作整合进免费语音智能体，是消费级 Agent 能力规模化落地的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌将 Gemini Live 升级为可并行执行多任务的语音智能体，并免费向全球 Android 与 iOS 用户推送。用户可在连续语音对话中委派多项任务，任务在后台跨 Google 服务与互联网持续运行，结束后通过通知反馈进度。该功能暂不覆盖欧洲经济区、英国、瑞士和尼日利亚。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌把多任务并行、后台持续执行与跨应用操作整合进免费语音智能体，是消费级 Agent 能力规模化落地的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/492.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>谷歌</category>
 <category>Gemini Live</category>
 <category>语音交互</category>
 </item>
-<item><title>Oracle Delivers OpenAI Stargate Data Center Ahead of Schedule</title><link>https://www.ithome.com/1/042/490.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/490.htm</guid>
+<item><title>甲骨文提前交付 OpenAI 超级数据中心</title><link>https://www.ithome.com/1/042/490.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/490.htm</guid>
 <pubDate>Tue, 15 Dec 2026 23:01:42 +0800</pubDate>
-<description>&lt;p&gt;Oracle co-CEO Clay Magouyrk said on the FY2027 Q2 earnings call that the Abilene, Texas data center tied to OpenAI&amp;#x27;s Stargate program is fully delivered, with 455,000 GB200 chips and 832MW of IT load, and that most GPU deliveries this quarter landed six weeks early. Oracle is also widening its compute business, supplying Meta with over 100,000 GPUs and deepening a two-way deal with Google on model and database resale plus GPU cluster leasing; the CFO expects free cash flow to turn positive in the second half of FY2028.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;甲骨文提前交付 OpenAI 超级数据中心&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;星际之门首个超级数据中心全面交付并披露芯片规模与交付节奏，是 AI 算力基础设施的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;甲骨文联席 CEO Clay Magouyrk 在 2027 财年第二季度财报电话会上透露，位于得州阿比林、归属 OpenAI“星际之门”计划的数据中心已全面交付，部署 45.5 万颗 GB200 芯片，IT 负载达 832MW，本季度大部分 GPU 交付较原计划提前六周。甲骨文同时扩大算力外供，向 Meta 提供超 10 万块 GPU，并与谷歌互售模型与数据库、出租 GPU 集群；CFO 预计 2028 财年下半年自由现金流转正。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;星际之门首个超级数据中心全面交付并披露芯片规模与交付节奏，是 AI 算力基础设施的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/490.htm">IT之家 · 智能时代</source>
 <category>算力基础设施</category>
 <category>甲骨文</category>
@@ -251,24 +269,6 @@
 <category>权重剪枝</category>
 <category>模型稀疏化</category>
 <category>门控线性单元</category>
-</item>
-<item><title>基于 eBPF 的可编程防火墙 pfw 发布</title><link>https://pfw.sh/</link><guid isPermaLink="true">https://pfw.sh/</guid>
-<pubDate>Tue, 15 Dec 2026 22:53:59 +0800</pubDate>
-<description>&lt;p&gt;pfw 是一款基于 eBPF 的 Linux 可编程防火墙，在 XDP 层直接读取数据包内容，并按用户以代码编写的策略执行拦截。它支持影子模式、零停机热更新和策略纳入 git 管理，可针对 AI 爬虫等特征做内容级过滤，要求内核 6.1 以上。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将 eBPF/XDP 与代码化策略结合的内容级防火墙，对关注网络基础设施与 AI 爬虫治理的开发者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://pfw.sh/">Hacker News AI</source>
-<category>eBPF</category>
-<category>防火墙</category>
-<category>网络安全</category>
-<category>开源工具</category>
-</item>
-<item><title>Go 项目面临 LLM 生成贡献激增挑战</title><link>https://go.dev/blog/llm-era</link><guid isPermaLink="true">https://go.dev/blog/llm-era</guid>
-<pubDate>Tue, 15 Dec 2026 22:53:47 +0800</pubDate>
-<description>&lt;p&gt;Go 官方博客指出，2026 年具备推理能力的 LLM 与智能体已能产出专家级代码，但开源项目正面临贡献者与维护者失衡加剧的问题。Go 项目的 CL 总量在过去一年翻倍，大量 LLM 生成贡献显著加重维护者负担，项目方正酝酿应对立场。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Go 官方首次系统披露 LLM 生成贡献对开源维护的实际冲击，对理解 AI 时代开源治理具风向标意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 72/100&lt;/p&gt;</description>
-<source url="https://go.dev/blog/llm-era">Hacker News AI</source>
-<category>开源治理</category>
-<category>Go</category>
-<category>LLM 代码生成</category>
-<category>维护者负担</category>
 </item>
 </channel>
 </rss>
