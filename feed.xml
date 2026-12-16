@@ -1,15 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 20:15:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 20:22:40 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>美法官裁定用 AI 处理诉讼机密文件违规</title><link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link><guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</guid>
+<item><title>Qingcheng Chitu Hits 1321 Tokens per Second on Ascend 950DT</title><link>https://www.ithome.com/1/043/130.htm</link><guid isPermaLink="true">https://www.ithome.com/1/043/130.htm</guid>
+<pubDate>Wed, 16 Dec 2026 20:22:40 +0800</pubDate>
+<description>&lt;p&gt;Qingcheng Chitu and Huawei Ascend released an ultra-fast inference stack running DeepSeek-V4.1-Flash on a single 8-card Ascend 950DT server, reaching up to 1321 tokens/s for single-request text generation and 843 tokens/s on the AgentX agent benchmark, a domestic record for hundred-billion-parameter models. The key trick is lossless low-precision decomposition that splits FP8 activations into six scaled FP4 components while keeping MXFP4 weights, plus weight rotation under tensor parallelism and operator tuning to break the Decode-stage weight-movement bottleneck below 1 ms per token.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;清程极智昇腾 950DT 单请求推理达 1321 Token/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力在 Decode 阶段取得可验证的单请求速度突破，且给出了精度分解与并行切分的具体工程方法，对关注推理基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/043/130.htm">IT之家 · 智能时代</source>
+<category>推理优化</category>
+<category>华为昇腾</category>
+<category>DeepSeek</category>
+<category>算力</category>
+</item>
+<item><title>Judge Weighs Sanctions After Litigant Feeds Confidential Files to AI</title><link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link><guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</guid>
 <pubDate>Wed, 16 Dec 2026 20:15:53 +0800</pubDate>
-<description>&lt;p&gt;美国堪萨斯州一名自行应诉的当事人 Alan Tillman 在与 Airbnb 的商标纠纷中，使用 ChatGPT 及 OpenAI Codex 处理诉讼材料，被治安法官 Jennifer B. Wieland 认定违反保护令，将 Airbnb 的机密文件输入 AI 系统。法院正在裁定此类共享是否构成违规、当事人是否应承担 Airbnb 的律师费，这成为 AI 进入司法程序后隐私与合规边界的一个具体判例。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首例明确涉及当事人将诉讼机密材料输入 AI 系统是否违反保护令的司法裁定，对 AI 合规与法律应用有参考价值。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;A Kansas pro se litigant, Alan Tillman, used ChatGPT and OpenAI Codex to draft and drive his trademark defense against Airbnb, and Magistrate Judge Jennifer B. Wieland found he violated a protective order by feeding Airbnb&amp;#x27;s confidential files into the AI system. The court is now weighing whether such sharing breaches judicial orders and whether Tillman should pay Airbnb&amp;#x27;s legal fees, making the case an early test of AI use inside litigation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美法官裁定用 AI 处理诉讼机密文件违规&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首例明确涉及当事人将诉讼机密材料输入 AI 系统是否违反保护令的司法裁定，对 AI 合规与法律应用有参考价值。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/">Ars Technica AI</source>
 <category>AI 合规</category>
 <category>法律科技</category>
 <category>ChatGPT</category>
+</item>
+<item><title>Four US States Sue OpenAI and Others to Halt Frontier Model Training</title><link>https://www.ithome.com/1/043/119.htm</link><guid isPermaLink="true">https://www.ithome.com/1/043/119.htm</guid>
+<pubDate>Wed, 16 Dec 2026 20:10:52 +0800</pubDate>
+<description>&lt;p&gt;Attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a joint federal lawsuit accusing OpenAI, Anthropic, Google, Meta and SpaceX of pressing ahead with frontier model development despite known safety risks, seeking a court order to pause new model training until safety is demonstrated. Citing 16 whistleblowers and experts, the suit also demands independent safety monitors, mandatory incident disclosure, a ban on NDAs silencing employees, and at least 10% of compute devoted to safety research, shifting regulatory focus from pre-release commitments to internal testing and development.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国四州联合起诉 OpenAI 等要求暂缓新模型开发&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;四州联合诉讼首次将监管矛头对准模型内部开发阶段，可能重塑前沿 AI 的训练节奏与合规成本。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/043/119.htm">IT之家 · IT业界</source>
+<category>AI 监管</category>
+<category>AI 安全</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+<category>诉讼</category>
+</item>
+<item><title>AI 购物代理兴起 零售业迎来百年新变局</title><link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link><guid isPermaLink="true">https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</guid>
+<pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
+<description>&lt;p&gt;文章以 1916 年 Piggly Wiggly 开创自助购物为类比，指出 AI 购物代理正推动零售业进入新一轮消费范式变革。零售商、支付机构与 AI 公司正共同构建由智能体代为完成选品与支付的未来图景，但当前体验仍显粗糙混乱。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以百年零售史为切口，研判 AI 购物代理对商业模式的实质冲击，具备行业趋势价值。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism">The Verge AI</source>
+<category>AI 购物代理</category>
+<category>零售科技</category>
+<category>商业模式</category>
 </item>
 <item><title>ChatGPT and Claude Still Reuse Personal Data After Agreeing to Forget</title><link>https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/</link><guid isPermaLink="true">https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/</guid>
 <pubDate>Wed, 16 Dec 2026 19:42:54 +0800</pubDate>
@@ -209,26 +236,26 @@
 <category>端侧 AI</category>
 <category>Gradium</category>
 </item>
-<item><title>Intel Pitches Chip Design Services to Korean NPU Firms</title><link>https://www.ithome.com/1/042/819.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/819.htm</guid>
+<item><title>英特尔向韩国 NPU 企业推介芯片设计服务</title><link>https://www.ithome.com/1/042/819.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/819.htm</guid>
 <pubDate>Wed, 16 Dec 2026 15:34:12 +0800</pubDate>
-<description>&lt;p&gt;Intel is pitching its semiconductor design services to South Korean NPU startups, letting customers choose Intel Foundry or other contract manufacturers. The move aims to expand Intel Foundry&amp;#x27;s potential external customer base while giving Korean NPU firms more design-service options.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英特尔向韩国 NPU 企业推介芯片设计服务&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英特尔代工业务拓展外部客户的最新动向，反映 AI 芯片供应链与代工竞争格局变化。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英特尔已向韩国 NPU 初创企业推介其半导体设计服务，客户可自由选择英特尔代工或其他晶圆厂。此举意在为英特尔代工业务拓展潜在外部客户，同时丰富韩国 NPU 企业的设计服务伙伴选择。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英特尔代工业务拓展外部客户的最新动向，反映 AI 芯片供应链与代工竞争格局变化。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/819.htm">IT之家 · IT业界</source>
 <category>英特尔</category>
 <category>NPU</category>
 <category>晶圆代工</category>
 <category>芯片设计服务</category>
 </item>
-<item><title>Volcano Engine Says No Price War in Video Generation Models</title><link>https://www.ithome.com/1/042/811.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/811.htm</guid>
+<item><title>火山引擎谭待称视频生成不存在价格战</title><link>https://www.ithome.com/1/042/811.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/811.htm</guid>
 <pubDate>Wed, 16 Dec 2026 15:25:34 +0800</pubDate>
-<description>&lt;p&gt;Volcano Engine president Tan Dai said at the 2026 FORCE conference that the video generation model industry is not seeing a price war, arguing content quality drives willingness to pay and cheap low-quality models cause bigger losses. He said Seedance 2.0 users migrated to Seedance 2.5 at a high rate, and that newer models such as Happywan have caught up with Seedance 2.0 but still lag Seedance 2.5.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;火山引擎谭待称视频生成不存在价格战&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;高管公开表态给出视频模型竞争格局与自家产品代际差距的判断，属行业观点增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;火山引擎总裁谭待在 2026 原动力大会上表示，视频生成模型行业不存在价格战，内容质量决定付费意愿，低价低质模型反而带来更大亏损。他透露 Seedance 2.5 发布后 Seedance 2.0 用户迁移比例很高，并评价 Happywan 等新模型水平已追上 Seedance 2.0，但与 Seedance 2.5 仍有差距。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;高管公开表态给出视频模型竞争格局与自家产品代际差距的判断，属行业观点增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/811.htm">IT之家 · 智能时代</source>
 <category>视频生成</category>
 <category>火山引擎</category>
 <category>Seedance</category>
 </item>
-<item><title>WeChat Adds Sound Clarity Enhancement for Hearing-Impaired Users</title><link>https://www.ithome.com/1/042/808.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/808.htm</guid>
+<item><title>微信上线声音清晰度增强功能</title><link>https://www.ithome.com/1/042/808.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/808.htm</guid>
 <pubDate>Wed, 16 Dec 2026 15:16:05 +0800</pubDate>
-<description>&lt;p&gt;WeChat has added a Sound Clarity Enhancement feature in Settings that selectively boosts hard-to-hear frequency bands in voice messages, audio/video calls and text-to-speech reading, rather than simply raising overall volume. The company says the targeted enhancement helps hearing-impaired users follow conversations without the booming low-frequency noise that indiscriminate amplification causes.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微信上线声音清晰度增强功能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流超级应用针对超 2 亿听力受损人群推出音频增强能力，属有明确场景的 AI 辅助可及性落地。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;微信在设置中新增“声音清晰度增强”功能，可对语音消息、音视频通话和“听文字消息”场景中的声音做选择性频段增强，而非整体放大音量，以帮助听力受损用户听清内容。官方称该功能针对听不清的声频自动增强，避免低频同步放大带来的吵闹与听力损伤风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流超级应用针对超 2 亿听力受损人群推出音频增强能力，属有明确场景的 AI 辅助可及性落地。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/808.htm">IT之家 · IT业界</source>
 <category>微信</category>
 <category>可及性</category>
@@ -243,33 +270,6 @@
 <category>科技股</category>
 <category>高盛</category>
 <category>市场回撤</category>
-</item>
-<item><title>宇树科技拟用不超 35 亿元闲置募资理财</title><link>https://www.ithome.com/1/042/776.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/776.htm</guid>
-<pubDate>Wed, 16 Dec 2026 14:58:55 +0800</pubDate>
-<description>&lt;p&gt;宇树科技公告称将使用最高不超过 35 亿元的闲置募集资金进行阶段性现金管理，其募投项目总投资 42.02 亿元，分二至三年投入，涵盖机器人模型研发、本体研发与制造基地建设。面对市场对研发投入的担忧，公司证券部回应称 35 亿元为最大额度，后续将随募投项目进度调整。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;人形机器人头部公司的大额募资现金管理计划，折射具身智能企业的资金节奏与研发投入争议。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 52/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/042/776.htm">IT之家 · IT业界</source>
-<category>具身智能</category>
-<category>宇树科技</category>
-<category>募资理财</category>
-<category>人形机器人</category>
-</item>
-<item><title>OpenAI Python SDK 发布 v3.71.0 支持 X.509 工作负载身份</title><link>https://github.com/openai/openai-python/releases/tag/v3.71.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.71.0</guid>
-<pubDate>Wed, 16 Dec 2026 14:52:09 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 官方 Python 库发布 v3.71.0，新增基于应用自有 OPENAI_AUTH_MODE 环境变量的 X.509 工作负载身份认证，可在 API Key 与 X.509 之间切换。该能力目前仅覆盖 HTTP API，Realtime 与 WebSockets 暂不支持。整体属于常规 SDK 迭代，对使用企业级身份体系接入 OpenAI 的团队有直接价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 新增企业级 X.509 身份认证，对生产环境接入方式有实际影响，但属常规版本更新。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://github.com/openai/openai-python/releases/tag/v3.71.0">OpenAI Python SDK 发布</source>
-<category>开发者工具</category>
-<category>OpenAI</category>
-<category>SDK</category>
-<category>身份认证</category>
-</item>
-<item><title>天数智芯 GPU 完成具身智能模型 2 万步零中断训练</title><link>https://www.ithome.com/1/042/751.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/751.htm</guid>
-<pubDate>Wed, 16 Dec 2026 14:44:42 +0800</pubDate>
-<description>&lt;p&gt;天数智芯通用 GPU 完成具身智能强化学习框架 RLinf 适配，代码合入官方主线，开发者可直接微调 π0.5 模型。其 AI4S 团队实现单机多卡连续 2 万步监督微调零中断，损失曲线与国际主流 GPU 相关系数达 0.99964；跨机 600 步强化学习后训练成功率 89.6%，接近国际方案的 90.6%。这是国产 GPU 在具身智能训练场景的一次可验证工程落地。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 GPU 首次在具身智能训练框架中完成可验证的零中断长程训练与强化学习后训练，性能逼近国际主流方案，具备工程参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/042/751.htm">IT之家 · 智能时代</source>
-<category>国产GPU</category>
-<category>具身智能</category>
-<category>强化学习</category>
-<category>天数智芯</category>
 </item>
 </channel>
 </rss>
