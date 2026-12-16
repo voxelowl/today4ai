@@ -47,14 +47,6 @@ Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话�
 
 此举被视为谷歌在智能体赛道对标 Meta Muse 与 OpenAI 的追赶动作，也是 Spark 收缩为 Tasks 之后的第二次尝试。尽管功能强大，但谷歌智能体产品线功能重叠严重，用户认知成本上升。官方称聊天与任务入口最终将合并，预示着谷歌正加速整合其 AI 助手生态，推动智能体从被动响应向主动服务演进。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, Ars Technica AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
-<pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格不变的前提下，重点强化了智能体自主操作电脑执行长程复杂任务的能力，并首次引入并行工具调用机制，显著压缩端到端任务耗时。新模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
-
-据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
-
-此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代, DeepSeek API 发布公告, 机器之心 (微信公众号)&lt;/p&gt;</description>
-</item>
 <item><title>谷歌发布 Gemini Decision 2 决策模型 时延降至 120 毫秒</title><link>https://todayforai.com/en/story/story-76de92f9-d4a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-76de92f9-d4a</guid>
 <pubDate>Wed, 16 Dec 2026 07:10:30 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式发布前沿决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 上获得 79 分，较上一代提升 13 分并达到并列第一。该模型不逐字生成文本，而是接收文本、图像、音频、视频或 PDF 输入，在单次计算中直接返回各候选选项的概率分数，端到端 API 延迟降至 120 至 170 毫秒，定价维持每百万输入 token 0.10 美元且输出免费。
@@ -62,6 +54,14 @@ Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话�
 综合多方信源，Gemini Decision 2 的核心突破在于将大模型能力从生成式输出转向高效决策打分，原生支持多模态输入，并在毫秒级完成推理。Gemini Decisions API 上线一个月已处理超 300 亿次决策请求，YouTube 推荐与 Google Shopping 已内部落地，验证了其大规模生产环境下的稳定性与实用性。
 
 该模型的发布标志着 AI 在推荐、广告、电商等实时决策场景的进一步渗透，极低延迟与免费输出策略有望降低开发者接入门槛，推动决策智能体从实验走向规模化部署，对现有生成式 API 市场形成差异化竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
+<pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格不变的前提下，重点强化了智能体自主操作电脑执行长程复杂任务的能力，并首次引入并行工具调用机制，显著压缩端到端任务耗时。新模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
+
+据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
+
+此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代, DeepSeek API 发布公告, 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌分析 6000 万次交互 揭示 AI 普及格局</title><link>https://todayforai.com/en/story/story-d171971e-95c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d171971e-95c</guid>
 <pubDate>Tue, 15 Dec 2026 23:46:22 +0800</pubDate>
