@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 17:08:30 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 20:45:52 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Lyria 4 音乐模型 支持分轨编辑与局部重写</title><link>https://todayforai.com/en/story/story-e9f4afb7-a0e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e9f4afb7-a0e</guid>
 <pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
@@ -47,6 +47,14 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 
 该能力对安全与隐私领域构成直接挑战。传统上依赖物理粉碎的文档脱敏手段，在先进多模态模型面前可能失效，迫使企业与机构重新评估信息销毁策略，并加速开发针对 AI 复原的防御技术。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Voyage AI 开源 ilogs 无损压缩提速 26 倍</title><link>https://todayforai.com/en/story/story-c8030ed6-dac</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c8030ed6-dac</guid>
+<pubDate>Wed, 16 Dec 2026 20:45:52 +0800</pubDate>
+<description>&lt;p&gt;Voyage AI 团队发布开源工具 ilogs，通过联合优化小型语言模型与压缩引擎，在智能体日志与维基百科数据上实现无损文本压缩，速度较最优基线 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该工具已开源模型权重与代码，并在 Linux 与 Mac 上验证，内置无损性校验。
+
+技术细节上，ilogs 以 Qwen3-0.6B-Base 为基础裁剪层数，用 59 亿 token 智能体日志微调，得到 13 层与 20 层两个压缩模型；压缩引擎按日志类型分类处理以减少前向传播，并将输入切分为不超过 16K token 的片段在 GPU 上并行解码。推测式解压与模型剪枝进一步加速，兼顾压缩率与效率。
+
+该工具面向日益膨胀的智能体日志存储与审计场景，有望降低大规模 AI 系统的日志管理成本，推动无损压缩技术在实际应用中的落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>Google 免费开放 Gemini 桌面操作功能</title><link>https://todayforai.com/en/story/story-c5e467c0-b10</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c5e467c0-b10</guid>
 <pubDate>Wed, 16 Dec 2026 06:59:32 +0800</pubDate>
 <description>&lt;p&gt;Google 宣布，其 macOS 版 Gemini 应用的“电脑操作”功能正式向美国、印度、日本和韩国 18 岁以上个人用户免费开放。此前该功能仅限 AI Plus、Pro 和 Ultra 订阅用户使用，此次免费化意味着更多普通用户可借助 Gemini 在后台自动执行填表、批量修图、整理转售清单等重复性桌面任务，并支持实时预览操作过程。
@@ -70,14 +78,6 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话继承上下文，并打通 Gmail、日历、云端硬盘等谷歌生态应用，支持跨应用多任务并行与锁屏后台执行。其可调研商品、通过通用商务协议下单，并借助新一代语音模型代用户致电商家查询库存与预约服务。在发消息、改日历、预订或支付等敏感操作前，智能体强制要求用户确认，后台任务运行在硬件隔离虚拟机中，强调安全隔离。
 
 此举被视为谷歌在智能体赛道对标 Meta Muse 与 OpenAI 的追赶动作，也是 Spark 收缩为 Tasks 之后的第二次尝试。尽管功能强大，但谷歌智能体产品线功能重叠严重，用户认知成本上升。官方称聊天与任务入口最终将合并，预示着谷歌正加速整合其 AI 助手生态，推动智能体从被动响应向主动服务演进。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, Ars Technica AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>英伟达开源 Kumo 表格模型 7.1 万行免转文本</title><link>https://todayforai.com/en/story/story-d61ab4f8-952</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d61ab4f8-952</guid>
-<pubDate>Wed, 16 Dec 2026 16:05:18 +0800</pubDate>
-<description>&lt;p&gt;英伟达联合 Kumo-Labs 及斯坦福 InfoLab 发布并开源了表格语言预测模型（TLP）Kumo，首次将表格作为独立输入模态，让大语言模型无需将表格转为文本即可直接进行预测。官方示例中，7.1 万行表格若转成文本需超过 2100 万词元，远超常规上下文窗口，而 Kumo 通过小型投影器将表格压缩为少量词元，使提示词长度不随行数增长，轻松完成预测任务。
-
-技术细节上，Kumo 由 Kumo Tabular 读取表格数据、Nemotron 3 Nano 负责推理，中间用投影器压缩表格信息。评测显示，少样本分类任务中，Kumo 较单独表格模型最高提升 22%，最大上下文下推理速度比语言模型快 15 倍。模型仅用合成数据预训练，采用 OpenMDW-1.1 许可可免费商用，但目前仅支持最多 10 个类别的分类任务。
-
-这一发布标志着表格数据建模进入新范式，开发者无需针对每个数据集单独训练模型，也无需将表格转为文本，大幅降低了表格预测的门槛和成本。开源商用许可有望推动表格智能在金融、电商、科研等领域的快速落地，但分类类别限制也表明其尚处早期阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hugging Face Blog&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
