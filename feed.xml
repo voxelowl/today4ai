@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 17 Dec 2026 03:15:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 17 Dec 2026 03:19:40 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>iOS Camera Permission Bypass Lets Apps Capture Frames After Deny</title><link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link><guid isPermaLink="true">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
+<pubDate>Thu, 17 Dec 2026 03:19:40 +0800</pubDate>
+<description>&lt;p&gt;A researcher disclosed CVE-2026-86990, a camera permission bypass in iOS: a sandboxed PoC app reuses a camera source token created for Apple&amp;#x27;s Measure app and keeps receiving live frames while its own camera permission stays denied. The root cause is that the camera daemon resolves sourceToken across all apps&amp;#x27; sources without verifying the sender owns the source.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;iOS 相机权限绕过漏洞曝光 点拒绝仍可获取画面&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 iOS 相机权限模型的实际绕过与可复现 PoC，对移动端安全与隐私工程有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">Hacker News AI</source>
+<category>iOS 安全</category>
+<category>权限绕过</category>
+<category>漏洞披露</category>
+</item>
 <item><title>MIT Researcher Uses Claude Code to Formalize 62 Unpublished Theorems</title><link>https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html</link><guid isPermaLink="true">https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html</guid>
 <pubDate>Thu, 17 Dec 2026 03:15:05 +0800</pubDate>
 <description>&lt;p&gt;Andrew Sutherland of MIT identified 62 theorems implicit in the Alpöge–Anon–Claude source beyond the 41 published statements, and rebuilt 60 of them on Mathlib as standalone statements, unproved challenges and bridge files, with all checks now complete. The effort shows a workable path for Claude Code-assisted large-scale formal math verification and highlights the coverage gap between published claims and formalized artifacts.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MIT 学者用 Claude Code 补全 62 条未公开数学定理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 Claude Code 驱动的大规模 Lean 形式化补全实践，对 AI for Math 与形式化验证读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
@@ -12,9 +20,9 @@
 <category>AI for Math</category>
 <category>Claude Code</category>
 </item>
-<item><title>AI 安全公司 Cyera 融资 10 亿美元</title><link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</guid>
+<item><title>Cyera Raises $1B to Secure Agentic Enterprise AI</title><link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</guid>
 <pubDate>Thu, 17 Dec 2026 03:13:34 +0800</pubDate>
-<description>&lt;p&gt;专注智能体安全的企业 Cyera 宣布完成 10 亿美元融资，估值从今年 6 月的 120 亿美元跃升至 200 亿美元。本轮由 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投，资金将用于其 Omni 平台的全球市场推广与国际扩张。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单笔 10 亿美元融资与估值翻倍，是智能体安全赛道的重要产业信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Cyera, a cybersecurity startup focused on securing AI agent behavior, has raised $1 billion, lifting its valuation from $12 billion in June to $20 billion. The round was led by Cyberstarts with participation from Goldman Sachs, Accel, Sequoia and Blackstone, and will fund global go-to-market expansion for its Omni enterprise platform.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 安全公司 Cyera 融资 10 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;单笔 10 亿美元融资与估值翻倍，是智能体安全赛道的重要产业信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/">TechCrunch AI</source>
 <category>智能体安全</category>
 <category>融资</category>
@@ -56,9 +64,9 @@
 <category>Redis</category>
 <category>开源安全</category>
 </item>
-<item><title>Meta 智能眼镜上线 Muse 语音助手 Beta</title><link>https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</guid>
+<item><title>Meta Rolls Out Muse Voice Assistant Beta on Smart Glasses</title><link>https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</guid>
 <pubDate>Thu, 17 Dec 2026 02:30:00 +0800</pubDate>
-<description>&lt;p&gt;Meta 在美国以 Beta 形式向 Ray-Ban 与 Oakley 智能眼镜推送 Muse 助手，用户可通过唤醒词激活并跨设备延续任务。当前版本仅开放有限场景，Live AI、自动拍摄与导航等功能暂不支持，用户需在 Muse 与 Meta AI 之间二选一。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将独立语音助手 Muse 落地智能眼镜，是 AI 硬件交互入口的重要产品动作。&lt;/p&gt;&lt;p&gt;The Verge AI · product_launch · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Meta is rolling out its Muse assistant as a US beta on Ray-Ban and Oakley smart glasses, letting users wake the glasses by name and carry tasks across devices. The beta covers a limited set of experiences, with Live AI, autocapture and navigation not yet supported, and users must choose between Muse and Meta AI.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 智能眼镜上线 Muse 语音助手 Beta&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将独立语音助手 Muse 落地智能眼镜，是 AI 硬件交互入口的重要产品动作。&lt;/p&gt;&lt;p&gt;The Verge AI · product_launch · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse">The Verge AI</source>
 <category>智能眼镜</category>
 <category>Meta</category>
@@ -134,6 +142,14 @@
 <category>Anthropic</category>
 <category>产业影响</category>
 </item>
+<item><title>Google Gen AI Python SDK 发布 v3.11.0 默认 API 升至 v1</title><link>https://github.com/googleapis/python-genai/releases/tag/v3.11.0</link><guid isPermaLink="true">https://github.com/googleapis/python-genai/releases/tag/v3.11.0</guid>
+<pubDate>Thu, 17 Dec 2026 01:09:23 +0800</pubDate>
+<description>&lt;p&gt;Google Gen AI Python SDK 发布 v3.11.0，将 Gemini Developer API 的默认版本从 v1beta 升级为 v1，Gemini 平台客户端仍默认 v1beta1。新版推荐新代码使用 Interactions API 统一处理文本、流式、多轮状态、工具调用与多模态输入输出，旧版 generate_content 接口继续兼容。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;SDK 默认 API 版本升级与接口推荐变更，对使用 Gemini 的 Python 开发者有直接影响。&lt;/p&gt;&lt;p&gt;Google Gen AI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://github.com/googleapis/python-genai/releases/tag/v3.11.0">Google Gen AI Python SDK 发布</source>
+<category>开发者工具</category>
+<category>Google</category>
+<category>SDK</category>
+</item>
 <item><title>DeepSeek V4.1 Flash Ties Sonnet 5.5 on Coding Benchmark</title><link>https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</link><guid isPermaLink="true">https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</guid>
 <pubDate>Thu, 17 Dec 2026 00:53:55 +0800</pubDate>
 <description>&lt;p&gt;On Requesty&amp;#x27;s 129-task coding benchmark built from real changes to its own Go backend, DeepSeek V4.1 Flash 1214 solved 113 tasks (87.6%), tying Claude Sonnet 5.5 and GPT-6 Astra for 4th of 36 models at just $0.13 per solved task, 7.7x to 30x cheaper than the models ranked above it. It gained about 15 points over the prior 1017 build, with almost all improvement on the hardest tasks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek V4.1 Flash 编程基准追平 Sonnet 5.5&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;第三方实测给出新模型与头部闭源模型的同台对比及单任务成本，对模型选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
@@ -204,9 +220,9 @@
 <category>Google</category>
 <category>AI 攻防</category>
 </item>
-<item><title>Anthropic and Arm Advance Model Hardware Standard for AI Agents</title><link>https://www.anthropic.com/news/model-hardware-standard-arm</link><guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+<item><title>Anthropic 联合 Arm 推进模型硬件标准 MHS</title><link>https://www.anthropic.com/news/model-hardware-standard-arm</link><guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:13 +0800</pubDate>
-<description>&lt;p&gt;Anthropic is expanding its Model Hardware Standard (MHS) with Arm and HHMI Janelia so AI agents can safely operate physical devices such as sensors and robots through a single interface with per-device safety limits. Arm co-developed the standard&amp;#x27;s networking features and is driving adoption among hardware and cloud partners, with the trio planning to open source MHS after the research preview.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 联合 Arm 推进模型硬件标准 MHS&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从软件走向物理设备的关键标准进展，且明确开源路线，值得关注 agent 落地基础设施的读者留意。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 与 Arm、HHMI Janelia 合作扩展模型硬件标准（MHS），让 AI 智能体通过统一接口安全操控传感器、机器人等物理设备，并为每台设备设定安全边界。Arm 作为核心共同开发者贡献了网络能力，正推动硬件与云合作伙伴采用该标准；三方计划在研究预览结束后将 MHS 开源。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从软件走向物理设备的关键标准进展，且明确开源路线，值得关注 agent 落地基础设施的读者留意。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.anthropic.com/news/model-hardware-standard-arm">Hacker News AI</source>
 <category>智能体</category>
 <category>硬件标准</category>
@@ -214,9 +230,9 @@
 <category>Arm</category>
 <category>开源</category>
 </item>
-<item><title>NVIDIA Jetson Showcases Four Open Model Edge Projects</title><link>https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/</guid>
+<item><title>NVIDIA Jetson 上四类开源模型实战项目</title><link>https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;NVIDIA published a developer blog outlining four projects built on open models running on its Jetson edge platform, spanning visual understanding, conversational robotics, robot learning and video event analysis. It offers model-selection guidance by application need plus setup guides for each project, positioning the post as a hands-on starting point for developers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NVIDIA Jetson 上四类开源模型实战项目&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供 Jetson 边缘端开源模型落地的具体项目路径与选型建议，对做具身智能与边缘视觉的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;NVIDIA 发布技术博客，介绍在 Jetson 边缘计算平台上基于开源模型构建四类项目的路径，覆盖视觉理解、对话式机器人、机器人学习与视频事件分析。文章按应用需求给出模型选型建议，并附各项目搭建指南，属于面向开发者的实操入门内容。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供 Jetson 边缘端开源模型落地的具体项目路径与选型建议，对做具身智能与边缘视觉的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/">NVIDIA Nemotron 技术博客</source>
 <category>边缘计算</category>
 <category>开源模型</category>
@@ -239,24 +255,6 @@
 <category>融资</category>
 <category>金融科技</category>
 <category>AI 应用</category>
-</item>
-<item><title>Adobe 为 Photoshop 和 Lightroom 增加生成式 AI 关闭开关</title><link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link><guid isPermaLink="true">https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
-<pubDate>Wed, 16 Dec 2026 23:45:27 +0800</pubDate>
-<description>&lt;p&gt;Adobe 在 Creative Cloud 设置中新增“启用生成式 AI 功能”开关，用户可一键关闭 Photoshop 与 Lightroom 的全部生成式 AI 能力，回应创意工作者对控制权与透明度的诉求。该设置将逐步扩展至 Illustrator、InDesign 及 Premiere 等应用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流创意软件首次提供全局关闭生成式 AI 的官方开关，反映内容真实性争议下的产品策略转向。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai">The Verge AI</source>
-<category>生成式 AI</category>
-<category>Adobe</category>
-<category>创意工具</category>
-<category>内容真实性</category>
-</item>
-<item><title>OpenAI 上市前寻求扩大信贷额度遭部分银行抵制</title><link>https://www.ithome.com/1/043/180.htm</link><guid isPermaLink="true">https://www.ithome.com/1/043/180.htm</guid>
-<pubDate>Wed, 16 Dec 2026 23:32:48 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 在 IPO 前接洽多家银行，希望扩大约 52 亿美元的循环信贷额度，但部分银行因担忧其盈利与现金流而拒绝增加风险敞口。此事叠加 OpenAI 预计 2026 年现金消耗升至 450 亿美元，反映资本市场对 AI 巨头债务可持续性的谨慎情绪。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 公司融资与信贷动向直接反映资本市场对 AI 商业模式的信心变化，值得产业读者关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/043/180.htm">IT之家 · 智能时代</source>
-<category>OpenAI</category>
-<category>融资</category>
-<category>IPO</category>
-<category>AI 产业</category>
 </item>
 </channel>
 </rss>

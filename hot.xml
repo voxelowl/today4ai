@@ -63,14 +63,6 @@ MHS 的核心在于提供单一接口控制多类设备，同时确保安全限�
 
 此次发布标志着大模型从内容生成向实时决策的范式延伸，超低延迟与零输出成本有望推动推荐系统、广告竞价、智能客服等场景的自动化升级，并进一步加剧与 OpenAI、Anthropic 在决策智能体领域的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Google DeepMind, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
-<pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式推出 Skydive，将其定位为桌面版 ChatGPT 的全新交互界面，用户可通过语音或文字指令直接操控电脑完成点击、输入、文件编辑与浏览器操作等数字任务。官方宣称其速度达到现有 Voice 功能的 17 倍，远超此前 computer use 能力 10 倍以上，标志着桌面智能体从技术演示迈向可交互的实用工具。
-
-综合多方信源，Skydive 的核心突破在于将 AI 电脑操作与语音交互以极低延迟融合。与依赖截图解析的传统方案不同，Skydive 采用更直接的操控机制，并基于实时视频流理解屏幕内容，把视觉感知与操作执行整合进同一智能体闭环。低延迟依赖 Astra 模型、网络与客户端的全链路协同，任一环节变慢都会拖累整体；配套安全系统需与高速操作同步运转，是功能可用的关键前提。用户可实时观看并随时干预点击、输入和导航过程，Skydive 还支持在屏幕上叠加图形标注。目前该功能通过 macOS 版 ChatGPT 桌面应用提供，面向所有 Pro 用户（欧洲经济区、瑞士和英国除外）及企业高级用户开放。
-
-Skydive 的发布对智能体落地与交互范式具有节点意义。它首次将高速语音操控与实时视觉理解结合，使 ChatGPT 从对话助手进一步演进为可执行任务的计算机使用代理，为开发者与专业用户提供了更自然的桌面自动化入口，也预示着人机交互正从键盘鼠标向语音与视觉融合的方向加速迁移。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, The Decoder, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>苹果 85 亿美元采购美光本土产内存</title><link>https://todayforai.com/en/story/story-736cce9c-71c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-736cce9c-71c</guid>
 <pubDate>Wed, 16 Dec 2026 22:29:14 +0800</pubDate>
 <description>&lt;p&gt;苹果与美光签署约 85 亿美元的直接采购协议，将在美光弗吉尼亚州马纳萨斯工厂为苹果自研 5G 基带生产基于 1α 工艺的 LPDDR5X 内存。这是美国首次本土量产 LPDDR5X，标志着苹果供应链本土化迈出关键一步。
@@ -78,6 +70,14 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 美光将追加逾 10 亿美元扩产，使其弗吉尼亚州累计投资超过 35 亿美元。量产预计 2028 年启动并延续至 2030 年之后。该协议覆盖美光弗吉尼亚工厂的内存供货，采用美光 1α 工艺，为苹果自研 5G 基带提供关键存储组件。
 
 此举对存储芯片赛道和产业格局具有实质影响。一方面，它强化了美国本土半导体制造能力，减少对亚洲供应链的依赖；另一方面，苹果通过锁定美光产能，确保自研 5G 基带的稳定供应，同时推动美光在先进存储技术上的投资。长期来看，这可能带动更多科技巨头将关键组件采购转向本土制造，重塑全球存储芯片供应链格局。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 提出动态怪异机器编程 推理模型实现漏洞利用突破</title><link>https://todayforai.com/en/story/story-949f1c69-ae7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-949f1c69-ae7</guid>
+<pubDate>Wed, 16 Dec 2026 21:05:07 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 公开了一种名为“动态怪异机器编程”的新型漏洞利用技术，该技术让推理模型能够根据实时泄露的堆内存内容动态调整攻击载荷与利用手法，从而突破传统静态利用的局限。在针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用方式稳定失败的条件下，实现了每次试验均达成代码执行，成功率高达 100%。
+
+该技术的核心在于模型能够实时解析堆内存泄露信息，并动态生成适应性的利用链，而非依赖预先编写的固定载荷。OpenAI 官方博客与 Hacker News 的报道均确认了这一结果，并指出传统利用方式在该漏洞上持续失败，而 GPT-6 Cyber 则全部成功。这标志着推理模型在漏洞利用自动化方面迈出了关键一步，能够处理此前被认为“难以利用”的漏洞。
+
+这一突破对网络安全生态具有深远影响。防守方需要重新评估漏洞可利用性评级标准，并调整修复优先级，因为部分曾被判定为难以利用的漏洞可能已具备可靠利用条件。同时，该技术也引发了关于 AI 双用途风险的讨论，可能推动漏洞修复策略和防御技术的革新。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
