@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 13:10:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 16:05:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
 <pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
@@ -71,13 +71,13 @@ Gemini Agent 以独立标签页形式驻留，通过单一对话线程跨会话�
 
 此举被视为谷歌在智能体赛道对标 Meta Muse 与 OpenAI 的追赶动作，也是 Spark 收缩为 Tasks 之后的第二次尝试。尽管功能强大，但谷歌智能体产品线功能重叠严重，用户认知成本上升。官方称聊天与任务入口最终将合并，预示着谷歌正加速整合其 AI 助手生态，推动智能体从被动响应向主动服务演进。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, Ars Technica AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>DeepSeek 发布 V4.1 Flash 强化长程智能体能力</title><link>https://todayforai.com/en/story/story-df7c7a1c-7d0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df7c7a1c-7d0</guid>
-<pubDate>Tue, 15 Dec 2026 00:07:19 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 正式发布 V4.1-Flash-1214 模型，在保持 API 价格不变的前提下，重点强化了智能体自主操作电脑执行长程复杂任务的能力，并首次引入并行工具调用机制，显著压缩端到端任务耗时。新模型权重已在 Hugging Face 与 ModelScope 开放下载，网页端、App 与 API 同步切换。
+<item><title>英伟达开源 Kumo 表格模型 7.1 万行免转文本</title><link>https://todayforai.com/en/story/story-d61ab4f8-952</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d61ab4f8-952</guid>
+<pubDate>Wed, 16 Dec 2026 16:05:18 +0800</pubDate>
+<description>&lt;p&gt;英伟达联合 Kumo-Labs 及斯坦福 InfoLab 发布并开源了表格语言预测模型（TLP）Kumo，首次将表格作为独立输入模态，让大语言模型无需将表格转为文本即可直接进行预测。官方示例中，7.1 万行表格若转成文本需超过 2100 万词元，远超常规上下文窗口，而 Kumo 通过小型投影器将表格压缩为少量词元，使提示词长度不随行数增长，轻松完成预测任务。
 
-据多个信源交叉验证，V4.1 Flash 是首个基于自研 Causal Encoder-Decoder（CED）架构的稀疏混合专家模型，从 552B 参数主干中按输入 8B、输出 16B 非对称激活，原生支持图像理解。其 KV 缓存压缩技术将缓存内存降至上一代 Flash 约四分之一，官方称性能与速度均超过 V4 Pro。模型在 Terminal Bench、OSWorld 等基准上取得提升，并支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架调用，CUA 能力适配多种 Computer Use 后端。
+技术细节上，Kumo 由 Kumo Tabular 读取表格数据、Nemotron 3 Nano 负责推理，中间用投影器压缩表格信息。评测显示，少样本分类任务中，Kumo 较单独表格模型最高提升 22%，最大上下文下推理速度比语言模型快 15 倍。模型仅用合成数据预训练，采用 OpenMDW-1.1 许可可免费商用，但目前仅支持最多 10 个类别的分类任务。
 
-此次更新标志着 DeepSeek 在智能体赛道上的持续加码，通过架构创新与工程优化，在成本可控的前提下大幅提升模型的长程任务执行效率。对开发者而言，无需更改 API 调用方式即可获得更强的 Agent 能力，有望推动 AI 智能体在自动化办公、软件开发等场景的落地。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, IT之家 · 智能时代, DeepSeek API 发布公告, 机器之心 (微信公众号)&lt;/p&gt;</description>
+这一发布标志着表格数据建模进入新范式，开发者无需针对每个数据集单独训练模型，也无需将表格转为文本，大幅降低了表格预测的门槛和成本。开源商用许可有望推动表格智能在金融、电商、科研等领域的快速落地，但分类类别限制也表明其尚处早期阶段。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hugging Face Blog&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

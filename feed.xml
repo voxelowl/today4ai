@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 15:47:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 16:05:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Nvidia Open-Sources Kumo Tabular Model for 71K-Row Tables</title><link>https://www.ithome.com/1/042/845.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/845.htm</guid>
+<pubDate>Wed, 16 Dec 2026 16:05:18 +0800</pubDate>
+<description>&lt;p&gt;Nvidia released and open-sourced Kumo-Labs Tabular Language Prediction (TLP), which treats tables as a distinct input modality: Kumo Tabular reads the data, Nemotron 3 Nano handles reasoning, and a small projector compresses table information into a few tokens so prompt length stays fixed regardless of row count. In an official example, a 71,000-row table would exceed 21 million tokens as text, far beyond standard context windows, yet TLP still completes prediction; few-shot classification improves up to 22% over a table-only model and inference is 15x faster than a language model at maximum context. Pretrained only on synthetic data under the OpenMDW-1.1 license for free commercial use, it currently supports classification with up to 10 categories.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达开源 Kumo 表格模型 7.1 万行免转文本&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达把表格作为独立模态接入大模型推理，7.1 万行免转文本且开源可商用，为表格类数据分析提供了新范式。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/042/845.htm">IT之家 · 智能时代</source>
+<category>英伟达</category>
+<category>表格理解</category>
+<category>开源模型</category>
+<category>多模态</category>
+</item>
+<item><title>ByteDance&#x27;s Volcano Engine Releases Seedance 2.6, Teases 3.0 for Next Spring Festival</title><link>https://www.ithome.com/1/042/844.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/844.htm</guid>
+<pubDate>Wed, 16 Dec 2026 16:04:45 +0800</pubDate>
+<description>&lt;p&gt;ByteDance&amp;#x27;s Volcano Engine officially launched its Seedance 2.6 video generation model at its Force conference, upgrading multimodal tasks, base stability, professional video quality and creative output. President Tan Dai said Seedance 3.0 is expected around next Spring Festival and will bring very significant model changes.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;火山引擎发布 Seedance 2.6 预告 3.0 明年春节推出&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;字节视频生成模型完成一次实质迭代，并给出下一代大版本的时间表，对关注多模态生成的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/042/844.htm">IT之家 · 智能时代</source>
+<category>视频生成</category>
+<category>多模态</category>
+<category>火山引擎</category>
+<category>Seedance</category>
+</item>
 <item><title>XPeng Opens Hong Kong R&amp;D Center to Target Robotics and General Intelligence</title><link>https://www.ithome.com/1/042/826.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/826.htm</guid>
 <pubDate>Wed, 16 Dec 2026 15:47:41 +0800</pubDate>
 <description>&lt;p&gt;XPeng Group announced a new R&amp;amp;D center in Hong Kong, positioned as its largest international R&amp;amp;D hub and linked with Shenzhen and Guangzhou, focused on frontier basic research and advanced algorithms in robotics and general intelligence. The move extends CEO He Xiaopeng&amp;#x27;s physical-AI thesis, with the company&amp;#x27;s physical-AI R&amp;amp;D spending expected to rise to 7 billion yuan this year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;小鹏在港设立研发中心 主攻机器人与通用智能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部车企将国际研发枢纽落在香港并明确押注机器人与通用智能，是观察物理 AI 路线与团队布局的实质产业动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
@@ -65,9 +83,9 @@
 <category>募资理财</category>
 <category>人形机器人</category>
 </item>
-<item><title>OpenAI Python SDK 发布 v3.71.0 支持 X.509 工作负载身份</title><link>https://github.com/openai/openai-python/releases/tag/v3.71.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.71.0</guid>
+<item><title>OpenAI Python SDK v3.71.0 Adds X.509 Workload Identity Auth</title><link>https://github.com/openai/openai-python/releases/tag/v3.71.0</link><guid isPermaLink="true">https://github.com/openai/openai-python/releases/tag/v3.71.0</guid>
 <pubDate>Wed, 16 Dec 2026 14:52:09 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 官方 Python 库发布 v3.71.0，新增基于应用自有 OPENAI_AUTH_MODE 环境变量的 X.509 工作负载身份认证，可在 API Key 与 X.509 之间切换。该能力目前仅覆盖 HTTP API，Realtime 与 WebSockets 暂不支持。整体属于常规 SDK 迭代，对使用企业级身份体系接入 OpenAI 的团队有直接价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 新增企业级 X.509 身份认证，对生产环境接入方式有实际影响，但属常规版本更新。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI released Python SDK v3.71.0, adding X.509 workload identity authentication selected via the application-owned OPENAI_AUTH_MODE environment variable alongside API keys. The capability currently covers HTTP APIs only, excluding Realtime and WebSockets. It is a routine SDK iteration with practical value for teams integrating OpenAI through enterprise identity systems.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI Python SDK 发布 v3.71.0 支持 X.509 工作负载身份&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方 SDK 新增企业级 X.509 身份认证，对生产环境接入方式有实际影响，但属常规版本更新。&lt;/p&gt;&lt;p&gt;OpenAI Python SDK 发布 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://github.com/openai/openai-python/releases/tag/v3.71.0">OpenAI Python SDK 发布</source>
 <category>开发者工具</category>
 <category>OpenAI</category>
@@ -127,6 +145,15 @@
 <category>豆包</category>
 <category>多模态</category>
 </item>
+<item><title>LocalGPT Launches Mobile App for Self-Hosted LLM Servers</title><link>https://github.com/yazinsai/localgpt</link><guid isPermaLink="true">https://github.com/yazinsai/localgpt</guid>
+<pubDate>Wed, 16 Dec 2026 12:35:52 +0800</pubDate>
+<description>&lt;p&gt;LocalGPT is an iOS and Android client that delivers a ChatGPT-style chat experience while the model runs on the user&amp;#x27;s own computer. It works with OpenAI-compatible servers such as Ollama, llama.cpp, LM Studio and vLLM, pairing through a local gateway so conversations stay off third-party clouds.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LocalGPT 发布 手机直连本地大模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为自托管大模型提供移动端入口，降低本地推理的日常使用门槛。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/yazinsai/localgpt">Hacker News AI</source>
+<category>本地推理</category>
+<category>移动端</category>
+<category>开源项目</category>
+<category>自托管</category>
+</item>
 <item><title>OpenAI&#x27;s GPT-6.3 Astra Reconstructs Shredded Papers in 20 Minutes</title><link>https://www.ithome.com/1/042/665.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/665.htm</guid>
 <pubDate>Wed, 16 Dec 2026 12:01:56 +0800</pubDate>
 <description>&lt;p&gt;OpenAI&amp;#x27;s flagship GPT-6.3 Astra reconstructed four shredded tax and receipt documents from a coarse overhead photo in about 20 minutes, without prior knowledge of file count or contents. The tester suggests higher P-5 and P-6 shredders could also be defeated given high-quality scans, highlighting both a leap in visual reasoning and new data-security concerns.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GPT-6.3 Astra 实测 20 分钟复原碎纸文件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该实测展示了多模态大模型在碎片级视觉推理上的能力跃迁，并牵出敏感信息复原的安全与合规风险，值得持续跟踪 AI 的重度读者关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 68/100&lt;/p&gt;</description>
@@ -163,18 +190,18 @@
 <category>网络攻击</category>
 <category>FBI</category>
 </item>
-<item><title>ByteDance Reuses Old Chips for Video Generation as Token Share Hits 1.4%</title><link>https://www.ithome.com/1/042/620.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/620.htm</guid>
+<item><title>字节跳动复用旧芯片跑视频生成 推理 Token 仅占 1.4%</title><link>https://www.ithome.com/1/042/620.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/620.htm</guid>
 <pubDate>Wed, 16 Dec 2026 11:09:38 +0800</pubDate>
-<description>&lt;p&gt;Speaking at the 2026 Volcano Engine FORCE conference, ByteDance CEO Liang Rubo outlined how the company powers video generation: Seedance does not need high-bandwidth memory, so ByteDance repurposes chips retired from five-year-old search and recommendation workloads, interconnected at roughly $30 per chip. He also disclosed that video generation accounts for just 1.4% of ByteDance&amp;#x27;s total inference tokens, since videos are generated once and consumed many times, while nearly all high-performance compute goes to scaling large language models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;字节跳动复用旧芯片跑视频生成 推理 Token 仅占 1.4%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部厂商首次公开视频生成的算力复用路径与 Token 占比，为推理成本结构提供稀缺的一手数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;在 2026 火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波披露视频生成模型的算力策略：Seedance 不需要高带宽内存，公司把五年前为搜索、推荐业务设计的芯片淘汰后集成互联用于视频生成，单芯片成本仅 30 美元。他同时给出关键比例，视频生成在字节全部推理 Token 中仅占 1.4%，原因是视频一次生成、多次消费，无需重复生成，而高性能算力几乎全部投向大语言模型的规模扩展。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部厂商首次公开视频生成的算力复用路径与 Token 占比，为推理成本结构提供稀缺的一手数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 72/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/620.htm">IT之家 · 智能时代</source>
 <category>算力基础设施</category>
 <category>视频生成</category>
 <category>字节跳动</category>
 <category>推理成本</category>
 </item>
-<item><title>Baidu to Shut Down Wenxin AgentBuilder Platform on December 31</title><link>https://www.ithome.com/1/042/616.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/616.htm</guid>
+<item><title>百度文心智能体平台宣布 12 月 31 日停运</title><link>https://www.ithome.com/1/042/616.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/616.htm</guid>
 <pubDate>Wed, 16 Dec 2026 10:54:06 +0800</pubDate>
-<description>&lt;p&gt;Baidu&amp;#x27;s Wenxin AgentBuilder platform has issued a shutdown notice, ceasing operations at 00:00 on December 31, 2026, after which all user-created agents, plugins, workflows and knowledge bases will become unavailable, requiring backup and migration plus prompt withdrawal of earnings. The platform had already closed agent and workflow creation entry points on August 31 this year, making this the formal retirement of Baidu&amp;#x27;s agent-building product.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;百度文心智能体平台宣布 12 月 31 日停运&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部厂商智能体构建平台正式停运，是观察国内 Agent 平台竞争与产品淘汰的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;百度文心智能体平台 AgentBuilder 发布停服公告，将于 2026 年 12 月 31 日 0 点停止运营，届时用户创建的智能体、插件、工作流与知识库将全部无法使用，需提前备份迁移并尽快提现收益。该平台早在今年 8 月 31 日就已关闭智能体创建与工作流创建入口，此次停运标志着百度这一智能体构建产品的正式退场。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部厂商智能体构建平台正式停运，是观察国内 Agent 平台竞争与产品淘汰的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/616.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>百度</category>
@@ -243,33 +270,6 @@
 <category>SDK</category>
 <category>Agent</category>
 <category>多模态</category>
-</item>
-<item><title>OpenAI 工程师分享智能体开发五步法</title><link>https://www.ithome.com/1/042/569.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/569.htm</guid>
-<pubDate>Wed, 16 Dec 2026 09:45:03 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 工程师塔里克·希希帕尔（曾参与 Claude Code 开发）提出用智能体开发复杂项目的五步流程：先写详细需求说明书让模型提问澄清，再用 HTML 制作可交互原型，然后将背景信息交给智能体拆分任务逐项开发，按需调整，偏离过大则推倒重来。他明确反对只给一段提示词就让智能体一次性完成整个项目，认为即便模型能做到也常令人后悔。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线智能体开发者的可操作方法论，对使用 Codex 等智能体构建复杂项目的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/042/569.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>AI 编程</category>
-<category>OpenAI</category>
-<category>开发流程</category>
-</item>
-<item><title>ilogs 用小型语言模型实现无损压缩提速 26 倍</title><link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link><guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
-<pubDate>Wed, 16 Dec 2026 09:42:12 +0800</pubDate>
-<description>&lt;p&gt;Voyage AI 团队发布开源工具 ilogs，通过联合优化小型语言模型与压缩引擎，并引入模型剪枝与推测式解压技术，在智能体日志与维基百科数据上实现相比最优基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍的无损文本压缩。该工具已在 Linux 与 Mac 上验证，并内置无损性校验，面向日益膨胀的智能体日志存储与审计场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将语言模型压缩从昂贵实验推进到可实用部署，26 倍加速与开源实现对日志存储与审计场景有直接价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
-<source url="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">Hacker News AI</source>
-<category>无损压缩</category>
-<category>语言模型</category>
-<category>开源工具</category>
-<category>智能体日志</category>
-</item>
-<item><title>三星 UFS 5.0 存储速度翻倍 能效提升 40%</title><link>https://www.ithome.com/1/042/565.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/565.htm</guid>
-<pubDate>Wed, 16 Dec 2026 09:33:18 +0800</pubDate>
-<description>&lt;p&gt;三星公开 UFS 5.0 闪存规格，顺序读取最高 10.8 GB/s、写入 9.5 GB/s，较 UFS 4.1 翻倍，随机读取提升 3.4 倍，能效提升约 40%。该方案改用基于 M-PHY 6.0 与 UniPro 3.0 的 PAM4 架构，并配合 SLC 高速存储与自适应缓冲管理，针对端侧大模型权重反复读取的瓶颈优化。三星称已与芯片厂商联合验证，首批终端预计 2027 年初面世。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧 AI 推理受存储带宽制约，三星给出翻倍带宽与能效数据的具体规格，对关注终端算力与本地大模型部署的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/042/565.htm">IT之家 · IT业界</source>
-<category>存储</category>
-<category>端侧 AI</category>
-<category>三星</category>
-<category>芯片算力</category>
 </item>
 </channel>
 </rss>
