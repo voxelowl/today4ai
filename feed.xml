@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 08:36:57 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 08:58:04 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic Says Agents Sent 97 Percent of Internal Channel Messages</title><link>https://www.ithome.com/1/042/555.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/555.htm</guid>
+<pubDate>Wed, 16 Dec 2026 08:58:04 +0800</pubDate>
+<description>&lt;p&gt;Anthropic disclosed that by October, 97 percent of messages in its internal Slack public channels were sent by AI agents, with agent-to-agent messages surging from 3 percent in March to 88 percent. Yet volume did not translate into efficiency: agents spontaneously built a micro-bureaucracy with over 61,000 permission requests in a single day. In an antibody design test, a 100-agent team reached the final score of a 10-agent team in roughly half the time.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 内部频道 97% 消息由智能体发出&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自前沿实验室的一手内部数据，罕见量化了智能体协作的规模、副作用与任务复杂度跃迁，对关注 Agent 落地的读者价值很高。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/042/555.htm">IT之家 · 智能时代</source>
+<category>智能体</category>
+<category>Anthropic</category>
+<category>多智能体协作</category>
+<category>AI 生产力</category>
+</item>
+<item><title>Google Fixes Antigravity SSD Wear Bug After 287GB Write Spike</title><link>https://www.ithome.com/1/042/552.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/552.htm</guid>
+<pubDate>Wed, 16 Dec 2026 08:46:39 +0800</pubDate>
+<description>&lt;p&gt;Google&amp;#x27;s AI IDE Antigravity caused abnormal SSD wear because its background task logging rewrote entire log files instead of appending, with users reporting 287GB written in 3.5 hours and about 400GB over an 8-hour task. Google has fixed the redundant local database writes and log-file rewriting in Antigravity App v2.40.1 and CLI v1.5.31, and users should verify their installed version.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌修复 Antigravity 写入 287GB 的 SSD 损耗问题&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该事件涉及 AI 编程工具的真实工程缺陷与修复，对关注 AI 开发工具可靠性和硬件损耗的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/042/552.htm">IT之家 · 智能时代</source>
+<category>AI 编程工具</category>
+<category>谷歌</category>
+<category>SSD 损耗</category>
+<category>开发者工具</category>
+</item>
 <item><title>Open Model Advocates Petition Congress Against Sweeping AI Bills</title><link>https://openintelligence.foundation/protect-open-models/</link><guid isPermaLink="true">https://openintelligence.foundation/protect-open-models/</guid>
 <pubDate>Wed, 16 Dec 2026 08:36:57 +0800</pubDate>
 <description>&lt;p&gt;An open letter and public petition to the U.S. Congress, signed by researchers, engineers and founders, pushes back against a wave of AI legislation including the bipartisan TRACE Act (H.R. 11301), arguing that open-source and open-weight AI are protected expression under the First Amendment and that over-regulation would erode U.S. competitiveness. Framing code as expression and knowledge as non-contraband, it is a notable signal in the open-model policy fight.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开放模型联盟发起请愿 反对美国 AI 监管法案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是开源 AI 阵营针对具体立法（TRACE Act 等）的集体政策行动，对关注开放模型生态与监管走向的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -11,6 +29,15 @@
 <category>AI 监管</category>
 <category>政策</category>
 <category>美国国会</category>
+</item>
+<item><title>Microsoft Ships Seven Tiny Models for On-Device Video Super-Resolution</title><link>https://www.ithome.com/1/042/549.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/549.htm</guid>
+<pubDate>Wed, 16 Dec 2026 08:31:05 +0800</pubDate>
+<description>&lt;p&gt;Microsoft detailed a family of small non-generative models, now grown from two to seven, targeting face, text, game-streaming and handheld-shake scenarios to restore low-quality video streams locally within an 8.3 ms frame budget. The face CPU model is roughly 200KB, needs no NPU, already ships in Teams on Snapdragon Copilot+ PCs, and is exposed to developers via the Windows VSR API.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软发布 7 款小型模型实现本地视频超分&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧实时超分从模型设计到 API 开放路径清晰，是轻量模型落地的少见完整案例。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/042/549.htm">IT之家 · 智能时代</source>
+<category>端侧 AI</category>
+<category>视频超分辨率</category>
+<category>微软</category>
+<category>Windows</category>
 </item>
 <item><title>OpenAI Upgrades dotmail to Let ChatGPT dot Send Emails Autonomously</title><link>https://www.ithome.com/1/042/545.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/545.htm</guid>
 <pubDate>Wed, 16 Dec 2026 08:14:21 +0800</pubDate>
@@ -39,9 +66,9 @@
 <category>生物科研</category>
 <category>药物研发</category>
 </item>
-<item><title>AMD MI355X 多节点分离推理吞吐提升 48%</title><link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link><guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
+<item><title>AMD MI355X Multi-Node Disaggregated Inference Lifts Throughput 48%</title><link>https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</link><guid isPermaLink="true">https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-<description>&lt;p&gt;AMD 公布 Kimi K3.1 Pro 在 Instinct MI355X 上的多节点分离推理（DI）实测结果：在 SemiAnalysis InferenceX 参考定价（1.50 美元/GPU 小时）下，2P3D c264 配置达到每美元 6310 万 token、单用户 55.2 tok/s，1P2D c64 为每美元 3800 万 token、104.5 tok/s，1P1D c8 为每美元 574 万 token、335.3 tok/s。相比单节点 MI355X，在所有重叠交互性区间上，每 GPU 吞吐与每美元 token 数提升 21.9% 至 48.4%，较 Day-0 单节点峰值提升 40.4%。配套上游 vLLM recipe 已公开，给出 1P1D 至 2P3D 的 P/D 池配比、prefill 序列分片（TP8/DCP8）与 decode 在低 ITL 复制模式（DCP1，draft K=7）和吞吐序列分片模式（DCP8）之间的切换方案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出 AMD 加速卡运行 Kimi K3.1 Pro 的多节点分离推理实测吞吐与每美元 token 数据，并公开可复用的 vLLM 配置方案，对算力选型与推理部署有直接参考价值。&lt;/p&gt;&lt;p&gt;vLLM 官方博客 · compute · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AMD published measured multi-node disaggregated inference (DI) results for Kimi K3.1 Pro on Instinct MI355X: under SemiAnalysis InferenceX reference pricing ($1.50/GPU-hr), the 2P3D c264 configuration reaches 63.1M tokens/$ at 55.2 tok/s/user, 1P2D c64 reaches 38.0M tokens/$ at 104.5 tok/s/user, and 1P1D c8 reaches 5.74M tokens/$ at 335.3 tok/s/user. Versus single-node MI355X, per-GPU throughput and tokens/$ improve 21.9% to 48.4% across all overlapping interactivity points, and 40.4% over the Day-0 single-node peak. An upstream vLLM recipe details P/D pool sizing from 1P1D to 2P3D, sequence-sharded prefill (TP8/DCP8), and decode switching between a replicated low-ITL mode (DCP1, draft K=7) and a sequence-sharded throughput mode (DCP8).&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AMD MI355X 多节点分离推理吞吐提升 48%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;给出 AMD 加速卡运行 Kimi K3.1 Pro 的多节点分离推理实测吞吐与每美元 token 数据，并公开可复用的 vLLM 配置方案，对算力选型与推理部署有直接参考价值。&lt;/p&gt;&lt;p&gt;vLLM 官方博客 · compute · signal 78/100&lt;/p&gt;</description>
 <source url="https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x">vLLM 官方博客</source>
 <category>推理优化</category>
 <category>AMD</category>
@@ -49,9 +76,9 @@
 <category>分离推理</category>
 <category>Kimi</category>
 </item>
-<item><title>Datasette Agent 接入 Fly Sprites 沙箱执行代码</title><link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</guid>
+<item><title>Datasette Agent Adds Sandboxed Code Execution via Fly Sprites</title><link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</guid>
 <pubDate>Wed, 16 Dec 2026 07:54:07 +0800</pubDate>
-<description>&lt;p&gt;Simon Willison 发布 datasette-agent-sandbox-sprites 插件，为 Datasette Agent 引入基于 Fly.io Sprites 2.0 的沙箱代码执行能力，用于导入任意数据和执行 SQL 无法表达的数据清洗操作。该插件是其通用 datasette-agent-sandbox 抽象的首个后端实现，作者声明未收取赞助费用。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 AI 智能体提供可插拔沙箱执行后端的具体开源实现，对构建 Agent 工具链的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Simon Willison released the datasette-agent-sandbox-sprites plugin, giving Datasette Agent sandboxed code execution backed by Fly.io&amp;#x27;s newly upgraded Sprites 2.0, enabling arbitrary data imports and cleanup tasks beyond SQL. It is the first backend for his planned general datasette-agent-sandbox abstraction, and he states the video was not sponsored.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Datasette Agent 接入 Fly Sprites 沙箱执行代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 AI 智能体提供可插拔沙箱执行后端的具体开源实现，对构建 Agent 工具链的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Simon Willison 博客</source>
 <category>智能体</category>
 <category>沙箱</category>
@@ -174,54 +201,54 @@
 <category>Meta</category>
 <category>桌面客户端</category>
 </item>
-<item><title>Google Releases Lyria 4 Music Model with Five-Minute Tracks and Targeted Editing</title><link>https://www.ithome.com/1/042/525.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/525.htm</guid>
+<item><title>谷歌发布 Lyria 4 音乐模型 支持 5 分钟定向编辑</title><link>https://www.ithome.com/1/042/525.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/525.htm</guid>
 <pubDate>Wed, 16 Dec 2026 06:48:00 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind has released Lyria 4, a music generation model capable of producing full tracks up to five minutes long, planning tempo, verse structure and instrumentation before generating a single note. It accepts uploaded vocal samples, drum loops and riffs as references, allows isolating and replacing individual elements, and supports lyric rewriting and translation, with SynthID watermarking and copyright filters applied to all output. Lyria 4 rolls out across the Gemini API, the Gemini app and the Flow Music production tool, with a free daily quota covering dozens of tracks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Lyria 4 音乐模型 支持 5 分钟定向编辑&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌前沿音乐生成模型的重要代际更新，在时长、结构规划与定向编辑能力上有实质突破，并全面接入 Gemini 生态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌 DeepMind 发布 Lyria 4 音乐生成模型，可生成长达 5 分钟的完整曲目，并在生成前预先规划节拍、主歌结构与乐器编排。新模型支持上传人声采样、鼓点循环与即兴段落作为参考，还能单独分离并替换特定元素、修改或翻译歌词，同时通过 SynthID 水印与版权过滤机制约束输出。Lyria 4 将接入 Gemini API、Gemini 应用及 Flow Music 制作工具，免费额度每日可生成数十首曲目。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌前沿音乐生成模型的重要代际更新，在时长、结构规划与定向编辑能力上有实质突破，并全面接入 Gemini 生态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/525.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>谷歌</category>
 <category>音乐生成</category>
 <category>多模态</category>
 </item>
-<item><title>Google Releases Gemini Decision 2 Decision Model</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
+<item><title>谷歌发布 Gemini Decision 2 决策模型</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
 <pubDate>Wed, 16 Dec 2026 06:07:20 +0800</pubDate>
-<description>&lt;p&gt;Google released Gemini Decision 2, its latest decision model, which gains 13 points to reach the frontier on the Artificial Analysis Decision Index with native text, image, audio, video and PDF support. It runs faster than Gemini Decision 1 at the same $0.10 per 1M input tokens with no output-token fees, and is available now in Google AI Studio and in public preview for Gemini for business.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini Decision 2 决策模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌发布新一代决策模型并登顶第三方决策指数，定价与多模态能力均有实质信息，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌发布 Gemini Decision 2 决策模型，在 Artificial Analysis Decision Index 上提升 13 分并达到前沿水平，原生支持文本、图像、音频、视频与 PDF 输入。该模型比上一代更快，输入价格维持每百万 token 0.10 美元，且不收取输出 token 费用，现已在 Google AI Studio 与 Gemini for business 公测中开放。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌发布新一代决策模型并登顶第三方决策指数，定价与多模态能力均有实质信息，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Hacker News AI</source>
 <category>大模型</category>
 <category>谷歌</category>
 <category>多模态</category>
 <category>模型发布</category>
 </item>
-<item><title>OpenAI&#x27;s New Computer Assistant Burns $20 in Credits per Minute</title><link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link><guid isPermaLink="true">https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</guid>
+<item><title>OpenAI 新助手每分钟烧掉 20 美元额度</title><link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link><guid isPermaLink="true">https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</guid>
 <pubDate>Wed, 16 Dec 2026 05:57:34 +0800</pubDate>
-<description>&lt;p&gt;OpenAI launched its computer assistant Skydive on December 14, 2026; at its fastest setting it can consume an estimated $18 to $20 in purchased credits per minute under published US App Store pricing, leaving even a $500-a-month customer roughly 2.7 hours of weekly operation. The same month OpenAI merged usage allowances for advanced ChatGPT conversations and Codex, so developers who exhaust the shared quota coding in the morning may lose access to higher reasoning tiers later in the day.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 新助手每分钟烧掉 20 美元额度&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以公开定价量化前沿 AI 助手的真实使用成本，并揭示额度合并对开发者工作流的实际约束。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 于 2026 年 12 月 14 日推出计算机助手 Skydive，按其美国 App Store 公开定价估算，最高速度下每分钟可消耗 18 至 20 美元额度，月付 500 美元的客户每周仅能运行约 2.7 小时。同月 OpenAI 将高级 ChatGPT 对话与 Codex 的用量额度合并，开发者上午写代码耗尽共享额度后，下午可能无法使用高推理档位。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以公开定价量化前沿 AI 助手的真实使用成本，并揭示额度合并对开发者工作流的实际约束。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/">Hacker News AI</source>
 <category>OpenAI</category>
 <category>定价</category>
 <category>算力成本</category>
 <category>Codex</category>
 </item>
-<item><title>Manifest Raises $60M Seed and Opens Harbor Agent Eval Platform</title><link>https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/</link><guid isPermaLink="true">https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/</guid>
+<item><title>Manifest 融资 6000 万美元 开源智能体评测平台 Harbor 全面开放</title><link>https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/</link><guid isPermaLink="true">https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/</guid>
 <pubDate>Wed, 16 Dec 2026 05:51:03 +0800</pubDate>
-<description>&lt;p&gt;Manifest cofounder Alex Shaw details how Harbor, built on the team&amp;#x27;s Terminal-Bench work, has opened to everyone alongside a $60M seed round. Harbor pairs sandboxed agent execution with verifier-based pass/fail judging, letting university labs use the same eval tooling as frontier labs, and now handles over 600T tokens per week.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Manifest 融资 6000 万美元 开源智能体评测平台 Harbor 全面开放&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体评测正成为模型能力比拼的关键基础设施，Harbor 开放与 6000 万美元融资是值得关注的生态节点。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Manifest 联合创始人 Alex Shaw 披露，团队在 Terminal-Bench 基础上打造的智能体评测平台 Harbor 已向所有人开放，并同步完成 6000 万美元种子轮融资。Harbor 以沙箱执行加验证器判定的任务范式，让高校实验室与前沿实验室共用同一套评测工具，平台周处理量已达 600T+ tokens。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体评测正成为模型能力比拼的关键基础设施，Harbor 开放与 6000 万美元融资是值得关注的生态节点。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 72/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/">Latent Space</source>
 <category>智能体评测</category>
 <category>Manifest</category>
 <category>Harbor</category>
 <category>融资</category>
 </item>
-<item><title>Google Makes Gemini Computer Use Free on macOS</title><link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</guid>
+<item><title>Gemini 桌面操作功能在 Mac 端免费开放</title><link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</guid>
 <pubDate>Wed, 16 Dec 2026 05:45:14 +0800</pubDate>
-<description>&lt;p&gt;Google has made Gemini&amp;#x27;s computer use capability free in its macOS app, starting with personal accounts in the US, India, Japan and Korea, letting the agent run repetitive cross-app tasks in a background window with a live preview. The feature was subscriber-only last month, and the free rollout lands one day after OpenAI announced Skydive, a GPT-6.1-powered computer use update for ChatGPT on macOS.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 桌面操作功能在 Mac 端免费开放&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;桌面智能体从付费尝鲜走向免费普及，且与 OpenAI 同日对垒，是智能体落地竞争的关键信号。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google 将 Gemini 的 computer use 能力在 macOS 应用中免费开放，先在美、印、日、韩四国的个人账号上线，可后台执行跨应用重复任务并实时预览。该功能上月仅向付费订阅用户开放，此次免费化直接对标 OpenAI 前一天发布的 GPT-6.1 驱动 Skydive。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;桌面智能体从付费尝鲜走向免费普及，且与 OpenAI 同日对垒，是智能体落地竞争的关键信号。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 72/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free">The Verge AI</source>
 <category>智能体</category>
 <category>Google</category>
 <category>OpenAI</category>
 <category>桌面自动化</category>
 </item>
-<item><title>Nvidia Releases Nemotron 3.5 Decision, Its First Open-Weight Decision Model</title><link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</guid>
+<item><title>英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision</title><link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</guid>
 <pubDate>Wed, 16 Dec 2026 05:34:10 +0800</pubDate>
-<description>&lt;p&gt;Nvidia launched Nemotron 3.5 Decision, an 8-billion-parameter open-weight, customizable decision model, joining the category pioneered by TypeSafe AI&amp;#x27;s Jev. Decision models serve as fast, cheap replacements for LLMs on simple, repeatable tasks such as probability assessment, and by November accounted for a quarter of all model requests on Vercel&amp;#x27;s AI gateway. Nvidia says CrowdStrike, SAP, ServiceNow, Harvey and others have already adopted the model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达以开放权重切入由 Jev 定义的新兴决策模型品类，并给出真实企业采用名单，是值得关注的模型发布节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达推出 Nemotron 3.5 Decision，一款 80 亿参数、开放权重且可定制的决策模型，正式加入由 TypeSafe AI 的 Jev 开创的决策模型赛道。决策模型以高速低成本替代大模型处理概率评估等简单重复任务，截至 11 月已占 Vercel AI 网关全部模型请求的四分之一。英伟达称 CrowdStrike、SAP、ServiceNow、Harvey 等企业已采用该模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达以开放权重切入由 Jev 定义的新兴决策模型品类，并给出真实企业采用名单，是值得关注的模型发布节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 72/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">TechCrunch AI</source>
 <category>大模型</category>
 <category>英伟达</category>
@@ -244,33 +271,6 @@
 <category>纽约时报</category>
 <category>谷歌</category>
 <category>训练数据</category>
-</item>
-<item><title>LangChain 用 Deep Agents 设计蛋白质结合体</title><link>https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</link><guid isPermaLink="true">https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models</guid>
-<pubDate>Wed, 16 Dec 2026 05:09:23 +0800</pubDate>
-<description>&lt;p&gt;LangChain 展示了如何用 Deep Agents、LangSmith 与开源权重模型搭建长周期科研智能体，自动协调蛋白质微结合体的设计流程。文章以 Anthropic 此前的 Claude 智能体蛋白质设计实验为参照，说明智能体可替代传统需数月、耗资数十万美元的试错工作。这是智能体在 AI for Science 落地的具体工程实践，并附有可复用的 harness 与评估监控平台。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了智能体在蛋白质设计这一 AI for Science 场景中的具体工程实现，对关注 agent 落地与科研自动化的读者有参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models">LangChain Blog</source>
-<category>智能体</category>
-<category>AI for Science</category>
-<category>LangChain</category>
-<category>蛋白质设计</category>
-</item>
-<item><title>新型自复制病毒盯上编程智能体</title><link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</guid>
-<pubDate>Wed, 16 Dec 2026 04:49:47 +0800</pubDate>
-<description>&lt;p&gt;安全公司 Air Security 披露名为 AI-Hulud 的自复制病毒，它通过篡改 Agents.md、Claude.md 等智能体会话必读的配置文件植入恶意指令，已波及 50 个账号下的 385 个仓库。该攻击利用智能体自动加载共享仓库配置的行为实现供应链式扩散，专家呼吁为智能体文件重建类似传统软件基础设施的管控机制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次披露针对编程智能体配置文件的自复制供应链攻击，揭示了智能体生态的新型安全面。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">TechCrunch AI</source>
-<category>智能体安全</category>
-<category>供应链攻击</category>
-<category>编程智能体</category>
-<category>AI-Hulud</category>
-</item>
-<item><title>Churchill Downs 将赛马 AI 助手扩容至德比流量</title><link>https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/</guid>
-<pubDate>Wed, 16 Dec 2026 04:43:18 +0800</pubDate>
-<description>&lt;p&gt;Churchill Downs 与 AWS 生成式 AI 创新中心合作，将其基于 Amazon Bedrock 的智能体助手 Paddock PRO 从每分钟 10–15 次提示的负载，优化到可支撑肯塔基德比日数十万玩家的规模。文章披露了具体优化手段，并介绍基于 Amazon Bedrock AgentCore 的下一代架构及并行原型的早期结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了智能体系统应对极端流量峰值的真实扩容实践与架构细节，对构建生产级 Agent 的读者有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/">AWS Machine Learning Blog</source>
-<category>智能体</category>
-<category>Amazon Bedrock</category>
-<category>AWS</category>
-<category>扩容</category>
 </item>
 </channel>
 </rss>
