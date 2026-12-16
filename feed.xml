@@ -3,9 +3,9 @@
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
 <language>en</language><lastBuildDate>Wed, 16 Dec 2026 13:30:37 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Datasette 1.0a49 发布 新增列提取与 API 浏览器</title><link>https://simonwillison.net/2026/Dec/16/datasette/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette/</guid>
+<item><title>Datasette 1.0a49 Ships Column Extraction and API Explorer</title><link>https://simonwillison.net/2026/Dec/16/datasette/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette/</guid>
 <pubDate>Wed, 16 Dec 2026 13:30:37 +0800</pubDate>
-<description>&lt;p&gt;Datasette 发布 1.0a49 版本，核心新功能是列提取，可将表中一列或多列抽取到另一张表并以外键关联。该版本还加入新的 API 浏览器，并改进了权限检查的追踪与调试机制，核心会将真正影响用户操作的权限检查标记为已使用，插件可通过新钩子读取这些记录。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源数据工具 Datasette 的实质性版本更新，带来列提取与权限调试等可用新能力。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Datasette released version 1.0a49, headlined by column extraction that moves one or more table columns into a separate table linked by foreign key. The release also adds a new API explorer and an improved permission-check tracking and debugging system, where core marks checks that gate real user actions as used and plugins can consume them via a new hook.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Datasette 1.0a49 发布 新增列提取与 API 浏览器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源数据工具 Datasette 的实质性版本更新，带来列提取与权限调试等可用新能力。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://simonwillison.net/2026/Dec/16/datasette/">Simon Willison 博客</source>
 <category>datasette</category>
 <category>开源工具</category>
@@ -155,27 +155,27 @@
 <category>Agent</category>
 <category>多模态</category>
 </item>
-<item><title>OpenAI Engineer Shares Five-Step Method for Agent-Driven Development</title><link>https://www.ithome.com/1/042/569.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/569.htm</guid>
+<item><title>OpenAI 工程师分享智能体开发五步法</title><link>https://www.ithome.com/1/042/569.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/569.htm</guid>
 <pubDate>Wed, 16 Dec 2026 09:45:03 +0800</pubDate>
-<description>&lt;p&gt;OpenAI engineer Tariq Shihab, a former Claude Code contributor, outlines a five-step workflow for building complex projects with AI agents: write a detailed requirements spec and have the model ask clarifying questions, build an interactive HTML prototype, hand the context to the agent to split and execute tasks incrementally, iterate as needed, and restart with new information if the project drifts too far. He explicitly warns against giving an agent a single prompt and expecting it to complete an entire project in one shot, saying he usually regrets it even when the model can pull it off.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 工程师分享智能体开发五步法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线智能体开发者的可操作方法论，对使用 Codex 等智能体构建复杂项目的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 工程师塔里克·希希帕尔（曾参与 Claude Code 开发）提出用智能体开发复杂项目的五步流程：先写详细需求说明书让模型提问澄清，再用 HTML 制作可交互原型，然后将背景信息交给智能体拆分任务逐项开发，按需调整，偏离过大则推倒重来。他明确反对只给一段提示词就让智能体一次性完成整个项目，认为即便模型能做到也常令人后悔。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线智能体开发者的可操作方法论，对使用 Codex 等智能体构建复杂项目的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/569.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>AI 编程</category>
 <category>OpenAI</category>
 <category>开发流程</category>
 </item>
-<item><title>ilogs Hits 26x Faster Lossless Compression with Small Language Models</title><link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link><guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+<item><title>ilogs 用小型语言模型实现无损压缩提速 26 倍</title><link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link><guid isPermaLink="true">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
 <pubDate>Wed, 16 Dec 2026 09:42:12 +0800</pubDate>
-<description>&lt;p&gt;Voyage AI has released ilogs, an open-source tool that co-optimizes a small language model with a compression engine, using model pruning and speculative unzipping to deliver lossless text compression 26x faster and 1.4x better than the strongest baseline, paq8px -8, on agent logs and Wikipedia. It runs on Linux and Mac with built-in checks guaranteeing lossless output, targeting the rapidly growing storage and auditing burden of agent logs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ilogs 用小型语言模型实现无损压缩提速 26 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将语言模型压缩从昂贵实验推进到可实用部署，26 倍加速与开源实现对日志存储与审计场景有直接价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Voyage AI 团队发布开源工具 ilogs，通过联合优化小型语言模型与压缩引擎，并引入模型剪枝与推测式解压技术，在智能体日志与维基百科数据上实现相比最优基线 paq8px -8 快 26 倍、压缩率提升 1.4 倍的无损文本压缩。该工具已在 Linux 与 Mac 上验证，并内置无损性校验，面向日益膨胀的智能体日志存储与审计场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将语言模型压缩从昂贵实验推进到可实用部署，26 倍加速与开源实现对日志存储与审计场景有直接价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
 <source url="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">Hacker News AI</source>
 <category>无损压缩</category>
 <category>语言模型</category>
 <category>开源工具</category>
 <category>智能体日志</category>
 </item>
-<item><title>Samsung UFS 5.0 Doubles Storage Speed and Cuts Power Use 40%</title><link>https://www.ithome.com/1/042/565.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/565.htm</guid>
+<item><title>三星 UFS 5.0 存储速度翻倍 能效提升 40%</title><link>https://www.ithome.com/1/042/565.htm</link><guid isPermaLink="true">https://www.ithome.com/1/042/565.htm</guid>
 <pubDate>Wed, 16 Dec 2026 09:33:18 +0800</pubDate>
-<description>&lt;p&gt;Samsung has detailed its UFS 5.0 flash specification, reaching up to 10.8 GB/s sequential read and 9.5 GB/s write, roughly double UFS 4.1, with 3.4x faster random reads and about 40% better energy efficiency. The design moves to a PAM4 architecture built on M-PHY 6.0 and UniPro 3.0, paired with SLC high-speed storage and adaptive buffer management to ease the bottleneck of repeatedly loading on-device LLM weights. Samsung says it validated the part with chipmakers, with first devices expected in early 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星 UFS 5.0 存储速度翻倍 能效提升 40%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧 AI 推理受存储带宽制约，三星给出翻倍带宽与能效数据的具体规格，对关注终端算力与本地大模型部署的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;三星公开 UFS 5.0 闪存规格，顺序读取最高 10.8 GB/s、写入 9.5 GB/s，较 UFS 4.1 翻倍，随机读取提升 3.4 倍，能效提升约 40%。该方案改用基于 M-PHY 6.0 与 UniPro 3.0 的 PAM4 架构，并配合 SLC 高速存储与自适应缓冲管理，针对端侧大模型权重反复读取的瓶颈优化。三星称已与芯片厂商联合验证，首批终端预计 2027 年初面世。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧 AI 推理受存储带宽制约，三星给出翻倍带宽与能效数据的具体规格，对关注终端算力与本地大模型部署的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/042/565.htm">IT之家 · IT业界</source>
 <category>存储</category>
 <category>端侧 AI</category>
