@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 22:29:14 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 16 Dec 2026 23:45:27 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Lyria 4 音乐模型 支持分轨编辑与局部重写</title><link>https://todayforai.com/en/story/story-e9f4afb7-a0e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e9f4afb7-a0e</guid>
 <pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
@@ -26,6 +26,14 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 综合多方信源，Nemotron 3.5 Decision 在 Artificial Analysis 决策指数上得分 66，与 Elephant 9B 并列 10B 以下开源决策模型第一，并追平 TypeSafe Jev 1.14 与 Gemini Decision 1 等闭源模型。其单任务平均耗时仅 98ms，约为受测决策模型中位延迟 206ms 的一半。模型支持 128k 上下文，采用 OpenMDW 1.1 开放权重许可，可从 Hugging Face 免费下载并支持自有数据后训练。决策模型这一品类由 TypeSafe AI 的 Jev 于今年 9 月定义，截至 11 月已占 Vercel AI 网关全部模型请求的四分之一，OpenRouter 上决策模型请求占比也超过 20%。CrowdStrike、SAP、ServiceNow、Harvey 等企业已采用该模型。
 
 英伟达此举标志着其正式加入决策模型赛道，并凭借开源策略和硬件调优优势，有望推动决策模型成为智能体架构中的标准组件。随着亚马逊、微软、谷歌、Cloudflare 与 Perplexity 等厂商的跟进，决策模型市场正快速成型，而英伟达的入局可能加速智能体应用的普及与成本下降。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客, IT之家 · 智能时代, Artificial Analysis, TechCrunch AI&lt;/p&gt;</description>
+</item>
+<item><title>Adobe 上线一键关闭生成式 AI 开关</title><link>https://todayforai.com/en/story/story-d2bdf97e-bc9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2bdf97e-bc9</guid>
+<pubDate>Wed, 16 Dec 2026 23:45:27 +0800</pubDate>
+<description>&lt;p&gt;Adobe 正式为 Photoshop 和 Lightroom 推出生成式 AI 全局关闭开关，用户可在设置中一键禁用所有生成式 AI 功能。这一更新直接回应了《纽约时报》此前对自由摄影师的提醒以及创作者在社交平台上的集中反馈，标志着 Adobe 在 AI 功能透明度与控制权上做出实质性让步。
+
+具体而言，从 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1 版本开始，用户取消勾选“启用生成式 AI 功能”后，生成式填充、生成式移除和生成式扩展等按钮将置灰不可用，而选择主体、蒙版等非生成式功能不受影响。该开关覆盖桌面版、网页版及 Classic 版本，并计划于明年 1 月扩展至 Illustrator 和 InDesign，春季覆盖 Premiere 与 After Effects，同时 Adobe 将统一功能命名以明确标识哪些能力使用了生成式 AI。
+
+此举是 Adobe 面对创意社区对 AI 编辑内容透明度与可控性持续质疑的主动调整，为专业摄影师和设计师提供了规避 AI 生成内容的合规路径，也可能推动行业建立生成式 AI 功能的可关闭标准，平衡创新与用户信任。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>Gemini 4 助力科学家加速量子物理与酶工程研究</title><link>https://todayforai.com/en/story/story-30126b78-4d5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-30126b78-4d5</guid>
 <pubDate>Wed, 16 Dec 2026 07:21:47 +0800</pubDate>
@@ -70,14 +78,6 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 技术细节上，ilogs 以 Qwen3-0.6B-Base 为基础裁剪层数，用 59 亿 token 智能体日志微调，得到 13 层与 20 层两个压缩模型；压缩引擎按日志类型分类处理以减少前向传播，并将输入切分为不超过 16K token 的片段在 GPU 上并行解码。推测式解压与模型剪枝进一步加速，兼顾压缩率与效率。
 
 该工具面向日益膨胀的智能体日志存储与审计场景，有望降低大规模 AI 系统的日志管理成本，推动无损压缩技术在实际应用中的落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Google 免费开放 Gemini 桌面操作功能</title><link>https://todayforai.com/en/story/story-c5e467c0-b10</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c5e467c0-b10</guid>
-<pubDate>Wed, 16 Dec 2026 06:59:32 +0800</pubDate>
-<description>&lt;p&gt;Google 宣布，其 macOS 版 Gemini 应用的“电脑操作”功能正式向美国、印度、日本和韩国 18 岁以上个人用户免费开放。此前该功能仅限 AI Plus、Pro 和 Ultra 订阅用户使用，此次免费化意味着更多普通用户可借助 Gemini 在后台自动执行填表、批量修图、整理转售清单等重复性桌面任务，并支持实时预览操作过程。
-
-综合多家信源，此次更新还同步新增了文件创建、Google Docs 与 Sheets 实时编辑，以及连接苹果邮件、备忘录、日历等原生应用的能力。Gemini 可在后台窗口运行，不占用屏幕与鼠标，用户能随时查看任务进展。Windows 端也获得更新，包括 Alt+G 迷你聊天与沙箱内本地文件夹访问。值得注意的是，Google 此举紧接 OpenAI 发布由 GPT-6.1 驱动的 Skydive 桌面操作功能之后，两大巨头在桌面级智能体操作领域的竞争正面对撞。
-
-分析认为，桌面操作能力正成为 AI 助手从对话走向实际执行的关键一跃。Google 通过免费策略快速扩大用户基础，有望加速桌面智能体的普及，并对 OpenAI 等竞争对手形成压力。随着苹果原生应用的深度集成，Gemini 在 macOS 生态中的实用性显著提升，可能重塑用户与桌面系统的交互方式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, The Verge AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
