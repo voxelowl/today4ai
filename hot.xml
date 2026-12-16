@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 17 Dec 2026 03:02:15 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 17 Dec 2026 04:07:25 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
 <pubDate>Thu, 17 Dec 2026 03:02:15 +0800</pubDate>
@@ -9,7 +9,7 @@
 
 Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设计，强调超越通用模型在安全场景中的能力边界。该模型仅通过 Fairwind 计划下新增的 Fairwind Beacon 层级向经过严格审核的合作伙伴开放，定价为输入每百万 Tokens 6 美元、输出 30 美元，并已接入 Wiz Red Agent 与 CodeMender 等安全工作流。
 
-这一发布标志着 AI 在攻防安全领域的应用从辅助工具迈向自主发现阶段，48 小时内发现超 100 个零日漏洞的能力将深刻影响网络安全生态。谷歌通过严格的准入机制和专用模型，试图在防御端建立优势，同时应对日益自动化的攻击威胁，为安全行业带来新的范式。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google AI Blog&lt;/p&gt;</description>
+这一发布标志着 AI 在攻防安全领域的应用从辅助工具迈向自主发现阶段，48 小时内发现超 100 个零日漏洞的能力将深刻影响网络安全生态。谷歌通过严格的准入机制和专用模型，试图在防御端建立优势，同时应对日益自动化的攻击威胁，为安全行业带来新的范式。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google AI Blog, Google DeepMind&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 10 亿美元和解 允许学校关闭搜索 AI</title><link>https://todayforai.com/en/story/story-2461ae38-17a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2461ae38-17a</guid>
 <pubDate>Thu, 17 Dec 2026 02:20:59 +0800</pubDate>
@@ -26,6 +26,14 @@ Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设�
 综合多方信源，Lyria 4 的核心突破在于其结构化生成能力：模型先生成带时间戳的歌曲大纲（包括前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此合成音频，从而实现对音乐元素的精准控制。此外，模型还支持在保留音色、旋律与节奏的前提下将歌词翻译为六种语言，并内置 SynthID 水印与版权过滤机制，明确拒绝模仿指定艺人。目前，Lyria 4 已在 Google Flow Music、Google AI Studio、Gemini API 及 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，免费额度每日可生成数十首曲目。
 
 Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向“可协作的共同制作”，为音乐人、制作人与开发者提供了前所未有的灵活性与控制力。其分轨编辑与局部重写能力有望大幅提升创作效率，降低音乐制作门槛，同时 SynthID 水印与版权过滤机制也为行业版权保护提供了参考范式。随着模型通过 Gemini API 向开发者开放，AI 音乐创作生态或将迎来新一轮创新浪潮。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google DeepMind, Ars Technica AI, The Verge AI, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>谷歌发布全双工实时对话模型 Gemini Live Duplex 1</title><link>https://todayforai.com/en/story/story-9e2da6f1-5c9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9e2da6f1-5c9</guid>
+<pubDate>Thu, 17 Dec 2026 04:07:25 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布两款实时音视频对话模型 Gemini Live Duplex 1 与 Gemini Live 1，其中 Duplex 1 是首个实现全双工交互的模型，可同时看、听、说，用户无需等待轮次即可自然打断，标志着实时对话 AI 从半双工轮次制迈向全双工自然交互。
+
+两款模型即日起在 Google AI Studio 开放试用，Gemini Live 1 同步上线 Gemini 移动应用。Gemini Live 1 定位为面向全球规模的生产级实时对话引擎升级，而 Duplex 1 则聚焦于突破轮次限制，实现边看边听边说的同步多模态交互。多方信源一致确认了全双工能力与开放试用信息，技术细节互补。
+
+此次发布将显著降低实时对话延迟，提升多模态交互的自然度，为开发者构建下一代语音助手、客服机器人及沉浸式应用提供核心引擎，并可能重塑实时音视频交互赛道的竞争格局。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Google DeepMind&lt;/p&gt;</description>
 </item>
 <item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
 <pubDate>Wed, 16 Dec 2026 07:20:38 +0800</pubDate>
@@ -70,14 +78,6 @@ MHS 的核心在于提供单一接口控制多类设备，同时确保安全限�
 美光将追加逾 10 亿美元扩产，使其弗吉尼亚州累计投资超过 35 亿美元。量产预计 2028 年启动并延续至 2030 年之后。该协议覆盖美光弗吉尼亚工厂的内存供货，采用美光 1α 工艺，为苹果自研 5G 基带提供关键存储组件。
 
 此举对存储芯片赛道和产业格局具有实质影响。一方面，它强化了美国本土半导体制造能力，减少对亚洲供应链的依赖；另一方面，苹果通过锁定美光产能，确保自研 5G 基带的稳定供应，同时推动美光在先进存储技术上的投资。长期来看，这可能带动更多科技巨头将关键组件采购转向本土制造，重塑全球存储芯片供应链格局。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 提出动态怪异机器编程 推理模型实现漏洞利用突破</title><link>https://todayforai.com/en/story/story-949f1c69-ae7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-949f1c69-ae7</guid>
-<pubDate>Wed, 16 Dec 2026 21:05:07 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 公开了一种名为“动态怪异机器编程”的新型漏洞利用技术，该技术让推理模型能够根据实时泄露的堆内存内容动态调整攻击载荷与利用手法，从而突破传统静态利用的局限。在针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用方式稳定失败的条件下，实现了每次试验均达成代码执行，成功率高达 100%。
-
-该技术的核心在于模型能够实时解析堆内存泄露信息，并动态生成适应性的利用链，而非依赖预先编写的固定载荷。OpenAI 官方博客与 Hacker News 的报道均确认了这一结果，并指出传统利用方式在该漏洞上持续失败，而 GPT-6 Cyber 则全部成功。这标志着推理模型在漏洞利用自动化方面迈出了关键一步，能够处理此前被认为“难以利用”的漏洞。
-
-这一突破对网络安全生态具有深远影响。防守方需要重新评估漏洞可利用性评级标准，并调整修复优先级，因为部分曾被判定为难以利用的漏洞可能已具备可靠利用条件。同时，该技术也引发了关于 AI 双用途风险的讨论，可能推动漏洞修复策略和防御技术的革新。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
