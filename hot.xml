@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 16 Dec 2026 23:45:27 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 17 Dec 2026 00:33:43 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布 Lyria 4 音乐模型 支持分轨编辑与局部重写</title><link>https://todayforai.com/en/story/story-e9f4afb7-a0e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e9f4afb7-a0e</guid>
 <pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
@@ -10,6 +10,14 @@
 综合多方信源，Lyria 4 的核心突破在于其结构化生成能力：模型先生成带时间戳的歌曲大纲（包括前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此合成音频，从而实现对音乐元素的精准控制。此外，模型还支持在保留音色、旋律与节奏的前提下将歌词翻译为六种语言，并内置 SynthID 水印与版权过滤机制，明确拒绝模仿指定艺人。目前，Lyria 4 已在 Google Flow Music、Google AI Studio、Gemini API 及 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，免费额度每日可生成数十首曲目。
 
 Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向“可协作的共同制作”，为音乐人、制作人与开发者提供了前所未有的灵活性与控制力。其分轨编辑与局部重写能力有望大幅提升创作效率，降低音乐制作门槛，同时 SynthID 水印与版权过滤机制也为行业版权保护提供了参考范式。随着模型通过 Gemini API 向开发者开放，AI 音乐创作生态或将迎来新一轮创新浪潮。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google DeepMind, Ars Technica AI, The Verge AI, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
+<pubDate>Thu, 17 Dec 2026 00:33:43 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式推出专为网络防御打造的前沿模型 Gemini Titanium，宣称在安全任务上达到业界最优性能。在 Chrome 的实测中，该模型发现的已验证漏洞数量达到同级竞品的 5 倍，其中包含 140 个此前未知漏洞，并在超过 97% 的案例中生成了更高质量的补丁。这一表现标志着专用安全模型在漏洞挖掘与修复效率上对通用模型形成了显著代差。
+
+该模型仅通过 Fairwind 计划下新增的 Fairwind Beacon 层级向经过严格审核的合作伙伴开放，定价为输入每百万 Tokens 6 美元、输出 30 美元。目前它已接入 Wiz Red Agent 与 CodeMender 等安全工作流。Wiz 的测试显示，该模型能在 15 分钟内绕过代理白名单实现未授权云访问，而此前 370 多个代理小时未能发现关键问题，验证了其在真实攻防场景中的穿透力。
+
+Gemini Titanium 的推出直指攻击者利用智能体自动化网络攻击的新趋势，强调超越通用模型在安全场景下可安全提供的能力边界。通过高管控层级开放，谷歌在释放模型防御价值的同时控制了滥用风险。对网络安全行业而言，这预示着 AI 驱动的攻防对抗进入新阶段，专用安全模型将成为企业防御体系的核心组件，并推动安全工作流向智能化、自动化加速演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google AI Blog&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
 <pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
@@ -70,14 +78,6 @@ Skydive 的发布对智能体落地与交互范式具有节点意义。它首次
 多方信源一致确认了实验的关键细节：模型通过纹理与颜色匹配实现复原，且无需预先知晓碎纸数量。测试者进一步推断，若提供高质量扫描件，P-5 甚至 P-6 级碎纸文件也可能被还原。这既凸显了模型在视觉推理与模式识别上的跃升，也暴露了纸质敏感信息销毁流程的脆弱性。
 
 该能力对安全与隐私领域构成直接挑战。传统上依赖物理粉碎的文档脱敏手段，在先进多模态模型面前可能失效，迫使企业与机构重新评估信息销毁策略，并加速开发针对 AI 复原的防御技术。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Voyage AI 开源 ilogs 无损压缩提速 26 倍</title><link>https://todayforai.com/en/story/story-c8030ed6-dac</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c8030ed6-dac</guid>
-<pubDate>Wed, 16 Dec 2026 20:45:52 +0800</pubDate>
-<description>&lt;p&gt;Voyage AI 团队发布开源工具 ilogs，通过联合优化小型语言模型与压缩引擎，在智能体日志与维基百科数据上实现无损文本压缩，速度较最优基线 paq8px -8 提升 26 倍，压缩率提升 1.4 倍。该工具已开源模型权重与代码，并在 Linux 与 Mac 上验证，内置无损性校验。
-
-技术细节上，ilogs 以 Qwen3-0.6B-Base 为基础裁剪层数，用 59 亿 token 智能体日志微调，得到 13 层与 20 层两个压缩模型；压缩引擎按日志类型分类处理以减少前向传播，并将输入切分为不超过 16K token 的片段在 GPU 上并行解码。推测式解压与模型剪枝进一步加速，兼顾压缩率与效率。
-
-该工具面向日益膨胀的智能体日志存储与审计场景，有望降低大规模 AI 系统的日志管理成本，推动无损压缩技术在实际应用中的落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
