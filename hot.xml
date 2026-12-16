@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 17 Dec 2026 02:20:59 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 17 Dec 2026 03:02:15 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
+<pubDate>Thu, 17 Dec 2026 03:02:15 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布网络安全专用前沿模型 Gemini Titanium，宣称在防御任务上达到业界最优性能。该模型在 Chrome 测试中发现的已验证漏洞数量是同级竞品的 5 倍，包含 140 个此前未知漏洞，并在 97% 以上案例中生成更高质量补丁。此外，在 Wiz 的测试中，模型仅用 15 分钟便绕过代理白名单实现未授权云访问，而此前 370 多个代理小时未发现关键问题。
+
+Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设计，强调超越通用模型在安全场景中的能力边界。该模型仅通过 Fairwind 计划下新增的 Fairwind Beacon 层级向经过严格审核的合作伙伴开放，定价为输入每百万 Tokens 6 美元、输出 30 美元，并已接入 Wiz Red Agent 与 CodeMender 等安全工作流。
+
+这一发布标志着 AI 在攻防安全领域的应用从辅助工具迈向自主发现阶段，48 小时内发现超 100 个零日漏洞的能力将深刻影响网络安全生态。谷歌通过严格的准入机制和专用模型，试图在防御端建立优势，同时应对日益自动化的攻击威胁，为安全行业带来新的范式。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google AI Blog&lt;/p&gt;</description>
+</item>
 <item><title>谷歌 10 亿美元和解 允许学校关闭搜索 AI</title><link>https://todayforai.com/en/story/story-2461ae38-17a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2461ae38-17a</guid>
 <pubDate>Thu, 17 Dec 2026 02:20:59 +0800</pubDate>
 <description>&lt;p&gt;谷歌同意支付 10 亿美元，以和解美国联邦贸易委员会（FTC）对其违反《儿童在线隐私保护法》（COPPA）的指控。核心问题在于谷歌未经家长同意，向 13 岁以下用户推广 Gemini AI 功能并收集儿童数据。这一金额创下 COPPA 框架下最高和解纪录，远超此前 TikTok 的 4 亿美元。
@@ -18,22 +26,6 @@
 综合多方信源，Lyria 4 的核心突破在于其结构化生成能力：模型先生成带时间戳的歌曲大纲（包括前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此合成音频，从而实现对音乐元素的精准控制。此外，模型还支持在保留音色、旋律与节奏的前提下将歌词翻译为六种语言，并内置 SynthID 水印与版权过滤机制，明确拒绝模仿指定艺人。目前，Lyria 4 已在 Google Flow Music、Google AI Studio、Gemini API 及 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，免费额度每日可生成数十首曲目。
 
 Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向“可协作的共同制作”，为音乐人、制作人与开发者提供了前所未有的灵活性与控制力。其分轨编辑与局部重写能力有望大幅提升创作效率，降低音乐制作门槛，同时 SynthID 水印与版权过滤机制也为行业版权保护提供了参考范式。随着模型通过 Gemini API 向开发者开放，AI 音乐创作生态或将迎来新一轮创新浪潮。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google DeepMind, Ars Technica AI, The Verge AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
-<pubDate>Thu, 17 Dec 2026 00:33:43 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式推出专为网络防御打造的前沿模型 Gemini Titanium，宣称在安全任务上达到业界最优性能。在 Chrome 的实测中，该模型发现的已验证漏洞数量达到同级竞品的 5 倍，其中包含 140 个此前未知漏洞，并在超过 97% 的案例中生成了更高质量的补丁。这一表现标志着专用安全模型在漏洞挖掘与修复效率上对通用模型形成了显著代差。
-
-该模型仅通过 Fairwind 计划下新增的 Fairwind Beacon 层级向经过严格审核的合作伙伴开放，定价为输入每百万 Tokens 6 美元、输出 30 美元。目前它已接入 Wiz Red Agent 与 CodeMender 等安全工作流。Wiz 的测试显示，该模型能在 15 分钟内绕过代理白名单实现未授权云访问，而此前 370 多个代理小时未能发现关键问题，验证了其在真实攻防场景中的穿透力。
-
-Gemini Titanium 的推出直指攻击者利用智能体自动化网络攻击的新趋势，强调超越通用模型在安全场景下可安全提供的能力边界。通过高管控层级开放，谷歌在释放模型防御价值的同时控制了滥用风险。对网络安全行业而言，这预示着 AI 驱动的攻防对抗进入新阶段，专用安全模型将成为企业防御体系的核心组件，并推动安全工作流向智能化、自动化加速演进。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google AI Blog&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
-<pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式推出 Skydive，将其定位为桌面版 ChatGPT 的全新交互界面，用户可通过语音或文字指令直接操控电脑完成点击、输入、文件编辑与浏览器操作等数字任务。官方宣称其速度达到现有 Voice 功能的 17 倍，远超此前 computer use 能力 10 倍以上，标志着桌面智能体从技术演示迈向可交互的实用工具。
-
-综合多方信源，Skydive 的核心突破在于将 AI 电脑操作与语音交互以极低延迟融合。与依赖截图解析的传统方案不同，Skydive 采用更直接的操控机制，并基于实时视频流理解屏幕内容，把视觉感知与操作执行整合进同一智能体闭环。低延迟依赖 Astra 模型、网络与客户端的全链路协同，任一环节变慢都会拖累整体；配套安全系统需与高速操作同步运转，是功能可用的关键前提。用户可实时观看并随时干预点击、输入和导航过程，Skydive 还支持在屏幕上叠加图形标注。目前该功能通过 macOS 版 ChatGPT 桌面应用提供，面向所有 Pro 用户（欧洲经济区、瑞士和英国除外）及企业高级用户开放。
-
-Skydive 的发布对智能体落地与交互范式具有节点意义。它首次将高速语音操控与实时视觉理解结合，使 ChatGPT 从对话助手进一步演进为可执行任务的计算机使用代理，为开发者与专业用户提供了更自然的桌面自动化入口，也预示着人机交互正从键盘鼠标向语音与视觉融合的方向加速迁移。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, The Decoder, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
 <pubDate>Wed, 16 Dec 2026 07:20:38 +0800</pubDate>
@@ -70,6 +62,14 @@ MHS 的核心在于提供单一接口控制多类设备，同时确保安全限�
 与逐字生成文本的传统大模型不同，Gemini Decision 2 原生支持文本、图像、音频、视频与 PDF 输入，在单次计算中直接返回各候选选项的概率分数，实现毫秒级决策。该模型已在 Google AI Studio 与 Gemini for business 公测中开放，且 Gemini Decisions API 上线一个月内已处理超过 300 亿次决策请求，YouTube 推荐与 Google Shopping 等内部业务已率先落地。
 
 此次发布标志着大模型从内容生成向实时决策的范式延伸，超低延迟与零输出成本有望推动推荐系统、广告竞价、智能客服等场景的自动化升级，并进一步加剧与 OpenAI、Anthropic 在决策智能体领域的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Google DeepMind, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 发布 Skydive 语音操控电脑提速 17 倍</title><link>https://todayforai.com/en/story/story-bc3d8d24-900</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc3d8d24-900</guid>
+<pubDate>Tue, 15 Dec 2026 20:39:35 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 正式推出 Skydive，将其定位为桌面版 ChatGPT 的全新交互界面，用户可通过语音或文字指令直接操控电脑完成点击、输入、文件编辑与浏览器操作等数字任务。官方宣称其速度达到现有 Voice 功能的 17 倍，远超此前 computer use 能力 10 倍以上，标志着桌面智能体从技术演示迈向可交互的实用工具。
+
+综合多方信源，Skydive 的核心突破在于将 AI 电脑操作与语音交互以极低延迟融合。与依赖截图解析的传统方案不同，Skydive 采用更直接的操控机制，并基于实时视频流理解屏幕内容，把视觉感知与操作执行整合进同一智能体闭环。低延迟依赖 Astra 模型、网络与客户端的全链路协同，任一环节变慢都会拖累整体；配套安全系统需与高速操作同步运转，是功能可用的关键前提。用户可实时观看并随时干预点击、输入和导航过程，Skydive 还支持在屏幕上叠加图形标注。目前该功能通过 macOS 版 ChatGPT 桌面应用提供，面向所有 Pro 用户（欧洲经济区、瑞士和英国除外）及企业高级用户开放。
+
+Skydive 的发布对智能体落地与交互范式具有节点意义。它首次将高速语音操控与实时视觉理解结合，使 ChatGPT 从对话助手进一步演进为可执行任务的计算机使用代理，为开发者与专业用户提供了更自然的桌面自动化入口，也预示着人机交互正从键盘鼠标向语音与视觉融合的方向加速迁移。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, Hacker News AI, The Decoder, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>苹果 85 亿美元采购美光本土产内存</title><link>https://todayforai.com/en/story/story-736cce9c-71c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-736cce9c-71c</guid>
 <pubDate>Wed, 16 Dec 2026 22:29:14 +0800</pubDate>
