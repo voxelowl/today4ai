@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 18 Dec 2026 01:41:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 18 Dec 2026 02:00:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
 <pubDate>Thu, 17 Dec 2026 16:45:17 +0800</pubDate>
@@ -51,21 +51,13 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 
 对 Google 而言，iOS 上线意味着其金融信息服务覆盖全部主流移动平台，AI 问答则成为差异化卖点。在金融科技赛道，带来源的 AI 解读有助于建立可信度，但也对信息准确性与合规提出更高要求。此举可能推动更多行情应用加速集成生成式 AI 能力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google AI Blog&lt;/p&gt;</description>
 </item>
-<item><title>谷歌发布 Lyria 4 音乐模型 支持分轨编辑与局部重写</title><link>https://todayforai.com/en/story/story-e9f4afb7-a0e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e9f4afb7-a0e</guid>
-<pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
-<description>&lt;p&gt;谷歌 DeepMind 正式发布新一代音乐生成模型 Lyria 4，首次将“先规划、后生成”的创作流程引入音乐 AI。该模型可生成长达 5 分钟、48 kHz 的高质量完整歌曲，并支持用户上传自录的吉他 riff、人声采样或哼唱旋律作为创作起点，通过文本提示对指定段落、歌词、曲风乃至单个乐器音轨进行局部替换与重写，而无需将整首歌曲推倒重来。
+<item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
+<pubDate>Fri, 18 Dec 2026 02:00:00 +0800</pubDate>
+<description>&lt;p&gt;英伟达正式发布其首个决策模型 Nemotron 3.5 Decision，一个 80 亿参数、开放权重的开源模型，专为智能体在每一步中快速完成工具选择、安全检查和相关性判断等有限选项决策而设计。该模型旨在替代大模型处理简单重复任务，从而显著降低智能体推理延迟与成本。
 
-综合多方信源，Lyria 4 的核心突破在于其结构化生成能力：模型先生成带时间戳的歌曲大纲（包括前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此合成音频，从而实现对音乐元素的精准控制。此外，模型还支持在保留音色、旋律与节奏的前提下将歌词翻译为六种语言，并内置 SynthID 水印与版权过滤机制，明确拒绝模仿指定艺人。目前，Lyria 4 已在 Google Flow Music、Google AI Studio、Gemini API 及 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，免费额度每日可生成数十首曲目。
+综合多方信源，Nemotron 3.5 Decision 在 Artificial Analysis 决策指数上得分 66，与 Elephant 9B 并列 10B 以下开源决策模型第一，并追平 TypeSafe Jev 1.14 与 Gemini Decision 1 等闭源模型。其单任务平均耗时仅 98ms，约为受测决策模型中位延迟 206ms 的一半。模型支持 128k 上下文，采用 OpenMDW 1.1 开放权重许可，可从 Hugging Face 免费下载并支持自有数据后训练。决策模型这一品类由 TypeSafe AI 的 Jev 于今年 9 月定义，截至 11 月已占 Vercel AI 网关全部模型请求的四分之一，OpenRouter 上决策模型请求占比也超过 20%。CrowdStrike、SAP、ServiceNow、Harvey 等企业已采用该模型。
 
-Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向“可协作的共同制作”，为音乐人、制作人与开发者提供了前所未有的灵活性与控制力。其分轨编辑与局部重写能力有望大幅提升创作效率，降低音乐制作门槛，同时 SynthID 水印与版权过滤机制也为行业版权保护提供了参考范式。随着模型通过 Gemini API 向开发者开放，AI 音乐创作生态或将迎来新一轮创新浪潮。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google DeepMind, Ars Technica AI, The Verge AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 提出动态怪异机器编程 推理模型实现漏洞利用突破</title><link>https://todayforai.com/en/story/story-949f1c69-ae7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-949f1c69-ae7</guid>
-<pubDate>Thu, 17 Dec 2026 20:03:01 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 近日披露了一项名为“动态怪异机器编程”（Dynamic Weird Machine Programming）的新型漏洞利用技术，使推理模型能够在攻击过程中根据目标系统实时泄露的内存状态动态调整攻击载荷与利用路径。在针对 NGINX HTTP/2 漏洞的测试中，由 GPT-6 Cyber 驱动的攻击在传统静态利用方式稳定失败的条件下，实现了每次试验均达成代码执行，标志着模型驱动的自适应攻击能力取得实质性突破。
-
-综合多方信源，该技术的核心在于突破传统静态漏洞利用脚本的局限。传统脚本一旦遇到意外的内存字节即告中止，而推理模型能够分析运行时堆内存内容，实时切换攻击动作并继续推进利用流程。OpenAI 官方博客与多家科技媒体均确认，在 NGINX 漏洞测试中，GPT-6 Cyber 全部试验成功，而传统利用方式则持续失败。这一结果意味着部分曾被判定为“难以利用”的漏洞可能已具备可靠利用条件。
-
-该技术对网络安全生态具有深远影响。OpenAI 建议防御方重新评估漏洞可利用性判定标准，并调整修复优先级排序，将此前被认为难以利用的缺陷纳入优先修复范围。业界分析认为，模型驱动的自适应攻击能力正在改变攻防力量对比，自动化攻防的新风险已然显现，防守方需尽快更新漏洞评级体系与响应策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, OpenAI 官方博客&lt;/p&gt;</description>
+英伟达此举标志着其正式加入决策模型赛道，并凭借开源策略和硬件调优优势，有望推动决策模型成为智能体架构中的标准组件。随着亚马逊、微软、谷歌、Cloudflare 与 Perplexity 等厂商的跟进，决策模型市场正快速成型，而英伟达的入局可能加速智能体应用的普及与成本下降。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客, IT之家 · 智能时代, Artificial Analysis, TechCrunch AI&lt;/p&gt;</description>
 </item>
 <item><title>Meta 智能眼镜上线 Muse 语音助手 Beta</title><link>https://todayforai.com/en/story/story-80febf3f-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80febf3f-c7c</guid>
 <pubDate>Thu, 17 Dec 2026 11:20:55 +0800</pubDate>
@@ -82,6 +74,10 @@ Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向�
 在刚果（金）的埃博拉预测中，谷歌的全球预测引擎前 10 位召回率达到 83.3%，较贝叶斯基准提升约 10 个百分点。世卫组织据此定位移动实验室与跨境监测点。该计划包含三部分：人口动态基础模型、Gemini 地理空间推理智能体以及全球预测引擎。谷歌与 WHO AFRO、INRB 疫情建模团队、牛津大学 Pandemic Sciences Institute 等伙伴合作，将卫星影像、健康区划与埃博拉预测整合为统一的疫情态势视图，为一线卫生决策提供预测、人口流动、指南与高风险区域四类提示。
 
 尽管成果显著，但多数为回顾性研究且由谷歌及合作方完成，尚无独立机构复现。该计划展示了 AI 在公共卫生领域的潜力，有望改变疫情预警和应对的方式，但独立验证仍是下一步关键。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Google Research&lt;/p&gt;</description>
+</item>
+<item><title>NVIDIA 开源 Auto-Ontology 为智能体注入业务语义</title><link>https://todayforai.com/en/story/story-b4973064-d6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b4973064-d6c</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0800</pubDate>
+<description>&lt;p&gt;NVIDIA 开源 Auto-Ontology 工具包，可从数据库元数据自动生成业务本体草稿，让分析型智能体复用团队统一的业务定义，避免写出语法正确却答非所问的 SQL。该工具属于 NVIDIA Agent Knowledge Foundation，首个落地场景为结构化数据分析，并配套评估工具包用于对比仅依赖 Schema 的基线效果。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
