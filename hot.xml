@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 17 Dec 2026 18:49:51 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 17 Dec 2026 20:03:01 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
 <pubDate>Thu, 17 Dec 2026 16:45:17 +0800</pubDate>
@@ -19,6 +19,14 @@ Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设�
 
 此案为 AI 功能进入公共教育场景设定了监管先例，明确要求科技公司在未成年人产品中必须提供退出机制。分析认为，这标志着监管机构开始直接干预消费级 AI 的默认设置，迫使企业重新平衡创新与儿童保护，对教育科技赛道和 AI 产品合规产生深远影响。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Ars Technica AI, TechCrunch AI, Hacker News AI, The Verge AI, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>谷歌发布全双工模型 Gemini Live Duplex 1 实现边看边说</title><link>https://todayforai.com/en/story/story-9e2da6f1-5c9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9e2da6f1-5c9</guid>
+<pubDate>Thu, 17 Dec 2026 19:56:38 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布两款实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1，均基于 Gemini 4 Live 底座构建。其中 Duplex 1 是首款全双工音视频模型，能够同时看、听、说，用户无需等待轮次即可自然打断，模型也可在持续观察摄像头或屏幕画面的同时生成语音，并将音频、实时视频与自身语音编织为单一连续流。
+
+两款模型共享升级底座，Gemini Live 1 面向大规模语音智能体，覆盖 70 多种语言与 2000 多种音色，并改善多步函数调用叙述；Duplex 1 主打英语，取消严格轮次限制，支持主动双向打断与“嗯嗯”、轻笑等自然反馈，定位为实时协作而非问答式助手。两款模型提供缓存输入 token 95% 折扣，Duplex 1 在 Artificial Analysis 语音到语音指数首秀登顶。即日起在 Google AI Studio 与 Live Interactions API 开放试用，Gemini Live 1 同步上线 Gemini 移动应用。
+
+此次发布标志着语音交互从轮次式问答向全双工实时协作演进，有望推动实时语音智能体在客服、教育、辅助设备等场景的规模化落地，并加剧与 OpenAI 等厂商在实时多模态交互赛道的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google DeepMind&lt;/p&gt;</description>
+</item>
 <item><title>谷歌发布 Lyria 4 音乐模型 支持分轨编辑与局部重写</title><link>https://todayforai.com/en/story/story-e9f4afb7-a0e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e9f4afb7-a0e</guid>
 <pubDate>Wed, 16 Dec 2026 17:08:30 +0800</pubDate>
 <description>&lt;p&gt;谷歌 DeepMind 正式发布新一代音乐生成模型 Lyria 4，首次将“先规划、后生成”的创作流程引入音乐 AI。该模型可生成长达 5 分钟、48 kHz 的高质量完整歌曲，并支持用户上传自录的吉他 riff、人声采样或哼唱旋律作为创作起点，通过文本提示对指定段落、歌词、曲风乃至单个乐器音轨进行局部替换与重写，而无需将整首歌曲推倒重来。
@@ -26,14 +34,6 @@ Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设�
 综合多方信源，Lyria 4 的核心突破在于其结构化生成能力：模型先生成带时间戳的歌曲大纲（包括前奏、主歌、副歌、桥段、尾奏及 BPM、配器、风格、歌词），再据此合成音频，从而实现对音乐元素的精准控制。此外，模型还支持在保留音色、旋律与节奏的前提下将歌词翻译为六种语言，并内置 SynthID 水印与版权过滤机制，明确拒绝模仿指定艺人。目前，Lyria 4 已在 Google Flow Music、Google AI Studio、Gemini API 及 Gemini 应用中上线，部分功能（如人声上传）因产品和地区而异，免费额度每日可生成数十首曲目。
 
 Lyria 4 的发布标志着 AI 音乐生成从“一次性文本生成”迈向“可协作的共同制作”，为音乐人、制作人与开发者提供了前所未有的灵活性与控制力。其分轨编辑与局部重写能力有望大幅提升创作效率，降低音乐制作门槛，同时 SynthID 水印与版权过滤机制也为行业版权保护提供了参考范式。随着模型通过 Gemini API 向开发者开放，AI 音乐创作生态或将迎来新一轮创新浪潮。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Google DeepMind, Ars Technica AI, The Verge AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布全双工模型 Gemini Live Duplex 1 实现边看边说</title><link>https://todayforai.com/en/story/story-9e2da6f1-5c9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9e2da6f1-5c9</guid>
-<pubDate>Thu, 17 Dec 2026 06:51:49 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布首款全双工音视频对话模型 Gemini Live Duplex 1，首次实现同时看、听、说，用户无需等待轮次即可自然打断，模型可在说话时持续观察摄像头或屏幕画面，并将音频、实时视频与自身语音编织为单一连续流。同时发布的 Gemini Live 1 面向大规模语音智能体，覆盖 70 多种语言与 2000 多种音色，两者共享基于 Gemini 4 Live 的升级底座。
-
-据 Google DeepMind 与多家媒体报道，Duplex 1 支持主动双向打断与“嗯嗯”、轻笑等自然反馈，定位为实时协作而非问答式助手；Gemini Live 1 则改善了多步函数调用叙述，并已登陆 Gemini 移动应用。Duplex 1 在 Artificial Analysis 语音到语音指数首秀登顶，两款模型均已在 Google AI Studio 与 Live Interactions API 开放试用。
-
-这一发布标志着实时语音交互从轮次制迈向全双工连续流，为开发者构建更自然的语音智能体提供了新底座，有望推动客服、教育、辅助驾驶等场景的交互体验升级，并加剧与 OpenAI 等对手在实时多模态领域的竞争。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Google DeepMind, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Meta 发布 Muse Video 2 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-4ccfa39a-a63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4ccfa39a-a63</guid>
 <pubDate>Thu, 17 Dec 2026 17:33:28 +0800</pubDate>
@@ -50,6 +50,14 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 MHS 的核心在于为每台设备设定安全边界，并内置人类可读的审计日志和安全检查，可限制机器人的移动方向或活动区域，以应对智能体物理操作带来的不可预测风险。Arm 作为主要共同开发者，贡献了网络能力，并正推动硬件与云合作伙伴采用该标准。三方计划在研究预览结束后将标准开源，使任何硬件厂商都能将设备接入 AI 智能体。
 
 这一标准的推出标志着 AI 智能体从数字世界向物理世界迈出了关键一步。通过统一接口和安全框架，MHS 有望降低智能体操控物理设备的门槛，加速其在制造、实验室和机器人等领域的应用，同时为行业树立安全与互操作性的新规范。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Anthropic News, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 提出动态怪异机器编程 推理模型实现漏洞利用突破</title><link>https://todayforai.com/en/story/story-949f1c69-ae7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-949f1c69-ae7</guid>
+<pubDate>Thu, 17 Dec 2026 20:03:01 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 近日披露了一项名为“动态怪异机器编程”（Dynamic Weird Machine Programming）的新型漏洞利用技术，使推理模型能够在攻击过程中根据目标系统实时泄露的内存状态动态调整攻击载荷与利用路径。在针对 NGINX HTTP/2 漏洞的测试中，由 GPT-6 Cyber 驱动的攻击在传统静态利用方式稳定失败的条件下，实现了每次试验均达成代码执行，标志着模型驱动的自适应攻击能力取得实质性突破。
+
+综合多方信源，该技术的核心在于突破传统静态漏洞利用脚本的局限。传统脚本一旦遇到意外的内存字节即告中止，而推理模型能够分析运行时堆内存内容，实时切换攻击动作并继续推进利用流程。OpenAI 官方博客与多家科技媒体均确认，在 NGINX 漏洞测试中，GPT-6 Cyber 全部试验成功，而传统利用方式则持续失败。这一结果意味着部分曾被判定为“难以利用”的漏洞可能已具备可靠利用条件。
+
+该技术对网络安全生态具有深远影响。OpenAI 建议防御方重新评估漏洞可利用性判定标准，并调整修复优先级排序，将此前被认为难以利用的缺陷纳入优先修复范围。业界分析认为，模型驱动的自适应攻击能力正在改变攻防力量对比，自动化攻防的新风险已然显现，防守方需尽快更新漏洞评级体系与响应策略。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, OpenAI 官方博客&lt;/p&gt;</description>
 </item>
 <item><title>Meta 智能眼镜上线 Muse 语音助手 Beta</title><link>https://todayforai.com/en/story/story-80febf3f-c7c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-80febf3f-c7c</guid>
 <pubDate>Thu, 17 Dec 2026 11:20:55 +0800</pubDate>
@@ -74,14 +82,6 @@ MHS 的核心在于为每台设备设定安全边界，并内置人类可读的�
 诉讼直指内部测试与开发阶段，而非仅关注公开发布前的安全承诺。四州引用 16 名吹哨人材料，指控企业明知未发布模型可绕过安全防护、协同发起集群攻击，仍继续推进研发。具体诉求包括指定独立安全监督员、强制披露安全事故、禁止以保密协议封口，以及要求企业将至少 10% 的算力投入安全研究。被告覆盖 OpenAI、Anthropic、Google、Meta 等美国巨头及多家中国公司，影响面广泛。
 
 此案凸显前沿 AI 能力与风险缺乏公开透明度、监管约束严重缺位的现实矛盾。若法院支持原告主张，可能成为以现有法律约束前沿模型的标志性判例，迫使企业调整研发节奏与安全治理结构，并对全球 AI 竞争格局产生连锁影响。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, TechCrunch AI, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>Adobe 上线一键关闭生成式 AI 开关</title><link>https://todayforai.com/en/story/story-d2bdf97e-bc9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2bdf97e-bc9</guid>
-<pubDate>Wed, 16 Dec 2026 23:45:27 +0800</pubDate>
-<description>&lt;p&gt;Adobe 正式为 Photoshop 和 Lightroom 推出生成式 AI 全局关闭开关，用户可在设置中一键禁用所有生成式 AI 功能。这一更新直接回应了《纽约时报》此前对自由摄影师的提醒以及创作者在社交平台上的集中反馈，标志着 Adobe 在 AI 功能透明度与控制权上做出实质性让步。
-
-具体而言，从 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1 版本开始，用户取消勾选“启用生成式 AI 功能”后，生成式填充、生成式移除和生成式扩展等按钮将置灰不可用，而选择主体、蒙版等非生成式功能不受影响。该开关覆盖桌面版、网页版及 Classic 版本，并计划于明年 1 月扩展至 Illustrator 和 InDesign，春季覆盖 Premiere 与 After Effects，同时 Adobe 将统一功能命名以明确标识哪些能力使用了生成式 AI。
-
-此举是 Adobe 面对创意社区对 AI 编辑内容透明度与可控性持续质疑的主动调整，为专业摄影师和设计师提供了规避 AI 生成内容的合规路径，也可能推动行业建立生成式 AI 功能的可关闭标准，平衡创新与用户信任。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, The Verge AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
