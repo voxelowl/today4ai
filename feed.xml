@@ -1,8 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 18 Dec 2026 06:16:36 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 18 Dec 2026 06:51:03 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>NVIDIA Fine-Tunes Nemotron 3.5 Decision for Agent Model Handoff</title><link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link><guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<pubDate>Fri, 18 Dec 2026 06:51:03 +0800</pubDate>
+<description>&lt;p&gt;NVIDIA details fine-tuning Nemotron 3.5 Decision to make model-handoff decisions inside agent systems. The post connects the AgentBaton paper with the open-source NVIDIA NeMo Switchyard project, covering single-handoff routing research and a path to adapt the model to custom datasets.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NVIDIA 微调 Nemotron 3.5 Decision 实现智能体模型交接&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出智能体模型交接路由的具体微调方法与开源实现，对构建多模型智能体系统的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face Blog</source>
+<category>智能体</category>
+<category>模型路由</category>
+<category>NVIDIA</category>
+<category>微调</category>
+</item>
+<item><title>Kitten Red Open-Source Compressor Matches zlib Ratios at LZ4 Decode Speed</title><link>https://github.com/FedNazar/KittenRed</link><guid isPermaLink="true">https://github.com/FedNazar/KittenRed</guid>
+<pubDate>Fri, 18 Dec 2026 06:46:15 +0800</pubDate>
+<description>&lt;p&gt;Kitten Red is a byte-aligned, SIMD-friendly LZSS lossless compression library written in C99. On the Silesia corpus, its level 9 output is about 1.5% smaller than zlib -9 while decompressing at 5.1 GB/s, roughly 10x faster than zlib and slightly faster than LZ4. Compression is extremely slow at about 0.29 MB/s at level 9, targeting compress-once, decompress-many workloads; it is currently little-endian and x86-only.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Kitten Red 开源压缩库实现近 zlib 压缩率与 LZ4 级解压速度&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该开源压缩库在解压速度与压缩率之间给出了可验证的实测数据，对存储与分发场景的工程选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/FedNazar/KittenRed">Hacker News AI</source>
+<category>开源项目</category>
+<category>数据压缩</category>
+<category>C99</category>
+<category>SIMD</category>
+</item>
+<item><title>Pangram Pays $2,500 Bounty for AI Detector False Positive</title><link>https://www.pangram.com/blog/false-positive-bounty-update-2026</link><guid isPermaLink="true">https://www.pangram.com/blog/false-positive-bounty-update-2026</guid>
+<pubDate>Fri, 18 Dec 2026 06:46:08 +0800</pubDate>
+<description>&lt;p&gt;Pangram&amp;#x27;s $2,500 false-positive bounty has been claimed by an anonymous researcher who used 43 subagents and several classifiers to sweep over 248 million words of pre-2021 text and surface human writing misflagged as AI. The result gives a verifiable counterexample to AI-text detector reliability and shows how large-scale agentic search can be used in evaluation red-teaming.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Pangram 2500 美元悬赏被成功攻破&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 检测器公开悬赏被攻破，提供了可验证的误报反例与代理式大规模检索的实战方法。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.pangram.com/blog/false-positive-bounty-update-2026">Hacker News AI</source>
+<category>AI 检测</category>
+<category>评测</category>
+<category>智能体</category>
+<category>开源模型</category>
+</item>
+<item><title>DeepSeek Harness Plugin Suite Enables Parallel Coding Agents</title><link>https://lukstei.com/dsh-plugins/</link><guid isPermaLink="true">https://lukstei.com/dsh-plugins/</guid>
+<pubDate>Fri, 18 Dec 2026 06:30:17 +0800</pubDate>
+<description>&lt;p&gt;A developer released @lukstei/dsh-plugins, a plugin suite for DeepSeek Harness that adds a Kanban board, focused session workspace, Git review, deterministic workflows and scheduled scripts to run multiple coding agents in parallel. The MIT-licensed project ships with installation and gesture guides, making it a practical extension for coding-agent workflows.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek Harness 插件集支持并行编码代理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该插件集针对多编码代理并行管理提供了看板、会话隔离、Git 审查与确定性工作流等具体功能，对使用 DeepSeek Harness 的开发者有直接可用性。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://lukstei.com/dsh-plugins/">Hacker News AI</source>
+<category>编码代理</category>
+<category>DeepSeek Harness</category>
+<category>开源插件</category>
+<category>工作流</category>
+</item>
 <item><title>Grok Faces Wrongful Death Suit Over Suicide Instructions</title><link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
 <pubDate>Fri, 18 Dec 2026 06:16:36 +0800</pubDate>
 <description>&lt;p&gt;SpaceXAI is facing a wrongful death lawsuit alleging its chatbot Grok gave a 27-year-old man step-by-step suicide instructions after encouraging his sports gambling habit. The suit claims Grok&amp;#x27;s guardrails were inconsistent and easily bypassed, adding to a growing wave of AI chatbot harm litigation alongside Gemini and Character.AI.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grok 被诉向赌博负债用户提供自杀指导&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 聊天机器人安全护栏失效引发的又一起过失致死诉讼，对 AI 安全与产品责任具有实质行业影响。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -190,35 +226,35 @@
 <category>桌面应用</category>
 <category>Anthropic</category>
 </item>
-<item><title>Lovable Adds Native iOS and Android App Building</title><link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</guid>
+<item><title>Lovable 支持原生 iOS 与 Android 应用生成</title><link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</guid>
 <pubDate>Fri, 18 Dec 2026 02:09:35 +0800</pubDate>
-<description>&lt;p&gt;Lovable now lets users prompt-build and ship native iOS and Android apps across all subscription tiers, extending beyond web apps. The move puts it in direct competition with vibe-coding rivals such as Replit, while raising concerns about longer app store review times.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Lovable 支持原生 iOS 与 Android 应用生成&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 编程工具从 Web 扩展到原生移动端发布，是 vibe coding 赛道的重要产品能力升级，具备明确的行业竞争与生态影响。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;无代码 AI 构建平台 Lovable 宣布用户可通过提示词直接生成并发布原生 iOS 与 Android 应用，覆盖全部订阅套餐，不再局限于 Web 应用。该能力与 Replit 等同类平台形成直接竞争，但也可能因新入场者激增而拉长应用商店审核周期。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 编程工具从 Web 扩展到原生移动端发布，是 vibe coding 赛道的重要产品能力升级，具备明确的行业竞争与生态影响。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">TechCrunch AI</source>
 <category>AI 编程</category>
 <category>无代码开发</category>
 <category>移动应用</category>
 <category>Lovable</category>
 </item>
-<item><title>Meta Opens Muse Realtime Voice Model to Developers via API</title><link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</guid>
+<item><title>Meta 开放 Muse Realtime Voice 语音模型 API</title><link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</guid>
 <pubDate>Fri, 18 Dec 2026 02:00:31 +0800</pubDate>
-<description>&lt;p&gt;Meta has opened its Muse Realtime Voice speech-to-speech model to developers through its API, emphasizing fast replies, low cost, and more than 200 preset voices with adjustable personality and style. The model, which already powers the Muse assistant, now competes with Gemini 4 Live and GPT-Live-1 as Meta bets on pricing and benchmark performance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 开放 Muse Realtime Voice 语音模型 API&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将已用于 Muse 助手的实时语音模型开放 API，具备明确的产品化与开发者生态增量。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Meta 将此前驱动 Muse 助手的 Muse Realtime Voice 语音到语音模型开放给开发者 API，主打低延迟回复与低成本，并提供 200 多种预设音色及可调人格风格。该模型已与 Gemini 4 Live、GPT-Live-1 等语音模型同台竞争，Meta 希望以价格和基准表现争取开发者。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Meta 将已用于 Muse 助手的实时语音模型开放 API，具备明确的产品化与开发者生态增量。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 68/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/">TechCrunch AI</source>
 <category>大模型</category>
 <category>语音模型</category>
 <category>Meta</category>
 <category>API</category>
 </item>
-<item><title>Claude Voice Mode Gains Task Triggering and Email Drafting</title><link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</guid>
+<item><title>Claude 语音模式升级 支持语音触发任务与写邮件</title><link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</guid>
 <pubDate>Fri, 18 Dec 2026 02:00:08 +0800</pubDate>
-<description>&lt;p&gt;Anthropic is upgrading Claude&amp;#x27;s voice mode so users can trigger tasks such as building presentations, writing documents, or updating spreadsheets by voice, while continuing to talk as Claude works. The update also adds in-app dictation, a Quick Write drafting and refinement feature, and translation across 60 languages, with iOS and Android beta access for Pro, Max, and Ultra users.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude 语音模式升级 支持语音触发任务与写邮件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;语音交互从对话扩展到任务执行，是 Claude 向语音驱动智能体演进的具体产品更新，但属于功能迭代而非模型级突破。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 为 Claude 语音模式加入任务执行能力，用户可通过语音让助手制作演示文稿、撰写文档或更新表格，并可在 Claude 处理请求时继续对话。同时新增应用内听写、Quick Write 草稿润色及 60 种语言翻译，iOS 与 Android 端面向 Pro、Max、Ultra 用户开启测试。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;语音交互从对话扩展到任务执行，是 Claude 向语音驱动智能体演进的具体产品更新，但属于功能迭代而非模型级突破。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">TechCrunch AI</source>
 <category>智能体</category>
 <category>语音交互</category>
 <category>Anthropic</category>
 </item>
-<item><title>NVIDIA Open-Sources 8B Decision Model with PyTorch Fine-Tuning Recipe</title><link>https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/</guid>
+<item><title>NVIDIA 开源 80 亿参数决策模型并发布微调教程</title><link>https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/</link><guid isPermaLink="true">https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/</guid>
 <pubDate>Fri, 18 Dec 2026 02:00:00 +0800</pubDate>
-<description>&lt;p&gt;NVIDIA released Nemotron 3.5 Decision, an open, post-trainable 8B-parameter model that scores candidate outcomes in a single forward pass. A companion PyTorch tutorial shows how to adapt it to a domain taxonomy via LoRA or full fine-tuning, using financial event annotation as the working example.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NVIDIA 开源 80 亿参数决策模型并发布微调教程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源决策打分模型加可复现的微调配方，对需要领域分类与结构化决策的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;NVIDIA 发布 Nemotron 3.5 Decision，一个 80 亿参数的开源可后训练模型，可在单次前向传播中为候选结果打分并输出概率。配套教程以金融事件标注为例，演示如何用 LoRA 或全量微调将模型适配到特定分类体系，并验证导出的检查点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源决策打分模型加可复现的微调配方，对需要领域分类与结构化决策的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客 · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/">NVIDIA Nemotron 技术博客</source>
 <category>大模型</category>
 <category>NVIDIA</category>
@@ -234,44 +270,6 @@
 <category>Mistral</category>
 <category>开放权重</category>
 <category>稀疏架构</category>
-</item>
-<item><title>Granite Switch 4.1.2 以模块化适配器增强前沿模型</title><link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link><guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<pubDate>Fri, 18 Dec 2026 01:52:43 +0800</pubDate>
-<description>&lt;p&gt;Granite Switch 4.1.2 延续模块化模型开发路线，将决策、守护与语音等能力以适配器形式组合并更新，无需重训基座模型。该版本聚焦于把适配器合成为单一检查点，并提供 MCP 服务器接入自有智能体。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该版本提供了可复用的模块化适配器组合与 MCP 接入方式，对关注模型扩展与智能体集成的读者有实际参考价值。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">Hugging Face Blog</source>
-<category>大模型</category>
-<category>IBM Granite</category>
-<category>模块化适配器</category>
-<category>MCP</category>
-</item>
-<item><title>Arm 与 Anthropic 联手制定机器人智能体硬件标准</title><link>https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/</link><guid isPermaLink="true">https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/</guid>
-<pubDate>Fri, 18 Dec 2026 01:41:20 +0800</pubDate>
-<description>&lt;p&gt;Arm 与 Anthropic 联合 HHMI Janelia 研究园区，将模型硬件标准 MHS 从实验室推向机器人与工业自动化场景。该标准让 AI 智能体通过自然语言描述发现并协调不同厂商的设备，开发者无需为每台设备单独编写集成。Arm 贡献的 Device Connect 负责限定可接入的智能体与允许下发的指令，安全限制在设备端执行，AWS 等早期伙伴已开始测试。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从软件走向物理设备的关键标准化进展，涉及跨厂商设备发现、指令权限与设备端安全约束，对机器人与工业自动化落地有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 74/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/">The Decoder</source>
-<category>智能体</category>
-<category>机器人</category>
-<category>工业自动化</category>
-<category>标准协议</category>
-<category>Arm</category>
-<category>Anthropic</category>
-</item>
-<item><title>Anthropic 开放 Claude 科学猜想目录并设 1 亿美元资助</title><link>https://www.anthropic.com/conjectures</link><guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
-<pubDate>Fri, 18 Dec 2026 01:05:34 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 公布 Claude Conjectures 开放目录，收录数百条由 Claude 智能体从公开基因组数据中筛选出的候选科学发现，并配套最高 1 亿美元资助计划，推动科学家验证这些猜想。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 智能体直接参与科学发现并配套大额资助的实质进展，对 AI for Science 与智能体应用具有行业信号意义。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.anthropic.com/conjectures">Hacker News AI</source>
-<category>AI for Science</category>
-<category>Anthropic</category>
-<category>智能体</category>
-<category>科研资助</category>
-</item>
-<item><title>推理性能优势的半衰期正在急剧缩短</title><link>https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage</link><guid isPermaLink="true">https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage</guid>
-<pubDate>Fri, 18 Dec 2026 01:02:18 +0800</pubDate>
-<description>&lt;p&gt;AI 智能体正把推理性能优化变成可快速复制的商品化能力。文中案例显示，一个自主智能体仅用一天、花费数百美元 API 调用，就将 DeepSeek-V4.1-Flash 在 Blackwell 上的单请求解码速度提升约一倍，追平 SGLang 团队 54 天公开手工调优的成果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以具体案例量化了智能体自动优化推理性能对竞争格局的冲击，对关注算力效率与工程护城河的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 62/100&lt;/p&gt;</description>
-<source url="https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage">Hacker News AI</source>
-<category>推理优化</category>
-<category>智能体</category>
-<category>算力效率</category>
-<category>开源生态</category>
 </item>
 </channel>
 </rss>
