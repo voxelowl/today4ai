@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 18 Dec 2026 02:00:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 18 Dec 2026 02:33:57 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌发布网络安全专用模型 Gemini Titanium</title><link>https://todayforai.com/en/story/story-a59f1b9a-e01</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a59f1b9a-e01</guid>
 <pubDate>Thu, 17 Dec 2026 16:45:17 +0800</pubDate>
@@ -51,6 +51,14 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 
 对 Google 而言，iOS 上线意味着其金融信息服务覆盖全部主流移动平台，AI 问答则成为差异化卖点。在金融科技赛道，带来源的 AI 解读有助于建立可信度，但也对信息准确性与合规提出更高要求。此举可能推动更多行情应用加速集成生成式 AI 能力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google AI Blog&lt;/p&gt;</description>
 </item>
+<item><title>Mistral 发布两款开放权重模型 对标中国开源阵营</title><link>https://todayforai.com/en/story/story-6498c5f1-af8</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6498c5f1-af8</guid>
+<pubDate>Fri, 18 Dec 2026 02:29:37 +0800</pubDate>
+<description>&lt;p&gt;法国 AI 公司 Mistral 正式发布 Mistral Nano 与 Mistral Flash 5 两款开放权重模型，以开放权重路线直接对标中国开源阵营。公司宣称 Flash 5 性能与中国 DeepSeek 最新模型持平，Nano 则以约十分之一参数规模对标 Claude Haiku 5.5，主打低成本推理。
+
+两款模型已上线 API，其中 Flash 支持 100 万 token 上下文、工具调用与图像输入。第三方爆料显示，Flash 为 422B 参数、24B 激活，Nano 为 95B 参数、7B 激活，均采用 MXFP4 量化。不过官方尚未发布正式公告与基准测试，模型通过种子链接分发，参数规模仍待确认。
+
+Mistral 同时披露 2.29 亿欧元债务融资，用于扩建法国数据中心，并计划在 2027 年大规模扩充算力。此举意在强化欧洲本土算力与开放模型生态，在开源模型竞赛中争夺话语权。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
+</item>
 <item><title>英伟达开源 8B 决策模型 Nemotron 3.5 Decision</title><link>https://todayforai.com/en/story/story-73f839b5-0f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-73f839b5-0f5</guid>
 <pubDate>Fri, 18 Dec 2026 02:00:00 +0800</pubDate>
 <description>&lt;p&gt;英伟达正式发布其首个决策模型 Nemotron 3.5 Decision，一个 80 亿参数、开放权重的开源模型，专为智能体在每一步中快速完成工具选择、安全检查和相关性判断等有限选项决策而设计。该模型旨在替代大模型处理简单重复任务，从而显著降低智能体推理延迟与成本。
@@ -67,17 +75,9 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 
 该功能此前在 9 月 Connect 大会预告，如今落地意味着智能眼镜赛道正从硬件竞争转向智能体生态竞争。跨设备记忆与第三方连接器能力有望提升用户黏性，但隐私争议与美国相关诉讼仍在推进，功能取舍与合规节奏将决定 Muse 的规模化速度。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI, The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>谷歌推疫情预警计划 AI 预测埃博拉传播</title><link>https://todayforai.com/en/story/story-d8627f94-352</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d8627f94-352</guid>
-<pubDate>Thu, 17 Dec 2026 07:46:34 +0800</pubDate>
-<description>&lt;p&gt;谷歌研究院正式推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 与 Gemini 智能体结合用于传染病预测，并公布了在刚果（金）、马拉维和巴西的初步应用成果。该计划旨在通过 AI 技术提升全球卫生系统对疫情暴发的响应能力。
-
-在刚果（金）的埃博拉预测中，谷歌的全球预测引擎前 10 位召回率达到 83.3%，较贝叶斯基准提升约 10 个百分点。世卫组织据此定位移动实验室与跨境监测点。该计划包含三部分：人口动态基础模型、Gemini 地理空间推理智能体以及全球预测引擎。谷歌与 WHO AFRO、INRB 疫情建模团队、牛津大学 Pandemic Sciences Institute 等伙伴合作，将卫星影像、健康区划与埃博拉预测整合为统一的疫情态势视图，为一线卫生决策提供预测、人口流动、指南与高风险区域四类提示。
-
-尽管成果显著，但多数为回顾性研究且由谷歌及合作方完成，尚无独立机构复现。该计划展示了 AI 在公共卫生领域的潜力，有望改变疫情预警和应对的方式，但独立验证仍是下一步关键。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Google Research&lt;/p&gt;</description>
-</item>
-<item><title>NVIDIA 开源 Auto-Ontology 为智能体注入业务语义</title><link>https://todayforai.com/en/story/story-b4973064-d6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b4973064-d6c</guid>
-<pubDate>Fri, 18 Dec 2026 01:00:00 +0800</pubDate>
-<description>&lt;p&gt;NVIDIA 开源 Auto-Ontology 工具包，可从数据库元数据自动生成业务本体草稿，让分析型智能体复用团队统一的业务定义，避免写出语法正确却答非所问的 SQL。该工具属于 NVIDIA Agent Knowledge Foundation，首个落地场景为结构化数据分析，并配套评估工具包用于对比仅依赖 Schema 的基线效果。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;NVIDIA Nemotron 技术博客&lt;/p&gt;</description>
+<item><title>Mistral 5 Nano 与 Flash 开源预览 95B 参数单卡可跑</title><link>https://todayforai.com/en/story/story-21537665-2b4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-21537665-2b4</guid>
+<pubDate>Fri, 18 Dec 2026 02:33:57 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作发布 Mistral 5 系列预览版，包括 Mistral 5 Nano 与 Mistral 5 Flash 两款超高效开源模型。Nano 总参数 95B、激活 7B，规模约为主流前沿模型的十分之一，可在单张 NVIDIA Hopper GPU 上运行，输入定价 0.105 美元每百万 token。官方称其在网络防御与拒绝恶意任务方面达到行业领先水平，并以灵活的开源权重许可提供预览。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
