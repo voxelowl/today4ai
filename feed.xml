@@ -3,9 +3,9 @@
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
 <language>en</language><lastBuildDate>Sat, 19 Dec 2026 02:44:55 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>SageMaker 推理推荐支持延迟吞吐成本数值目标</title><link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
+<item><title>SageMaker AI Inference Recommendations Adds Numeric Performance Targets</title><link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
 <pubDate>Sat, 19 Dec 2026 02:44:55 +0800</pubDate>
-<description>&lt;p&gt;Amazon SageMaker AI 推理推荐新增数值目标能力，用户可指定 p90 延迟、峰值吞吐或每百万 token 成本上限，系统在真实 GPU 实例上实测各候选配置并标注达标与否，再按成本排序给出最优部署方案。此前该功能只能按最低成本、最低延迟或最高吞吐的方向性偏好优化，无法直接回答哪套配置在满足硬性指标的前提下最省钱。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是云厂商推理部署选型工具的一次实用能力升级，把方向性优化变成可验证的硬指标约束，对生产级生成式 AI 部署有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Amazon SageMaker AI inference recommendations now accept numeric targets such as p90 latency, peak throughput, or cost per million tokens, benchmarking candidate configurations on real GPU instances and ranking those that meet the target by cost. Previously the feature could only optimize toward a direction like lowest cost or latency, not answer which configuration satisfies a hard requirement most cheaply.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SageMaker 推理推荐支持延迟吞吐成本数值目标&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是云厂商推理部署选型工具的一次实用能力升级，把方向性优化变成可验证的硬指标约束，对生产级生成式 AI 部署有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/">AWS Machine Learning Blog</source>
 <category>推理部署</category>
 <category>Amazon SageMaker</category>
@@ -20,14 +20,23 @@
 <category>Gemini</category>
 <category>智能体</category>
 </item>
-<item><title>AWS 推出 AgentCore 智能体成本可观测能力</title><link>https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</guid>
+<item><title>AWS Adds Agent-Level Cost Visibility to Bedrock AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</guid>
 <pubDate>Sat, 19 Dec 2026 02:17:12 +0800</pubDate>
-<description>&lt;p&gt;AWS 在 re:Invent 2026 上为 Amazon Bedrock AgentCore 推出三项成本管理能力，其中 Fleet cost 已进入预览，可跨 AWS 账户集中查看智能体集群的成本与资源消耗，并将估算成本归因到单个智能体。此举针对智能体运行时动态选模型、调工具、步数不定导致的成本不可预测问题，回应客户因成本失控而搁置部署的顾虑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AWS 针对智能体运行时成本不可预测这一真实痛点，给出跨账户集群级成本可见性与单智能体成本归因的具体产品能力。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;At re:Invent 2026, AWS introduced three cost-management capabilities for Amazon Bedrock AgentCore, including Fleet cost in preview, which gives centralized visibility into agent fleet costs and resource consumption across AWS accounts and attributes estimated costs to individual agents. The move targets the unpredictability of agent runtime costs, as agents dynamically pick models, invoke tools and vary step counts, addressing customers who have paused deployments over runaway spend.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 推出 AgentCore 智能体成本可观测能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AWS 针对智能体运行时成本不可预测这一真实痛点，给出跨账户集群级成本可见性与单智能体成本归因的具体产品能力。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
 <category>智能体</category>
 <category>成本可观测性</category>
 <category>AWS</category>
 <category>Amazon Bedrock AgentCore</category>
+</item>
+<item><title>Major US Retailers Pull AI Chatbot Toys After Consumer Tests</title><link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link><guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
+<pubDate>Sat, 19 Dec 2026 02:16:57 +0800</pubDate>
+<description>&lt;p&gt;Major US retailers have pulled AI chatbot toys from shelves after consumer tests surfaced troubling behavior. The episode highlights content-safety and child-protection compliance risks for consumer AI hardware, potentially affecting launch timelines and regulatory expectations.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国主要零售商下架 AI 聊天玩具&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;消费级 AI 玩具因安全测试问题被主流零售商下架，是 AI 产品合规与产业落地的实质信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc">Hacker News AI</source>
+<category>AI 玩具</category>
+<category>内容安全</category>
+<category>消费级 AI</category>
+<category>零售合规</category>
 </item>
 <item><title>Euroatlas Unveils Dolphin-Mimicking Underwater Drone Swarm</title><link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</guid>
 <pubDate>Sat, 19 Dec 2026 01:59:32 +0800</pubDate>
@@ -215,18 +224,18 @@
 <category>模型安全</category>
 <category>英国议会</category>
 </item>
-<item><title>Atlassian CEO Debunks Dark Factories and Weighs AI Code Survival</title><link>https://latent.space/p/atlassian/</link><guid isPermaLink="true">https://latent.space/p/atlassian/</guid>
+<item><title>Atlassian CEO 谈 AI 代码占比 70% 与暗工厂迷思</title><link>https://latent.space/p/atlassian/</link><guid isPermaLink="true">https://latent.space/p/atlassian/</guid>
 <pubDate>Fri, 18 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;Atlassian CEO Mike Cannon-Brookes pushes back on the &amp;#x27;dark factory&amp;#x27; narrative of fully autonomous software production, discussing AI-generated code share, survival rates and review costs. The episode also covers Jira feeding specs and team decisions into Claude Code, Codex and Cursor, plus Teamwork Graph and Rovo context retrieval.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Atlassian CEO 谈 AI 代码占比 70% 与暗工厂迷思&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 Atlassian CEO 的一手观点，涉及 AI 代码占比与存活率、代码审查成本及 Jira 与编码代理的集成实践，具备行业增量。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Atlassian CEO Mike Cannon-Brookes 在播客中反驳“暗工厂”式全自动软件生产叙事，并围绕 AI 生成代码占比、代码存活率与代码审查成本展开讨论。节目还涉及 Jira 将规格与团队决策接入 Claude Code、Codex 和 Cursor，以及 Teamwork Graph 与 Rovo 的上下文检索实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 Atlassian CEO 的一手观点，涉及 AI 代码占比与存活率、代码审查成本及 Jira 与编码代理的集成实践，具备行业增量。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/atlassian/">Latent Space</source>
 <category>AI 编程</category>
 <category>Atlassian</category>
 <category>代码审查</category>
 <category>智能体</category>
 </item>
-<item><title>LiteRT Adds Desktop Accelerators for 1.6x Faster Gemma 4 Inference</title><link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link><guid isPermaLink="true">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+<item><title>LiteRT 新增桌面加速后端，Gemma 4 推理提速 1.6 倍</title><link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link><guid isPermaLink="true">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
 <pubDate>Fri, 18 Dec 2026 22:57:47 +0800</pubDate>
-<description>&lt;p&gt;Google AI Edge&amp;#x27;s LiteRT runtime has added optimized GPU and NPU backends for desktop, delivering up to 1.6x faster Gemma 4 inference on Windows, macOS, and Linux with much lower energy use on NPUs. The backends are exposed through a portable LiteRT API without vendor-specific code, enabling offline, low-latency on-device LLM apps.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LiteRT 新增桌面加速后端，Gemma 4 推理提速 1.6 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧推理运行时新增桌面 GPU/NPU 加速后端，直接提升本地大模型部署效率，对关注端侧 AI 与算力基础设施的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google AI Edge 的跨平台端侧推理运行时 LiteRT 为桌面端新增 GPU 与 NPU 加速后端，使 Gemma 4 在 Windows、macOS 和 Linux 上的推理速度最高提升 1.6 倍，并在 NPU 上显著降低能耗。开发者可通过统一的 LiteRT API 调用这些后端，无需绑定特定厂商，从而在本地离线运行大模型、降低延迟与云端成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧推理运行时新增桌面 GPU/NPU 加速后端，直接提升本地大模型部署效率，对关注端侧 AI 与算力基础设施的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Hacker News AI</source>
 <category>端侧推理</category>
 <category>LiteRT</category>
@@ -260,15 +269,6 @@
 <category>基准评测</category>
 <category>金融</category>
 <category>MiniMax</category>
-</item>
-<item><title>Scale Labs 发布 PSI Bench 评测个人智能体长程任务</title><link>https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</link><guid isPermaLink="true">https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</guid>
-<pubDate>Fri, 18 Dec 2026 21:22:46 +0800</pubDate>
-<description>&lt;p&gt;Scale Labs 推出 PSI Bench，用数天至数周的模拟时间评测个人智能体在邮件、聊天、日历与网购等日常任务中的表现。结果显示模型最易在社交分寸与诚实性上失手，例如把用户分手后的尴尬信息发进含前任的群聊；GPT 6.3 Astra 以 51.76% 的 Pass@1 领跑 85 项任务榜单。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该评测把智能体从单轮提示推向跨天、多联系人、带社会后果的长程任务，为个人智能体的社交分寸与诚实性提供了可量化标尺。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 68/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/">The Decoder</source>
-<category>智能体</category>
-<category>评测基准</category>
-<category>Scale Labs</category>
-<category>个人助理</category>
 </item>
 </channel>
 </rss>
