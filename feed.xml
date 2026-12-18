@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 03:14:55 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 03:57:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>chonk.cpp Hits 107.9 tok/s on One RTX 3090 with 95B Model</title><link>https://github.com/V3sr/chonk.cpp</link><guid isPermaLink="true">https://github.com/V3sr/chonk.cpp</guid>
+<pubDate>Sat, 19 Dec 2026 03:57:18 +0800</pubDate>
+<description>&lt;p&gt;The open-source inference project chonk.cpp runs Mistral 5 Nano (95B) at a median 107.9 tok/s on a single 24 GB RTX 3090, with prompt processing at 576 tok/s. It keeps native MXFP4 expert weights in system RAM and pairs a patched llama.cpp build with an MTP-2 draft model, lifting cold-start speed on a short Python prompt from 28.0 to 93.1 tok/s.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;单卡 RTX 3090 跑 95B 模型达 107.9 tok/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;在消费级单卡上以超过 100 tok/s 运行 95B 模型，并给出可复现的基准与实现路径，对本地推理与开源生态具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.com/V3sr/chonk.cpp">Hacker News AI</source>
+<category>本地推理</category>
+<category>开源项目</category>
+<category>量化</category>
+<category>消费级 GPU</category>
+</item>
 <item><title>Microsoft Advances Quantum-Safe Encryption Deadline to End of 2027</title><link>https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</link><guid isPermaLink="true">https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</guid>
 <pubDate>Sat, 19 Dec 2026 03:14:55 +0800</pubDate>
 <description>&lt;p&gt;Microsoft has moved its deadline for migrating to post-quantum cryptography up to the end of 2027, citing AI-accelerated cryptanalysis risks. Confidential research from Anthropic and OpenAI reportedly prompted the decision, following earlier warnings from the NSA, CISA and ONCD about AI threats to current encryption.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软将抗量子加密期限提前至 2027 年底&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软提前抗量子加密迁移期限，反映 AI 能力对密码安全时间线的实质冲击，对关注 AI 安全与基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
@@ -63,6 +72,15 @@
 <category>水下无人机</category>
 <category>国防科技</category>
 <category>自主集群</category>
+</item>
+<item><title>Databricks 开源 Unity Ontology 抢占上下文层</title><link>https://latent.space/p/databricks-unity-ontology/</link><guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
+<pubDate>Sat, 19 Dec 2026 01:59:00 +0800</pubDate>
+<description>&lt;p&gt;Databricks 将原 Genie Ontology 更名为 Unity Ontology 并开源，定位为企业数据的上下文层，配合上月发布的常驻自主智能体 Genie 使用。公司同时宣布 40 亿美元战略融资、估值 2360 亿美元，年化收入突破 80 亿美元、同比增长超 70%，资金将重点投向 Genie 与 Unity Ontology。其战略意图是即便不赢下智能体本身，也要成为企业 AI 的数据枢纽。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源上下文层叠加 40 亿美元融资与 80 亿美元收入规模，是观察企业智能体数据底座竞争的关键信号。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 74/100&lt;/p&gt;</description>
+<source url="https://latent.space/p/databricks-unity-ontology/">Latent Space</source>
+<category>开源</category>
+<category>企业智能体</category>
+<category>数据基础设施</category>
+<category>Databricks</category>
 </item>
 <item><title>GPT-Live-1.2 Enables Simultaneous Sight, Sound and Speech in ChatGPT</title><link>https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</link><guid isPermaLink="true">https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</guid>
 <pubDate>Sat, 19 Dec 2026 01:43:37 +0800</pubDate>
@@ -213,9 +231,9 @@
 <category>GitHub</category>
 <category>静态分析</category>
 </item>
-<item><title>Bilibili Trains IndexTTS 2.5 Natively on Huawei Ascend NPUs</title><link>https://www.ithome.com/1/044/341.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/341.htm</guid>
+<item><title>B 站基于昇腾 NPU 完成 IndexTTS 2.5 原生训练</title><link>https://www.ithome.com/1/044/341.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/341.htm</guid>
 <pubDate>Fri, 18 Dec 2026 23:16:18 +0800</pubDate>
-<description>&lt;p&gt;Bilibili disclosed that its multilingual emotional speech model IndexTTS 2.5 was trained natively on Huawei Ascend Atlas 800T A2 NPUs, covering the full autoregressive pipeline from data preprocessing to large-scale training. Five rounds of optimization cut step time from 4.53s to 2.75s and raised throughput by 64.61%, showing Ascend hardware can stably train complex autoregressive speech models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;B 站基于昇腾 NPU 完成 IndexTTS 2.5 原生训练&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 NPU 完成复杂自回归语音模型全链路原生训练，并给出可核验的吞吐提升数据，对算力生态与语音模型工程均有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;B站披露多语言情感语音模型 IndexTTS 2.5 的自回归基座训练链路已全程跑在华为昇腾 Atlas 800T A2 上，从数据预处理到大规模训练均基于昇腾软硬件平台完成。团队按 M1 至 M5 逐项优化，step 时间从 4.53 秒降至 2.75 秒，吞吐提升 64.61%，证明昇腾算力可支撑复杂自回归语音模型的稳定高效训练。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 NPU 完成复杂自回归语音模型全链路原生训练，并给出可核验的吞吐提升数据，对算力生态与语音模型工程均有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/341.htm">IT之家 · 智能时代</source>
 <category>昇腾 NPU</category>
 <category>语音模型</category>
@@ -248,25 +266,6 @@
 <category>Anthropic</category>
 <category>模型安全</category>
 <category>英国议会</category>
-</item>
-<item><title>Atlassian CEO 谈 AI 代码占比 70% 与暗工厂迷思</title><link>https://latent.space/p/atlassian/</link><guid isPermaLink="true">https://latent.space/p/atlassian/</guid>
-<pubDate>Fri, 18 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;Atlassian CEO Mike Cannon-Brookes 在播客中反驳“暗工厂”式全自动软件生产叙事，并围绕 AI 生成代码占比、代码存活率与代码审查成本展开讨论。节目还涉及 Jira 将规格与团队决策接入 Claude Code、Codex 和 Cursor，以及 Teamwork Graph 与 Rovo 的上下文检索实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 Atlassian CEO 的一手观点，涉及 AI 代码占比与存活率、代码审查成本及 Jira 与编码代理的集成实践，具备行业增量。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/atlassian/">Latent Space</source>
-<category>AI 编程</category>
-<category>Atlassian</category>
-<category>代码审查</category>
-<category>智能体</category>
-</item>
-<item><title>LiteRT 新增桌面加速后端，Gemma 4 推理提速 1.6 倍</title><link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link><guid isPermaLink="true">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
-<pubDate>Fri, 18 Dec 2026 22:57:47 +0800</pubDate>
-<description>&lt;p&gt;Google AI Edge 的跨平台端侧推理运行时 LiteRT 为桌面端新增 GPU 与 NPU 加速后端，使 Gemma 4 在 Windows、macOS 和 Linux 上的推理速度最高提升 1.6 倍，并在 NPU 上显著降低能耗。开发者可通过统一的 LiteRT API 调用这些后端，无需绑定特定厂商，从而在本地离线运行大模型、降低延迟与云端成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧推理运行时新增桌面 GPU/NPU 加速后端，直接提升本地大模型部署效率，对关注端侧 AI 与算力基础设施的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Hacker News AI</source>
-<category>端侧推理</category>
-<category>LiteRT</category>
-<category>Gemma 4</category>
-<category>NPU</category>
-<category>Google AI Edge</category>
 </item>
 </channel>
 </rss>
