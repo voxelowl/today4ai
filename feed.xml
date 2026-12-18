@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 04:56:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 05:31:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Datasette Adds Open Data Search and URL Import Plugins</title><link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals/</guid>
+<pubDate>Sat, 19 Dec 2026 05:31:00 +0800</pubDate>
+<description>&lt;p&gt;Datasette shipped two new plugins: datasette-import-from-url adds a UI for importing CSV, TSV and JSON from a pasted URL, while datasette-open-data-search queries Socrata government open data portals and pre-fills the import form. Both can be tried in Datasette Lite directly in the browser.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Datasette 新增开放数据检索与 URL 导入插件&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向数据工具生态的实用插件更新，降低了开放数据导入 Datasette 的门槛，但属于常规功能扩展。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Simon Willison 博客</source>
+<category>Datasette</category>
+<category>开放数据</category>
+<category>插件</category>
+<category>数据工具</category>
+</item>
 <item><title>Redis Confirms GitHub Breach Exposed APT Signing Key</title><link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link><guid isPermaLink="true">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
 <pubDate>Sat, 19 Dec 2026 04:56:56 +0800</pubDate>
 <description>&lt;p&gt;Redis confirmed that attackers used stolen GitHub credentials from two engineers to push malicious CI workflows into nine public repositories, including RediSearch, RedisJSON and RedisTimeSeries, and obtained the private key that signs the Redis APT repository. The attacker also exfiltrated 8.4MB of backup data from 26 customer databases; Redis says it has found no evidence of tampered packages, client libraries or container images, though its review remains log-based and incomplete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Redis 确认 GitHub 账号被盗 签名私钥遭窃&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一起涉及开源软件供应链与 CI/CD 凭据管理的真实安全事件，对使用 Redis 官方 APT 仓库的开发者具有直接风险提示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -11,6 +20,15 @@
 <category>GitHub Actions</category>
 <category>Redis</category>
 <category>开源生态</category>
+</item>
+<item><title>CockroachDB New Versions Will Be Closed Source</title><link>https://www.cockroachlabs.com/blog/source-code-protection/</link><guid isPermaLink="true">https://www.cockroachlabs.com/blog/source-code-protection/</guid>
+<pubDate>Sat, 19 Dec 2026 04:50:26 +0800</pubDate>
+<description>&lt;p&gt;Cockroach Labs says new CockroachDB versions will no longer be open source, citing source-code protection in the age of AI. The move follows its earlier shift from open source to the Business Source License and a 2024 consolidation under the CockroachDB Software License.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CockroachDB 新版本将转为闭源&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;数据库核心项目从开源转向闭源，反映 AI 时代基础设施软件许可策略的实质变化，值得开源与工程生态读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.cockroachlabs.com/blog/source-code-protection/">Hacker News AI</source>
+<category>开源</category>
+<category>数据库</category>
+<category>许可协议</category>
+<category>CockroachDB</category>
 </item>
 <item><title>Wall Street Bets Anthropic Could Hit $1 Trillion Revenue by 2031</title><link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
 <pubDate>Sat, 19 Dec 2026 04:48:26 +0800</pubDate>
@@ -204,18 +222,18 @@
 <category>内容真实性</category>
 <category>Hacker News</category>
 </item>
-<item><title>Google Releases Gemini Helium With 40% Fewer Output Tokens</title><link>https://docs.cloud.google.com/gemini/platform/models/gemini/helium</link><guid isPermaLink="true">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</guid>
+<item><title>谷歌发布 Gemini Helium 输出 token 减少 40%</title><link>https://docs.cloud.google.com/gemini/platform/models/gemini/helium</link><guid isPermaLink="true">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</guid>
 <pubDate>Sat, 19 Dec 2026 00:24:46 +0800</pubDate>
-<description>&lt;p&gt;Google has launched Gemini Helium, a model targeting high-volume coding, document analysis, mixed-length video processing and parallel sub-agent workflows. At its default thinking level it matches Gemini 4 Hydrogen&amp;#x27;s top intelligence score while cutting output tokens by over 40%, with five thinking levels and a unified 1,048,576-token window.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini Helium 输出 token 减少 40%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌前沿模型新成员，以显著降低输出 token 换取同等智能水平，并明确面向子智能体与长上下文场景，具备实质技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌推出 Gemini Helium 模型，面向大批量编码、文档分析、混合长度视频处理与并行子智能体工作流。默认思考级别下，其智能得分追平 Gemini 4 Hydrogen，同时输出 token 减少 40% 以上，并支持五档思考级别与 1,048,576 token 统一窗口。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌前沿模型新成员，以显著降低输出 token 换取同等智能水平，并明确面向子智能体与长上下文场景，具备实质技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://docs.cloud.google.com/gemini/platform/models/gemini/helium">Hacker News AI</source>
 <category>大模型</category>
 <category>Google</category>
 <category>Gemini</category>
 <category>子智能体</category>
 </item>
-<item><title>LangChain Launches Managed Agents Platform for Production Deployment</title><link>https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</link><guid isPermaLink="true">https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</guid>
+<item><title>LangChain 推出托管智能体平台，押注智能体构建新阶段</title><link>https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</link><guid isPermaLink="true">https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building</guid>
 <pubDate>Sat, 19 Dec 2026 00:18:24 +0800</pubDate>
-<description>&lt;p&gt;LangChain has launched LangSmith Managed Agents in public beta, offering a managed path to build, run and deploy production agents. The post traces the evolution of agent building from early frameworks to mature platforms and argues that managed infrastructure is the next stage.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangChain 推出托管智能体平台，押注智能体构建新阶段&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;LangChain 官方发布托管智能体平台并阐述智能体构建演进路线，对关注 Agent 工程化落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;LangChain 发布 LangSmith Managed Agents 公测版，提供从构建、运行到部署生产级智能体的托管方案。文章回顾了智能体构建从早期框架到成熟平台的演进路径，并认为托管化是下一阶段的关键基础设施。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;LangChain 官方发布托管智能体平台并阐述智能体构建演进路线，对关注 Agent 工程化落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building">LangChain Blog</source>
 <category>智能体</category>
 <category>LangChain</category>
@@ -247,24 +265,6 @@
 <category>LangSmith</category>
 <category>托管运行时</category>
 <category>开源</category>
-</item>
-<item><title>OpenAI 发布 GPT‑Live‑1.2 支持全双工视频</title><link>https://openai.com/index/introducing-gpt-live-1-2/</link><guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2/</guid>
-<pubDate>Sat, 19 Dec 2026 00:04:39 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 推出 GPT‑Live‑1.2，成为其迄今最智能、最自然的语音模型，并原生支持全双工视频，使 ChatGPT 能同时听、说、看。该模型已设为默认语音模型，可用于实时操作指导、主动反馈与文字翻译等场景，用户可自主控制摄像头开启。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 将全双工视频原生集成进语音模型并设为默认，是实时多模态交互的重要节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://openai.com/index/introducing-gpt-live-1-2/">Hacker News AI</source>
-<category>OpenAI</category>
-<category>语音模型</category>
-<category>多模态</category>
-<category>全双工</category>
-</item>
-<item><title>OpenAI 为 ChatGPT 语音模式加入实时视频理解</title><link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 发布全双工模型 GPT-Live-1.2 及轻量变体 GPT-Live-1.2-Quip，使 ChatGPT 语音模式可通过手机摄像头实时理解画面并给出回答，同时支持屏幕共享。GPT-Live-1.2 已成为 Plus、Pro、Business 与 Enterprise 用户的语音默认模型，Quip 变体面向 Free 与 Go 用户，并新增 15 种语音。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全双工语音模型首次具备实时视频理解能力，并直接落地为 ChatGPT 默认语音模型，是语音交互形态的重要节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 74/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch AI</source>
-<category>大模型</category>
-<category>OpenAI</category>
-<category>多模态</category>
-<category>语音交互</category>
 </item>
 </channel>
 </rss>
