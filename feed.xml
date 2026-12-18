@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 03:57:18 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 04:56:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Redis Confirms GitHub Breach Exposed APT Signing Key</title><link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link><guid isPermaLink="true">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
+<pubDate>Sat, 19 Dec 2026 04:56:56 +0800</pubDate>
+<description>&lt;p&gt;Redis confirmed that attackers used stolen GitHub credentials from two engineers to push malicious CI workflows into nine public repositories, including RediSearch, RedisJSON and RedisTimeSeries, and obtained the private key that signs the Redis APT repository. The attacker also exfiltrated 8.4MB of backup data from 26 customer databases; Redis says it has found no evidence of tampered packages, client libraries or container images, though its review remains log-based and incomplete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Redis 确认 GitHub 账号被盗 签名私钥遭窃&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一起涉及开源软件供应链与 CI/CD 凭据管理的真实安全事件，对使用 Redis 官方 APT 仓库的开发者具有直接风险提示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Hacker News AI</source>
+<category>供应链安全</category>
+<category>GitHub Actions</category>
+<category>Redis</category>
+<category>开源生态</category>
+</item>
+<item><title>Wall Street Bets Anthropic Could Hit $1 Trillion Revenue by 2031</title><link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+<pubDate>Sat, 19 Dec 2026 04:48:26 +0800</pubDate>
+<description>&lt;p&gt;JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting more than $1 trillion in annual revenue by 2031. The thesis assumes Anthropic keeps pouring hundreds of billions into compute and increasingly uses AI to build more capable models, a strategy at odds with the company&amp;#x27;s own warnings about pacing the frontier. Researchers, lawmakers and state attorneys general are meanwhile pushing for enforceable limits on how fast capabilities advance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华尔街押注 Anthropic 2031 年营收破万亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;华尔街对 Anthropic 的万亿营收预测与其“放慢前沿”承诺形成张力，折射出资本加速逻辑与 AI 安全治理之间的核心矛盾。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">TechCrunch AI</source>
+<category>Anthropic</category>
+<category>AI 安全</category>
+<category>产业融资</category>
+<category>算力投入</category>
+</item>
+<item><title>Neel Nanda Resigns from Google After Three Years Leading Interpretability</title><link>https://twitter.com/NeelNanda5/status/2134011578966216936</link><guid isPermaLink="true">https://twitter.com/NeelNanda5/status/2134011578966216936</guid>
+<pubDate>Sat, 19 Dec 2026 04:30:37 +0800</pubDate>
+<description>&lt;p&gt;Neel Nanda announced his resignation from Google after three years leading its interpretability team, warning the field is not on track to solve AI safety and interpretability in time and that he will shift focus to buying time for safety work.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Neel Nanda 辞任 Google 可解释性团队负责人&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;核心 AI 安全与可解释性团队负责人离职并公开质疑领域进展，属于值得关注的核心技术团队流动与路线信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://twitter.com/NeelNanda5/status/2134011578966216936">Hacker News AI</source>
+<category>AI 安全</category>
+<category>可解释性</category>
+<category>人才流动</category>
+</item>
 <item><title>chonk.cpp Hits 107.9 tok/s on One RTX 3090 with 95B Model</title><link>https://github.com/V3sr/chonk.cpp</link><guid isPermaLink="true">https://github.com/V3sr/chonk.cpp</guid>
 <pubDate>Sat, 19 Dec 2026 03:57:18 +0800</pubDate>
 <description>&lt;p&gt;The open-source inference project chonk.cpp runs Mistral 5 Nano (95B) at a median 107.9 tok/s on a single 24 GB RTX 3090, with prompt processing at 576 tok/s. It keeps native MXFP4 expert weights in system RAM and pairs a patched llama.cpp build with an MTP-2 draft model, lifting cold-start speed on a short Python prompt from 28.0 to 93.1 tok/s.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;单卡 RTX 3090 跑 95B 模型达 107.9 tok/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;在消费级单卡上以超过 100 tok/s 运行 95B 模型，并给出可复现的基准与实现路径，对本地推理与开源生态具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 72/100&lt;/p&gt;</description>
@@ -12,6 +38,15 @@
 <category>量化</category>
 <category>消费级 GPU</category>
 </item>
+<item><title>Google Research Uses Gemini Multi-Agent System Cogentic for Math Proof Discovery</title><link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link><guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
+<pubDate>Sat, 19 Dec 2026 03:40:00 +0800</pubDate>
+<description>&lt;p&gt;Google Research reports that Cogentic, a multi-agent system built on Gemini 4 models, has made progress on open problems across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity. The post demonstrates multi-agent AI in mathematical proof discovery, though the truncated body limits access to specific results and validation details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 多智能体系统 Cogentic 推进数学证明发现&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体系统在多个数学开放问题上的研究进展具有实质技术增量，但正文关键结果被截断，证据强度受限。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 62/100&lt;/p&gt;</description>
+<source url="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research</source>
+<category>Gemini</category>
+<category>多智能体</category>
+<category>数学证明</category>
+<category>Google Research</category>
+</item>
 <item><title>Microsoft Advances Quantum-Safe Encryption Deadline to End of 2027</title><link>https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</link><guid isPermaLink="true">https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</guid>
 <pubDate>Sat, 19 Dec 2026 03:14:55 +0800</pubDate>
 <description>&lt;p&gt;Microsoft has moved its deadline for migrating to post-quantum cryptography up to the end of 2027, citing AI-accelerated cryptanalysis risks. Confidential research from Anthropic and OpenAI reportedly prompted the decision, following earlier warnings from the NSA, CISA and ONCD about AI threats to current encryption.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软将抗量子加密期限提前至 2027 年底&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软提前抗量子加密迁移期限，反映 AI 能力对密码安全时间线的实质冲击，对关注 AI 安全与基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
@@ -19,6 +54,15 @@
 <category>AI 安全</category>
 <category>抗量子加密</category>
 <category>微软</category>
+</item>
+<item><title>Z.ai&#x27;s GLM 5.4 Launches on Amazon Bedrock with Loop Transformer</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</guid>
+<pubDate>Sat, 19 Dec 2026 03:10:24 +0800</pubDate>
+<description>&lt;p&gt;Z.ai&amp;#x27;s latest flagship model, GLM 5.4, is now available on Amazon Bedrock via managed pay-per-token inference APIs. It is Z.ai&amp;#x27;s first flagship built on a loop transformer architecture that runs a shared 28-layer block twice to refine outputs, and it adds image and video inputs with a focus on coding and multi-step reasoning.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GLM 5.4 登陆 Amazon Bedrock 支持循环 Transformer 架构&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;GLM 5.4 引入循环 Transformer 架构并扩展多模态输入，同时在主流云平台开放托管调用，具备明确的技术与生态增量。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/">AWS Machine Learning Blog</source>
+<category>大模型</category>
+<category>Z.ai</category>
+<category>Amazon Bedrock</category>
+<category>多模态</category>
 </item>
 <item><title>SageMaker AI Inference Recommendations Adds Numeric Performance Targets</title><link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
 <pubDate>Sat, 19 Dec 2026 02:44:55 +0800</pubDate>
@@ -73,9 +117,9 @@
 <category>国防科技</category>
 <category>自主集群</category>
 </item>
-<item><title>Databricks 开源 Unity Ontology 抢占上下文层</title><link>https://latent.space/p/databricks-unity-ontology/</link><guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
+<item><title>Databricks Open-Sources Unity Ontology to Own the Context Layer</title><link>https://latent.space/p/databricks-unity-ontology/</link><guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
 <pubDate>Sat, 19 Dec 2026 01:59:00 +0800</pubDate>
-<description>&lt;p&gt;Databricks 将原 Genie Ontology 更名为 Unity Ontology 并开源，定位为企业数据的上下文层，配合上月发布的常驻自主智能体 Genie 使用。公司同时宣布 40 亿美元战略融资、估值 2360 亿美元，年化收入突破 80 亿美元、同比增长超 70%，资金将重点投向 Genie 与 Unity Ontology。其战略意图是即便不赢下智能体本身，也要成为企业 AI 的数据枢纽。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源上下文层叠加 40 亿美元融资与 80 亿美元收入规模，是观察企业智能体数据底座竞争的关键信号。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Databricks open-sourced Unity Ontology, formerly Genie Ontology, positioning it as a context layer for enterprise data that pairs with last month&amp;#x27;s always-on autonomous agent Genie. The company also announced $4 billion in strategic funding at a $236B valuation, with revenue run-rate surpassing $8 billion, up over 70% year-over-year, and said the capital will advance Genie and Unity Ontology. The strategic bet is to become the enterprise AI data hub even if it does not win the agent battle itself.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Databricks 开源 Unity Ontology 抢占上下文层&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源上下文层叠加 40 亿美元融资与 80 亿美元收入规模，是观察企业智能体数据底座竞争的关键信号。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 74/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/databricks-unity-ontology/">Latent Space</source>
 <category>开源</category>
 <category>企业智能体</category>
@@ -177,95 +221,50 @@
 <category>LangChain</category>
 <category>开发者工具</category>
 </item>
-<item><title>LangSmith Ships Full-Stack Agent Development Tooling at Interrupt</title><link>https://www.langchain.com/blog/interrupt-2026-overview</link><guid isPermaLink="true">https://www.langchain.com/blog/interrupt-2026-overview</guid>
+<item><title>LangSmith 发布智能体开发全链路新能力</title><link>https://www.langchain.com/blog/interrupt-2026-overview</link><guid isPermaLink="true">https://www.langchain.com/blog/interrupt-2026-overview</guid>
 <pubDate>Sat, 19 Dec 2026 00:15:36 +0800</pubDate>
-<description>&lt;p&gt;LangChain unveiled a broad LangSmith update at Interrupt covering the agent development lifecycle: LangSmith Engine clusters production trace failures and opens fix PRs, Managed Agents and Sandboxes provide hosted runtime, and SmithDB claims up to 15x speedups on core workloads. Observability and governance ship alongside via Messages View, Context Hub, and LLM Gateway.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangSmith 发布智能体开发全链路新能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体工程化基础设施的一次集中发布，涉及自动修复、托管运行时与可观测治理，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;LangChain 在 Interrupt 大会上集中发布 LangSmith 系列更新，覆盖智能体开发全生命周期：LangSmith Engine 自动聚类生产轨迹中的失败并提交修复 PR，Managed Agents 与 Sandboxes 提供托管运行时，SmithDB 在核心工作负载上最高提速 15 倍。可观测性与治理同步落地，包括 Messages View、Context Hub 与 LLM Gateway。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体工程化基础设施的一次集中发布，涉及自动修复、托管运行时与可观测治理，对构建生产级 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.langchain.com/blog/interrupt-2026-overview">LangChain Blog</source>
 <category>智能体</category>
 <category>LangSmith</category>
 <category>可观测性</category>
 <category>开发者工具</category>
 </item>
-<item><title>Anthropic Releases Rattle, a Dependently Typed Rust-like Language</title><link>https://github.com/anthropics/rattle</link><guid isPermaLink="true">https://github.com/anthropics/rattle</guid>
+<item><title>Anthropic 开源 Rattle 依赖类型语言</title><link>https://github.com/anthropics/rattle</link><guid isPermaLink="true">https://github.com/anthropics/rattle</guid>
 <pubDate>Sat, 19 Dec 2026 00:15:01 +0800</pubDate>
-<description>&lt;p&gt;Anthropic has released Rattle, a research-preview dependently typed language with Rust-like ergonomics, aiming for end-to-end verification of general-purpose programs down to executable bytes. It claims 10x faster debug builds than Rust, sub-100ms incremental builds, and a fully verified self-hosted O3 backend, though it is unaudited and not intended for untrusted code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 开源 Rattle 依赖类型语言&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Anthropic 罕见地切入编程语言与形式化验证领域，Rattle 的端到端验证与自托管验证后端对系统编程和 AI 辅助代码正确性具有长期参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 发布研究预览版 Rattle，一种类 Rust 的依赖类型语言，目标是对通用程序实现从源码到可执行字节的端到端正确性验证，同时宣称调试构建速度可达 Rust 的 10 倍、增量编译低于 100ms，并配备完全验证的自托管 O3 后端。项目尚未经过安全审计，不适用于部署或验证不可信代码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Anthropic 罕见地切入编程语言与形式化验证领域，Rattle 的端到端验证与自托管验证后端对系统编程和 AI 辅助代码正确性具有长期参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
 <source url="https://github.com/anthropics/rattle">Hacker News AI</source>
 <category>编程语言</category>
 <category>形式化验证</category>
 <category>Anthropic</category>
 <category>开源</category>
 </item>
-<item><title>LangSmith Managed Agents Enters Public Beta</title><link>https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</link><guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</guid>
+<item><title>LangSmith 托管智能体进入公测</title><link>https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</link><guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</guid>
 <pubDate>Sat, 19 Dec 2026 00:13:17 +0800</pubDate>
-<description>&lt;p&gt;LangSmith has opened its Managed Agents runtime to public beta, letting developers author Deep Agents in Python or TypeScript, test locally, and deploy with one command. The platform handles persistence, memory mounts, skill loading, and sandbox lifecycle while developers retain control over models, instructions, tools, and subagents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LangSmith 托管智能体进入公测&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从原型走向生产的关键托管能力开放公测，对构建可部署 Agent 的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;LangSmith 将 Deep Agents 托管运行时开放公测，开发者可用 Python 或 TypeScript 编写智能体，本地测试后一条命令部署。平台接管持久化、记忆挂载、技能加载与沙箱生命周期，模型、指令、工具和子智能体仍由开发者控制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从原型走向生产的关键托管能力开放公测，对构建可部署 Agent 的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta">LangChain Blog</source>
 <category>智能体</category>
 <category>LangSmith</category>
 <category>托管运行时</category>
 <category>开源</category>
 </item>
-<item><title>OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Support</title><link>https://openai.com/index/introducing-gpt-live-1-2/</link><guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2/</guid>
+<item><title>OpenAI 发布 GPT‑Live‑1.2 支持全双工视频</title><link>https://openai.com/index/introducing-gpt-live-1-2/</link><guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2/</guid>
 <pubDate>Sat, 19 Dec 2026 00:04:39 +0800</pubDate>
-<description>&lt;p&gt;OpenAI has launched GPT-Live-1.2, its smartest and most natural-sounding voice model yet, with native full-duplex video support that lets ChatGPT listen, speak, and see simultaneously. Now the default voice model, it enables live step-by-step guidance, proactive feedback, and text translation while keeping camera activation under user control.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发布 GPT‑Live‑1.2 支持全双工视频&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 将全双工视频原生集成进语音模型并设为默认，是实时多模态交互的重要节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 推出 GPT‑Live‑1.2，成为其迄今最智能、最自然的语音模型，并原生支持全双工视频，使 ChatGPT 能同时听、说、看。该模型已设为默认语音模型，可用于实时操作指导、主动反馈与文字翻译等场景，用户可自主控制摄像头开启。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 将全双工视频原生集成进语音模型并设为默认，是实时多模态交互的重要节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://openai.com/index/introducing-gpt-live-1-2/">Hacker News AI</source>
 <category>OpenAI</category>
 <category>语音模型</category>
 <category>多模态</category>
 <category>全双工</category>
 </item>
-<item><title>OpenAI Adds Live Video Understanding to ChatGPT Voice Mode</title><link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
+<item><title>OpenAI 为 ChatGPT 语音模式加入实时视频理解</title><link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
 <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI launched GPT-Live-1.2, a new full-duplex model that can understand video, letting ChatGPT voice mode answer questions based on what the phone camera sees and on shared screens. GPT-Live-1.2 is now the default voice model for Plus, Pro, Business and Enterprise users, while the GPT-Live-1.2-Quip variant serves Free and Go users, alongside 15 new voices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 为 ChatGPT 语音模式加入实时视频理解&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全双工语音模型首次具备实时视频理解能力，并直接落地为 ChatGPT 默认语音模型，是语音交互形态的重要节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 发布全双工模型 GPT-Live-1.2 及轻量变体 GPT-Live-1.2-Quip，使 ChatGPT 语音模式可通过手机摄像头实时理解画面并给出回答，同时支持屏幕共享。GPT-Live-1.2 已成为 Plus、Pro、Business 与 Enterprise 用户的语音默认模型，Quip 变体面向 Free 与 Go 用户，并新增 15 种语音。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全双工语音模型首次具备实时视频理解能力，并直接落地为 ChatGPT 默认语音模型，是语音交互形态的重要节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch AI</source>
 <category>大模型</category>
 <category>OpenAI</category>
 <category>多模态</category>
 <category>语音交互</category>
-</item>
-<item><title>GitHub Code Scanning Now Supports Custom CodeQL Queries</title><link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link><guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;GitHub published a guide on configuring custom CodeQL queries in Code Scanning to catch bug classes specific to a codebase that default rules miss. It walks through how CodeQL parses source into a database and runs queries, and outlines three configuration paths.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 代码扫描支持自定义 CodeQL 查询&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的实用安全工程指南，说明如何用自定义 CodeQL 查询扩展代码扫描能力，对使用 GitHub 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/">GitHub Blog · AI &amp; ML</source>
-<category>CodeQL</category>
-<category>代码安全</category>
-<category>GitHub</category>
-<category>静态分析</category>
-</item>
-<item><title>B 站基于昇腾 NPU 完成 IndexTTS 2.5 原生训练</title><link>https://www.ithome.com/1/044/341.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/341.htm</guid>
-<pubDate>Fri, 18 Dec 2026 23:16:18 +0800</pubDate>
-<description>&lt;p&gt;B站披露多语言情感语音模型 IndexTTS 2.5 的自回归基座训练链路已全程跑在华为昇腾 Atlas 800T A2 上，从数据预处理到大规模训练均基于昇腾软硬件平台完成。团队按 M1 至 M5 逐项优化，step 时间从 4.53 秒降至 2.75 秒，吞吐提升 64.61%，证明昇腾算力可支撑复杂自回归语音模型的稳定高效训练。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 NPU 完成复杂自回归语音模型全链路原生训练，并给出可核验的吞吐提升数据，对算力生态与语音模型工程均有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/341.htm">IT之家 · 智能时代</source>
-<category>昇腾 NPU</category>
-<category>语音模型</category>
-<category>IndexTTS</category>
-<category>国产算力</category>
-<category>训练优化</category>
-</item>
-<item><title>Astra 6.3 破解蓝调吉他手录音加速之谜</title><link>https://jessewaites.com/blog/post/robert-johnson</link><guid isPermaLink="true">https://jessewaites.com/blog/post/robert-johnson</guid>
-<pubDate>Fri, 18 Dec 2026 23:15:43 +0800</pubDate>
-<description>&lt;p&gt;Astra 6.3 对罗伯特·约翰逊 1930 年代录音的音频分析表明，流传版本可能仅被加速约 1%，而非长期传闻的 20%。该结论为“一人同时演奏低音与高音声部”的传奇演奏提供了可量化的技术解释。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 模型被用于音频取证与音乐史谜题，展示了模型在跨领域分析中的实际应用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://jessewaites.com/blog/post/robert-johnson">Hacker News AI</source>
-<category>Astra 6.3</category>
-<category>音频分析</category>
-<category>AI 应用</category>
-</item>
-<item><title>调查显示 92% 欧洲受访者支持放缓 AI 发展</title><link>https://www.ithome.com/1/044/340.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/340.htm</guid>
-<pubDate>Fri, 18 Dec 2026 23:13:06 +0800</pubDate>
-<description>&lt;p&gt;西班牙 IE 大学《2026 年欧洲科技洞察》报告显示，92% 的欧洲受访者认为应主动放缓 AI 发展以先落地社会保护措施，仅 8% 反对为保护措施牺牲速度。报告同时指出 90% 受访者担忧 AI 投资泡沫、76% 认为 AI 尚未证明有意义的经济价值，且 92% 主张欧洲建设自有技术基础设施。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;报告提供了覆盖 10 国、3000 余份样本的欧洲公众 AI 态度数据，对理解 AI 监管与投资环境具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/340.htm">IT之家 · 智能时代</source>
-<category>AI 监管</category>
-<category>行业调查</category>
-<category>欧洲</category>
-<category>AI 投资</category>
-</item>
-<item><title>英国议会要求 Anthropic 提交未删节 METR 安全报告</title><link>https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/</link><guid isPermaLink="true">https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/</guid>
-<pubDate>Fri, 18 Dec 2026 23:10:36 +0800</pubDate>
-<description>&lt;p&gt;英国议会委员会主席 Liam Byrne 致函 Anthropic 英国及爱尔兰负责人 Pip White，要求其在保密阅读室查阅未删节的 METR 安全报告，并于 2027 年 2 月 2 日再次出席听证。Anthropic 此前提出以保密简报替代，但议会坚持自行审阅证据，以评估前沿模型风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室安全评估报告遭删节并引发议会强制听证，是 AI 治理与监管博弈的重要节点。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/">The Decoder</source>
-<category>AI 治理</category>
-<category>Anthropic</category>
-<category>模型安全</category>
-<category>英国议会</category>
 </item>
 </channel>
 </rss>
