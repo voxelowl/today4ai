@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 18 Dec 2026 06:51:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 18 Dec 2026 07:24:32 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌 LiteRT 接入三大桌面后端 本地推理提速 1.6 倍</title><link>https://www.ithome.com/1/043/801.htm</link><guid isPermaLink="true">https://www.ithome.com/1/043/801.htm</guid>
+<pubDate>Fri, 18 Dec 2026 07:24:32 +0800</pubDate>
+<description>&lt;p&gt;谷歌为跨平台端侧推理运行时 LiteRT 新增 TensorRT RTX、Core AI 与 OpenVINO 三个桌面加速后端，开发者可用同一套可移植 API 调用。实测在 RTX 5080 上运行 Gemma 4 26B-A4B 时，64k 上下文预填充比 llama.cpp 快 1.6 倍，16GB 显存可支持 256k 上下文；苹果 M4 Pro 上速度提升 1.5 倍且能耗降至 1/13.2，英特尔酷睿 Ultra 系列 3 NPU 解码快约 1.3 倍、每 token 能耗约减半。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;端侧推理运行时打通英伟达、苹果、英特尔三大桌面后端并给出可复现的实测数据，对本地部署大模型的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/043/801.htm">IT之家 · 智能时代</source>
+<category>端侧推理</category>
+<category>LiteRT</category>
+<category>Gemma</category>
+<category>算力基础设施</category>
+</item>
 <item><title>NVIDIA Fine-Tunes Nemotron 3.5 Decision for Agent Model Handoff</title><link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link><guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
 <pubDate>Fri, 18 Dec 2026 06:51:03 +0800</pubDate>
 <description>&lt;p&gt;NVIDIA details fine-tuning Nemotron 3.5 Decision to make model-handoff decisions inside agent systems. The post connects the AgentBaton paper with the open-source NVIDIA NeMo Switchyard project, covering single-handoff routing research and a path to adapt the model to custom datasets.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NVIDIA 微调 Nemotron 3.5 Decision 实现智能体模型交接&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出智能体模型交接路由的具体微调方法与开源实现，对构建多模型智能体系统的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hugging Face Blog · agent · signal 58/100&lt;/p&gt;</description>
@@ -261,15 +270,6 @@
 <category>开源模型</category>
 <category>微调</category>
 <category>PyTorch</category>
-</item>
-<item><title>Mistral 5 Flash 开放权重 422B 参数</title><link>https://docs.mistral.ai/models/mistral-5-flash</link><guid isPermaLink="true">https://docs.mistral.ai/models/mistral-5-flash</guid>
-<pubDate>Fri, 18 Dec 2026 01:56:25 +0800</pubDate>
-<description>&lt;p&gt;Mistral 在官方文档中列出 Mistral 5 Flash 的开放权重版本，采用 422.1B 总参数与 24.1B 激活参数的稀疏架构，支持 1M 上下文窗口。该条目同时给出 Hugging Face 权重仓库与 Mistral 生态开放权重许可，属于可下载部署的新模型发布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开放权重的大参数稀疏模型发布，含明确参数规模、上下文长度与许可信息，对关注开源大模型的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://docs.mistral.ai/models/mistral-5-flash">Hacker News AI</source>
-<category>大模型</category>
-<category>Mistral</category>
-<category>开放权重</category>
-<category>稀疏架构</category>
 </item>
 </channel>
 </rss>
