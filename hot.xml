@@ -11,6 +11,14 @@ Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设�
 
 这一发布标志着 AI 在攻防安全领域的应用从辅助工具迈向自主发现阶段，48 小时内发现超 100 个零日漏洞的能力将深刻影响网络安全生态。谷歌通过严格的准入机制和专用模型，试图在防御端建立优势，同时应对日益自动化的攻击威胁，为安全行业带来新的范式。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google AI Blog, Google DeepMind, TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>Mistral 开源 95B 稀疏模型 单卡可跑</title><link>https://todayforai.com/en/story/story-d2ca3c1e-3a6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2ca3c1e-3a6</guid>
+<pubDate>Fri, 18 Dec 2026 02:33:57 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 发布 Mistral 5 系列预览版，包含 Nano 与 Flash 两款超高效开源权重模型，均采用稀疏架构。其中 Mistral 5 Nano 总参数 95B、仅激活 7B，可在单张 NVIDIA Hopper GPU 上运行，输入定价低至 0.105 美元/百万 token，缓存输入仅 0.0125 美元/百万 token。Mistral 5 Flash 总参数 422B、激活 24B，支持 1M 上下文窗口，权重托管于 Hugging Face。
+
+两款模型与 NVIDIA 及 Nemotron Coalition 联合开发，主打网络安全防御与高比例拒绝恶意任务。Artificial Analysis 评测显示，Mistral 5 Flash 智能指数达 40 分，为中国以外开发者发布的开源权重模型最高分，较 Mistral Large 4 提升 14 分；Nano 以 36 分展现突出成本效率。两款模型均进入开源权重模型智能指数前五，仅次于 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash。
+
+此次发布以灵活的开源权重许可提供预览，将前沿级稀疏模型压缩至单卡可部署的规模，显著降低推理成本与部署门槛。对开发者而言，这意味着在本地或私有环境中运行高性能模型成为可能；对行业格局而言，Mistral 以极致效率路线强化了欧洲开源阵营的竞争力，也为企业级安全防御场景提供了新的低成本选择。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Mistral AI 官方动态, Artificial Analysis, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>谷歌发布全双工模型 Gemini Live Duplex 1 实现边看边说</title><link>https://todayforai.com/en/story/story-9e2da6f1-5c9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9e2da6f1-5c9</guid>
 <pubDate>Thu, 17 Dec 2026 23:58:44 +0800</pubDate>
 <description>&lt;p&gt;谷歌正式发布两款实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1，均基于 Gemini 4 Live 底座构建。其中 Duplex 1 是首款全双工音视频模型，能够同时看、听、说，用户无需等待轮次即可自然打断，模型也可在持续观察摄像头或屏幕画面的同时生成语音，并将音频、实时视频与自身语音编织为单一连续流。
@@ -26,14 +34,6 @@ Gemini Titanium 针对攻击者利用智能体自动化网络攻击的趋势设�
 和解协议要求谷歌允许 K-12 学校管理员和家长在校园搜索中关闭 AI 功能，包括 AI Overviews、AI Mode 和 Google Lens，仅保留传统搜索标签页。此前谷歌曾坚称 AI 模式“不可协商”，但监管压力迫使其改变默认开启策略。教育类 AI 功能如 Guided Learning 仍保留，但可手动关闭。相关选项将在未来数月上线。
 
 此案为 AI 功能进入公共教育场景设定了监管先例，明确要求科技公司在未成年人产品中必须提供退出机制。分析认为，这标志着监管机构开始直接干预消费级 AI 的默认设置，迫使企业重新平衡创新与儿童保护，对教育科技赛道和 AI 产品合规产生深远影响。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Ars Technica AI, TechCrunch AI, Hacker News AI, The Verge AI, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>Mistral 开源 95B 稀疏模型 单卡可跑</title><link>https://todayforai.com/en/story/story-21537665-2b4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-21537665-2b4</guid>
-<pubDate>Fri, 18 Dec 2026 02:33:57 +0800</pubDate>
-<description>&lt;p&gt;Mistral AI 正式发布 Mistral 5 系列预览版，推出 Nano 与 Flash 两款超高效开源模型。其中 Mistral 5 Nano 采用稀疏架构，总参数 95B、仅激活 7B，规模约为主流前沿模型的十分之一，却能在单张 NVIDIA Hopper GPU 上运行，输入定价低至每百万 token 0.105 美元，缓存输入更降至 0.0125 美元。
-
-该系列由 Mistral 与 NVIDIA 及 Nemotron Coalition 联合开发，主打网络安全防御场景，官方称其在拒绝恶意任务方面达到行业领先水平。模型以灵活的开源权重许可提供预览，兼顾部署灵活性与安全可控性。
-
-此次发布标志着开源模型在参数效率与单卡部署能力上迈出关键一步，大幅降低了企业级 AI 的硬件门槛与推理成本，有望推动网络安全、边缘计算等对成本敏感场景的规模化落地，并进一步加剧开源与闭源阵营在高效推理赛道上的竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Mistral AI 官方动态&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 联合 Arm 开源模型硬件标准 MHS</title><link>https://todayforai.com/en/story/story-251a9108-edc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-251a9108-edc</guid>
 <pubDate>Fri, 18 Dec 2026 01:41:20 +0800</pubDate>
@@ -75,13 +75,13 @@ Mistral 同时披露 2.29 亿欧元债务融资，用于扩建法国数据中心
 
 若 π1 的长程任务能力可在真实场景中复现，将直接冲击仓储物流、家庭服务与柔性制造等依赖多步骤操作的机器人应用，推动行业从专用脚本控制转向通用基座模型驱动。但开放 API 测试与候补名单机制也表明，该模型仍处于早期验证阶段，距离规模化部署尚有距离。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>Mistral 开源 5 Flash 预览版 智能指数达 40 分</title><link>https://todayforai.com/en/story/story-d2ca3c1e-3a6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2ca3c1e-3a6</guid>
-<pubDate>Fri, 18 Dec 2026 01:56:25 +0800</pubDate>
-<description>&lt;p&gt;Mistral 正式开源 Mistral 5 Flash 与 Mistral 5 Nano 两款模型的预览版权重，其中 Mistral 5 Flash 在 Artificial Analysis 智能指数上取得 40 分，成为中国以外开发者发布的开源权重模型中的最高分，较上一代 Mistral Large 4 提升 14 分，并领先 Amazon Ergo 的 38 分。
+<item><title>32GB DDR5 服务器内存现货价较高点回落近四成</title><link>https://todayforai.com/en/story/story-aa86ea06-c75</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aa86ea06-c75</guid>
+<pubDate>Fri, 18 Dec 2026 02:30:56 +0800</pubDate>
+<description>&lt;p&gt;服务器内存现货市场出现显著降温。TrendForce 与 DRAMeXchange 数据显示，32GB DDR5 RDIMM 服务器内存模组现货均价已从秋季约 2200 美元的高点跌至 12 月 7 日的 1300 美元出头，跌幅约 38%，单周跌幅一度达 12.78%。不过，当前价格仍远高于历史常态，且服务器 DRAM 合约价依然居高不下，现货与合约走势出现明显背离。
 
-两款模型均采用稀疏混合专家架构：Mistral 5 Flash 总参数 422B、激活参数 24B，支持 1M 上下文窗口，权重托管于 Hugging Face 并采用 Mistral 生态开放权重许可；Mistral 5 Nano 以 95B 总参数、7B 激活参数取得 36 分，成本效率突出。两款模型均进入开源权重模型智能指数前五，仅次于 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash。
+多家机构将此次下跌归因于订单不足与买家库存去化，而非需求全面转弱。与此同时，消费级市场表现分化：16GB DDR5 桌面模组同期仅下跌 0.14%，零售价仍处高位。TrendForce 与 Omdia 均预计，随着需求走弱、库存上升和产能扩张，DRAM 合约价涨幅将在 2027 年收窄，并可能于 2028 至 2029 年转入下跌。
 
-此次发布标志着 Mistral 在开源大模型竞赛中重回第一梯队，以稀疏架构兼顾性能与推理成本，为开发者提供了可下载部署的高性能选项，也进一步加剧了全球开源权重模型在智能指数上的竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Artificial Analysis&lt;/p&gt;</description>
+这一轮现货价回调反映出服务器内存短期供需紧张有所缓解，但合约价坚挺意味着上游原厂仍掌握定价主导权。对下游服务器厂商而言，现货采购成本下降带来一定喘息空间，但整体内存成本压力尚未实质性解除，行业仍需关注库存去化节奏与产能扩张对中长期价格的影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
