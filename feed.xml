@@ -12,6 +12,26 @@
 <category>插件</category>
 <category>数据工具</category>
 </item>
+<item><title>Meta Open-Sources 30B Multimodal Model Muse Glimmer 1.5</title><link>https://dev.meta.ai/models/muse-glimmer</link><guid isPermaLink="true">https://dev.meta.ai/models/muse-glimmer</guid>
+<pubDate>Sat, 19 Dec 2026 05:24:54 +0800</pubDate>
+<description>&lt;p&gt;Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model under Apache 2.0, claiming best-in-class agentic and coding performance at its size. It offers reliable tool calling, persistent state across restarts and self-managed memory, running locally on a single consumer GPU or compatible Mac via llama.cpp and ExecuTorch.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 开源 30B 多模态模型 Muse Glimmer 1.5&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源 30B 稠密多模态模型开放权重并主打本地智能体能力，对关注端侧部署与开源生态的读者具备实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://dev.meta.ai/models/muse-glimmer">Hacker News AI</source>
+<category>大模型</category>
+<category>开源模型</category>
+<category>多模态</category>
+<category>智能体</category>
+<category>Meta</category>
+</item>
+<item><title>Meta Releases 30B Local Agentic Model Muse Glimmer 1.5</title><link>https://research.meta.ai/blog/muse-glimmer-1-5</link><guid isPermaLink="true">https://research.meta.ai/blog/muse-glimmer-1-5</guid>
+<pubDate>Sat, 19 Dec 2026 05:21:31 +0800</pubDate>
+<description>&lt;p&gt;Meta has launched Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model designed to run locally on a single consumer GPU in a Mac or PC. It claims best-in-class agentic and coding performance for its size, reusing the efficient architecture of 1.0 while reasoning with fewer tool calls, and is available in full precision plus two quantized variants on dev.meta.ai and Hugging Face.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 发布 300 亿参数本地智能体模型 Muse Glimmer 1.5&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;300 亿参数稠密多模态模型实现单卡本地智能体与编程能力，并开放全精度与量化权重，对本地部署与开源生态有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://research.meta.ai/blog/muse-glimmer-1-5">Hacker News AI</source>
+<category>大模型</category>
+<category>本地部署</category>
+<category>多模态</category>
+<category>智能体</category>
+<category>Meta</category>
+</item>
 <item><title>Redis Confirms GitHub Breach Exposed APT Signing Key</title><link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link><guid isPermaLink="true">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
 <pubDate>Sat, 19 Dec 2026 04:56:56 +0800</pubDate>
 <description>&lt;p&gt;Redis confirmed that attackers used stolen GitHub credentials from two engineers to push malicious CI workflows into nine public repositories, including RediSearch, RedisJSON and RedisTimeSeries, and obtained the private key that signs the Redis APT repository. The attacker also exfiltrated 8.4MB of backup data from 26 customer databases; Redis says it has found no evidence of tampered packages, client libraries or container images, though its review remains log-based and incomplete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Redis 确认 GitHub 账号被盗 签名私钥遭窃&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一起涉及开源软件供应链与 CI/CD 凭据管理的真实安全事件，对使用 Redis 官方 APT 仓库的开发者具有直接风险提示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -205,18 +225,18 @@
 <category>Gemini</category>
 <category>轻量模型</category>
 </item>
-<item><title>Google Launches Gemini Helium with Over 40% Fewer Output Tokens</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+<item><title>谷歌发布 Gemini Helium 输出 token 减少超 40%</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link><guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
 <pubDate>Sat, 19 Dec 2026 00:33:12 +0800</pubDate>
-<description>&lt;p&gt;Google has launched Gemini Helium, a new model built for speed, efficiency and high-volume workflows, available today in the Gemini API, Google AI Studio, the Gemini app and Google Search. Google claims it uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30% while retaining top-tier intelligence.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌发布 Gemini Helium 输出 token 减少超 40%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌发布面向高吞吐场景的新一代 Gemini 模型，给出 token 消耗与编码成本的具体降幅，对关注模型效率与推理成本的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌推出面向高吞吐工作流的新模型 Gemini Helium，主打速度、效率与低成本，已上线 Gemini API、Google AI Studio、Gemini 应用和 Google Search。官方称其输出 token 比 Gemini Hydrogen 减少 40% 以上，实时编码成本最高降低 30%，同时保持顶级智能水平。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌发布面向高吞吐场景的新一代 Gemini 模型，给出 token 消耗与编码成本的具体降幅，对关注模型效率与推理成本的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Hacker News AI</source>
 <category>大模型</category>
 <category>Google</category>
 <category>Gemini</category>
 <category>推理成本</category>
 </item>
-<item><title>HN Users Debate Odd Typos as Possible LLM Authenticity Signals</title><link>https://news.ycombinator.com/item?id=50953555</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50953555</guid>
+<item><title>HN 用户讨论疑似刻意拼写错误与 LLM 痕迹</title><link>https://news.ycombinator.com/item?id=50953555</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=50953555</guid>
 <pubDate>Sat, 19 Dec 2026 00:31:04 +0800</pubDate>
-<description>&lt;p&gt;A Hacker News user reports an apparent uptick in unusual typos and speculates that some commenters may deliberately insert errors to signal human authorship, or that LLM output was manually edited. The author explicitly calls the observation unscientific and offers no data or sample counts.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HN 用户讨论疑似刻意拼写错误与 LLM 痕迹&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;触及 LLM 生成内容识别与真实性信号这一真实议题，但仅为个人主观观察，缺乏数据与方法支撑。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 34/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Hacker News 上一位用户观察到近期评论中异常拼写错误增多，猜测部分人可能故意加入错别字以证明内容出自真人，或由 LLM 生成后手动修改。作者明确表示该观察完全不科学、可能完全错误，也未提供任何数据或样本统计。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;触及 LLM 生成内容识别与真实性信号这一真实议题，但仅为个人主观观察，缺乏数据与方法支撑。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 34/100&lt;/p&gt;</description>
 <source url="https://news.ycombinator.com/item?id=50953555">Hacker News AI</source>
 <category>LLM 检测</category>
 <category>内容真实性</category>
@@ -247,24 +267,6 @@
 <category>LangSmith</category>
 <category>可观测性</category>
 <category>开发者工具</category>
-</item>
-<item><title>Anthropic 开源 Rattle 依赖类型语言</title><link>https://github.com/anthropics/rattle</link><guid isPermaLink="true">https://github.com/anthropics/rattle</guid>
-<pubDate>Sat, 19 Dec 2026 00:15:01 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 发布研究预览版 Rattle，一种类 Rust 的依赖类型语言，目标是对通用程序实现从源码到可执行字节的端到端正确性验证，同时宣称调试构建速度可达 Rust 的 10 倍、增量编译低于 100ms，并配备完全验证的自托管 O3 后端。项目尚未经过安全审计，不适用于部署或验证不可信代码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Anthropic 罕见地切入编程语言与形式化验证领域，Rattle 的端到端验证与自托管验证后端对系统编程和 AI 辅助代码正确性具有长期参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
-<source url="https://github.com/anthropics/rattle">Hacker News AI</source>
-<category>编程语言</category>
-<category>形式化验证</category>
-<category>Anthropic</category>
-<category>开源</category>
-</item>
-<item><title>LangSmith 托管智能体进入公测</title><link>https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</link><guid isPermaLink="true">https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta</guid>
-<pubDate>Sat, 19 Dec 2026 00:13:17 +0800</pubDate>
-<description>&lt;p&gt;LangSmith 将 Deep Agents 托管运行时开放公测，开发者可用 Python 或 TypeScript 编写智能体，本地测试后一条命令部署。平台接管持久化、记忆挂载、技能加载与沙箱生命周期，模型、指令、工具和子智能体仍由开发者控制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体从原型走向生产的关键托管能力开放公测，对构建可部署 Agent 的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta">LangChain Blog</source>
-<category>智能体</category>
-<category>LangSmith</category>
-<category>托管运行时</category>
-<category>开源</category>
 </item>
 </channel>
 </rss>
