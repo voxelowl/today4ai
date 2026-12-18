@@ -35,14 +35,6 @@ Gemini Helium 将逐步取代一个月前发布的 Gemini 4 Hydrogen，定价保
 
 此次发布延续 Mistral 的开放权重路线，以约十分之一参数规模对标 Claude Haiku 5.5，并宣称 Flash 性能与中国 DeepSeek 最新模型持平。公司同时披露 2.29 亿欧元债务融资用于扩建法国数据中心，计划 2027 年大规模扩充算力，显示其在低成本推理与欧洲算力自主上的双重押注。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Artificial Analysis, Hacker News AI, Mistral AI 官方动态&lt;/p&gt;</description>
 </item>
-<item><title>谷歌发布全双工模型 Gemini Live Duplex 1 实现边看边说</title><link>https://todayforai.com/en/story/story-9e2da6f1-5c9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9e2da6f1-5c9</guid>
-<pubDate>Thu, 17 Dec 2026 23:58:44 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布两款实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1，均基于 Gemini 4 Live 底座构建。其中 Duplex 1 是首款全双工音视频模型，能够同时看、听、说，用户无需等待轮次即可自然打断，模型也可在持续观察摄像头或屏幕画面的同时生成语音，并将音频、实时视频与自身语音编织为单一连续流。
-
-两款模型共享升级底座，Gemini Live 1 面向大规模语音智能体，覆盖 70 多种语言与 2000 多种音色，并改善多步函数调用叙述；Duplex 1 主打英语，取消严格轮次限制，支持主动双向打断与“嗯嗯”、轻笑等自然反馈，定位为实时协作而非问答式助手。两款模型提供缓存输入 token 95% 折扣，Duplex 1 在 Artificial Analysis 语音到语音指数首秀登顶。即日起在 Google AI Studio 与 Live Interactions API 开放试用，Gemini Live 1 同步上线 Gemini 移动应用。
-
-此次发布标志着语音交互从轮次式问答向全双工实时协作演进，有望推动实时语音智能体在客服、教育、辅助设备等场景的规模化落地，并加剧与 OpenAI 等厂商在实时多模态交互赛道的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代, Google DeepMind, InfoQ 中文&lt;/p&gt;</description>
-</item>
 <item><title>Claude 桌面端上线 Quick Write 跨应用语音听写</title><link>https://todayforai.com/en/story/story-ae6f0edf-250</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ae6f0edf-250</guid>
 <pubDate>Fri, 18 Dec 2026 16:47:49 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 在 Claude 桌面端推出 Quick Write 测试版，将语音输入能力从 Claude 内部扩展到 Mac、Windows 和 Linux 的几乎任意应用与网站。用户通过快捷键即可直接听写，并由 AI 自动整理文本，无需复制粘贴。
@@ -78,6 +70,14 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 综合 Google 官方博客与 The Decoder 的报道，iOS 版与 Android 及网页端实现投资组合跨端同步，AI 问答可围绕市场趋势、个股对比和持仓变化生成带来源的即时解读，核心功能还包括关键异动解释。这一组合将传统行情工具升级为可对话的投资助手，降低了普通用户理解市场信息的门槛。
 
 对 Google 而言，iOS 上线意味着其金融信息服务覆盖全部主流移动平台，AI 问答则成为差异化卖点。在金融科技赛道，带来源的 AI 解读有助于建立可信度，但也对信息准确性与合规提出更高要求。此举可能推动更多行情应用加速集成生成式 AI 能力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google AI Blog&lt;/p&gt;</description>
+</item>
+<item><title>Meta 开放 Muse Realtime Voice 语音模型 API</title><link>https://todayforai.com/en/story/story-64e5bb87-aad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-64e5bb87-aad</guid>
+<pubDate>Fri, 18 Dec 2026 19:05:32 +0800</pubDate>
+<description>&lt;p&gt;Meta 正式向开发者开放 Muse Realtime Voice 语音到语音模型 API，此前该模型已驱动其 AI 助手 Muse 的语音功能。此举标志着 Meta 加入实时语音模型赛道的竞争，以低延迟、低成本及丰富的音色定制能力吸引开发者。
+
+Muse Realtime Voice 可直接接收语音输入并以合成语音回复，在复杂任务中可将处理权转交文本模型或开发者自有智能体，同时保持对话连贯。模型在每次回复前执行简单推理，目标响应延迟为数百毫秒。Meta 公布的 Artificial Analysis 语音到语音指数得分为 87，测试使用 Muse Ember 作为文本后端。API 提供 200 多种预设音色，并支持人格与风格调整。
+
+该模型将与 Gemini 4 Live、GPT-Live-1 等语音模型同台竞争。Meta 希望凭借价格优势和基准表现争取开发者，实时语音交互领域的竞争正进一步升温。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, TechCrunch AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
