@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 01:59:32 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 02:44:55 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>SageMaker 推理推荐支持延迟吞吐成本数值目标</title><link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
+<pubDate>Sat, 19 Dec 2026 02:44:55 +0800</pubDate>
+<description>&lt;p&gt;Amazon SageMaker AI 推理推荐新增数值目标能力，用户可指定 p90 延迟、峰值吞吐或每百万 token 成本上限，系统在真实 GPU 实例上实测各候选配置并标注达标与否，再按成本排序给出最优部署方案。此前该功能只能按最低成本、最低延迟或最高吞吐的方向性偏好优化，无法直接回答哪套配置在满足硬性指标的前提下最省钱。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是云厂商推理部署选型工具的一次实用能力升级，把方向性优化变成可验证的硬指标约束，对生产级生成式 AI 部署有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/">AWS Machine Learning Blog</source>
+<category>推理部署</category>
+<category>Amazon SageMaker</category>
+<category>云服务</category>
+</item>
+<item><title>Google Launches Gemini Helium for Everyday Work and AI Agents</title><link>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</link><guid isPermaLink="true">https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</guid>
+<pubDate>Sat, 19 Dec 2026 02:34:29 +0800</pubDate>
+<description>&lt;p&gt;Google has launched Gemini Helium, a new fast model positioned for everyday work and AI agent use cases. The source body is heavily truncated, leaving only the headline and page script fragments, so no parameters, benchmarks, or availability details can be verified and the model&amp;#x27;s actual capability remains unassessable.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 发布 Gemini Helium 面向日常办公与智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Google 新模型发布属于大模型前沿节点，但正文残缺无法核实参数与实测结果，仅按发布事实给中等注意力分。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder</source>
+<category>大模型</category>
+<category>Google</category>
+<category>Gemini</category>
+<category>智能体</category>
+</item>
+<item><title>AWS 推出 AgentCore 智能体成本可观测能力</title><link>https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</guid>
+<pubDate>Sat, 19 Dec 2026 02:17:12 +0800</pubDate>
+<description>&lt;p&gt;AWS 在 re:Invent 2026 上为 Amazon Bedrock AgentCore 推出三项成本管理能力，其中 Fleet cost 已进入预览，可跨 AWS 账户集中查看智能体集群的成本与资源消耗，并将估算成本归因到单个智能体。此举针对智能体运行时动态选模型、调工具、步数不定导致的成本不可预测问题，回应客户因成本失控而搁置部署的顾虑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AWS 针对智能体运行时成本不可预测这一真实痛点，给出跨账户集群级成本可见性与单智能体成本归因的具体产品能力。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>成本可观测性</category>
+<category>AWS</category>
+<category>Amazon Bedrock AgentCore</category>
+</item>
 <item><title>Euroatlas Unveils Dolphin-Mimicking Underwater Drone Swarm</title><link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</guid>
 <pubDate>Sat, 19 Dec 2026 01:59:32 +0800</pubDate>
 <description>&lt;p&gt;German defense tech firm Euroatlas, with EvoLogics, has developed the Greyshark autonomous underwater vehicle, whose swarm communicates via encrypted dolphin-mimicking signals to avoid revealing position during anti-submarine and subsea cable patrols. Two unnamed European governments expect first deliveries by end-2026, with deployments near Europe possible from 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;德企推出仿海豚通信水下无人机集群&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能与自主集群在国防水下场景的实质落地，涉及仿生隐蔽通信与明确交付时间表。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -12,9 +38,9 @@
 <category>国防科技</category>
 <category>自主集群</category>
 </item>
-<item><title>GPT-Live-1.2 让 ChatGPT 同时看听说</title><link>https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</link><guid isPermaLink="true">https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</guid>
+<item><title>GPT-Live-1.2 Enables Simultaneous Sight, Sound and Speech in ChatGPT</title><link>https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</link><guid isPermaLink="true">https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/</guid>
 <pubDate>Sat, 19 Dec 2026 01:43:37 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 推出 GPT-Live-1.2，使 ChatGPT 能在同一轮对话中同时接收视觉与听觉输入并实时语音回应，交互从轮流问答转向并行多模态。该能力把实时音视频理解与语音生成合并到单一会话流，是语音助手向全双工多模态交互演进的关键一步。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;实时多模态语音交互是智能体与消费级 AI 的核心体验节点，该更新具备明确的能力增量与广泛用户共振。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI has introduced GPT-Live-1.2, allowing ChatGPT to process visual and audio input while speaking in the same turn. The update moves interaction from turn-taking to parallel multimodal conversation, a key step toward full-duplex voice assistants.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GPT-Live-1.2 让 ChatGPT 同时看听说&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;实时多模态语音交互是智能体与消费级 AI 的核心体验节点，该更新具备明确的能力增量与广泛用户共振。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 68/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">The Decoder</source>
 <category>多模态</category>
 <category>实时语音</category>
@@ -208,23 +234,32 @@
 <category>NPU</category>
 <category>Google AI Edge</category>
 </item>
-<item><title>Apple Foundation Models Integrated into Wolfram Language Sessions</title><link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link><guid isPermaLink="true">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</guid>
+<item><title>Wolfram 语言会话接入 Apple 基础模型</title><link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link><guid isPermaLink="true">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</guid>
 <pubDate>Fri, 18 Dec 2026 21:52:56 +0800</pubDate>
-<description>&lt;p&gt;A Wolfram Community contributor demonstrates calling Apple Foundation Models from Wolfram Language sessions and provides a downloadable desktop notebook. The post is a concrete tool-integration practice, but it discloses no model parameters, performance data, or reproducible invocation details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Wolfram 语言会话接入 Apple 基础模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了 Wolfram 语言与 Apple 基础模型的具体集成实践，对开发者工具生态有参考价值，但技术细节有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Wolfram 社区作者展示了在 Wolfram 语言会话中调用 Apple 基础模型的方法，并提供了可下载的桌面笔记本。该内容属于具体工具集成实践，但原文未披露模型参数、性能数据或可复现的调用细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了 Wolfram 语言与 Apple 基础模型的具体集成实践，对开发者工具生态有参考价值，但技术细节有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659">Hacker News AI</source>
 <category>Wolfram</category>
 <category>Apple</category>
 <category>基础模型</category>
 <category>工具集成</category>
 </item>
-<item><title>TCL Consumes 14 Trillion Tokens in 2026 and Ships AI-Designed Display Panel</title><link>https://www.ithome.com/1/044/322.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/322.htm</guid>
+<item><title>TCL 年 Token 消耗超 14 万亿，AI 设计首款显示器面板发布</title><link>https://www.ithome.com/1/044/322.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/322.htm</guid>
 <pubDate>Fri, 18 Dec 2026 21:36:55 +0800</pubDate>
-<description>&lt;p&gt;At its 2026 Global Technology Innovation Conference, TCL disclosed that it has deployed over 10,000 AI agents, consumed more than 14 trillion tokens in 2026, and reached over 30% AI penetration across its workflows. Built on the Xingzhi X-Intelligence model, TCL CSOT introduced a silicon-based employee covering the full display R&amp;amp;D pipeline, whose first designed monitor panel, 32UD, has already launched, while AI applications in printed OLED and photovoltaic wafer production delivered measurable cycle-time and yield gains.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;TCL 年 Token 消耗超 14 万亿，AI 设计首款显示器面板发布&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;TCL 披露了大规模 Agent 部署与 Token 消耗的真实量级，并给出 AI 设计面板落地及制造环节可量化收益，是制造业 AI 落地的实质案例。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;TCL 在 2026 全球技术创新大会上披露，其已上线超 1 万个 AI Agent，2026 年 Token 消耗量超过 14 万亿，全流程 AI 渗透率超 30%。基于星智 X-Intelligence 大模型，TCL 华星推出显示研发全流程硅基员工，其设计的首款显示器面板 32UD 已正式发布；印刷 OLED 与光伏硅片环节的 AI 应用也带来可量化的周期与良率收益。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;TCL 披露了大规模 Agent 部署与 Token 消耗的真实量级，并给出 AI 设计面板落地及制造环节可量化收益，是制造业 AI 落地的实质案例。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/322.htm">IT之家 · 智能时代</source>
 <category>AI 落地</category>
 <category>制造业</category>
 <category>智能体</category>
 <category>TCL</category>
+</item>
+<item><title>MiniMax 发布金融基准 FLE 40 位专家共创</title><link>https://www.qbitai.com/2026/12/517972.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/517972.html</guid>
+<pubDate>Fri, 18 Dec 2026 21:33:17 +0800</pubDate>
+<description>&lt;p&gt;MiniMax 推出金融领域基准 Finance Last Exam（FLE）v1.0，由约 40 位来自黑石、TPG、贝恩资本等机构的资深金融从业者出题，强调贴近真实工作场景而非孤立任务。GPT、Claude、Gemini 等 8 个前沿模型在该基准上均未达到 40 分，最强成绩为 Claude Opus 5.5 的 38.3 分。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;模型厂商亲自下场构建垂直行业基准，反映大模型评测正从通用能力转向真实业务场景定义，对关注模型能力边界的读者有参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/517972.html">量子位官网</source>
+<category>大模型</category>
+<category>基准评测</category>
+<category>金融</category>
+<category>MiniMax</category>
 </item>
 <item><title>Scale Labs 发布 PSI Bench 评测个人智能体长程任务</title><link>https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</link><guid isPermaLink="true">https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</guid>
 <pubDate>Fri, 18 Dec 2026 21:22:46 +0800</pubDate>
@@ -234,42 +269,6 @@
 <category>评测基准</category>
 <category>Scale Labs</category>
 <category>个人助理</category>
-</item>
-<item><title>Anthropic 悬赏 1 亿美元验证 Claude 生物学猜想</title><link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-<pubDate>Fri, 18 Dec 2026 21:00:03 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 宣布其内部科学家用数千个 Claude 智能体分析公开基因组数据，生成数万条生物学“猜想”，并开放 Claude Conjectures 目录供查阅。公司现提供最高 1 亿美元资助，邀请人类科学家在真实世界验证这些假设，覆盖动植物、病毒、真菌及复杂细胞起源等广泛主题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 智能体自主生成大规模科学假设并以巨额资助推动人类验证，是 AI for Science 领域具有实质增量的产业事件。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">The Verge AI</source>
-<category>AI for Science</category>
-<category>智能体</category>
-<category>Anthropic</category>
-<category>生物学</category>
-</item>
-<item><title>巨日禄创始人炮轰字节 AI 剧生态，火山引擎回应客户可自由切换模型</title><link>https://www.ithome.com/1/044/311.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/311.htm</guid>
-<pubDate>Fri, 18 Dec 2026 20:47:06 +0800</pubDate>
-<description>&lt;p&gt;AI 短剧工具巨日禄创始人杰夫公开宣布将尽可能脱离字节跳动 Seed 系列视频模型，直指字节在 AI 剧生态中“既当裁判又当运动员”。火山引擎回应称视频生成与大模型市场充分竞争，客户可自由比较和切换模型，Seedance 保持开放合作。该争议折射出内容平台自研模型与第三方工具之间的生态利益冲突。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 短剧工具与字节视频模型生态的公开冲突，涉及平台自研模型与第三方开发者的利益边界，对关注 AI 内容生态的读者有实质行业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/311.htm">IT之家 · IT业界</source>
-<category>AI 短剧</category>
-<category>视频生成</category>
-<category>字节跳动</category>
-<category>火山引擎</category>
-<category>生态竞争</category>
-</item>
-<item><title>伯克利开源 FreeToken 让 8GB 显卡跑 350 亿参数模型</title><link>https://www.ithome.com/1/044/304.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/304.htm</guid>
-<pubDate>Fri, 18 Dec 2026 20:07:54 +0800</pubDate>
-<description>&lt;p&gt;加州大学伯克利分校研究团队开源推理系统 FreeToken，将 GPU 显存、CPU、系统内存与 PCIe 总线协同调度，在 8GB 显存的 RTX 4060 上以 39.3 Token/s 运行 350 亿参数 MoE 模型，并在单张 RTX PRO 6000 上跑通 7530 亿参数的 GLM-5.2。系统采用带宽自适应执行与专家缓存，在给定权重格式下保持专家计算逐位精确，面向智能体等持续推理负载优化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源推理系统在低显存设备上实现大参数 MoE 模型的高吞吐运行，对本地部署与智能体推理负载具有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/304.htm">IT之家 · 智能时代</source>
-<category>开源推理</category>
-<category>MoE</category>
-<category>本地部署</category>
-<category>UC Berkeley</category>
-</item>
-<item><title>Mistral 5 Flash 登顶中国以外开源模型榜首</title><link>https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/</link><guid isPermaLink="true">https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/</guid>
-<pubDate>Fri, 18 Dec 2026 19:49:29 +0800</pubDate>
-<description>&lt;p&gt;Mistral 5 Flash 在 Intelligence Index 上取得 40 分，成为当前中国以外得分最高的开源模型。这一结果凸显欧洲开源阵营在大模型能力竞赛中的位置，也为关注开源模型选型的开发者提供了新的参照。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源模型榜单出现新的领先者，对关注开源大模型格局的读者具有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/">The Decoder</source>
-<category>开源模型</category>
-<category>Mistral</category>
-<category>模型评测</category>
 </item>
 </channel>
 </rss>
