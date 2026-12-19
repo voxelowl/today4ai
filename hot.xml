@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 22:24:43 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 22:50:23 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 扩大安全护栏 下一代 Opus 将拦截预训练研究</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Sat, 19 Dec 2026 22:24:43 +0800</pubDate>
@@ -27,6 +27,14 @@
 
 此次发布标志着语音助手从单向指令响应向全双工多模态交互演进的关键一步，延续了 OpenAI 将 GPT-5 级推理能力引入实时语音对话的路线。对开发者与产业而言，实时视频理解与自然语音输出的融合将打开远程协助、无障碍交互与现场翻译等新场景，也可能加剧语音助手赛道在实时多模态能力上的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI, The Decoder, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
+<pubDate>Sat, 19 Dec 2026 22:50:23 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 以研究预览形式开源了 Rust 风格编程语言 Rattle，其核心突破在于将程序正确性的形式化验证从源码一路覆盖至可执行机器码，试图在 AI 大量生成代码的时代提供一条可验证的安全开发路径。
+
+据多方信源交叉印证，Rattle 是一种类 Rust 的依赖类型语言，配套 AnTT 证明系统与 Agent Skills 指南，并拥有完全验证的自托管 O3 后端。官方宣称其增量重编译低于 100 毫秒，调试构建速度约为 Rust 的 10 倍，目标覆盖从内存安全到大型系统功能正确性证明的端到端验证。
+
+需要指出的是，该项目目前仍属研究预览，尚未经过安全审计，官方明确不建议用于部署或验证不可信代码。尽管如此，Rattle 将形式化验证下沉至机器码层级的尝试，仍为 AI 主导编码场景下的软件可信性提供了新的基础设施思路。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>谷歌发布 Gemini Helium 输出 token 减少超 40%</title><link>https://todayforai.com/en/story/story-1e10fe5e-e68</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e10fe5e-e68</guid>
 <pubDate>Sat, 19 Dec 2026 10:15:56 +0800</pubDate>
 <description>&lt;p&gt;谷歌正式发布新一代模型 Gemini Helium，主打高吞吐、多步骤任务与并行子智能体工作流。官方数据显示，在默认思考档位下，Helium 的智能得分追平前代 Gemini 4 Hydrogen 的最高水平，同时输出 token 消耗减少 40% 以上，实时编码成本最高降低 30%。该模型已通过 Gemini API、Google AI Studio、Google Antigravity 及 Gemini 应用和搜索全球推送，定价与上一代保持一致。
@@ -50,14 +58,6 @@
 多方信源交叉印证，这些调整与商业激励驱动的开发节奏高度一致。前研究员称，数百万美元的股权激励削弱了员工对安全问题的制衡意愿，安全让步成为模型竞速的隐性代价。原告要求两家公司在发布新前沿模型前接受独立安全审查，否则应暂停开发。
 
 事件凸显前沿 AI 实验室在安全承诺与发布竞争之间的治理张力。若指控成立，将动摇公众对头部公司安全声明的信任，并可能推动监管层将独立安全验证纳入前沿模型发布的前置条件，重塑行业竞争规则。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
-<pubDate>Sat, 19 Dec 2026 22:17:14 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 以研究预览形式开源了 Rust 风格编程语言 Rattle，其核心突破在于将程序正确性的形式化验证从源码一路覆盖至可执行机器码，试图在 AI 大量生成代码的时代提供一条可验证的安全开发路径。
-
-据多方信源交叉印证，Rattle 是一种类 Rust 的依赖类型语言，配套 AnTT 证明系统与 Agent Skills 指南，并拥有完全验证的自托管 O3 后端。官方宣称其增量重编译低于 100 毫秒，调试构建速度约为 Rust 的 10 倍，目标覆盖从内存安全到大型系统功能正确性证明的端到端验证。
-
-需要指出的是，该项目目前仍属研究预览，尚未经过安全审计，官方明确不建议用于部署或验证不可信代码。尽管如此，Rattle 将形式化验证下沉至机器码层级的尝试，仍为 AI 主导编码场景下的软件可信性提供了新的基础设施思路。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 联合 Etched 优化推理 解码提速 116%</title><link>https://todayforai.com/en/story/story-7e01193b-381</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e01193b-381</guid>
 <pubDate>Sat, 19 Dec 2026 13:06:47 +0800</pubDate>
