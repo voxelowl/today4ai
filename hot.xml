@@ -29,11 +29,19 @@ Gemini Helium 将逐步取代一个月前发布的 Gemini 4 Hydrogen，定价保
 </item>
 <item><title>Meta 发布 Muse Video 2 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-4ccfa39a-a63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4ccfa39a-a63</guid>
 <pubDate>Sat, 19 Dec 2026 09:23:13 +0800</pubDate>
-<description>&lt;p&gt;Meta 于 12 月 16 日正式发布 Muse Video 2 与 Muse Image 2 两款生成式模型，并通过 Meta Model API 向开发者开放。其中 Muse Video 2 将视频生成时长上限提升至 30 秒，并实现音画同步，可同步生成对白与音效，同时支持多场景自动拼接、视频片段延伸以及多轮对话式编辑。
+<description>&lt;p&gt;Meta 正式发布新一代视频生成模型 Muse Video 2 与图像模型 Muse Image 2，核心突破在于单次可生成最长 30 秒、原生 720p 且音画同步的视频，并同步产出对白、环境音效与背景音乐。该模型已通过 Meta Model API 与 Muse 平台上线，视频定价低至每秒 0.08 美元，图像每张 0.01 美元，并开始接入 Instagram、Edits 与 WhatsApp 等产品。
 
-据多家媒体报道，Muse Video 2 支持 4 至 30 秒 720p 视频生成，时长上限高于 Gemini Omni 1.2 Flash 的 15 秒。该模型在 Arena 三项视频榜、Artificial Analysis 六项中的五项以及 Intelligence 文生视频榜均排名第一。模型支持文本、图像、视频、音频多模态输入与自然语言视频编辑，可通过 Meta Model API 与 Muse Code 调用，视频按每秒 0.08 美元计费。所有生成内容均嵌入隐形水印 Content Seal。Muse Image 2 则升级了图像生成与编辑能力，支持关键帧级视频编辑和多轮提示词微调。
+在技术能力上，Muse Video 2 支持文本、图像、视频与音频多模态输入，API 单次最多可接收 20 张参考图、5 段参考视频与 5 段参考音频，用于精确控制角色、服装、场景与镜头运动的一致性。模型还提供多场景自动拼接、视频片段续写、角色复用以及多轮对话式编辑能力，所有生成内容均嵌入隐形水印 Content Seal。评测方面，该模型在 DesignArena 四项视频评测中全部位列第一，多图参考生成 Elo 达 1416 分，领先 Seedance 2.5 约 106 分，并在 Artificial Analysis 六项视频评测中拿下五项第一。
 
-Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 与智能眼镜的整合。此次发布标志着 Meta 在生成式视频赛道正式加入与 Google、OpenAI 等厂商的正面竞争，30 秒音画同步生成与多模态编辑能力有望降低短视频创作门槛，而隐形水印机制则回应了监管对 AI 生成内容溯源的关切。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI, The Decoder, InfoQ 中文, Hacker News AI&lt;/p&gt;</description>
+此次发布标志着 Meta 将生成式视频能力从实验室推向消费级与商业创作场景。通过将 Muse 定位为面向小企业的创作工作室，并推进其与智能眼镜的整合，Meta 正在构建从内容生成到硬件分发的完整生态，同时以极具竞争力的定价策略对现有视频生成赛道形成直接压力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), The Decoder, InfoQ 中文, IT之家 · 智能时代, TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Mistral 开源 5 Nano 与 5 Flash 预览版</title><link>https://todayforai.com/en/story/story-d2ca3c1e-3a6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2ca3c1e-3a6</guid>
+<pubDate>Fri, 18 Dec 2026 11:26:05 +0800</pubDate>
+<description>&lt;p&gt;Mistral AI 正式发布 Mistral 5 系列预览版，包含 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型，均与 NVIDIA 及 Nemotron Coalition 联合开发。其中 Nano 采用 95B 总参数、7B 激活的稀疏架构，可在单张 NVIDIA Hopper GPU 上运行，输入定价低至每百万 token 0.105 美元；Flash 则为 422B 总参数、24B 激活，支持 100 万 token 上下文、工具调用与图像输入。
+
+据 Artificial Analysis 评测，Flash 智能指数达 40 分，为中国以外开发者开源权重模型的最高分，较 Mistral Large 4 提升 14 分，与 763B 参数的 DeepSeek V4.1 Flash 的 40.6 分接近，而参数规模仅约其 55%；Nano 得分 35.6，以约十分之一参数规模对标 Claude Haiku 5.5。两款模型以修改版 MIT 协议及 Mistral 生态开放权重许可发布，权重托管于 Hugging Face，目前为预览版。Mistral 同时披露 2.29 亿欧元债务融资用于扩建法国数据中心，并计划 2027 年大幅扩充算力。
+
+此次发布标志着 Mistral 以超高效稀疏架构正面切入中国开源阵营主导的高性价比赛道，在单卡部署、极低推理成本与百万级上下文之间取得平衡，为欧洲及全球开发者提供了新的开放权重选择，也加剧了开源大模型在参数效率与推理经济性上的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Mistral AI 官方动态, TechCrunch AI, Artificial Analysis&lt;/p&gt;</description>
 </item>
 <item><title>Meta 开源 300 亿参数本地智能体模型 Muse Glimmer 1.5</title><link>https://todayforai.com/en/story/story-00a714b1-05a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-00a714b1-05a</guid>
 <pubDate>Sat, 19 Dec 2026 05:24:54 +0800</pubDate>
@@ -43,13 +51,13 @@ Meta 将 Muse 定位为面向小企业的创作工作室，并同步推进 Muse 
 
 此次发布将高性能智能体能力下放至消费级硬件，降低了本地部署与微调门槛，有望推动端侧智能体生态与开源社区创新，但知识类指标的不足也提示其在通用问答场景仍需补强。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Artificial Analysis&lt;/p&gt;</description>
 </item>
-<item><title>Mistral 开源 95B 稀疏模型 单卡可跑</title><link>https://todayforai.com/en/story/story-d2ca3c1e-3a6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2ca3c1e-3a6</guid>
-<pubDate>Fri, 18 Dec 2026 02:33:57 +0800</pubDate>
-<description>&lt;p&gt;Mistral AI 发布 Mistral 5 系列预览版，包含 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型，均采用稀疏架构。其中 Nano 总参数 95B、仅激活 7B，可在单张 NVIDIA Hopper GPU 上运行，输入定价低至 0.105 美元/百万 token，缓存输入仅 0.0125 美元/百万 token，主打网络安全防御与高比例拒绝恶意任务。
+<item><title>Meta 开放 Muse Realtime Voice 语音模型 API</title><link>https://todayforai.com/en/story/story-64e5bb87-aad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-64e5bb87-aad</guid>
+<pubDate>Fri, 18 Dec 2026 19:05:32 +0800</pubDate>
+<description>&lt;p&gt;Meta 正式向开发者开放 Muse Realtime Voice 语音到语音模型 API，此前该模型已驱动其 AI 助手 Muse 的语音功能。此举标志着 Meta 加入实时语音模型赛道的竞争，以低延迟、低成本及丰富的音色定制能力吸引开发者。
 
-综合多方信源，Flash 采用 422B 总参数、24B 激活参数，支持 100 万 token 上下文、工具调用与图像输入，在 Artificial Analysis 智能指数上取得 40 分，为中国以外开发者发布的开源权重模型最高分，较 Mistral Large 4 提升 14 分，并领先 Amazon Ergo 的 38 分；Nano 以 36 分进入开源权重模型智能指数前五，仅次于 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash。两款模型均以 Mistral 生态开放权重许可提供，权重托管于 Hugging Face，但官方尚未发布正式公告与完整基准测试，部分参数来自第三方爆料。
+Muse Realtime Voice 可直接接收语音输入并以合成语音回复，在复杂任务中可将处理权转交文本模型或开发者自有智能体，同时保持对话连贯。模型在每次回复前执行简单推理，目标响应延迟为数百毫秒。Meta 公布的 Artificial Analysis 语音到语音指数得分为 87，测试使用 Muse Ember 作为文本后端。API 提供 200 多种预设音色，并支持人格与风格调整。
 
-此次发布延续 Mistral 的开放权重路线，以约十分之一参数规模对标 Claude Haiku 5.5，并宣称 Flash 性能与中国 DeepSeek 最新模型持平。公司同时披露 2.29 亿欧元债务融资用于扩建法国数据中心，计划 2027 年大规模扩充算力，显示其在低成本推理与欧洲算力自主上的双重押注。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Artificial Analysis, Hacker News AI, Mistral AI 官方动态&lt;/p&gt;</description>
+该模型将与 Gemini 4 Live、GPT-Live-1 等语音模型同台竞争。Meta 希望凭借价格优势和基准表现争取开发者，实时语音交互领域的竞争正进一步升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Claude 桌面端上线 Quick Write 跨应用语音听写</title><link>https://todayforai.com/en/story/story-ae6f0edf-250</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ae6f0edf-250</guid>
 <pubDate>Fri, 18 Dec 2026 16:47:49 +0800</pubDate>
@@ -70,10 +78,6 @@ Quick Write 属于桌面端交互能力的常规扩展，并非模型或算法�
 <item><title>Databricks 开源 Unity Ontology 抢占上下文层</title><link>https://todayforai.com/en/story/story-afde29ed-76e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-afde29ed-76e</guid>
 <pubDate>Sat, 19 Dec 2026 01:59:00 +0800</pubDate>
 <description>&lt;p&gt;Databricks 将原 Genie Ontology 更名为 Unity Ontology 并开源，定位为企业数据的上下文层，配合上月发布的常驻自主智能体 Genie 使用。公司同时宣布 40 亿美元战略融资、估值 2360 亿美元，年化收入突破 80 亿美元、同比增长超 70%，资金将重点投向 Genie 与 Unity Ontology。其战略意图是即便不赢下智能体本身，也要成为企业 AI 的数据枢纽。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Latent Space&lt;/p&gt;</description>
-</item>
-<item><title>谷歌推出 Model Specializer 自动化模型定制智能体</title><link>https://todayforai.com/en/story/story-3036cc95-0cd</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3036cc95-0cd</guid>
-<pubDate>Sat, 19 Dec 2026 00:53:57 +0800</pubDate>
-<description>&lt;p&gt;谷歌研究院发布实验性自主智能体系统 Model Specializer，让领域专家无需深度工程协作即可用自有数据适配大模型。系统自动完成数据检查、提示词优化与微调，并支持 Gemini Flash、Gemma、MedGemma 等候选基座模型，配套论文已公开。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Google Research&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
