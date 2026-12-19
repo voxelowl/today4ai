@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 20 Dec 2026 00:14:51 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 20 Dec 2026 00:39:31 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic Restricts Claude Use for LLM Pretraining Research</title><link>https://twitter.com/AryehDubois/status/2134304218479788331</link><guid isPermaLink="true">https://twitter.com/AryehDubois/status/2134304218479788331</guid>
+<pubDate>Sun, 20 Dec 2026 00:39:31 +0800</pubDate>
+<description>&lt;p&gt;Anthropic will block LLM pretraining research requests in Claude starting with its next Opus model, automatically falling back to an earlier model for blocked work, with API developers able to opt in. The company says training changes since Fable 5.2 have slowed how quickly its public models improve at LLM research, aiming to keep capabilities near Opus 5.5 levels.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 限制 Claude 用于大模型预训练研究&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室首次公开对模型用于 AI 研究施加能力边界与回退机制，直接关系前沿模型能力管控与安全治理走向。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://twitter.com/AryehDubois/status/2134304218479788331">Hacker News AI</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>AI 安全</category>
+<category>模型治理</category>
+</item>
 <item><title>MITNC License Grants MIT Terms While Excluding Anthropic</title><link>https://github.com/the-shop/mitnc</link><guid isPermaLink="true">https://github.com/the-shop/mitnc</guid>
 <pubDate>Sun, 20 Dec 2026 00:14:51 +0800</pubDate>
 <description>&lt;p&gt;MITNC-1.0 offers MIT-style permissions while explicitly excluding Anthropic, its affiliates, crawlers, training and evaluation pipelines, and reserving text-and-data-mining rights. It responds to Anthropic&amp;#x27;s announced restrictions on public LLM pretraining research while keeping its own internal research models uncapped, marking a new flashpoint over open-source licensing and AI R&amp;amp;D boundaries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MITNC 许可证禁止 Anthropic 使用开源成果&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该许可证直接回应 Anthropic 对公开预训练研究的限制，涉及开源许可、训练数据权利与 AI 研发边界，具有明确的行业信号价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
@@ -258,16 +267,6 @@
 <category>数据中心</category>
 <category>电力供应</category>
 <category>PJM</category>
-</item>
-<item><title>DeepSeek 开源 3FS 新版并公开 1 EiB 存储论文</title><link>https://www.ithome.com/1/044/502.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/502.htm</guid>
-<pubDate>Sat, 19 Dec 2026 14:49:39 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 将开源分布式文件系统 3FS 的默认分支迁移至 vnext，并首次发布 15 页系统论文，披露其支撑日均超 100 万亿 Token 服务的存储基础设施规模。论文显示多套集群合计存储约 1 EiB 数据，其中约 100 PiB 专用于推理缓存，缓存命中率 95.0% 至 97.6%。新版引入纠删码与专用推理缓存客户端，以高吞吐换取小读写低延迟。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次公开大模型训练与推理存储底座的系统论文，披露 1 EiB 规模与推理缓存实测数据，对算力基础设施读者有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/502.htm">IT之家 · 智能时代</source>
-<category>分布式文件系统</category>
-<category>推理缓存</category>
-<category>DeepSeek</category>
-<category>开源</category>
-<category>算力基础设施</category>
 </item>
 </channel>
 </rss>
