@@ -43,14 +43,6 @@
 
 此次开源将高性能智能体能力下沉至消费级硬件，开发者可自由微调、量化并本地部署，有望推动本地智能体应用生态加速成熟，并对同尺寸开源模型竞争格局形成直接冲击。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Artificial Analysis&lt;/p&gt;</description>
 </item>
-<item><title>Meta 发布 Muse Video 2 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-4ccfa39a-a63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4ccfa39a-a63</guid>
-<pubDate>Sat, 19 Dec 2026 09:23:13 +0800</pubDate>
-<description>&lt;p&gt;Meta 正式发布新一代视频生成模型 Muse Video 2 与图像模型 Muse Image 2，核心突破在于单次可生成最长 30 秒、原生 720p 且音画同步的视频，并同步产出对白、环境音效与背景音乐。该模型已通过 Meta Model API 与 Muse 平台上线，视频定价低至每秒 0.08 美元，图像每张 0.01 美元，并开始接入 Instagram、Edits 与 WhatsApp 等产品。
-
-在技术能力上，Muse Video 2 支持文本、图像、视频与音频多模态输入，API 单次最多可接收 20 张参考图、5 段参考视频与 5 段参考音频，用于精确控制角色、服装、场景与镜头运动的一致性。模型还提供多场景自动拼接、视频片段续写、角色复用以及多轮对话式编辑能力，所有生成内容均嵌入隐形水印 Content Seal。评测方面，该模型在 DesignArena 四项视频评测中全部位列第一，多图参考生成 Elo 达 1416 分，领先 Seedance 2.5 约 106 分，并在 Artificial Analysis 六项视频评测中拿下五项第一。
-
-此次发布标志着 Meta 将生成式视频能力从实验室推向消费级与商业创作场景。通过将 Muse 定位为面向小企业的创作工作室，并推进其与智能眼镜的整合，Meta 正在构建从内容生成到硬件分发的完整生态，同时以极具竞争力的定价策略对现有视频生成赛道形成直接压力。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), The Decoder, InfoQ 中文, IT之家 · 智能时代, TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>Mistral 开源 5 Nano 与 5 Flash 预览版</title><link>https://todayforai.com/en/story/story-d2ca3c1e-3a6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d2ca3c1e-3a6</guid>
 <pubDate>Fri, 18 Dec 2026 11:26:05 +0800</pubDate>
 <description>&lt;p&gt;Mistral AI 正式发布 Mistral 5 系列预览版，包含 Mistral 5 Nano 与 Mistral 5 Flash 两款开放权重模型，均与 NVIDIA 及 Nemotron Coalition 联合开发。其中 Nano 采用 95B 总参数、7B 激活的稀疏架构，可在单张 NVIDIA Hopper GPU 上运行，输入定价低至每百万 token 0.105 美元；Flash 则为 422B 总参数、24B 激活，支持 100 万 token 上下文、工具调用与图像输入。
@@ -58,6 +50,14 @@
 据 Artificial Analysis 评测，Flash 智能指数达 40 分，为中国以外开发者开源权重模型的最高分，较 Mistral Large 4 提升 14 分，与 763B 参数的 DeepSeek V4.1 Flash 的 40.6 分接近，而参数规模仅约其 55%；Nano 得分 35.6，以约十分之一参数规模对标 Claude Haiku 5.5。两款模型以修改版 MIT 协议及 Mistral 生态开放权重许可发布，权重托管于 Hugging Face，目前为预览版。Mistral 同时披露 2.29 亿欧元债务融资用于扩建法国数据中心，并计划 2027 年大幅扩充算力。
 
 此次发布标志着 Mistral 以超高效稀疏架构正面切入中国开源阵营主导的高性价比赛道，在单卡部署、极低推理成本与百万级上下文之间取得平衡，为欧洲及全球开发者提供了新的开放权重选择，也加剧了开源大模型在参数效率与推理经济性上的竞争。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, Mistral AI 官方动态, TechCrunch AI, Artificial Analysis&lt;/p&gt;</description>
+</item>
+<item><title>Meta 发布 Muse Video 2 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-4ccfa39a-a63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4ccfa39a-a63</guid>
+<pubDate>Sat, 19 Dec 2026 09:23:13 +0800</pubDate>
+<description>&lt;p&gt;Meta 正式发布新一代视频生成模型 Muse Video 2 与图像模型 Muse Image 2，核心突破在于单次可生成最长 30 秒、原生 720p 且音画同步的视频，并同步产出对白、环境音效与背景音乐。该模型已通过 Meta Model API 与 Muse 平台上线，视频定价低至每秒 0.08 美元，图像每张 0.01 美元，并开始接入 Instagram、Edits 与 WhatsApp 等产品。
+
+在技术能力上，Muse Video 2 支持文本、图像、视频与音频多模态输入，API 单次最多可接收 20 张参考图、5 段参考视频与 5 段参考音频，用于精确控制角色、服装、场景与镜头运动的一致性。模型还提供多场景自动拼接、视频片段续写、角色复用以及多轮对话式编辑能力，所有生成内容均嵌入隐形水印 Content Seal。评测方面，该模型在 DesignArena 四项视频评测中全部位列第一，多图参考生成 Elo 达 1416 分，领先 Seedance 2.5 约 106 分，并在 Artificial Analysis 六项视频评测中拿下五项第一。
+
+此次发布标志着 Meta 将生成式视频能力从实验室推向消费级与商业创作场景。通过将 Muse 定位为面向小企业的创作工作室，并推进其与智能眼镜的整合，Meta 正在构建从内容生成到硬件分发的完整生态，同时以极具竞争力的定价策略对现有视频生成赛道形成直接压力。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), The Decoder, InfoQ 中文, IT之家 · 智能时代, TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>Dive Makeup 开源 30MB 内存实现桌面 AI 操控</title><link>https://todayforai.com/en/story/story-ec647f54-da0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ec647f54-da0</guid>
 <pubDate>Sat, 19 Dec 2026 11:07:34 +0800</pubDate>
