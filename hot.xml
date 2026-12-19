@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 20 Dec 2026 02:46:58 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 20 Dec 2026 04:05:57 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 限制 Claude 参与大模型预训练研究</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
-<pubDate>Sun, 20 Dec 2026 00:39:31 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 宣布从下一代 Opus 模型起，Claude 将拦截涉及大模型预训练的研究请求，被拦截任务会自动回退到更早版本模型。公司同时确认，已对公开模型的训练方式做出针对性调整，目标是让模型在 LLM 研发能力上不明显超越 Claude Opus 5.5，以减缓 AI 自我加速的风险。
+<pubDate>Sun, 20 Dec 2026 04:05:57 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 宣布从下一代 Opus 模型起，Claude 将拦截涉及大模型预训练的研究请求，包括预训练数据、分词器、模型架构、优化器及扩展规律等任务。被拦截的用户会收到提示，并可自动回退到更早版本的 Claude 继续工作。公司称此举旨在防止“算力倍增器”类算法改进被快速扩散，并已对公开模型的训练方式做出针对性调整，目标是将模型在 LLM 研发上的能力控制在 Claude Opus 5.5 水平附近。
 
-根据多方信源，拦截范围覆盖预训练数据、分词器、模型架构、优化器及扩展规律等 LLM 核心研发任务，但编码、金融模型、推荐系统、反欺诈等非 LLM 的机器学习工作不受影响。API 开发者可选择启用回退机制，官方也承认拦截可能误伤部分无关研究。Anthropic 还推迟了下一次主要预训练至少六周，以加强权重安全与对齐，并测试 14 天等待期，同时支持对前沿开发者设置 60 至 90 天法定等待期。
+该限制不覆盖金融建模、推荐系统、反欺诈等非 LLM 的机器学习与编码工作，但 Anthropic 承认拦截机制可能误伤部分无关研究。API 开发者可选择启用回退机制。为配合安全加固，Anthropic 已将下一次主要预训练推迟至少六周，并测试 14 天等待期，同时支持对前沿开发者设置 60 至 90 天法定等待期。
 
-这一政策将模型使用条款与前沿研发竞争直接挂钩，可能影响依赖 Claude 生成合成数据或开展预训练实验的外部团队。Anthropic 自家实验室不受此限，引发开放科学界批评，认为知识管控可能阻碍研究并抬升整体 AI 风险。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Anthropic News, IT之家 · 智能时代, Hacker News AI, Interconnects (Nathan Lambert), The Decoder&lt;/p&gt;</description>
+政策在社交媒体上引发反竞争质疑，批评者认为安全叙事被用于维持自身研发优势，并可能阻碍开放科学。依赖 Claude 生成合成数据或进行预训练实验的外部团队将直接受到影响，模型使用条款正成为前沿模型竞争中的直接约束工具。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, Interconnects (Nathan Lambert), The Decoder, TechCrunch AI, Anthropic News&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini Helium 输出 Token 减少超 40%</title><link>https://todayforai.com/en/story/story-1e10fe5e-e68</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e10fe5e-e68</guid>
 <pubDate>Sat, 19 Dec 2026 10:15:56 +0800</pubDate>
