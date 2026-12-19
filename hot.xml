@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 21:39:22 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 22:17:14 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 扩大安全护栏 下一代 Opus 将拦截预训练研究</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Sat, 19 Dec 2026 20:04:45 +0800</pubDate>
@@ -51,6 +51,14 @@
 
 事件凸显前沿 AI 实验室在安全承诺与发布竞争之间的治理张力。若指控成立，将动摇公众对头部公司安全声明的信任，并可能推动监管层将独立安全验证纳入前沿模型发布的前置条件，重塑行业竞争规则。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, TechCrunch AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
+<pubDate>Sat, 19 Dec 2026 22:17:14 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 以研究预览形式开源了 Rust 风格编程语言 Rattle，其核心突破在于将程序正确性的形式化验证从源码一路覆盖至可执行机器码，试图在 AI 大量生成代码的时代提供一条可验证的安全开发路径。
+
+据多方信源交叉印证，Rattle 是一种类 Rust 的依赖类型语言，配套 AnTT 证明系统与 Agent Skills 指南，并拥有完全验证的自托管 O3 后端。官方宣称其增量重编译低于 100 毫秒，调试构建速度约为 Rust 的 10 倍，目标覆盖从内存安全到大型系统功能正确性证明的端到端验证。
+
+需要指出的是，该项目目前仍属研究预览，尚未经过安全审计，官方明确不建议用于部署或验证不可信代码。尽管如此，Rattle 将形式化验证下沉至机器码层级的尝试，仍为 AI 主导编码场景下的软件可信性提供了新的基础设施思路。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 联合 Etched 优化推理 解码提速 116%</title><link>https://todayforai.com/en/story/story-7e01193b-381</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e01193b-381</guid>
 <pubDate>Sat, 19 Dec 2026 13:06:47 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 与芯片初创公司 Etched 联合研究取得突破，其模型仅凭硬件架构文档即可自动生成数值精确的 Kimi-K3 门控 MLA 内核，并在 28 小时内将性能优化至屋顶线的 97%，在 Etched 硬件上实现 DeepSeek-V3.1 671B 解码性能最高提升 116%。
@@ -74,14 +82,6 @@
 在安全机制上，Dive Makeup 默认采用只读可视化教程模式，键鼠接管与写入操作需用户主动授权，并支持通过 Esc 键或鼠标立即收回控制权。项目采用自带密钥模式，可接入 Qwen Omni Realtime、Gemini 及兼容 OpenAI 或 Anthropic 的规划器，并内置 MCP 服务器，同时提供零密钥练习沙盒与回放时间线，降低使用门槛。
 
 Dive Makeup 以极低资源占用和精细的权限控制，为桌面 AI 操控场景提供了开源新选择，有望推动轻量级智能体在个人电脑上的普及，并对闭源商业方案形成竞争压力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>EFF 推出浏览器插件屏蔽谷歌 AI 概览</title><link>https://todayforai.com/en/story/story-14f03fe1-ca1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-14f03fe1-ca1</guid>
-<pubDate>Sat, 19 Dec 2026 10:21:19 +0800</pubDate>
-<description>&lt;p&gt;电子前哨基金会（EFF）近日推出名为 Just the Links 的浏览器扩展，可屏蔽谷歌和必应搜索结果中的 AI 摘要，让用户重新看到传统的链接列表。此举直接回应谷歌在搜索中强制嵌入 AI 概览、却不提供关闭选项的做法，EFF 认为这剥夺了用户的选择权。
-
-该扩展支持主流浏览器，无需登录、不收集用户数据，安装后即可移除 AI 生成的答案。事件背景是谷歌此前与 FTC 达成 10 亿美元和解，承诺允许学校关闭搜索中的 AI 功能。EFF 据此要求谷歌将同等选择权开放给所有用户，而非仅限于教育机构。EFF 进一步指出，谷歌在搜索中直接给出 AI 答案属于垄断者的自我优待，会截流原本流向外部网站的流量，损害内容生态。
-
-这一工具虽小，却折射出 AI 搜索时代平台权力与用户自主权之间的张力。随着 AI 摘要成为搜索默认体验，内容创作者和消费者权益组织对流量分配与选择自由的担忧正在上升，EFF 的行动可能推动监管与行业对 AI 搜索透明度和可关闭性的讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
