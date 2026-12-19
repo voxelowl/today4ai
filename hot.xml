@@ -11,6 +11,14 @@
 
 这一政策将模型使用条款与前沿研发竞争直接挂钩，可能影响依赖 Claude 生成合成数据或开展预训练实验的外部团队。Anthropic 自家实验室不受此限，引发开放科学界批评，认为知识管控可能阻碍研究并抬升整体 AI 风险。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Anthropic News, IT之家 · 智能时代, Hacker News AI, Interconnects (Nathan Lambert), The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>谷歌发布 Gemini Helium 输出 Token 减少超 40%</title><link>https://todayforai.com/en/story/story-1e10fe5e-e68</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e10fe5e-e68</guid>
+<pubDate>Sat, 19 Dec 2026 10:15:56 +0800</pubDate>
+<description>&lt;p&gt;谷歌正式发布新一代轻量级模型 Gemini Helium，主打高并发、低延迟与高性价比，面向大批量编码、文档分析、混合长度视频处理及并行子智能体工作流。官方数据显示，在默认思考档位下，Helium 的智能水平追平上一代旗舰 Gemini 4 Hydrogen，同时输出 Token 消耗减少 40% 以上，编程成本降低 20% 至 30%，单轮编程速度最高翻倍。模型已通过 Gemini API、Google AI Studio 与 Google Antigravity 全球开放调用，并同步上线 Gemini 应用与 Google Search。
+
+在第三方评测中，Gemini Helium 于 Artificial Analysis Intelligence Index v5.1 的 xhigh 档位取得 55 分，追平 Claude Opus 5.5，而单任务成本仅约 3.80 美元，约为后者的三分之一。相比前代 Hydrogen，Helium 在各努力档位均提升 3 至 5 分，默认 high 档以 50 分持平 Hydrogen 的 xhigh 档，且单任务成本降低约 37%。模型支持 100 万 Token 统一上下文窗口，提供从 MINIMAL 到 XHIGH 五档思考级别，缓存输入 Token 享 95% 折扣，每百万输入/输出 Token 定价 1.50/7.50 美元。不过，评测也指出其幻觉率从 8% 升至 18%，低档位最高达 59%，成为效率提升的代价。
+
+谷歌同时宣布放弃 AI 模型版本号命名，Gemini Helium 将逐步取代一个月前发布的 Gemin…&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;量子位官网, Ars Technica AI, IT之家 · 智能时代, Artificial Analysis, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>Meta 开源 300 亿参数本地智能体模型 Muse Glimmer 1.5</title><link>https://todayforai.com/en/story/story-00a714b1-05a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-00a714b1-05a</guid>
 <pubDate>Sat, 19 Dec 2026 18:00:53 +0800</pubDate>
 <description>&lt;p&gt;Meta 正式开源 300 亿参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 许可开放权重，主打在单张消费级 GPU 或 Mac 上完全离线运行。该模型原生支持图像与视频输入，32GB 显存即可承载百万词元上下文，并已适配 llama.cpp 与 ExecuTorch 推理栈，提供全精度及 INT4、NVFP4 量化版本。
@@ -34,14 +42,6 @@
 Rattle 采用 requires/ensures 契约语法，通过依赖类型将正确性证明延伸至 x86-64 Linux 可执行文件的字节层面，并配备完全验证的自托管 O3 后端。官方宣称增量重编译低于 100 毫秒，调试构建速度约为 Rust 的 10 倍。不过项目仍处研究预览阶段，未经安全审计，官方明确不建议用于生产环境或验证不可信代码。
 
 该语言直指 AI 编码泛滥带来的信任缺口：当大模型批量产出代码时，传统测试难以覆盖所有边界，而端到端形式化验证可将正确性保证从源码贯穿至机器指令。若生态成熟，Rattle 有望为高安全场景的 AI 辅助开发建立新的验证基线，但当前距离生产可用仍有距离。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>谷歌发布 Gemini Helium 输出 token 减少超 40%</title><link>https://todayforai.com/en/story/story-1e10fe5e-e68</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e10fe5e-e68</guid>
-<pubDate>Sat, 19 Dec 2026 10:15:56 +0800</pubDate>
-<description>&lt;p&gt;谷歌正式发布新一代模型 Gemini Helium，主打高吞吐、多步骤任务与并行子智能体工作流。官方数据显示，在默认思考档位下，Helium 的智能得分追平前代 Gemini 4 Hydrogen 的最高水平，同时输出 token 消耗减少 40% 以上，实时编码成本最高降低 30%。该模型已通过 Gemini API、Google AI Studio、Google Antigravity 及 Gemini 应用和搜索全球推送，定价与上一代保持一致。
-
-第三方评测机构 Artificial Analysis 的交叉验证显示，Helium 在 Intelligence Index v5.1 的 xhigh 档位取得 55 分，追平 Claude Opus 5.5，而单任务成本仅约 3.80 美元，为后者的三分之一左右。相比 Hydrogen，Helium 在各努力档位均提升 3 至 5 分，默认 high 档以 50 分持平前代 xhigh 档且成本降低约 37%。模型支持 MINIMAL 到 XHIGH 五档思考级别、1,048,576 token 统一上下文窗口以及文本、图像、视频与语音多模态输入，缓存输入 token 可享 95% 折扣。不过，评测也指出其幻觉率从 8% 升至 18%，低档位最高达 59%，成为效率提升背后的显著代价。
-
-谷歌同时宣布放弃 AI 模型版本号命名，Helium 将逐步取代一个月前发布的 Gemini 4 Hydrogen。在编码任务上，xhigh 档位回合完成速度最高提升至 2 倍，Zapier AutomationBench 得分 52% 对…&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Ars Technica AI, IT之家 · 智能时代, Artificial Analysis, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 开放 Claude 科学猜想目录 设 1 亿美元验证基金</title><link>https://todayforai.com/en/story/story-7eb302a5-9ad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7eb302a5-9ad</guid>
 <pubDate>Sat, 19 Dec 2026 01:00:22 +0800</pubDate>
