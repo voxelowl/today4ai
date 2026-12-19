@@ -59,6 +59,14 @@
 
 此次发布标志着 Meta 将生成式视频能力从实验室推向消费级与商业创作场景。通过将 Muse 定位为面向小企业的创作工作室，并推进其与智能眼镜的整合，Meta 正在构建从内容生成到硬件分发的完整生态，同时以极具竞争力的定价策略对现有视频生成赛道形成直接压力。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), The Decoder, InfoQ 中文, IT之家 · 智能时代, TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>OpenAI 联合 Etched 优化推理 解码提速 116%</title><link>https://todayforai.com/en/story/story-7e01193b-381</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7e01193b-381</guid>
+<pubDate>Sat, 19 Dec 2026 13:06:47 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 与芯片初创公司 Etched 联合研究取得突破，其模型仅凭硬件架构文档即可自动生成数值精确的 Kimi-K3 门控 MLA 内核，并在 28 小时内将性能优化至屋顶线的 97%，在 Etched 硬件上实现 DeepSeek-V3.1 671B 解码性能最高提升 116%。
+
+据 OpenAI 官方博客与 IT之家报道，该模型无需额外训练，仅依赖 Etched 编程模型与架构文档，即可生成余弦相似度超过 0.999 的内核，并借助实测反馈在 28 小时内完成优化，将传统数周至数月的内核工程周期大幅压缩。除解码提速外，Kimi-K3 2.8T 的单芯片预填充吞吐量也在 30 小时内提升 14.21%。
+
+这一成果验证了模型跨异构算力平台泛化的潜力，为新型芯片的软件生态冷启动提供了新路径。在 AI 芯片竞争日益激烈的背景下，自动生成高性能内核的能力有望降低新硬件平台的适配门槛，加速异构算力的落地应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, OpenAI 官方博客&lt;/p&gt;</description>
+</item>
 <item><title>Dive Makeup 开源 30MB 内存实现桌面 AI 操控</title><link>https://todayforai.com/en/story/story-ec647f54-da0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ec647f54-da0</guid>
 <pubDate>Sat, 19 Dec 2026 11:07:34 +0800</pubDate>
 <description>&lt;p&gt;开源项目 Dive Makeup 正式发布，以纯 Go 语言构建，运行时内存仅约 30 MB，成为 OpenAI Skydive 的轻量级替代方案。该项目支持 macOS、Windows 原生运行，Linux 仍为预览状态，安装包体积同样控制在 30 MB 左右，主打实时视觉桌面辅导与可控的 AI Computer Use 能力。
@@ -66,14 +74,6 @@
 在安全机制上，Dive Makeup 默认采用只读可视化教程模式，键鼠接管与写入操作需用户主动授权，并支持通过 Esc 键或鼠标立即收回控制权。项目采用自带密钥模式，可接入 Qwen Omni Realtime、Gemini 及兼容 OpenAI 或 Anthropic 的规划器，并内置 MCP 服务器，同时提供零密钥练习沙盒与回放时间线，降低使用门槛。
 
 Dive Makeup 以极低资源占用和精细的权限控制，为桌面 AI 操控场景提供了开源新选择，有望推动轻量级智能体在个人电脑上的普及，并对闭源商业方案形成竞争压力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>EFF 推出浏览器插件屏蔽谷歌 AI 概览</title><link>https://todayforai.com/en/story/story-14f03fe1-ca1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-14f03fe1-ca1</guid>
-<pubDate>Sat, 19 Dec 2026 10:21:19 +0800</pubDate>
-<description>&lt;p&gt;电子前哨基金会（EFF）近日推出名为 Just the Links 的浏览器扩展，可屏蔽谷歌和必应搜索结果中的 AI 摘要，让用户重新看到传统的链接列表。此举直接回应谷歌在搜索中强制嵌入 AI 概览、却不提供关闭选项的做法，EFF 认为这剥夺了用户的选择权。
-
-该扩展支持主流浏览器，无需登录、不收集用户数据，安装后即可移除 AI 生成的答案。事件背景是谷歌此前与 FTC 达成 10 亿美元和解，承诺允许学校关闭搜索中的 AI 功能。EFF 据此要求谷歌将同等选择权开放给所有用户，而非仅限于教育机构。EFF 进一步指出，谷歌在搜索中直接给出 AI 答案属于垄断者的自我优待，会截流原本流向外部网站的流量，损害内容生态。
-
-这一工具虽小，却折射出 AI 搜索时代平台权力与用户自主权之间的张力。随着 AI 摘要成为搜索默认体验，内容创作者和消费者权益组织对流量分配与选择自由的担忧正在上升，EFF 的行动可能推动监管与行业对 AI 搜索透明度和可关闭性的讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 将 Skydive 语音控电脑功能扩展至 Windows</title><link>https://todayforai.com/en/story/story-b0ff59cf-22f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b0ff59cf-22f</guid>
 <pubDate>Sat, 19 Dec 2026 09:49:05 +0800</pubDate>
