@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 10:21:19 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 11:07:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Dive Makeup Open-Source Desktop Agent Runs in 30MB of Memory</title><link>https://www.ithome.com/1/044/405.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/405.htm</guid>
+<pubDate>Sat, 19 Dec 2026 11:07:34 +0800</pubDate>
+<description>&lt;p&gt;Dive Makeup is an open-source, pure-Go desktop agent that runs in roughly 30 MB of memory as a lightweight alternative to OpenAI Skydive. It defaults to read-only visual guidance, requires explicit approval for keyboard and mouse control, and supports bring-your-own-key model access plus MCP tool integration.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Dive Makeup 开源登场 30MB 内存实现桌面 AI 操控&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该项目以极低内存占用和默认只读的安全设计切入桌面操控型智能体，并支持 MCP 与多模型接入，具备明确的工程参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/044/405.htm">IT之家 · 智能时代</source>
+<category>开源</category>
+<category>桌面智能体</category>
+<category>MCP</category>
+<category>Go</category>
+</item>
+<item><title>Anthropic Researcher Apologizes for Confusing Riemann Proof Posts</title><link>https://www.ithome.com/1/044/403.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/403.htm</guid>
+<pubDate>Sat, 19 Dec 2026 10:51:04 +0800</pubDate>
+<description>&lt;p&gt;Anthropic internal math researcher Levent Alpöge apologized to the mathematics community for his confusing Riemann Hypothesis proof posts, attributing the mess partly to his own conduct and partly to Claude repeatedly imposing fabricated rules and refusing to organize the proof. He also said the team delayed other major results this month pending a safety review over potential cryptography implications.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 研究员为黎曼猜想证明致歉&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;事件涉及前沿 AI 模型在数学研究中的实际协作与安全拒答行为，具有行业观察价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/044/403.htm">IT之家 · 智能时代</source>
+<category>Anthropic</category>
+<category>Claude</category>
+<category>数学研究</category>
+<category>AI 安全</category>
+</item>
 <item><title>EFF Launches Browser Extension to Block Google AI Overviews</title><link>https://www.ithome.com/1/044/396.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/396.htm</guid>
 <pubDate>Sat, 19 Dec 2026 10:21:19 +0800</pubDate>
 <description>&lt;p&gt;The Electronic Frontier Foundation (EFF) has launched Just the Links, a browser extension that blocks AI summaries in Google and Bing search, arguing Google should give all users the same opt-out it agreed to offer schools. The move follows Google&amp;#x27;s $1 billion FTC settlement, which EFF says undercuts Google&amp;#x27;s claim that AI cannot be separated from search.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;EFF 推出浏览器插件屏蔽谷歌 AI 概览&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映 AI 搜索与用户控制权的核心争议，并给出可立即使用的开源替代工具。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
@@ -184,36 +202,36 @@
 <category>智能体</category>
 <category>Meta</category>
 </item>
-<item><title>Redis Confirms GitHub Breach Exposed APT Signing Key</title><link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link><guid isPermaLink="true">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
+<item><title>Redis 确认 GitHub 账号被盗 签名私钥遭窃</title><link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link><guid isPermaLink="true">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
 <pubDate>Sat, 19 Dec 2026 04:56:56 +0800</pubDate>
-<description>&lt;p&gt;Redis confirmed that attackers used stolen GitHub credentials from two engineers to push malicious CI workflows into nine public repositories, including RediSearch, RedisJSON and RedisTimeSeries, and obtained the private key that signs the Redis APT repository. The attacker also exfiltrated 8.4MB of backup data from 26 customer databases; Redis says it has found no evidence of tampered packages, client libraries or container images, though its review remains log-based and incomplete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Redis 确认 GitHub 账号被盗 签名私钥遭窃&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一起涉及开源软件供应链与 CI/CD 凭据管理的真实安全事件，对使用 Redis 官方 APT 仓库的开发者具有直接风险提示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Redis 确认攻击者利用两名工程师被盗的 GitHub 凭据，向 9 个公开仓库注入恶意 CI 工作流，并窃取了用于签署 Redis APT 仓库的私钥，同时从 26 个客户数据库外泄 8.4MB 备份数据。Redis 表示目前未发现软件包、客户端库或容器镜像被篡改，但审查仍基于日志分析，尚未完成。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一起涉及开源软件供应链与 CI/CD 凭据管理的真实安全事件，对使用 Redis 官方 APT 仓库的开发者具有直接风险提示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Hacker News AI</source>
 <category>供应链安全</category>
 <category>GitHub Actions</category>
 <category>Redis</category>
 <category>开源生态</category>
 </item>
-<item><title>CockroachDB New Versions Will Be Closed Source</title><link>https://www.cockroachlabs.com/blog/source-code-protection/</link><guid isPermaLink="true">https://www.cockroachlabs.com/blog/source-code-protection/</guid>
+<item><title>CockroachDB 新版本将转为闭源</title><link>https://www.cockroachlabs.com/blog/source-code-protection/</link><guid isPermaLink="true">https://www.cockroachlabs.com/blog/source-code-protection/</guid>
 <pubDate>Sat, 19 Dec 2026 04:50:26 +0800</pubDate>
-<description>&lt;p&gt;Cockroach Labs says new CockroachDB versions will no longer be open source, citing source-code protection in the age of AI. The move follows its earlier shift from open source to the Business Source License and a 2024 consolidation under the CockroachDB Software License.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CockroachDB 新版本将转为闭源&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;数据库核心项目从开源转向闭源，反映 AI 时代基础设施软件许可策略的实质变化，值得开源与工程生态读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Cockroach Labs 宣布 CockroachDB 新版本将不再开源，理由是 AI 时代保护源代码。该公司此前已从开源协议转向 Business Source License，并于 2024 年进一步统一为 CockroachDB Software License，此次调整延续了其许可收紧路线。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;数据库核心项目从开源转向闭源，反映 AI 时代基础设施软件许可策略的实质变化，值得开源与工程生态读者关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.cockroachlabs.com/blog/source-code-protection/">Hacker News AI</source>
 <category>开源</category>
 <category>数据库</category>
 <category>许可协议</category>
 <category>CockroachDB</category>
 </item>
-<item><title>Wall Street Bets Anthropic Could Hit $1 Trillion Revenue by 2031</title><link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+<item><title>华尔街押注 Anthropic 2031 年营收破万亿美元</title><link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
 <pubDate>Sat, 19 Dec 2026 04:48:26 +0800</pubDate>
-<description>&lt;p&gt;JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting more than $1 trillion in annual revenue by 2031. The thesis assumes Anthropic keeps pouring hundreds of billions into compute and increasingly uses AI to build more capable models, a strategy at odds with the company&amp;#x27;s own warnings about pacing the frontier. Researchers, lawmakers and state attorneys general are meanwhile pushing for enforceable limits on how fast capabilities advance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华尔街押注 Anthropic 2031 年营收破万亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;华尔街对 Anthropic 的万亿营收预测与其“放慢前沿”承诺形成张力，折射出资本加速逻辑与 AI 安全治理之间的核心矛盾。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;摩根大通与富国银行本周首次覆盖 Anthropic 并给出增持评级，预测其 2031 年年营收可超 1 万亿美元。该增长假设依赖 Anthropic 持续投入数百亿美元算力、并以 AI 加速自我迭代，这与公司自身“放慢前沿”的公开承诺相冲突。与此同时，研究者、议员与州检察长正推动对能力推进速度施加可执行限制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;华尔街对 Anthropic 的万亿营收预测与其“放慢前沿”承诺形成张力，折射出资本加速逻辑与 AI 安全治理之间的核心矛盾。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">TechCrunch AI</source>
 <category>Anthropic</category>
 <category>AI 安全</category>
 <category>产业融资</category>
 <category>算力投入</category>
 </item>
-<item><title>Neel Nanda Resigns from Google After Three Years Leading Interpretability</title><link>https://twitter.com/NeelNanda5/status/2134011578966216936</link><guid isPermaLink="true">https://twitter.com/NeelNanda5/status/2134011578966216936</guid>
+<item><title>Neel Nanda 辞任 Google 可解释性团队负责人</title><link>https://twitter.com/NeelNanda5/status/2134011578966216936</link><guid isPermaLink="true">https://twitter.com/NeelNanda5/status/2134011578966216936</guid>
 <pubDate>Sat, 19 Dec 2026 04:30:37 +0800</pubDate>
-<description>&lt;p&gt;Neel Nanda announced his resignation from Google after three years leading its interpretability team, warning the field is not on track to solve AI safety and interpretability in time and that he will shift focus to buying time for safety work.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Neel Nanda 辞任 Google 可解释性团队负责人&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;核心 AI 安全与可解释性团队负责人离职并公开质疑领域进展，属于值得关注的核心技术团队流动与路线信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Neel Nanda 宣布辞去 Google 可解释性团队负责人职务，称该领域无法及时解决 AI 安全与可解释性问题，AI 发展速度过快，他将转向为安全研究争取时间的工作。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;核心 AI 安全与可解释性团队负责人离职并公开质疑领域进展，属于值得关注的核心技术团队流动与路线信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://twitter.com/NeelNanda5/status/2134011578966216936">Hacker News AI</source>
 <category>AI 安全</category>
 <category>可解释性</category>
@@ -253,23 +271,6 @@
 <category>Z.ai</category>
 <category>Amazon Bedrock</category>
 <category>多模态</category>
-</item>
-<item><title>SageMaker 推理推荐支持延迟吞吐成本数值目标</title><link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
-<pubDate>Sat, 19 Dec 2026 02:44:55 +0800</pubDate>
-<description>&lt;p&gt;Amazon SageMaker AI 推理推荐新增数值目标能力，用户可指定 p90 延迟、峰值吞吐或每百万 token 成本上限，系统在真实 GPU 实例上实测各候选配置并标注达标与否，再按成本排序给出最优部署方案。此前该功能只能按最低成本、最低延迟或最高吞吐的方向性偏好优化，无法直接回答哪套配置在满足硬性指标的前提下最省钱。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是云厂商推理部署选型工具的一次实用能力升级，把方向性优化变成可验证的硬指标约束，对生产级生成式 AI 部署有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 42/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/">AWS Machine Learning Blog</source>
-<category>推理部署</category>
-<category>Amazon SageMaker</category>
-<category>云服务</category>
-</item>
-<item><title>Google 发布 Gemini Helium 面向日常办公与智能体</title><link>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</link><guid isPermaLink="true">https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</guid>
-<pubDate>Sat, 19 Dec 2026 02:34:29 +0800</pubDate>
-<description>&lt;p&gt;Google 推出名为 Gemini Helium 的新模型，定位为面向日常办公与 AI 智能体场景的快速模型。原文正文严重残缺，仅保留标题与页面脚本片段，缺少参数、基准与可用性等可验证细节，因此当前只能确认发布事实，无法评估其实际能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Google 新模型发布属于大模型前沿节点，但正文残缺无法核实参数与实测结果，仅按发布事实给中等注意力分。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder</source>
-<category>大模型</category>
-<category>Google</category>
-<category>Gemini</category>
-<category>智能体</category>
 </item>
 </channel>
 </rss>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 19 Dec 2026 10:21:19 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 19 Dec 2026 11:07:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 发布 GPT-Live-1.2 实现全双工视频对话</title><link>https://todayforai.com/en/story/story-50ea7147-682</link><guid isPermaLink="true">https://todayforai.com/en/story/story-50ea7147-682</guid>
 <pubDate>Sat, 19 Dec 2026 06:57:26 +0800</pubDate>
@@ -27,6 +27,14 @@
 
 该计划的核心意义在于探索“AI 生成假说、人类实验验证”的科研协作范式。1 亿美元资助将降低科学家跟进这些线索的门槛，推动生命科学领域对 AI 提出假设的系统性检验。若验证取得实质成果，这一模式有望复制到更多基础科学领域，重塑 AI 在科研发现链条中的角色定位。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Latent Space, The Verge AI, IT之家 · 智能时代, Hacker News AI, Ars Technica AI&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 扩大安全护栏 下一代 Opus 将拦截大模型预训练研究</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
+<pubDate>Sat, 19 Dec 2026 11:02:02 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 宣布扩大对 Claude 在 AI 研究场景的安全防护措施，从下一代 Opus 模型起，将直接拦截涉及大模型预训练的研究请求。这是该公司首次针对模型自身研发能力设置明确的能力上限，旨在减缓 AI 在 LLM 研发领域的自我加速进程。
+
+根据官方说明，Anthropic 已对公开发布模型的训练方式做出针对性调整，目标是让模型在 LLM 研究上的能力不显著超越 Claude Opus 5.5。该限制并非全面禁止 AI 研究，编码、金融模型、推荐系统等非 LLM 的机器学习工作不受影响；被拦截的用户可切换至更早的 Claude 模型继续任务。官方同时承认，拦截机制可能存在误伤。
+
+此举在业内引发广泛讨论。支持者认为，在模型能力逼近人类研究员水平之际，主动设置研发能力天花板是负责任的预防性措施；批评者则担忧，这种自我限制可能削弱 Anthropic 的竞争力，且拦截边界模糊可能影响正常科研工作。该政策也折射出 AI 安全治理正从内容层面延伸至模型能力本身。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic News, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>Meta 发布 Muse Video 2 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-4ccfa39a-a63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4ccfa39a-a63</guid>
 <pubDate>Sat, 19 Dec 2026 09:23:13 +0800</pubDate>
 <description>&lt;p&gt;Meta 正式发布新一代视频生成模型 Muse Video 2 与图像模型 Muse Image 2，核心突破在于单次可生成最长 30 秒、原生 720p 且音画同步的视频，并同步产出对白、环境音效与背景音乐。该模型已通过 Meta Model API 与 Muse 平台上线，视频定价低至每秒 0.08 美元，图像每张 0.01 美元，并开始接入 Instagram、Edits 与 WhatsApp 等产品。
@@ -51,6 +59,14 @@
 
 此次发布将高性能智能体能力下放至消费级硬件，降低了本地部署与微调门槛，有望推动端侧智能体生态与开源社区创新，但知识类指标的不足也提示其在通用问答场景仍需补强。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Artificial Analysis&lt;/p&gt;</description>
 </item>
+<item><title>Dive Makeup 开源 30MB 内存实现桌面 AI 操控</title><link>https://todayforai.com/en/story/story-ec647f54-da0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ec647f54-da0</guid>
+<pubDate>Sat, 19 Dec 2026 11:07:34 +0800</pubDate>
+<description>&lt;p&gt;开源项目 Dive Makeup 正式发布，以纯 Go 语言构建，运行时内存仅约 30 MB，成为 OpenAI Skydive 的轻量级替代方案。该项目支持 macOS、Windows 原生运行，Linux 仍为预览状态，安装包体积同样控制在 30 MB 左右，主打实时视觉桌面辅导与可控的 AI Computer Use 能力。
+
+在安全机制上，Dive Makeup 默认采用只读可视化教程模式，键鼠接管与写入操作需用户主动授权，并支持通过 Esc 键或鼠标立即收回控制权。项目采用自带密钥模式，可接入 Qwen Omni Realtime、Gemini 及兼容 OpenAI 或 Anthropic 的规划器，并内置 MCP 服务器，同时提供零密钥练习沙盒与回放时间线，降低使用门槛。
+
+Dive Makeup 以极低资源占用和精细的权限控制，为桌面 AI 操控场景提供了开源新选择，有望推动轻量级智能体在个人电脑上的普及，并对闭源商业方案形成竞争压力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>EFF 推出浏览器插件屏蔽谷歌 AI 概览</title><link>https://todayforai.com/en/story/story-14f03fe1-ca1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-14f03fe1-ca1</guid>
 <pubDate>Sat, 19 Dec 2026 10:21:19 +0800</pubDate>
 <description>&lt;p&gt;电子前哨基金会（EFF）近日推出名为 Just the Links 的浏览器扩展，可屏蔽谷歌和必应搜索结果中的 AI 摘要，让用户重新看到传统的链接列表。此举直接回应谷歌在搜索中强制嵌入 AI 概览、却不提供关闭选项的做法，EFF 认为这剥夺了用户的选择权。
@@ -66,22 +82,6 @@
 该功能需要用户授权录音与屏幕内容，但 OpenAI 强调不会保存屏幕图像或音频。此前 Skydive 仅面向 Pro 与 Business Premium 订阅用户，现临时向 Plus 和 Business Standard 用户开放每周 1 小时免费试用，截止日期为 1 月 2 日。
 
 此次扩展标志着 OpenAI 正加速将语音交互能力从移动端和 macOS 推向更广泛的 Windows 生态，有望进一步降低桌面操作门槛，并推动 AI 助手从对话工具向系统级操作代理演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Meta 开放 Muse Realtime Voice 语音模型 API</title><link>https://todayforai.com/en/story/story-64e5bb87-aad</link><guid isPermaLink="true">https://todayforai.com/en/story/story-64e5bb87-aad</guid>
-<pubDate>Fri, 18 Dec 2026 19:05:32 +0800</pubDate>
-<description>&lt;p&gt;Meta 正式向开发者开放 Muse Realtime Voice 语音到语音模型 API，此前该模型已驱动其 AI 助手 Muse 的语音功能。此举标志着 Meta 加入实时语音模型赛道的竞争，以低延迟、低成本及丰富的音色定制能力吸引开发者。
-
-Muse Realtime Voice 可直接接收语音输入并以合成语音回复，在复杂任务中可将处理权转交文本模型或开发者自有智能体，同时保持对话连贯。模型在每次回复前执行简单推理，目标响应延迟为数百毫秒。Meta 公布的 Artificial Analysis 语音到语音指数得分为 87，测试使用 Muse Ember 作为文本后端。API 提供 200 多种预设音色，并支持人格与风格调整。
-
-该模型将与 Gemini 4 Live、GPT-Live-1 等语音模型同台竞争。Meta 希望凭借价格优势和基准表现争取开发者，实时语音交互领域的竞争正进一步升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Claude 桌面端上线 Quick Write 跨应用语音听写</title><link>https://todayforai.com/en/story/story-ae6f0edf-250</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ae6f0edf-250</guid>
-<pubDate>Fri, 18 Dec 2026 16:47:49 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 在 Claude 桌面端推出 Quick Write 测试版，将语音输入能力从 Claude 内部扩展到 Mac、Windows 和 Linux 的几乎任意应用与网站。用户通过快捷键即可直接听写，并由 AI 自动整理文本，无需复制粘贴。
-
-该功能支持第二个快捷键用于起草回复或编辑选中文本，听写语言从 23 种增至 60 种，语音模式从 15 种增至 50 种。官方称不存储音频、不用于模型训练，读取未选中文本前会先征得许可。功能面向 Free、Pro、Max 和 Ultra 用户开放，暂不支持终端和密码输入框，也不覆盖 Team 和 Enterprise 套餐。
-
-Quick Write 属于桌面端交互能力的常规扩展，并非模型或算法更新。它把语音输入从 Claude 内部推向跨应用场景，有望减少用户在多个应用间切换与复制粘贴的操作成本，但实际体验仍取决于测试版稳定性与隐私边界执行情况。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
