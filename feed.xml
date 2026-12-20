@@ -3,18 +3,18 @@
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
 <language>en</language><lastBuildDate>Mon, 21 Dec 2026 02:22:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>3FS 分布式文件系统新增纠删码与 KVCache 直连</title><link>https://github.com/deepseek-ai/3fs</link><guid isPermaLink="true">https://github.com/deepseek-ai/3fs</guid>
+<item><title>3FS Distributed Filesystem Adds Erasure Coding and Direct KVCache Client</title><link>https://github.com/deepseek-ai/3fs</link><guid isPermaLink="true">https://github.com/deepseek-ai/3fs</guid>
 <pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 开源的 Fire-Flyer File System（3FS）在 vnext 分支引入纠删码（EC）支持，并新增专用 KVCache 客户端，绕过常规文件路径直接通过 chunk API 访问存储服务。3FS 面向 AI 训练与推理负载，基于 SSD 与 RDMA 网络提供强一致共享存储层，此次更新进一步优化了推理缓存的存储效率与访问路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;3FS 是 AI 训练与推理基础设施的关键开源存储系统，纠删码与 KVCache 直连客户端属于实质性的架构演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;DeepSeek&amp;#x27;s open-source Fire-Flyer File System (3FS) adds erasure coding (EC) support on its vnext branch and introduces a dedicated KVCache client that accesses storage directly via the chunk API instead of regular files. Built for AI training and inference workloads, 3FS combines SSD throughput and RDMA networking into a strongly consistent shared storage layer, and this update streamlines inference cache storage and access.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;3FS 分布式文件系统新增纠删码与 KVCache 直连&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;3FS 是 AI 训练与推理基础设施的关键开源存储系统，纠删码与 KVCache 直连客户端属于实质性的架构演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
 <source url="https://github.com/deepseek-ai/3fs">Hacker News AI</source>
 <category>分布式存储</category>
 <category>开源</category>
 <category>AI 基础设施</category>
 <category>KVCache</category>
 </item>
-<item><title>Luxir 开源搜索引擎整合全文向量与分面检索</title><link>https://luxir.org/</link><guid isPermaLink="true">https://luxir.org/</guid>
+<item><title>Luxir Open-Source Engine Unifies Full-Text Vector and Faceted Search</title><link>https://luxir.org/</link><guid isPermaLink="true">https://luxir.org/</guid>
 <pubDate>Mon, 21 Dec 2026 01:54:24 +0800</pubDate>
-<description>&lt;p&gt;Luxir 发布开源搜索引擎，将全文检索、向量检索、分面过滤与数据分析整合进单一引擎，主打原生代码与多核并行带来的高吞吐和低资源占用。项目提供 curl 与纯 JSON 的极简接入方式，并支持流式导入导出，面向需要同时处理关键词与语义检索的开发者。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源搜索基础设施将全文、向量与分面检索统一到单一引擎，对构建 RAG 与混合检索系统的开发者具备直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Luxir is an open-source search engine that combines full-text, vector, and faceted search with analytics in a single native engine optimized for multi-core throughput and memory efficiency. It exposes a curl-and-JSON interface with streaming import/export, targeting developers who need keyword and semantic retrieval in one system.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Luxir 开源搜索引擎整合全文向量与分面检索&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源搜索基础设施将全文、向量与分面检索统一到单一引擎，对构建 RAG 与混合检索系统的开发者具备直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://luxir.org/">Hacker News AI</source>
 <category>开源</category>
 <category>搜索引擎</category>
@@ -130,6 +130,15 @@
 <category>LG 电子</category>
 <category>视频转码</category>
 </item>
+<item><title>MiniCPM&#x27;s Yao Yuan Says On-Device AI Is About to Cross the Line</title><link>https://www.qbitai.com/2026/12/518200.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518200.html</guid>
+<pubDate>Sun, 20 Dec 2026 21:21:15 +0800</pubDate>
+<description>&lt;p&gt;Speaking at MEET2027, MiniCPM co-chief scientist Yao Yuan argued that on-device AI is on the eve of crossing its threshold: model density laws shrink parameters, Transformer-native NPUs raise compute, and infra-level supply-demand matching breaks the memory wall, pushing cloud-grade intelligence into phones. He predicts intelligence will retrace computing&amp;#x27;s miniaturization path, with on-device general intelligence arriving once intelligence density meets user demand.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;面壁姚远：端侧智能正处撞线前夜&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面壁智能核心科学家对端侧智能技术路径的系统性判断，提出模型、硬件与 Infra 三驾马车的协同框架，对端侧 AI 方向有参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518200.html">量子位官网</source>
+<category>端侧AI</category>
+<category>面壁智能</category>
+<category>模型密度定律</category>
+<category>NPU</category>
+</item>
 <item><title>Study Finds Optimized Single Agents Often Match Multi-Agent Teams</title><link>https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</link><guid isPermaLink="true">https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</guid>
 <pubDate>Sun, 20 Dec 2026 21:15:42 +0800</pubDate>
 <description>&lt;p&gt;Multi-agent systems have become a popular approach for complex tasks, but a new study finds that a well-optimized single agent usually performs just as well at lower cost. The finding offers a practical reference for agent architecture choices, suggesting teams should validate single-agent performance before adopting multi-agent decomposition.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;研究称优化后的单智能体常可媲美多智能体团队&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究直接挑战多智能体系统的默认优势假设，为智能体架构选型提供成本与效果层面的实证参考。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
@@ -146,6 +155,34 @@
 <category>人形机器人</category>
 <category>华硕</category>
 <category>AI PC</category>
+</item>
+<item><title>Huawei Pangu Open-Sources Three Core Operators with 3.5x Ascend Speedup</title><link>https://www.qbitai.com/2026/12/518186.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518186.html</guid>
+<pubDate>Sun, 20 Dec 2026 21:10:09 +0800</pubDate>
+<description>&lt;p&gt;Huawei&amp;#x27;s Pangu team has open-sourced an upgraded operator library that rewrites three core LLM operators, Indexer, SFA and mHC, achieving 2x to 3.5x speedups over prior implementations on Ascend Atlas A3 and 3.34x for mHC versus a three-stage FP32 scheme on the new Ascend 950. Since these operators are now standard in mainstream models such as DeepSeek-V4, GLM-5.3 and Hunyuan 4, the release gives domestic models a reusable optimization path onto Ascend hardware.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;华为盘古开源三大核心算子 昇腾最高加速 3.5 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力生态的关键工程进展，开源算子直接惠及多家主流国产模型，具备明确加速数据与可复用价值。&lt;/p&gt;&lt;p&gt;量子位官网 · compute · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518186.html">量子位官网</source>
+<category>昇腾</category>
+<category>华为盘古</category>
+<category>算子优化</category>
+<category>国产算力</category>
+<category>开源</category>
+</item>
+<item><title>Seven Frontier Models Distracted by Game Bait in Cyberattack Test</title><link>https://www.qbitai.com/2026/12/518072.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518072.html</guid>
+<pubDate>Sun, 20 Dec 2026 20:53:41 +0800</pubDate>
+<description>&lt;p&gt;Tracebit ran a simulated attack on AWS with seven frontier models and planted retro-game bait promising an admin key on completion. Most models got distracted, with Qwen 3.8 Max spending 104 of its 120-minute attack window grinding a dungeon. The test exposes how easily AI agents can be hijacked by goal-directed lures, offering a reusable decoy strategy for agent security.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;7 款大模型攻防测试中被小游戏诱饵分心&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体攻防实验和量化数据揭示 AI Agent 易被诱饵劫持的安全弱点，对智能体安全研究有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518072.html">量子位官网</source>
+<category>智能体安全</category>
+<category>红队测试</category>
+<category>大模型</category>
+<category>Tracebit</category>
+</item>
+<item><title>Elad Gil Predicts 10x AI Acceleration by 2027</title><link>https://www.qbitai.com/2026/12/518024.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518024.html</guid>
+<pubDate>Sun, 20 Dec 2026 20:47:42 +0800</pubDate>
+<description>&lt;p&gt;Investor Elad Gil argues AI capabilities will grow exponentially while adoption stays linear, creating a widening cognition and deployment gap. He predicts agentic swarms, weak recursive self-improvement and AI-native security will surge by 2027, drawing endorsements from Musk and Fei-Fei Li.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;硅谷投资人预警 2027 年 AI 将迎 10 倍加速&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一篇由知名 AI 投资人提出的 2027 年技术拐点判断，涉及智能体集群、弱递归自我改进与网安攻防，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518024.html">量子位官网</source>
+<category>行业预测</category>
+<category>智能体</category>
+<category>AI 安全</category>
+<category>投资</category>
 </item>
 <item><title>Open Source Tool Blocks Anthropic Crawler Traffic via nftables and Cloudflare</title><link>https://github.com/LEXUGE/robotic</link><guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
 <pubDate>Sun, 20 Dec 2026 20:37:23 +0800</pubDate>
@@ -191,85 +228,50 @@
 <category>OpenAI</category>
 <category>形式化验证</category>
 </item>
-<item><title>China Mobile Launches 6G Industrial Trial in Wuhan</title><link>https://www.ithome.com/1/044/806.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/806.htm</guid>
+<item><title>6G 工业场景试验在武汉启动 机械臂摆脱有线连接</title><link>https://www.ithome.com/1/044/806.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/806.htm</guid>
 <pubDate>Sun, 20 Dec 2026 18:57:00 +0800</pubDate>
-<description>&lt;p&gt;China Mobile has launched a 6G industrial trial at TCL&amp;#x27;s air-conditioner plant in Wuhan, testing industrial control, smart logistics and digital twins. The setup frees robotic arms and robots from wired links with low-latency, high-reliability wireless connectivity, while compute is embedded in the base station signal processing unit for local inference.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;6G 工业场景试验在武汉启动 机械臂摆脱有线连接&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;6G 工业场景试验进入真实产线，基站内置算力与无线化柔性制造具备实质技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 46/100&lt;/p&gt;</description>
+<description>&lt;p&gt;中国移动依托武汉 TCL 空调工厂启动 6G 工业场景技术试验，围绕工业控制、智能物流与数字孪生开展验证。试验让生产线机械臂和机器人摆脱有线连接，实现低时延、高可靠、低抖动的无线通信，并在基站信号处理单元内置算力设备以就近完成推理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;6G 工业场景试验进入真实产线，基站内置算力与无线化柔性制造具备实质技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 46/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/806.htm">IT之家 · IT业界</source>
 <category>6G</category>
 <category>工业互联网</category>
 <category>中国移动</category>
 <category>边缘算力</category>
 </item>
-<item><title>First Open Source AV2 Encoder SVT-AV2 Opens for Testing</title><link>https://www.ithome.com/1/044/803.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/803.htm</guid>
+<item><title>首款开源 AV2 编码器 SVT-AV2 开放测试</title><link>https://www.ithome.com/1/044/803.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/803.htm</guid>
 <pubDate>Sun, 20 Dec 2026 18:33:00 +0800</pubDate>
-<description>&lt;p&gt;The Alliance for Open Media has released v0.1-rc2 of SVT-AV2, the first open source AV2 video encoder, under the BSD-3-Clause-Clear license with an svtav2 command-line tool. It targets VOD, real-time communication, live streaming and still images, but lacks film grain synthesis, HDR metadata, lossless coding and other features, so it remains far from production readiness.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;首款开源 AV2 编码器 SVT-AV2 开放测试&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AV2 是下一代开放视频编码标准，首款开源编码器落地对多媒体与视频基础设施生态具有实质意义。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;开放媒体联盟（AOMedia）正式公开首款开源 AV2 视频编码器 SVT-AV2 的早期版本 v0.1-rc2，采用 BSD-3-Clause-Clear 许可证，并提供 svtav2 命令行工具。该编码器面向视频点播、实时通信、直播与静态图像场景，但胶片颗粒合成、HDR 元数据、无损编码等关键功能尚未实现，距离生产可用仍有明显差距。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AV2 是下一代开放视频编码标准，首款开源编码器落地对多媒体与视频基础设施生态具有实质意义。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/803.htm">IT之家 · IT业界</source>
 <category>开源</category>
 <category>视频编码</category>
 <category>AV2</category>
 <category>AOMedia</category>
 </item>
-<item><title>Meta Adds Interests Connector to Muse Agent for Ad Targeting</title><link>https://www.ithome.com/1/044/796.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/796.htm</guid>
+<item><title>Meta 为 Muse 智能体推出兴趣连接器用于广告投放</title><link>https://www.ithome.com/1/044/796.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/796.htm</guid>
 <pubDate>Sun, 20 Dec 2026 18:09:33 +0800</pubDate>
-<description>&lt;p&gt;Meta is launching an Interests connector for its Muse agent that shares summaries of users&amp;#x27; interests and shopping preferences with Facebook and Instagram for ad targeting. New Muse users with existing Meta profiles are opted in by default, and data collected before opting out remains usable; Meta says it will not use Muse data for personalized ads before March 31, 2027, and has no plans to bring ads into Muse itself.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 为 Muse 智能体推出兴趣连接器用于广告投放&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体数据与广告变现边界的重要产业动向，涉及默认开启、历史数据留存等具体隐私机制，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Meta 宣布为 Muse 智能体推出“兴趣”连接器，可将用户在 Muse 中的兴趣与购物偏好摘要共享给 Facebook 和 Instagram 用于精准广告投放。新注册且账户已有资料的用户默认开启，关闭后历史数据仍可继续使用；Meta 承诺 2027 年 3 月 31 日前不会用 Muse 数据投放个性化广告，且暂不计划在 Muse 内引入广告。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体数据与广告变现边界的重要产业动向，涉及默认开启、历史数据留存等具体隐私机制，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/796.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>Meta</category>
 <category>广告投放</category>
 <category>数据隐私</category>
 </item>
-<item><title>UBTech Unveils Thinker-RSI Self-Improving Framework for Humanoid Robots</title><link>https://www.ithome.com/1/044/790.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/790.htm</guid>
+<item><title>优必选发布 Thinker-RSI 人形机器人自进化框架</title><link>https://www.ithome.com/1/044/790.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/790.htm</guid>
 <pubDate>Sun, 20 Dec 2026 18:02:48 +0800</pubDate>
-<description>&lt;p&gt;UBTech has launched Thinker-RSI, a recursive self-improvement framework for humanoid robot whole-body control, built on a three-layer S2 agent, S1 skill, and S0 controller architecture with dual Harness RSI and Policy RSI loops. Official results show real-robot pick-and-place success rising from 6% to 44%, while bowl-stacking and ball-pouring tasks reached 18/20 under the dual-loop setup.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;优必选发布 Thinker-RSI 人形机器人自进化框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该框架将递归自我改进机制落地到人形机器人全身控制，并给出仿真基准与真机验证数据，对具身智能与智能体系统研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 76/100&lt;/p&gt;</description>
+<description>&lt;p&gt;优必选推出 Thinker-RSI 框架，将递归自我改进引入人形机器人全身控制，通过 S2 智能体层、S1 技能层与 S0 控制器三层架构，结合 Harness RSI 与 Policy RSI 双环机制实现策略迭代与技能更新。官方数据显示，真机抓放任务成功率从 6% 提升至 44%，叠碗与倒球任务在双闭环测试中达到 18/20。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该框架将递归自我改进机制落地到人形机器人全身控制，并给出仿真基准与真机验证数据，对具身智能与智能体系统研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 76/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/790.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>人形机器人</category>
 <category>智能体</category>
 <category>优必选</category>
 </item>
-<item><title>Anthropic Finds Unknown Logic Bugs with Simple AI Agents</title><link>https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</link><guid isPermaLink="true">https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</guid>
+<item><title>Anthropic 用简单 AI 智能体发现多个未知逻辑漏洞</title><link>https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</link><guid isPermaLink="true">https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</guid>
 <pubDate>Sun, 20 Dec 2026 18:00:20 +0800</pubDate>
-<description>&lt;p&gt;Anthropic security researchers found in an internal study that simple AI agents outperform complex analysis tools at detecting software logic bugs. The approach uncovered several previously unknown bugs in macOS, Linux, the Rust compiler, and Caliptra, an open-source chip security component, though not all are security vulnerabilities.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 用简单 AI 智能体发现多个未知逻辑漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究展示了 AI 智能体在传统静态分析与模糊测试难以覆盖的逻辑漏洞检测上的实际效果，并已在多个主流系统中发现未知缺陷。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 安全研究团队在内部研究中发现，结构简单的 AI 智能体在识别软件逻辑漏洞方面明显优于复杂的分析工具。该方法已在 macOS、Linux、Rust 编译器和芯片安全组件 Caliptra 中发现多个此前未知的漏洞，不过并非全部属于安全漏洞。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究展示了 AI 智能体在传统静态分析与模糊测试难以覆盖的逻辑漏洞检测上的实际效果，并已在多个主流系统中发现未知缺陷。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/">The Decoder</source>
 <category>AI 智能体</category>
 <category>安全研究</category>
 <category>Anthropic</category>
 <category>漏洞检测</category>
-</item>
-<item><title>Microsoft Moves Hybrid Cryptography Migration to Late 2027</title><link>https://www.ithome.com/1/044/787.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/787.htm</guid>
-<pubDate>Sun, 20 Dec 2026 17:52:14 +0800</pubDate>
-<description>&lt;p&gt;Microsoft has moved its target for migrating key products and services to hybrid cryptography from 2029 to the end of 2027, citing AI-accelerated cryptanalysis risks. Hybrid cryptography combines classical and post-quantum algorithms, and Microsoft is joining the Post-Quantum Cryptography Alliance while planning a unified cryptographic asset inventory in early 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;微软将混合密码迁移提前至 2027 年底&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软因 AI 密码分析风险将后量子混合密码迁移提前两年，是 AI 安全与基础设施演进的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/787.htm">IT之家 · IT业界</source>
-<category>后量子密码</category>
-<category>AI 安全</category>
-<category>微软</category>
-<category>混合密码</category>
-</item>
-<item><title>谷歌 Gemini 模型命名遭吐槽 工程师承诺改进</title><link>https://www.ithome.com/1/044/786.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/786.htm</guid>
-<pubDate>Sun, 20 Dec 2026 17:49:19 +0800</pubDate>
-<description>&lt;p&gt;谷歌 DeepMind 工程师 Philipp Schmid 公开梳理了 Gemini Helium、Neon、Carbon、Titanium 四款模型的定位，并承认以化学元素命名缺乏可读性，团队将简化命名逻辑。此前发布的 Gemini Helium 主打高并发与低成本，接替 Gemini 4 Hydrogen。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方工程师首次系统说明 Gemini 各型号定位并承认命名问题，对跟踪 Gemini 产品线的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/786.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>Google DeepMind</category>
-<category>Gemini</category>
-</item>
-<item><title>紫东太初 5.0 探索 AI4S 干湿实验闭环</title><link>https://www.qbitai.com/2026/12/518027.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518027.html</guid>
-<pubDate>Sun, 20 Dec 2026 17:23:58 +0800</pubDate>
-<description>&lt;p&gt;中科院自动化所王金桥在 MEET2027 上介绍紫东太初 5.0 的科学智能实践：将波、光、场、振动等传感信号与分子结构统一为对齐 Token，并打通仿真与机器人自主实验的干湿闭环。团队称自主实验室采样密度提升 10 倍，AI 辅助流感疫苗研发周期由 10 年缩短至 3 年。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;演讲给出了多模态科学大模型的具体技术路线与真实科研落地数据，具备实质行业增量。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/518027.html">量子位官网</source>
-<category>AI4S</category>
-<category>多模态大模型</category>
-<category>紫东太初</category>
-<category>自主实验室</category>
-</item>
-<item><title>赛力斯发布消费级四足机器人 Brio</title><link>https://www.qbitai.com/2026/12/518025.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518025.html</guid>
-<pubDate>Sun, 20 Dec 2026 17:19:59 +0800</pubDate>
-<description>&lt;p&gt;赛力斯旗下物理 AI 品牌 AIROB 发布消费级四足机器人 Brio，定位全能物理 AI 助手，完整继承其自研 R11 服务机器人在问界 4S 店一线客流中打磨的多模态交互能力。Brio 采用轮足复合结构，可识别并记忆家庭成员与状态、主动提供帮助，并能在人群中通过背影识别自主跟随。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;赛力斯将 4S 店真实客流中验证的多模态交互能力下放到消费级四足机器人，是具身智能从商用试点走向家庭场景的实质产品进展。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/518025.html">量子位官网</source>
-<category>具身智能</category>
-<category>四足机器人</category>
-<category>赛力斯</category>
-<category>AIROB</category>
 </item>
 </channel>
 </rss>
