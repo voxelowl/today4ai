@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 02:22:56 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 03:52:05 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Gemini 聊天标题可被越权实时订阅</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="true">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+<pubDate>Mon, 21 Dec 2026 03:52:05 +0800</pubDate>
+<description>&lt;p&gt;安全研究员发现 Gemini 的异步任务更新服务 Punctual 存在越权订阅问题：浏览器 watch 路径中携带用户 ID，但服务端未校验订阅者身份，导致他人可实时获取聊天标题。该问题属于 AI 应用后端权限设计缺陷，对评估大模型产品的数据隔离与实时推送安全具有参考价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文披露 Gemini 实时更新服务的越权订阅漏洞，涉及 AI 应用的数据隔离与推送安全，具有明确技术事实和工程警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News AI</source>
+<category>Gemini</category>
+<category>安全漏洞</category>
+<category>实时推送</category>
+<category>权限校验</category>
+</item>
 <item><title>3FS Distributed Filesystem Adds Erasure Coding and Direct KVCache Client</title><link>https://github.com/deepseek-ai/3fs</link><guid isPermaLink="true">https://github.com/deepseek-ai/3fs</guid>
 <pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
 <description>&lt;p&gt;DeepSeek&amp;#x27;s open-source Fire-Flyer File System (3FS) adds erasure coding (EC) support on its vnext branch and introduces a dedicated KVCache client that accesses storage directly via the chunk API instead of regular files. Built for AI training and inference workloads, 3FS combines SSD throughput and RDMA networking into a strongly consistent shared storage layer, and this update streamlines inference cache storage and access.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;3FS 分布式文件系统新增纠删码与 KVCache 直连&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;3FS 是 AI 训练与推理基础设施的关键开源存储系统，纠删码与 KVCache 直连客户端属于实质性的架构演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
@@ -263,15 +272,6 @@
 <category>人形机器人</category>
 <category>智能体</category>
 <category>优必选</category>
-</item>
-<item><title>Anthropic 用简单 AI 智能体发现多个未知逻辑漏洞</title><link>https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</link><guid isPermaLink="true">https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</guid>
-<pubDate>Sun, 20 Dec 2026 18:00:20 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 安全研究团队在内部研究中发现，结构简单的 AI 智能体在识别软件逻辑漏洞方面明显优于复杂的分析工具。该方法已在 macOS、Linux、Rust 编译器和芯片安全组件 Caliptra 中发现多个此前未知的漏洞，不过并非全部属于安全漏洞。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究展示了 AI 智能体在传统静态分析与模糊测试难以覆盖的逻辑漏洞检测上的实际效果，并已在多个主流系统中发现未知缺陷。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/">The Decoder</source>
-<category>AI 智能体</category>
-<category>安全研究</category>
-<category>Anthropic</category>
-<category>漏洞检测</category>
 </item>
 </channel>
 </rss>
