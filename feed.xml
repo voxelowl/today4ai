@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 01:35:58 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 02:22:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>3FS 分布式文件系统新增纠删码与 KVCache 直连</title><link>https://github.com/deepseek-ai/3fs</link><guid isPermaLink="true">https://github.com/deepseek-ai/3fs</guid>
+<pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek 开源的 Fire-Flyer File System（3FS）在 vnext 分支引入纠删码（EC）支持，并新增专用 KVCache 客户端，绕过常规文件路径直接通过 chunk API 访问存储服务。3FS 面向 AI 训练与推理负载，基于 SSD 与 RDMA 网络提供强一致共享存储层，此次更新进一步优化了推理缓存的存储效率与访问路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;3FS 是 AI 训练与推理基础设施的关键开源存储系统，纠删码与 KVCache 直连客户端属于实质性的架构演进。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 72/100&lt;/p&gt;</description>
+<source url="https://github.com/deepseek-ai/3fs">Hacker News AI</source>
+<category>分布式存储</category>
+<category>开源</category>
+<category>AI 基础设施</category>
+<category>KVCache</category>
+</item>
+<item><title>Luxir 开源搜索引擎整合全文向量与分面检索</title><link>https://luxir.org/</link><guid isPermaLink="true">https://luxir.org/</guid>
+<pubDate>Mon, 21 Dec 2026 01:54:24 +0800</pubDate>
+<description>&lt;p&gt;Luxir 发布开源搜索引擎，将全文检索、向量检索、分面过滤与数据分析整合进单一引擎，主打原生代码与多核并行带来的高吞吐和低资源占用。项目提供 curl 与纯 JSON 的极简接入方式，并支持流式导入导出，面向需要同时处理关键词与语义检索的开发者。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源搜索基础设施将全文、向量与分面检索统一到单一引擎，对构建 RAG 与混合检索系统的开发者具备直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://luxir.org/">Hacker News AI</source>
+<category>开源</category>
+<category>搜索引擎</category>
+<category>向量检索</category>
+<category>RAG</category>
+</item>
 <item><title>Indie Developer Quits Games Industry After ChatGPT Clone</title><link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link><guid isPermaLink="true">https://twitter.com/IndieGameJoe/status/2134655237818294442</guid>
 <pubDate>Mon, 21 Dec 2026 01:35:58 +0800</pubDate>
 <description>&lt;p&gt;Indie developer Rozz Games says someone used ChatGPT to clone his racing game Super Polygon Grand Prix in 20 minutes, mocking the five years he spent building it. After also receiving abuse and threats from members of the AI vibe-coding community, he plans to release version 1.0 in late January 2027 and step away from the games industry in February while continuing to support the game.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;独立开发者因游戏遭 ChatGPT 克隆退圈&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该事件反映生成式 AI 克隆游戏对独立开发者的现实冲击，以及 AI 编程社区行为引发的行业争议，具备一定产业讨论价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
@@ -12,9 +30,9 @@
 <category>AI 编程</category>
 <category>版权争议</category>
 </item>
-<item><title>五项新研究揭示 AI 削弱决策者的道德责任感</title><link>https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</link><guid isPermaLink="true">https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</guid>
+<item><title>Five New Studies Show AI Weakens Moral Ownership of Decisions</title><link>https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</link><guid isPermaLink="true">https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide</guid>
 <pubDate>Mon, 21 Dec 2026 01:13:32 +0800</pubDate>
-<description>&lt;p&gt;五项新研究指出，与 AI 协同决策不仅改变人们做出什么决定，还会降低决策者对“决策质量”的在意程度，并模糊出错时的责任归属。文章以荷兰税务部门风险评分系统误伤数千家庭为例，说明官员逐屏签署算法输出却不再追问关键问题，这种“道德去技能化”是决策支持系统最值得警惕的风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以五项实证研究和真实公共部门事故为据，提出 AI 决策支持系统导致“道德去技能化”这一被忽视的治理风险，对构建与部署决策类 AI 的团队具有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Five new studies suggest that working alongside AI does not merely change what people decide, but also how much they care about deciding well and who they believe is accountable when things go wrong. Using the Dutch tax authority&amp;#x27;s risk-scoring scandal, the piece argues that moral deskilling, where officials sign off on algorithmic outputs without questioning them, is the deeper hazard of decision-support systems.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;五项新研究揭示 AI 削弱决策者的道德责任感&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以五项实证研究和真实公共部门事故为据，提出 AI 决策支持系统导致“道德去技能化”这一被忽视的治理风险，对构建与部署决策类 AI 的团队具有直接警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide">Hacker News AI</source>
 <category>AI 治理</category>
 <category>决策支持系统</category>
@@ -227,9 +245,9 @@
 <category>微软</category>
 <category>混合密码</category>
 </item>
-<item><title>Google Engineer Vows to Fix Confusing Gemini Model Naming</title><link>https://www.ithome.com/1/044/786.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/786.htm</guid>
+<item><title>谷歌 Gemini 模型命名遭吐槽 工程师承诺改进</title><link>https://www.ithome.com/1/044/786.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/786.htm</guid>
 <pubDate>Sun, 20 Dec 2026 17:49:19 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind engineer Philipp Schmid clarified the roles of Gemini Helium, Neon, Carbon and Titanium after developers criticized the element-based naming as opaque. He said the team is simplifying the naming logic, while Helium, positioned for high-concurrency, low-cost agent and chat workloads, replaces Gemini 4 Hydrogen.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini 模型命名遭吐槽 工程师承诺改进&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方工程师首次系统说明 Gemini 各型号定位并承认命名问题，对跟踪 Gemini 产品线的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌 DeepMind 工程师 Philipp Schmid 公开梳理了 Gemini Helium、Neon、Carbon、Titanium 四款模型的定位，并承认以化学元素命名缺乏可读性，团队将简化命名逻辑。此前发布的 Gemini Helium 主打高并发与低成本，接替 Gemini 4 Hydrogen。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方工程师首次系统说明 Gemini 各型号定位并承认命名问题，对跟踪 Gemini 产品线的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/786.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>Google DeepMind</category>
@@ -252,23 +270,6 @@
 <category>四足机器人</category>
 <category>赛力斯</category>
 <category>AIROB</category>
-</item>
-<item><title>DRAM 与 NAND 现货价连跌九周，SK 海力士称合约价基本未变</title><link>https://www.ithome.com/1/044/779.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/779.htm</guid>
-<pubDate>Sun, 20 Dec 2026 17:06:51 +0800</pubDate>
-<description>&lt;p&gt;SK 海力士 CEO 郭鲁正表示，尽管 DRAM 与 NAND 现货价格持续走低，但包含长期供货协议在内的合约价格基本未变。标准 DDR4 8Gb 现货价较 9 月底下跌 15%，TLC 512Gb NAND 跌幅超过一半，市场将下跌归因于消费电子厂商削减产量与单机存储容量。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;存储现货价连续九周下跌而合约价坚挺，是判断 AI 算力基础设施成本与存储周期的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 46/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/779.htm">IT之家 · IT业界</source>
-<category>存储芯片</category>
-<category>SK 海力士</category>
-<category>算力基础设施</category>
-</item>
-<item><title>Grok Build 云端智能体新增 macOS 虚拟机与安卓模拟器支持</title><link>https://www.ithome.com/1/044/775.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/775.htm</guid>
-<pubDate>Sun, 20 Dec 2026 16:40:54 +0800</pubDate>
-<description>&lt;p&gt;Grok Build 云端智能体新增 Beta 版 macOS 独立虚拟机，预装 Xcode 与 iOS 模拟器，无需 Apple 账户或代码签名即可自主构建、测试并截图录屏；Linux 侧新增嵌套虚拟化，可带硬件加速运行安卓模拟器。开发者只需一条提示词，协调智能体即可调度 macOS、Linux、Windows 多平台智能体并行完成跨平台应用开发，移动应用开发功能已面向所有用户开放。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;云端智能体首次具备完整移动端构建与模拟器验证能力，是智能体工程化落地的重要一步。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/775.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>云端开发</category>
-<category>移动应用开发</category>
-<category>Grok</category>
 </item>
 </channel>
 </rss>

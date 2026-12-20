@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 00:03:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 02:22:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 禁止外部用 Claude 研究大模型预训练</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Sun, 20 Dec 2026 15:02:36 +0800</pubDate>
@@ -51,6 +51,10 @@ OpenAI 同步在 GitHub 公开了 Lean 形式化版本与自然语言证明，�
 
 此次发布标志着人形机器人从预设程序控制向自主进化范式迈出关键一步。递归自我改进若能在真机场景稳定落地，将大幅降低机器人技能开发与部署成本，对工业分拣、家庭服务等长尾任务场景具有直接价值，也为具身智能赛道提供了新的技术路线参照。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>3FS 分布式文件系统新增纠删码与 KVCache 直连</title><link>https://todayforai.com/en/story/story-f6af3596-7bb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6af3596-7bb</guid>
+<pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
+<description>&lt;p&gt;DeepSeek 开源的 Fire-Flyer File System（3FS）在 vnext 分支引入纠删码（EC）支持，并新增专用 KVCache 客户端，绕过常规文件路径直接通过 chunk API 访问存储服务。3FS 面向 AI 训练与推理负载，基于 SSD 与 RDMA 网络提供强一致共享存储层，此次更新进一步优化了推理缓存的存储效率与访问路径。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>Meta 开源 300 亿参数本地智能体模型 Muse Glimmer 1.5</title><link>https://todayforai.com/en/story/story-00a714b1-05a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-00a714b1-05a</guid>
 <pubDate>Sat, 19 Dec 2026 18:00:53 +0800</pubDate>
 <description>&lt;p&gt;Meta 正式开源 300 亿参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 许可开放权重，主打在单张消费级 GPU 或 Mac 上完全离线运行。该模型原生支持图像与视频输入，32GB 显存即可承载百万词元上下文，并已适配 llama.cpp 与 ExecuTorch 推理栈，提供全精度及 INT4、NVFP4 量化版本。
@@ -74,14 +78,6 @@ Etched 的 Sohu 是面向 Transformer 类模型的专用 ASIC，与通用 GPU �
 举报人 Michael Rejent 并不否认 SMART 系统的潜在价值，但批评其部署方式过于仓促。据披露，该系统在秋季多次给出与本地专家判断相左的建议，使管制员在高压环境下不得不额外核验，反而加重负担。FAA 局长 Bryan Bedford 则力推 AI 化空管改造，希望由 AI 承担部分高空交通监控与管理任务，并否认近期全国航班停飞与 AI 有关。
 
 这一举报凸显安全关键场景中 AI 辅助决策的信任与验证机制问题。在空管这类零容错领域，AI 建议若缺乏充分验证与一线参与，仓促上线不仅难以提升效率，还可能侵蚀管制员对系统的信任，为监管机构推进 AI 改造带来阻力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>微软将混合密码迁移提前至 2027 年底</title><link>https://todayforai.com/en/story/story-914d55a9-835</link><guid isPermaLink="true">https://todayforai.com/en/story/story-914d55a9-835</guid>
-<pubDate>Sun, 20 Dec 2026 17:52:14 +0800</pubDate>
-<description>&lt;p&gt;微软宣布将关键产品与服务向混合密码体系迁移的截止时间从 2029 年提前至 2027 年底，以应对 AI 加速密码分析带来的现实威胁。这一决定标志着全球科技巨头对后量子安全的时间表作出重大修正，将原本被视为远期风险的量子与 AI 双重密码威胁纳入紧迫议程。
-
-综合多方信源，微软此次提速的直接动因是前沿 AI 实验室的研究进展。据 The Decoder 报道，Anthropic 与 OpenAI 的机密研究是促成该决定的关键因素，这些研究显示 AI 已能针对密码数学找到新的攻击方式。微软同时加入了后量子密码联盟，并计划于 2027 年初推出统一的密码资产清单，为混合密码迁移提供可审计的资产底账。混合密码体系同时使用经典算法与后量子密码算法，在过渡期兼顾兼容性与抗量子能力。此前，NSA、CISA 与 ONCD 等机构已就 AI 对现有加密体系的威胁发出警告，微软的提前行动与监管信号形成呼应。
-
-对产业而言，微软将迁移窗口压缩两年，意味着其庞大的产品线与云服务生态必须在更短时间内完成密码资产盘点、算法替换与兼容性验证。这一时间表可能对依赖微软平台的企业客户和开发者形成连锁压力，推动后量子密码从合规议题加速转为工程落地议题，也为其他科技公司设定了一个更具紧迫感的参照坐标。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
