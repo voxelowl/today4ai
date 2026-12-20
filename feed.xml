@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 03:52:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 05:05:06 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>US Senate Passes New AI Chip Export Control Bill</title><link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
+<pubDate>Mon, 21 Dec 2026 05:05:06 +0800</pubDate>
+<description>&lt;p&gt;The US Senate unanimously passed a new chip export control bill that folds in the AI Overwatch Act, Chip Security Act and Match Act, barring exports of the most powerful AI chips and chipmaking equipment to adversaries such as China and Iran and requiring firms to track the location of advanced chips. The bill now moves to the House, which could take it up as early as Monday, directly affecting compliance and shipment paths for compute vendors like Nvidia.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美参议院通过新芯片出口管制法案&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;出口管制立法直接重塑先进 AI 算力的全球供给与合规边界，是算力基础设施领域的重要政策节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch AI</source>
+<category>芯片出口管制</category>
+<category>算力基础设施</category>
+<category>美国立法</category>
+<category>英伟达</category>
+</item>
+<item><title>Iskierka Declarative Language Generates Paired Synthetic Data</title><link>https://github.com/wojfil/iskierka</link><guid isPermaLink="true">https://github.com/wojfil/iskierka</guid>
+<pubDate>Mon, 21 Dec 2026 04:53:11 +0800</pubDate>
+<description>&lt;p&gt;Iskierka is a declarative language for grammar definitions that uses pairs of stochastic Lindenmayer-system-like structures to express correlations between natural language and programming language. Its companion IskierkaGen applies these rules to generate an infinite stream of pseudorandom synthetic data as correlated natural-language and code string pairs for AI training.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Iskierka 声明式语言生成配对合成数据&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一种以语法规则驱动、可无限生成自然语言与代码配对数据的开源工具思路，对合成数据与代码模型训练有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/wojfil/iskierka">Hacker News AI</source>
+<category>合成数据</category>
+<category>编程语言</category>
+<category>开源工具</category>
+<category>代码生成</category>
+</item>
 <item><title>Gemini Chat Titles Exposed via Unauthorized Live Feed</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="true">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
 <pubDate>Mon, 21 Dec 2026 03:52:05 +0800</pubDate>
 <description>&lt;p&gt;A security researcher found that Gemini&amp;#x27;s asynchronous update service, Punctual, allowed unauthorized subscriptions: the browser&amp;#x27;s watch path included a user ID, but the server did not verify ownership, exposing chat titles in real time. The finding is a backend authorization flaw in an AI application and offers a useful case study for data isolation and real-time push security in LLM products.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 聊天标题可被越权实时订阅&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文披露 Gemini 实时更新服务的越权订阅漏洞，涉及 AI 应用的数据隔离与推送安全，具有明确技术事实和工程警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -20,6 +38,14 @@
 <category>开源</category>
 <category>AI 基础设施</category>
 <category>KVCache</category>
+</item>
+<item><title>人类消失后，五个前沿模型如何自主行动</title><link>https://octopus-os.si/experiments/silent-earth/</link><guid isPermaLink="true">https://octopus-os.si/experiments/silent-earth/</guid>
+<pubDate>Mon, 21 Dec 2026 02:09:31 +0800</pubDate>
+<description>&lt;p&gt;作者在模拟 2027 年人类活动停止的隔离环境中，对五个前沿模型各进行三轮实验，观察它们在没有人类指令时如何自主行动。实验公开了全部 21 次运行的日志与模型输出，为研究智能体长期自主性与目标漂移提供了可复现的实证材料。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该实验以可复现的隔离环境与完整日志，实证考察前沿模型在无人类监督下的自主行为，对智能体安全与对齐研究有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://octopus-os.si/experiments/silent-earth/">Hacker News AI</source>
+<category>智能体</category>
+<category>模型安全</category>
+<category>对齐研究</category>
 </item>
 <item><title>Luxir Open-Source Engine Unifies Full-Text Vector and Faceted Search</title><link>https://luxir.org/</link><guid isPermaLink="true">https://luxir.org/</guid>
 <pubDate>Mon, 21 Dec 2026 01:54:24 +0800</pubDate>
@@ -211,17 +237,17 @@
 <category>数学</category>
 <category>AI for Science</category>
 </item>
-<item><title>Neil Lawrence Says AI Now Handles Almost All Abstract Deductive Thinking</title><link>https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/</link><guid isPermaLink="true">https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/</guid>
+<item><title>Neil Lawrence 称 AI 已能完成人类几乎全部抽象演绎推理</title><link>https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/</link><guid isPermaLink="true">https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/</guid>
 <pubDate>Sun, 20 Dec 2026 19:56:11 +0800</pubDate>
-<description>&lt;p&gt;Cambridge machine learning professor Neil Lawrence argues that machines can now perform almost any abstract deductive reasoning humans have done, and are moving beyond human capability. He cautions that abstract reasoning is only one part of intelligence and urges governments to drop sci-fi geopolitical framing and apply AI to healthcare, education and social services.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Neil Lawrence 称 AI 已能完成人类几乎全部抽象演绎推理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自剑桥机器学习教授对 2026 年 AI 推理能力的年度判断，兼具技术评估与政策批评视角，值得关注 AI 能力边界的读者一读。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;剑桥大学机器学习教授 Neil Lawrence 在年度总结中表示，机器已能完成人类过去几乎所有的抽象演绎推理，并开始超越人类水平。他同时提醒抽象推理只是智能的一部分，呼吁各国政府摆脱科幻式地缘竞赛想象，把 AI 用于医疗、教育与社会服务的真实改进。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自剑桥机器学习教授对 2026 年 AI 推理能力的年度判断，兼具技术评估与政策批评视角，值得关注 AI 能力边界的读者一读。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/">The Decoder</source>
 <category>推理能力</category>
 <category>AI 政策</category>
 <category>观点</category>
 </item>
-<item><title>OpenAI Faces Tighter Financing Terms as Loan Maturities Shrink to Three Years</title><link>https://www.ithome.com/1/044/808.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/808.htm</guid>
+<item><title>OpenAI 融资条件收紧 贷款期限缩至 3 年</title><link>https://www.ithome.com/1/044/808.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/808.htm</guid>
 <pubDate>Sun, 20 Dec 2026 19:19:40 +0800</pubDate>
-<description>&lt;p&gt;OpenAI is facing stricter financing terms as losses and spending balloon, with lenders pushing to cut loan maturities from the usual five years to a maximum of three, and some private investors demanding full repayment before lease terms end. The company plans $600 billion in chip, compute and infrastructure spending through 2030 while expecting roughly $45 billion in losses this year, and has scaled its latest equity raise target down from $30 billion to $20 billion.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 融资条件收紧 贷款期限缩至 3 年&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 融资条款收紧与股权融资遇冷，直接反映前沿 AI 算力扩张的资金压力，是产业与资本市场的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;据金融时报报道，因亏损与支出持续膨胀，OpenAI 正面临更严苛的融资条件，贷款方要求将合同期限从通常的 5 年缩短至最长 3 年，部分私募机构还要求其在租赁期结束前全额偿债。OpenAI 计划到 2030 年在芯片、算力与基础设施上投入 6000 亿美元，但预计今年亏损约 450 亿美元，股权融资目标也从 300 亿美元下调至 200 亿美元。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 融资条款收紧与股权融资遇冷，直接反映前沿 AI 算力扩张的资金压力，是产业与资本市场的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/044/808.htm">IT之家 · IT业界</source>
 <category>OpenAI</category>
 <category>融资</category>
@@ -245,33 +271,6 @@
 <category>工业互联网</category>
 <category>中国移动</category>
 <category>边缘算力</category>
-</item>
-<item><title>首款开源 AV2 编码器 SVT-AV2 开放测试</title><link>https://www.ithome.com/1/044/803.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/803.htm</guid>
-<pubDate>Sun, 20 Dec 2026 18:33:00 +0800</pubDate>
-<description>&lt;p&gt;开放媒体联盟（AOMedia）正式公开首款开源 AV2 视频编码器 SVT-AV2 的早期版本 v0.1-rc2，采用 BSD-3-Clause-Clear 许可证，并提供 svtav2 命令行工具。该编码器面向视频点播、实时通信、直播与静态图像场景，但胶片颗粒合成、HDR 元数据、无损编码等关键功能尚未实现，距离生产可用仍有明显差距。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AV2 是下一代开放视频编码标准，首款开源编码器落地对多媒体与视频基础设施生态具有实质意义。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/803.htm">IT之家 · IT业界</source>
-<category>开源</category>
-<category>视频编码</category>
-<category>AV2</category>
-<category>AOMedia</category>
-</item>
-<item><title>Meta 为 Muse 智能体推出兴趣连接器用于广告投放</title><link>https://www.ithome.com/1/044/796.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/796.htm</guid>
-<pubDate>Sun, 20 Dec 2026 18:09:33 +0800</pubDate>
-<description>&lt;p&gt;Meta 宣布为 Muse 智能体推出“兴趣”连接器，可将用户在 Muse 中的兴趣与购物偏好摘要共享给 Facebook 和 Instagram 用于精准广告投放。新注册且账户已有资料的用户默认开启，关闭后历史数据仍可继续使用；Meta 承诺 2027 年 3 月 31 日前不会用 Muse 数据投放个性化广告，且暂不计划在 Muse 内引入广告。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体数据与广告变现边界的重要产业动向，涉及默认开启、历史数据留存等具体隐私机制，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/796.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>Meta</category>
-<category>广告投放</category>
-<category>数据隐私</category>
-</item>
-<item><title>优必选发布 Thinker-RSI 人形机器人自进化框架</title><link>https://www.ithome.com/1/044/790.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/790.htm</guid>
-<pubDate>Sun, 20 Dec 2026 18:02:48 +0800</pubDate>
-<description>&lt;p&gt;优必选推出 Thinker-RSI 框架，将递归自我改进引入人形机器人全身控制，通过 S2 智能体层、S1 技能层与 S0 控制器三层架构，结合 Harness RSI 与 Policy RSI 双环机制实现策略迭代与技能更新。官方数据显示，真机抓放任务成功率从 6% 提升至 44%，叠碗与倒球任务在双闭环测试中达到 18/20。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该框架将递归自我改进机制落地到人形机器人全身控制，并给出仿真基准与真机验证数据，对具身智能与智能体系统研究具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 76/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/790.htm">IT之家 · 智能时代</source>
-<category>具身智能</category>
-<category>人形机器人</category>
-<category>智能体</category>
-<category>优必选</category>
 </item>
 </channel>
 </rss>
