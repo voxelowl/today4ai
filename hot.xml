@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 20 Dec 2026 08:33:24 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 20 Dec 2026 10:25:53 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 限制 Claude 参与大模型预训练研究</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Sun, 20 Dec 2026 07:28:25 +0800</pubDate>
@@ -18,6 +18,14 @@
 据多方信源交叉验证，GPT-Live-1.2 将实时音视频理解与语音生成合并到单一会话流中，典型场景包括组装家具的实时步骤指导、主动反馈、街景文字翻译以及家电零件识别。OpenAI 同步推出轻量变体 GPT-Live-1.2-Quip，面向 Free 与 Go 用户，并新增 15 种语音，覆盖英式、印度、澳洲、爱尔兰英语及普通话、西班牙语、埃及阿拉伯语等。摄像头仅在用户主动开启实时视频时激活，用户可自主控制视觉输入，同时支持共享手机屏幕并与 ChatGPT 围绕屏幕内容对话。
 
 此次发布标志着语音助手从单向指令响应向全双工多模态交互演进的关键一步，延续了 OpenAI 将 GPT-5 级推理能力引入实时语音对话的路线。对开发者与产业而言，实时视频理解与自然语音输出的融合将打开远程协助、无障碍交互与现场翻译等新场景，也可能加剧语音助手赛道在实时多模态能力上的竞争。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI, The Decoder, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 宣称 AI 模型证明 BSD 猜想秩部分</title><link>https://todayforai.com/en/story/story-8daf77fc-1aa</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8daf77fc-1aa</guid>
+<pubDate>Sun, 20 Dec 2026 10:25:53 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 于 alphaXiv 提交预印本，声称其未公开的内部 AI 模型证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer（BSD）猜想中关于秩的核心等式，即椭圆曲线有理点群的秩等于其 L 函数在 s=1 处的零点阶数。该猜想是克雷数学研究所七大千禧年大奖难题之一，若经确认将是数论领域的里程碑式突破，也标志着 AI 研究机构首次直接产出前沿数学成果。
+
+多方信源交叉显示，此次证明覆盖有理数域上所有椭圆曲线，但验证状态仍存疑。OpenAI 虽公布了 Lean 与 Comparator 形式化文件，贡献者却承认未在本地实际运行验证，GitHub 上的通过标记仅对应拉取请求锁定流程，而非机器验证成功。此外，证明尚未经过同行评审，克雷数学研究所对千禧年难题的认定还要求正式发表并经过至少两年全球数学界认可。
+
+若该成果最终成立，将重塑 AI 与基础数学的协作范式，表明大模型已具备处理高度抽象数学猜想的能力；但当前证据链尚不完整，学界需保持审慎，等待独立复现与严格形式化验证。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌发布 Gemini Helium 输出 Token 减少超 40%</title><link>https://todayforai.com/en/story/story-1e10fe5e-e68</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e10fe5e-e68</guid>
 <pubDate>Sat, 19 Dec 2026 10:15:56 +0800</pubDate>
@@ -74,10 +82,6 @@ Rattle 采用 requires/ensures 契约语法，通过依赖类型将正确性证�
 据多方信源交叉验证，Anthropic 内部科学家在为期约两个月的 AI for Science 研究中，调动数千个 Claude 智能体协同分析公开基因组与蛋白质结构数据，累计生成约 230 万条候选研究线索。经过智能体多轮初筛、论坛人工互动以及 17 位科学家的复核，最终保留 270 条可检验的生物学猜想，收录于开放目录。每条线索均包含核心观点、支持证据、潜在意义与后续验证方法，覆盖动植物、病毒、真菌及复杂细胞起源等广泛主题。Anthropic 明确将目录定位为待验证的高概率研究线索，而非已获科学界认可的知识库。
 
 该计划的核心意义在于探索“AI 生成假说、人类实验验证”的科研协作范式。1 亿美元资助将降低科学家跟进这些线索的门槛，推动生命科学领域对 AI 提出假设的系统性检验。若验证取得实质成果，这一模式有望复制到更多基础科学领域，重塑 AI 在科研发现链条中的角色定位。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Latent Space, The Verge AI, IT之家 · 智能时代, Hacker News AI, Ars Technica AI&lt;/p&gt;</description>
-</item>
-<item><title>GR 开源 20B 时间点模型 Relic-Y2K 知识截止 1999 年</title><link>https://todayforai.com/en/story/story-5272c87f-1a1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5272c87f-1a1</guid>
-<pubDate>Sun, 20 Dec 2026 07:07:05 +0800</pubDate>
-<description>&lt;p&gt;GR 发布首个时间点语言模型 Relic-Y2K-20B-Chat，知识截止于 1999 年 12 月 31 日，21 世纪对它而言是未知未来。模型已开放权重并上线 API，定价为每百万输入 token 0.10 美元、输出 0.30 美元。GR 借此提出以验证速度而非可验证性划分 AI 能力的新视角，用于检验长期预测与科学理论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
