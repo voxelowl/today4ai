@@ -21,6 +21,15 @@
 <category>开源工具</category>
 <category>代码生成</category>
 </item>
+<item><title>LLM-Assisted Rust Rewrite of Postgres Sparks Debate</title><link>https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres</link><guid isPermaLink="true">https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres</guid>
+<pubDate>Mon, 21 Dec 2026 04:12:35 +0800</pubDate>
+<description>&lt;p&gt;The author reflects on the LLM-assisted Rust rewrite wave, using pgrust as a case study of claimed OLTP and ClickHouse-beating performance, and argues that a project&amp;#x27;s value lies beyond its code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LLM 辅助重写 Postgres 为 Rust 引热议&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以 pgrust 为案例讨论 LLM 辅助重写数据库的工程与生态影响，具备技术讨论价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres">Hacker News AI</source>
+<category>Rust</category>
+<category>Postgres</category>
+<category>LLM 辅助编程</category>
+<category>数据库</category>
+</item>
 <item><title>Gemini Chat Titles Exposed via Unauthorized Live Feed</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="true">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
 <pubDate>Mon, 21 Dec 2026 03:52:05 +0800</pubDate>
 <description>&lt;p&gt;A security researcher found that Gemini&amp;#x27;s asynchronous update service, Punctual, allowed unauthorized subscriptions: the browser&amp;#x27;s watch path included a user ID, but the server did not verify ownership, exposing chat titles in real time. The finding is a backend authorization flaw in an AI application and offers a useful case study for data isolation and real-time push security in LLM products.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 聊天标题可被越权实时订阅&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文披露 Gemini 实时更新服务的越权订阅漏洞，涉及 AI 应用的数据隔离与推送安全，具有明确技术事实和工程警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -29,6 +38,16 @@
 <category>安全漏洞</category>
 <category>实时推送</category>
 <category>权限校验</category>
+</item>
+<item><title>Bun 1.5 Ships Stable AOT Compiler Behind Claude Code&#x27;s 40% Memory Cut</title><link>https://thenewstack.io/bun-javascript-aot-compiler/</link><guid isPermaLink="true">https://thenewstack.io/bun-javascript-aot-compiler/</guid>
+<pubDate>Mon, 21 Dec 2026 03:22:00 +0800</pubDate>
+<description>&lt;p&gt;Bun 1.5 brings ahead-of-time compilation to a stable release for the first time, letting developers compile JavaScript and TypeScript applications into native machine code before execution for faster startup and lower resource use. The compiler is the same one that substantially cut Claude Code&amp;#x27;s memory and CPU usage, with Bun creator Jarred Sumner arguing server-side JavaScript must become leaner in the age of AI agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Bun 1.5 稳定版上线 AOT 编译，Claude Code 内存降 40%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Bun 1.5 将 AOT 编译稳定化，并给出 Claude Code 内存降 40% 的真实工程结果，对关注 AI 开发工具链与运行时性能的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 68/100&lt;/p&gt;</description>
+<source url="https://thenewstack.io/bun-javascript-aot-compiler/">Hacker News AI</source>
+<category>Bun</category>
+<category>AOT 编译</category>
+<category>JavaScript 运行时</category>
+<category>Claude Code</category>
+<category>开发者工具</category>
 </item>
 <item><title>3FS Distributed Filesystem Adds Erasure Coding and Direct KVCache Client</title><link>https://github.com/deepseek-ai/3fs</link><guid isPermaLink="true">https://github.com/deepseek-ai/3fs</guid>
 <pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
@@ -210,18 +229,18 @@
 <category>大模型</category>
 <category>Tracebit</category>
 </item>
-<item><title>Elad Gil Predicts 10x AI Acceleration by 2027</title><link>https://www.qbitai.com/2026/12/518024.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518024.html</guid>
+<item><title>硅谷投资人预警 2027 年 AI 将迎 10 倍加速</title><link>https://www.qbitai.com/2026/12/518024.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518024.html</guid>
 <pubDate>Sun, 20 Dec 2026 20:47:42 +0800</pubDate>
-<description>&lt;p&gt;Investor Elad Gil argues AI capabilities will grow exponentially while adoption stays linear, creating a widening cognition and deployment gap. He predicts agentic swarms, weak recursive self-improvement and AI-native security will surge by 2027, drawing endorsements from Musk and Fei-Fei Li.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;硅谷投资人预警 2027 年 AI 将迎 10 倍加速&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一篇由知名 AI 投资人提出的 2027 年技术拐点判断，涉及智能体集群、弱递归自我改进与网安攻防，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;硅谷投资人 Elad Gil 发布长文，判断 AI 能力将指数级狂飙，而传播与落地仅线性推进，由此形成认知与部署鸿沟。文章还预测智能体集群、弱递归自我改进与 AI 原生网安将在 2027 年集中爆发，马斯克与李飞飞等公开转发。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一篇由知名 AI 投资人提出的 2027 年技术拐点判断，涉及智能体集群、弱递归自我改进与网安攻防，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/518024.html">量子位官网</source>
 <category>行业预测</category>
 <category>智能体</category>
 <category>AI 安全</category>
 <category>投资</category>
 </item>
-<item><title>Open Source Tool Blocks Anthropic Crawler Traffic via nftables and Cloudflare</title><link>https://github.com/LEXUGE/robotic</link><guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
+<item><title>开源工具用 nftables 与 Cloudflare 屏蔽 Anthropic 爬虫流量</title><link>https://github.com/LEXUGE/robotic</link><guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
 <pubDate>Sun, 20 Dec 2026 20:37:23 +0800</pubDate>
-<description>&lt;p&gt;The project ships nftables rules and Cloudflare WAF custom rules to block traffic from Anthropic&amp;#x27;s registered ASNs and published crawler addresses. A refresh script updates the IP list and exports without applying firewall changes automatically.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源工具用 nftables 与 Cloudflare 屏蔽 Anthropic 爬虫流量&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向网站运营者的实用网络防护工具，提供可复用的 nftables 与 Cloudflare 屏蔽方案及数据更新机制。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;该项目提供 nftables 规则集与 Cloudflare WAF 自定义规则，用于屏蔽 Anthropic 已注册 ASN 及公开爬虫地址的访问流量。工具附带数据刷新脚本，可同步更新 IP 列表并导出配置，但不自动修改防火墙。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向网站运营者的实用网络防护工具，提供可复用的 nftables 与 Cloudflare 屏蔽方案及数据更新机制。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://github.com/LEXUGE/robotic">Hacker News AI</source>
 <category>网络防护</category>
 <category>nftables</category>
@@ -253,24 +272,6 @@
 <category>融资</category>
 <category>算力基础设施</category>
 <category>产业动态</category>
-</item>
-<item><title>OpenAI 称内部模型攻克 BSD 猜想</title><link>https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</link><guid isPermaLink="true">https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</guid>
-<pubDate>Sun, 20 Dec 2026 19:15:08 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 称其内部 AI 模型已就悬置 60 余年的千禧年难题 BSD 猜想提出证明，并在 GitHub 公开 Lean 形式化版本与未经同行评审的自然语言证明。两份材料针对的是千禧年奖所覆盖的弱形式，结论能否经受独立检验仍待观察，Clay 数学研究所此前已就 AI 辅助证明声明审慎立场。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;若成立将是 AI for Science 的标志性节点，且已公开可检验的形式化证明，值得持续关注。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/">The Decoder</source>
-<category>AI for Science</category>
-<category>数学证明</category>
-<category>OpenAI</category>
-<category>形式化验证</category>
-</item>
-<item><title>6G 工业场景试验在武汉启动 机械臂摆脱有线连接</title><link>https://www.ithome.com/1/044/806.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/806.htm</guid>
-<pubDate>Sun, 20 Dec 2026 18:57:00 +0800</pubDate>
-<description>&lt;p&gt;中国移动依托武汉 TCL 空调工厂启动 6G 工业场景技术试验，围绕工业控制、智能物流与数字孪生开展验证。试验让生产线机械臂和机器人摆脱有线连接，实现低时延、高可靠、低抖动的无线通信，并在基站信号处理单元内置算力设备以就近完成推理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;6G 工业场景试验进入真实产线，基站内置算力与无线化柔性制造具备实质技术增量。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 46/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/044/806.htm">IT之家 · IT业界</source>
-<category>6G</category>
-<category>工业互联网</category>
-<category>中国移动</category>
-<category>边缘算力</category>
 </item>
 </channel>
 </rss>
