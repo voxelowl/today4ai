@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 05:35:40 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 06:00:36 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 推出 Voyager 计划 开放前沿模型 GPT-Ada</title><link>https://todayforai.com/en/story/story-58fe0ae6-a53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-58fe0ae6-a53</guid>
 <pubDate>Tue, 22 Dec 2026 02:05:35 +0800</pubDate>
@@ -47,6 +47,14 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 
 从行业影响看，Anthropic 在提升模型日常编程与专业工作能力的同时，主动为 AI 研究用途设限，反映出头部厂商在能力开放与安全治理之间的张力正在加剧。该举措可能促使部分研究团队转向其他模型或自建工具链，也将持续引发关于 AI 研究开放边界的讨论。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>Meta 被指用 2000 台服务器做种 82 TiB 盗版书</title><link>https://todayforai.com/en/story/story-396a3549-537</link><guid isPermaLink="true">https://todayforai.com/en/story/story-396a3549-537</guid>
+<pubDate>Tue, 22 Dec 2026 06:00:36 +0800</pubDate>
+<description>&lt;p&gt;Meta 在训练 Llama 模型过程中被指控大规模分发盗版书籍。作者与出版商向加州联邦法院提交简易判决动议，称 Meta 在 21 个月内通过 BitTorrent 从 Anna&amp;#x27;s Archive 下载约 333 TiB 受版权保护的书籍，同时动用超过 2000 台 AWS 服务器做种上传约 82 TiB 数据，协助该盗版书库扩散。
+
+此前法院已认定将版权文本用于模型训练属于合理使用，因此本案核心争议转向下载过程中的点对点分发行为是否构成侵权。原告指出上传做种并非下载必需，OpenAI 在未上传的情况下完成了类似下载；Meta 则主张上传是 BitTorrent 协议不可分割的一部分。双方围绕分发行为的法律定性展开交锋。
+
+此案可能为 AI 训练数据的获取方式划定新的法律边界。若法院认定做种分发构成侵权，科技公司在获取训练数据时将面临更严格的合规要求，BitTorrent 等点对点传输方式在 AI 数据采集中的使用或将受到实质性限制。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
 <item><title>GPT-Ada 助物理学家攻克数十年难题</title><link>https://todayforai.com/en/story/story-60a62103-ee6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-60a62103-ee6</guid>
 <pubDate>Mon, 21 Dec 2026 21:56:21 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 通过 Voyager 计划开放的首个模型 GPT-Ada，已被物理学家用于两项理论物理预印本研究，分别指向 M 理论中加速膨胀宇宙模型的简化，以及标准模型粒子实时模拟方法的改进。这是前沿大模型首次实质性进入基础物理研究流程，标志着 AI 从辅助工具向科研协作者的角色跃迁。
@@ -70,14 +78,6 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 据 OpenAI 官方博客与 TechCrunch AI 报道，GPT-6.2 Cyber 在 ExploitBench Plus 基准上超过 GPT-6.3 Astra、Gemini Titanium 与 Claude Mythos 5.2；其早期版本已发现某主流移动操作系统的多个漏洞以及 Windows 内核漏洞。客户可通过 Amazon Bedrock 等渠道接入，OpenAI 另设密码学研究试点计划。
 
 此举将自主漏洞挖掘与修复验证推向安全运营一线，有望缩短零日漏洞响应周期，但也意味着高能力安全模型的分发与护栏策略进入更精细的审核制阶段，对防御方工具链和模型安全治理提出新要求。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, OpenAI 官方博客&lt;/p&gt;</description>
-</item>
-<item><title>Earendil 开源多用户智能体操作系统 Pi Roam 并融资 2500 万美元</title><link>https://todayforai.com/en/story/story-d5111b67-692</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d5111b67-692</guid>
-<pubDate>Tue, 22 Dec 2026 01:05:56 +0800</pubDate>
-<description>&lt;p&gt;Earendil 正式开源多用户智能体操作系统 Pi Roam，并宣布完成由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮融资。该平台允许用户共同构建、分享和运行 AI 智能体，将此前 Pi CLI 的可塑性从终端扩展至桌面与浏览器，标志着智能体开发从单机工具向多人协作操作系统的关键跃迁。
-
-Pi Roam 延续了 Earendil 极简可定制的 Pi 模型 harness 路线，后者已被 OpenClaw 等早期智能体工具采用。产品内置智能体运行框架、共享状态与权限等原语，支持编码智能体、共享邮件日历工作站乃至小游戏等任意智能体应用，并可在笔记本、手机等任意浏览器设备间无缝续接。Radius 作为可选付费服务提供，用户自带基础设施时 Pi Roam 可独立运行。
-
-此次开源与融资同步落地，意味着智能体基础设施赛道正从模型能力竞争转向协作与部署体验的比拼。Pi Roam 以开源操作系统形态降低多人智能体应用开发门槛，有望吸引开发者生态围绕共享状态与权限原语构建应用，对现有闭源智能体平台形成直接挑战。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
