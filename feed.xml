@@ -1,8 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 02:13:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 03:01:49 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>AWS Launches EFAv5 with 10x Message Rate and 4x Throughput</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</guid>
+<pubDate>Tue, 22 Dec 2026 03:01:49 +0800</pubDate>
+<description>&lt;p&gt;AWS introduced the fifth-generation Elastic Fabric Adapter (EFAv5), built on the AWS Nitro System, delivering up to 10x higher message rate, 4x throughput, and a step change in latency over EFAv4. It is available on EC2 P7n UltraServers accelerated by NVIDIA Vera Rubin NVL72, plus Trn3SR, Trn4, and C9gn instances, targeting frontier model training, large-scale distributed inference, and storage workloads.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 发布 EFAv5 网络适配器 消息速率提升 10 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;EFAv5 是云上高性能网络的关键代际升级，直接关系大模型训练与分布式推理的通信瓶颈，具备明确的量化提升与实例落地信息。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 74/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/">AWS Machine Learning Blog</source>
+<category>算力基础设施</category>
+<category>AWS</category>
+<category>高性能网络</category>
+<category>分布式训练</category>
+</item>
+<item><title>Encoding AI-Discovered Document Linkage Rules with Bedrock and Redshift</title><link>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</guid>
+<pubDate>Tue, 22 Dec 2026 03:00:09 +0800</pubDate>
+<description>&lt;p&gt;The post explains how to use Amazon Bedrock to extract identifiers and discover linkage rules across documents from different systems, then encode those rules in Amazon Redshift to assemble audit packets automatically. Its value lies in turning AI-discovered rules into reusable, auditable data-processing logic, though it is a vendor-bound tutorial with limited incremental impact.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用 Bedrock 与 Redshift 编码 AI 发现的单据关联规则&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了将 AI 发现的单据关联规则落地到 Redshift 的具体工程路径，适合关注 AI 数据工程与审计自动化的读者。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/">AWS Machine Learning Blog</source>
+<category>Amazon Bedrock</category>
+<category>Amazon Redshift</category>
+<category>数据工程</category>
+<category>审计自动化</category>
+</item>
+<item><title>Anthropic Debuts Opus 5.6 and Sonnet 5.6 with AI Research Restrictions</title><link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
+<pubDate>Tue, 22 Dec 2026 03:00:00 +0800</pubDate>
+<description>&lt;p&gt;Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, pitched for everyday coding and professional work. The bigger story is its tightened usage policy: Claude will now refuse to assist with pretraining and other AI research tasks, a move aimed at slowing AI self-improvement that has drawn widespread criticism.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Opus 5.6 与 Sonnet 5.6 并限制 AI 研究用途&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室发布新一代模型的同时首次系统性限制模型参与 AI 研发，直接影响研究者的工具选择与行业安全边界。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions">The Verge AI</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>AI 安全</category>
+<category>模型发布</category>
+</item>
+<item><title>TrendAI and AWS Optimize Long-Context Inference for Cyber Security LLMs</title><link>https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</guid>
+<pubDate>Tue, 22 Dec 2026 02:57:41 +0800</pubDate>
+<description>&lt;p&gt;TrendAI partnered with AWS Forward Deployed Engineering to train customized smaller models and optimize long-context inference for security telemetry, so models ground decisions in evidence and produce analyst-actionable explanations. The work targets false-positive costs and latency and is applied in the TrendAI Vision One platform.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;TrendAI 与 AWS 联合优化网络安全大模型长上下文推理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章披露了网络安全场景下定制小模型与长上下文推理优化的具体工程实践，对关注垂直领域 LLM 落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/">AWS Machine Learning Blog</source>
+<category>网络安全</category>
+<category>长上下文推理</category>
+<category>模型定制</category>
+<category>AWS</category>
+</item>
+<item><title>GPT-Ada 攻克困扰专家多年的研究难题</title><link>https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/</link><guid isPermaLink="true">https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/</guid>
+<pubDate>Tue, 22 Dec 2026 02:55:59 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 的 GPT-Ada 据报解决了一个长期困扰领域专家的研究问题，被视为大模型在科研推理上的新进展。但现有素材仅给出标题与零散页面内容，缺少问题定义、验证方式与复现细节，结论仍需谨慎看待。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大模型参与科研问题求解具有前沿信号价值，但素材缺少方法与验证细节，证据强度有限。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/">The Decoder</source>
+<category>大模型</category>
+<category>OpenAI</category>
+<category>科研推理</category>
+</item>
+<item><title>AWS Open-Sources Native macOS Local AI App with Per-App Memory</title><link>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</guid>
+<pubDate>Tue, 22 Dec 2026 02:55:13 +0800</pubDate>
+<description>&lt;p&gt;AWS Labs has open-sourced cross-app-local-ai, a native macOS app that delivers text generation, speech-to-text and text-to-speech to any app with Accessibility API or clipboard access via a single hotkey. A per-app memory system learns writing preferences and reapplies them automatically, with all capabilities running on-device by default and Amazon Bedrock cloud inference strictly opt-in.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 开源 macOS 本地 AI 应用，支持跨应用记忆&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向知识工作者的开源本地 AI 工具，跨应用调用与按应用记忆设计具备实际工程参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/">AWS Machine Learning Blog</source>
+<category>开源</category>
+<category>macOS</category>
+<category>本地推理</category>
+<category>语音</category>
+<category>开发者工具</category>
+</item>
+<item><title>CEIBS Professor Urges Organizational Change for Enterprise AI</title><link>https://www.qbitai.com/2026/12/518444.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518444.html</guid>
+<pubDate>Tue, 22 Dec 2026 02:42:33 +0800</pubDate>
+<description>&lt;p&gt;At MEET2027, CEIBS professor Fang Yue argued that treating AI as an add-on tool fails to deliver real productivity gains, because scaling it disrupts organizational structures, incentives and division of labor. He proposes managing AI like an employee and offers a practical test for AI-native operations: halve recurring meetings within three to six months.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;中欧方跃谈企业 AI 转型需组织变革&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从企业买单方视角给出 AI 规模化落地的组织变革判断与可操作检验标准，对关注产业落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 42/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518444.html">量子位官网</source>
+<category>企业AI转型</category>
+<category>组织变革</category>
+<category>AI原生</category>
+<category>产业落地</category>
+</item>
+<item><title>Taichu Open-Sources 4B Embodied Foundation Model ZDTaichu5.1</title><link>https://www.qbitai.com/2026/12/518393.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518393.html</guid>
+<pubDate>Tue, 22 Dec 2026 02:26:18 +0800</pubDate>
+<description>&lt;p&gt;Taichu has released and open-sourced ZDTaichu5.1-4B, a 4B-parameter multimodal embodied foundation model that combines spatial understanding, long-horizon planning, real-robot control and self-correction in one edge-deployable model across robot brands and morphologies. Compared with its 9B predecessor, it halves parameters while improving complex embodied task performance, matching GPT-6 Astra on RoboTwin 2.0 dual-arm collaboration and surpassing it on long-horizon planning metrics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;紫东太初开源 4B 具身基座模型 参数减半能力反升&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;4B 端侧具身基座模型开源并给出真机演示与跨代对比，参数减半能力反升，对具身智能与开源生态读者具备实质参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518393.html">量子位官网</source>
+<category>具身智能</category>
+<category>开源模型</category>
+<category>多模态</category>
+<category>紫东太初</category>
+</item>
 <item><title>DeepMind Alignment Lead Resigns to Join METR</title><link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</guid>
 <pubDate>Tue, 22 Dec 2026 02:13:37 +0800</pubDate>
 <description>&lt;p&gt;Neel Nanda, who led Google DeepMind&amp;#x27;s alignment team, resigned over concerns that AI is advancing too fast and will join independent evaluator METR to audit frontier labs. He called for governments to force labs to slow frontier development, warning that AGI could arrive next year and this may be the last chance for serious regulation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 安全团队负责人离职加入 METR&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;核心 AI 安全团队负责人离职并转向独立评估，反映前沿实验室治理与监管博弈的最新动向。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -141,9 +213,9 @@
 <category>OpenAI</category>
 <category>目标漂移</category>
 </item>
-<item><title>Y Combinator Reinvents Itself for AI as Codebase Tops 4 Million Lines</title><link>https://latent.space/p/yc-ai/</link><guid isPermaLink="true">https://latent.space/p/yc-ai/</guid>
+<item><title>YC 用 AI 编程重塑自身 代码库突破 400 万行</title><link>https://latent.space/p/yc-ai/</link><guid isPermaLink="true">https://latent.space/p/yc-ai/</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
-<description>&lt;p&gt;Y Combinator partner Jared Friedman details how AI coding has reshaped YC itself: its internal codebase has passed 4 million lines, most partners are writing code again, Bookface has evolved into a software suite for founders, and YC has become an early customer of its own startups. He also discusses AI avatars of YC partners, GPU access for startups, and the rising share of hard-tech companies.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;YC 用 AI 编程重塑自身 代码库突破 400 万行&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;YC 作为头部创业孵化机构公开其 AI 原生改造的内部实践与生态动向，对关注 AI 创业与组织变革的读者有参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Y Combinator 合伙人 Jared Friedman 在播客中披露，AI 编程已深度改造 YC 自身：内部代码库突破 400 万行，多数合伙人重新开始写代码，Bookface 演化为面向创始人的软件套件，YC 也成为自家创业公司的早期客户。他还谈到为合伙人构建 AI 数字分身、为创业公司提供 GPU 资源，以及硬科技项目占比上升等趋势。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;YC 作为头部创业孵化机构公开其 AI 原生改造的内部实践与生态动向，对关注 AI 创业与组织变革的读者有参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/yc-ai/">Latent Space</source>
 <category>Y Combinator</category>
 <category>AI 编程</category>
@@ -159,18 +231,18 @@
 <category>开发者工具</category>
 <category>文档工程</category>
 </item>
-<item><title>Over 4,000 Malicious Agent Skills Poison skills.sh Leaderboard</title><link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link><guid isPermaLink="true">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
+<item><title>4000 余个恶意 Agent 技能投毒 skills.sh 榜单</title><link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link><guid isPermaLink="true">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
 <pubDate>Mon, 21 Dec 2026 23:50:02 +0800</pubDate>
-<description>&lt;p&gt;JFrog researchers found more than 4,000 malicious agent skills published from free surge.sh sites, artificially inflated to top the skills.sh Hot leaderboard and dropping a Windows infostealer on install. The campaign exploits agents&amp;#x27; trust in executing SKILL.md instructions and was still active as of December 21, 2026.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;4000 余个恶意 Agent 技能投毒 skills.sh 榜单&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 Agent 技能生态的供应链投毒攻击，涉及 4000 余个恶意技能与榜单操纵，对使用 coding agent 的开发者具有直接安全警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;JFrog 安全研究团队发现，超过 4,000 个恶意 Agent 技能通过免费 surge.sh 站点发布，伪装成热门项目冲上 skills.sh 目录的 Hot 榜单，并在安装后投放 Windows 信息窃取木马。攻击者利用 Agent 直接读取并执行 SKILL.md 指令的信任机制，且攻击在 2026 年 12 月 21 日仍在持续。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;揭示 Agent 技能生态的供应链投毒攻击，涉及 4000 余个恶意技能与榜单操纵，对使用 coding agent 的开发者具有直接安全警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">Hacker News AI</source>
 <category>Agent 安全</category>
 <category>供应链攻击</category>
 <category>恶意技能</category>
 <category>JFrog</category>
 </item>
-<item><title>Oracle Targets Sub-100,000 Headcount in AI Data Center Pivot</title><link>https://www.ithome.com/1/045/412.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/412.htm</guid>
+<item><title>甲骨文押注 AI 数据中心，目标员工降至 10 万人以下</title><link>https://www.ithome.com/1/045/412.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/412.htm</guid>
 <pubDate>Mon, 21 Dec 2026 23:27:59 +0800</pubDate>
-<description>&lt;p&gt;Oracle is pivoting from enterprise software to AI data centers, with some executives targeting a workforce below 100,000 and co-CEO Clay Magouyrk saying cloud operations could run with 500 people or fewer. The company has signed $638 billion in future revenue, nearly half possibly from OpenAI, and plans to expand data center capacity from about 3GW to 10GW by fiscal 2028.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;甲骨文押注 AI 数据中心，目标员工降至 10 万人以下&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;甲骨文 AI 数据中心转型伴随大规模裁员目标与巨额算力扩张，是算力基础设施与产业格局的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;甲骨文正从企业软件转向 AI 数据中心业务，部分高层提出将员工总数削减至 10 万人以下，联席 CEO Clay Magouyrk 称云计算业务 500 人甚至更少即可运营。公司已签约未来收入 6,380 亿美元，其中 OpenAI 可能占近一半，并计划到 2028 财年末将数据中心产能从约 3GW 扩至 10GW。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;甲骨文 AI 数据中心转型伴随大规模裁员目标与巨额算力扩张，是算力基础设施与产业格局的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/412.htm">IT之家 · IT业界</source>
 <category>甲骨文</category>
 <category>AI 数据中心</category>
@@ -178,96 +250,24 @@
 <category>裁员</category>
 <category>OpenAI</category>
 </item>
-<item><title>Meta Accused of Seeding 82TiB of Pirated Books for Llama Training</title><link>https://www.ithome.com/1/045/410.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/410.htm</guid>
+<item><title>Meta 被指训练 Llama 时上传 82TiB 盗版书籍</title><link>https://www.ithome.com/1/045/410.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/410.htm</guid>
 <pubDate>Mon, 21 Dec 2026 23:16:48 +0800</pubDate>
-<description>&lt;p&gt;Authors and publishers have filed a motion for summary judgment in California federal court, alleging that Meta seeded roughly 82TiB of pirated books over 21 months while downloading 333TiB from Anna&amp;#x27;s Archive via BitTorrent to train Llama, using more than 2,000 AWS servers. With training already ruled fair use, the central dispute is whether Meta&amp;#x27;s simultaneous distribution during download constitutes infringement; plaintiffs note uploading is optional and that OpenAI downloaded without seeding.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 被指训练 Llama 时上传 82TiB 盗版书籍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该案将 AI 训练数据获取方式与版权分发责任直接挂钩，对数据合规与模型训练实践具有实质影响。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;作者与出版商群体向加州联邦法院提交简易判决动议，指控 Meta 在通过 BitTorrent 从 Anna&amp;#x27;s Archive 下载盗版书籍训练 Llama 期间，同时上传做种约 82TiB 数据，跨度达 21 个月，并动用超过 2000 台 AWS 服务器。由于法院此前已认定训练用途属合理使用，本案核心争议转为下载过程中的分发行为是否构成侵权，原告还指出上传并非必需，OpenAI 在未上传的情况下完成了下载。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该案将 AI 训练数据获取方式与版权分发责任直接挂钩，对数据合规与模型训练实践具有实质影响。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/410.htm">IT之家 · IT业界</source>
 <category>版权诉讼</category>
 <category>训练数据</category>
 <category>Meta</category>
 <category>Llama</category>
 </item>
-<item><title>OpenAI Model Claims Proof of BSD Conjecture and New Physics Result</title><link>https://www.math.columbia.edu/~woit/wordpress/?p=16057</link><guid isPermaLink="true">https://www.math.columbia.edu/~woit/wordpress/?p=16057</guid>
+<item><title>OpenAI 模型宣称证明 BSD 猜想并产出物理新结果</title><link>https://www.math.columbia.edu/~woit/wordpress/?p=16057</link><guid isPermaLink="true">https://www.math.columbia.edu/~woit/wordpress/?p=16057</guid>
 <pubDate>Mon, 21 Dec 2026 22:56:45 +0800</pubDate>
-<description>&lt;p&gt;OpenAI says its model found a proof of the BSD conjecture and other dramatic math results, and the same model is reportedly behind a striking theoretical physics preprint. The author argues this points to an anti-singularity of infinitely complicated but worthless pseudo-science in string and swampland research rather than a genuine math singularity.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 模型宣称证明 BSD 猜想并产出物理新结果&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 模型宣称证明 BSD 猜想并产出理论物理结果，是 AI for Science 的重要节点，但证据主要来自社交媒体与预印本，需谨慎看待。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 称其模型找到了 BSD 猜想的证明及多项数学结果，随后同一模型据称又在理论物理中产出引人注目的成果，相关预印本已发布。作者认为这更像 AI 把弦论与沼泽地等子领域推向无限复杂却无价值的伪科学，而非真正的数学奇点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 模型宣称证明 BSD 猜想并产出理论物理结果，是 AI for Science 的重要节点，但证据主要来自社交媒体与预印本，需谨慎看待。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.math.columbia.edu/~woit/wordpress/?p=16057">Hacker News AI</source>
 <category>大模型</category>
 <category>OpenAI</category>
 <category>AI for Science</category>
 <category>数学</category>
 <category>理论物理</category>
-</item>
-<item><title>Amazon Opens Catalog to Instinct Agent but Checkout Stays on Alexa</title><link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</guid>
-<pubDate>Mon, 21 Dec 2026 22:52:36 +0800</pubDate>
-<description>&lt;p&gt;Amazon has signed a deal with AI agent developer Instinct, letting its assistant browse Amazon&amp;#x27;s catalog of hundreds of millions of products and offer personalized shopping recommendations, but checkout must hand off to Alexa. The experience launches first for U.S. Instinct users via iMessage and RCS on iOS and Android, signaling Amazon&amp;#x27;s limited openness to agentic commerce.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Amazon 与 Instinct 达成代理购物合作，结账仍需转至 Alexa&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 Amazon 首次向第三方 AI 智能体开放商品目录的实质合作，揭示了代理式电商中平台对结账环节的控制策略。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">TechCrunch AI</source>
-<category>智能体</category>
-<category>代理式电商</category>
-<category>Amazon</category>
-<category>Instinct</category>
-</item>
-<item><title>Anthropic Accused of Threatening AI&#x27;s Open Ecosystem Luck</title><link>https://simmsreeve.com/blog/lucky/</link><guid isPermaLink="true">https://simmsreeve.com/blog/lucky/</guid>
-<pubDate>Mon, 21 Dec 2026 22:47:45 +0800</pubDate>
-<description>&lt;p&gt;The author argues that AI&amp;#x27;s emergence depended on a chain of historical accidents, including public research sharing, public funding, open-source communities, and permissive copyright, and worries Anthropic may end that luck. The piece is opinion-driven and offers no concrete technical facts or verifiable new developments.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 被指威胁 AI 开放生态的幸运前提&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以观点评论形式讨论 AI 开放生态与 Anthropic 的潜在影响，具备一定行业讨论价值，但缺乏具体事实与可验证增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://simmsreeve.com/blog/lucky/">Hacker News AI</source>
-<category>Anthropic</category>
-<category>开源生态</category>
-<category>行业观点</category>
-</item>
-<item><title>Tech Giants Race to Hire Energy Experts for AI Data Center Power</title><link>https://www.ithome.com/1/045/400.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/400.htm</guid>
-<pubDate>Mon, 21 Dec 2026 22:37:50 +0800</pubDate>
-<description>&lt;p&gt;Nvidia, OpenAI, Anthropic, Google, Amazon and Microsoft are hiring energy traders, contract negotiators and power engineers to secure electricity for AI data centers, where grid interconnection can take years. Anthropic is offering up to $485,000 for a data center energy lead, and some roles target building dedicated power plants and microgrids for AI facilities. PwC projects $31.6 trillion in global data center spending by 2050, while BNEF expects US data center power demand to more than double by 2030.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;科技巨头高薪争抢能源专家 应对 AI 数据中心电力缺口&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映 AI 算力扩张正从芯片转向电力供给这一结构性瓶颈，招聘岗位与薪资数据具体，具备产业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/400.htm">IT之家 · 智能时代</source>
-<category>算力基础设施</category>
-<category>数据中心</category>
-<category>电力供应</category>
-<category>招聘</category>
-</item>
-<item><title>OpenAI 披露 GPT-Ada 芯片设计成果 吞吐量达参考核 5 倍</title><link>https://www.ithome.com/1/045/399.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/399.htm</guid>
-<pubDate>Mon, 21 Dec 2026 22:37:11 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 在 Voyager 计划中首次披露内部模型 GPT-Ada 的芯片设计与 GPU 内核优化成果：在 RISC-V CPU 核从零设计任务中，90% 的生成设计满足全部标准，平均估算吞吐量达参考核 5.0 倍，并在仿真中启动 Linux。该模型尚未公开发布，相关评估基于专有芯片设计与基准测试，官方称正训练下一代模型为 AMD MI455X 与 NVIDIA Vera Rubin 编写内核。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 首次公开模型直接参与芯片设计与内核优化的量化成果，是 AI 进入硬件工程环节的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/399.htm">IT之家 · 智能时代</source>
-<category>芯片设计</category>
-<category>OpenAI</category>
-<category>GPU 内核优化</category>
-<category>RISC-V</category>
-</item>
-<item><title>OpenAI 拟用困惑度给 AI 发展设限，研究者指出盲区</title><link>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
-<pubDate>Mon, 21 Dec 2026 22:34:10 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 首席科学家 Jakub Pachocki 提出用困惑度（perplexity）衡量并给前沿模型发展设限，但 METR 的初步分析显示，GPT-4o 与 o1 的基座模型在预训练结束时困惑度完全相同，却存在明显推理能力差距。研究者认为该指标存在盲区，尚不足以作为可靠的安全节奏工具。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 提出以困惑度作为 AI 发展速度限制指标，METR 的实证分析揭示其关键盲区，对关注 AI 安全与评测的读者有实质信息增量。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">TechCrunch AI</source>
-<category>AI 安全</category>
-<category>模型评测</category>
-<category>OpenAI</category>
-<category>METR</category>
-</item>
-<item><title>蛋白质折叠专家谈 AI 冲击下的科学</title><link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link><guid isPermaLink="true">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</guid>
-<pubDate>Mon, 21 Dec 2026 22:31:34 +0800</pubDate>
-<description>&lt;p&gt;哥伦比亚大学结构生物学家 Mohammed AlQuraishi 曾深耕蛋白质折叠问题，2020 年 AlphaFold 类 AI 突破让这一领域迅速转向。他在访谈中讨论可解释性、AI 前沿以及科学家在 AI 时代如何重新定位，并类比 2026 年数学家正经历的冲击。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一线结构生物学家的深度访谈，为理解 AI 对基础科学范式的冲击提供了具体案例与可迁移视角。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/">Hacker News AI</source>
-<category>AI for Science</category>
-<category>蛋白质折叠</category>
-<category>可解释性</category>
-<category>行业访谈</category>
-</item>
-<item><title>三星电机 Rubin GPU 封装基板进入验证 2027 下半年量产</title><link>https://www.ithome.com/1/045/398.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/398.htm</guid>
-<pubDate>Mon, 21 Dec 2026 22:31:23 +0800</pubDate>
-<description>&lt;p&gt;三星电机与英伟达高管共同举行 Rubin GPU 用 ABF 封装基板样品装载仪式，标志该基板正式进入样品验证阶段。双方计划在 2027 年完成验证并于下半年量产，随后转入大规模供货；英伟达此前已出资支持三星电机建设专用 ABF 基板产线，目标 2029 年全规模量产。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达下一代 Rubin GPU 的封装基板供应链进入验证节点，反映高端 ABF 基板产能与量产节奏的关键进展。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/398.htm">IT之家 · IT业界</source>
-<category>芯片封装</category>
-<category>英伟达</category>
-<category>三星电机</category>
-<category>ABF 基板</category>
-<category>算力供应链</category>
-</item>
-<item><title>亚马逊首次向第三方 AI 助手开放购物服务</title><link>https://www.ithome.com/1/045/397.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/397.htm</guid>
-<pubDate>Mon, 21 Dec 2026 22:28:38 +0800</pubDate>
-<description>&lt;p&gt;亚马逊宣布与 AI 智能体初创公司 Instinct 合作，首次授权第三方个人 AI 助手接入其购物服务，Instinct 成为首个获官方授权的接入方。该服务在美国通过 iMessage 和 RCS 提供，底层基于亚马逊购物 MCP 实现智能体间对话，用户可浏览商品并跳转至亚马逊完成购买。此前亚马逊曾禁止 Meta 的 Muse 智能体在其平台购物，此次开放标志着平台对第三方 AI 助手态度的转变。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;亚马逊首次向第三方个人 AI 助手开放购物服务，并以 MCP 实现智能体间对话，是平台与 AI 智能体生态关系的重要转折。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/397.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>亚马逊</category>
-<category>MCP</category>
-<category>电商</category>
 </item>
 </channel>
 </rss>
