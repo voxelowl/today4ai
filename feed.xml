@@ -12,6 +12,14 @@
 <category>OpenAI</category>
 <category>目标漂移</category>
 </item>
+<item><title>EY Survey Finds 95% AI Use but Only 35% Workflow Redesign</title><link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link><guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
+<pubDate>Mon, 21 Dec 2026 09:58:31 +0800</pubDate>
+<description>&lt;p&gt;EY&amp;#x27;s survey of 21,500 employees across 70+ countries finds workplace AI use has reached 95%, with daily use rising from 23% in 2024 to 68% in 2026, yet only 35% have seen workflows redesigned around AI. 63% say their organization still needs to redesign how work gets done, and AI-confident employees supported by their organizations are 8x more likely to report high organizational performance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;安永调研：95% 员工用 AI 但仅 35% 流程重构&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大规模跨国调研量化了 AI 采用与组织流程重构之间的落差，对关注企业 AI 落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned">Hacker News AI</source>
+<category>企业 AI 落地</category>
+<category>组织变革</category>
+<category>行业调研</category>
+</item>
 <item><title>Samsung Android XR Glasses Reportedly Slated for October 2027</title><link>https://www.ithome.com/1/044/893.htm</link><guid isPermaLink="true">https://www.ithome.com/1/044/893.htm</guid>
 <pubDate>Mon, 21 Dec 2026 09:56:20 +0800</pubDate>
 <description>&lt;p&gt;Samsung reportedly plans to launch its first Android XR smart glasses with a display in October 2027 under the internal codename Haean. The display technology remains undecided between OLEDoS and LEDoS, and the company has not settled on a monocular or binocular design.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星 Android XR 眼镜拟 2027 年 10 月上市&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道披露了三星 Android XR 眼镜的上市时间表与尚未敲定的显示技术路线，属于 XR 硬件生态的早期规划信息，但缺乏具体参数与可验证细节。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
@@ -195,18 +203,18 @@
 <category>LLM 辅助编程</category>
 <category>数据库</category>
 </item>
-<item><title>Gemini Chat Titles Exposed via Unauthorized Live Feed</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="true">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+<item><title>Gemini 聊天标题可被越权实时订阅</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="true">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
 <pubDate>Mon, 21 Dec 2026 03:52:05 +0800</pubDate>
-<description>&lt;p&gt;A security researcher found that Gemini&amp;#x27;s asynchronous update service, Punctual, allowed unauthorized subscriptions: the browser&amp;#x27;s watch path included a user ID, but the server did not verify ownership, exposing chat titles in real time. The finding is a backend authorization flaw in an AI application and offers a useful case study for data isolation and real-time push security in LLM products.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Gemini 聊天标题可被越权实时订阅&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文披露 Gemini 实时更新服务的越权订阅漏洞，涉及 AI 应用的数据隔离与推送安全，具有明确技术事实和工程警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;安全研究员发现 Gemini 的异步任务更新服务 Punctual 存在越权订阅问题：浏览器 watch 路径中携带用户 ID，但服务端未校验订阅者身份，导致他人可实时获取聊天标题。该问题属于 AI 应用后端权限设计缺陷，对评估大模型产品的数据隔离与实时推送安全具有参考价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文披露 Gemini 实时更新服务的越权订阅漏洞，涉及 AI 应用的数据隔离与推送安全，具有明确技术事实和工程警示价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News AI</source>
 <category>Gemini</category>
 <category>安全漏洞</category>
 <category>实时推送</category>
 <category>权限校验</category>
 </item>
-<item><title>Bun 1.5 Ships Stable AOT Compiler Behind Claude Code&#x27;s 40% Memory Cut</title><link>https://thenewstack.io/bun-javascript-aot-compiler/</link><guid isPermaLink="true">https://thenewstack.io/bun-javascript-aot-compiler/</guid>
+<item><title>Bun 1.5 稳定版上线 AOT 编译，Claude Code 内存降 40%</title><link>https://thenewstack.io/bun-javascript-aot-compiler/</link><guid isPermaLink="true">https://thenewstack.io/bun-javascript-aot-compiler/</guid>
 <pubDate>Mon, 21 Dec 2026 03:22:00 +0800</pubDate>
-<description>&lt;p&gt;Bun 1.5 brings ahead-of-time compilation to a stable release for the first time, letting developers compile JavaScript and TypeScript applications into native machine code before execution for faster startup and lower resource use. The compiler is the same one that substantially cut Claude Code&amp;#x27;s memory and CPU usage, with Bun creator Jarred Sumner arguing server-side JavaScript must become leaner in the age of AI agents.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Bun 1.5 稳定版上线 AOT 编译，Claude Code 内存降 40%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Bun 1.5 将 AOT 编译稳定化，并给出 Claude Code 内存降 40% 的真实工程结果，对关注 AI 开发工具链与运行时性能的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Bun 1.5 正式将 JavaScript/TypeScript 的 AOT 编译能力带入稳定版，开发者可在运行前把应用编译为原生机器码，显著缩短启动时间并降低资源占用。该编译器正是 Claude Code 内存与 CPU 消耗大幅下降的关键，Bun 创始人 Jarred Sumner 认为在 AI 智能体时代服务端 JavaScript 必须更轻量。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Bun 1.5 将 AOT 编译稳定化，并给出 Claude Code 内存降 40% 的真实工程结果，对关注 AI 开发工具链与运行时性能的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 68/100&lt;/p&gt;</description>
 <source url="https://thenewstack.io/bun-javascript-aot-compiler/">Hacker News AI</source>
 <category>Bun</category>
 <category>AOT 编译</category>
@@ -267,14 +275,6 @@
 <category>微软</category>
 <category>OpenAI</category>
 <category>产业观点</category>
-</item>
-<item><title>a16z 合伙人 Casado 称智能体仍难用并自建项目</title><link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
-<pubDate>Mon, 21 Dec 2026 00:10:00 +0800</pubDate>
-<description>&lt;p&gt;a16z 合伙人 Martin Casado 凭借 Cursor、OpenRouter 与 World Labs 三笔退出为机构带来近 100 亿美元回报，但他直言当前 AI 智能体在编程之外仍很“糟糕”，软件并未明显变好。他正亲自推进一个雄心勃勃的项目，并认为动手做项目是消解 AI 末日焦虑的最好方式。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部 AI 投资人给出对智能体能力边界的直白判断，并披露其个人新项目动向，对产业预期有参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">TechCrunch AI</source>
-<category>AI 投资</category>
-<category>智能体</category>
-<category>a16z</category>
 </item>
 </channel>
 </rss>
