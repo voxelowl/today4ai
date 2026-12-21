@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 03:22:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 07:21:24 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 禁止外部用 Claude 研究大模型预训练</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Sun, 20 Dec 2026 15:02:36 +0800</pubDate>
@@ -18,6 +18,14 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 OpenAI 同步在 GitHub 公开了 Lean 形式化版本与自然语言证明，并发布一个收录 756 篇手稿、381 个论文家族的数学成果仓库，其中包含 BSD 猜想的证明尝试。但贡献者承认 Lean 与 Comparator 文件并未在本地实际运行验证，GitHub 上的通过标记仅为拉取请求锁定流程；OpenAI 也强调这些成果处于不同验证阶段，部分尚无形式化，应视为原始研究数据而非成熟论文。
 
 克雷数学研究所此前已就 AI 辅助证明的核验难度发表审慎声明，即使通过机器验证，仍要求正式发表并经过至少两年与全球数学界认可。此次公告来自科学家个人 X 帖文与仓库更新，措辞随意且未经同行评审，需谨慎看待。但 AI 研究机构直接产出前沿数学成果的趋势已愈发明显，同期 Anthropic 也发布多项生物学发现，AI 介入基础科学正加速。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>纳德拉呼吁前沿 AI 模型按成本价优先供给网安防御者</title><link>https://todayforai.com/en/story/story-2c2c59e3-03d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2c2c59e3-03d</guid>
+<pubDate>Mon, 21 Dec 2026 07:21:24 +0800</pubDate>
+<description>&lt;p&gt;微软 CEO 萨提亚·纳德拉公开警告，当前 AI 能力对网络攻击者的增益大于防御方，攻防失衡已成为现实风险。他呼吁前沿 AI 实验室限制高风险能力外溢，同时让网络安全防御人员优先、按成本价使用顶尖模型，并建立整合多模型的防御体系与行业标准。
+
+纳德拉指出，AI 发现漏洞的速度已超过企业修复速度，企业每遇新模型发布就需追加安全支出才能维持原有防护水平。这一表态呼应了微软与 OpenAI 通过 Trusted Access 项目向微软提供网络防御模型的合作动向，也回应了摩根大通 CEO 戴蒙“向纵火犯买灭火器”的批评，延续了微软近期推动 AI 监管与自身安全加固的路线。
+
+此番呼吁将 AI 网络安全攻防失衡问题推向行业议程核心。若前沿实验室采纳按成本价优先供给防御者的模式，有望降低企业安全防御门槛，推动形成跨厂商的防御标准与协作生态，但也可能引发关于模型能力管控与商业模式的持续博弈。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 融资条件收紧 贷款期限缩至 3 年</title><link>https://todayforai.com/en/story/story-bc705d7f-744</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc705d7f-744</guid>
 <pubDate>Mon, 21 Dec 2026 00:03:37 +0800</pubDate>
@@ -70,10 +78,6 @@ OpenAI 同步在 GitHub 公开了 Lean 形式化版本与自然语言证明，�
 <item><title>3FS 分布式文件系统新增纠删码与 KVCache 直连</title><link>https://todayforai.com/en/story/story-f6af3596-7bb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6af3596-7bb</guid>
 <pubDate>Mon, 21 Dec 2026 02:22:56 +0800</pubDate>
 <description>&lt;p&gt;DeepSeek 开源的 Fire-Flyer File System（3FS）在 vnext 分支引入纠删码（EC）支持，并新增专用 KVCache 客户端，绕过常规文件路径直接通过 chunk API 访问存储服务。3FS 面向 AI 训练与推理负载，基于 SSD 与 RDMA 网络提供强一致共享存储层，此次更新进一步优化了推理缓存的存储效率与访问路径。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>Bun 1.5 稳定版上线 AOT 编译，Claude Code 内存降 40%</title><link>https://todayforai.com/en/story/story-ac4e14a1-657</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac4e14a1-657</guid>
-<pubDate>Mon, 21 Dec 2026 03:22:00 +0800</pubDate>
-<description>&lt;p&gt;Bun 1.5 正式将 JavaScript/TypeScript 的 AOT 编译能力带入稳定版，开发者可在运行前把应用编译为原生机器码，显著缩短启动时间并降低资源占用。该编译器正是 Claude Code 内存与 CPU 消耗大幅下降的关键，Bun 创始人 Jarred Sumner 认为在 AI 智能体时代服务端 JavaScript 必须更轻量。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
