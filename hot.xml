@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 09:18:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 09:30:52 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 禁止外部用 Claude 研究大模型预训练</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
-<pubDate>Sun, 20 Dec 2026 15:02:36 +0800</pubDate>
+<pubDate>Mon, 21 Dec 2026 09:30:52 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 宣布从下一代 Opus 模型起，全面拦截外部用户利用 Claude 开展大语言模型预训练研究。限制范围覆盖预训练数据、分词器、模型架构、优化器及扩展规律等核心环节，连数亿参数的小模型训练也在禁止之列。被拦截的请求将自动回退至更早版本的 Claude 模型继续处理，API 开发者可选择启用该回退机制。
 
 Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍增器”类算法改进被快速扩散，避免外部研究者据此开发安全防护更弱的竞品。公司已对公开模型的训练方式做出针对性调整，目标是让模型在 LLM 研发能力上不显著超越 Claude Opus 5.5，同时将下一次主要预训练推迟至少六周以加强权重安全。官方强调限制不覆盖编码、金融建模、推荐系统等非 LLM 的机器学习工作，但承认可能存在误伤。Anthropic 内部研究模型不受该政策约束。
