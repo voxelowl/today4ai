@@ -35,14 +35,6 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 
 对开发者生态而言，Bun 1.5 将 AOT 编译带入稳定版，意味着 JS/TS 应用可以像 Go 或 Rust 程序一样分发为单一可执行文件，显著降低部署复杂度与冷启动开销。Claude Code 的实测数据也为 AI 编程工具的资源优化提供了可复用的工程路径，或将推动更多智能体工具链采用预编译方案。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
-<pubDate>Mon, 21 Dec 2026 18:12:44 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 以研究预览形式开源了类 Rust 的依赖类型编程语言 Rattle，目标是将程序正确性形式化验证从源码一路延伸至目标处理器可执行文件的每一个字节。项目同时发布了自举编译器、基于 Polonius 路线的借用检查器、自研证明助手 AnTT，以及基于 Lean 和 AnTT 的 x86 处理器与 Linux 进程形式化模型，并宣称调试构建速度可达 Rust 的 10 倍、增量编译低于 100 毫秒。
-
-Rattle 采用 requires/ensures 契约机制，支持零开销边界检查，并配备完全验证的自托管 O3 后端。其验证范围覆盖内存安全与大型系统功能正确性，面向内核、驱动与运行时等底层基础设施。项目配套 Agent Skills 指南，明确针对 AI 大量生成代码的时代提供可验证的安全开发路径。
-
-目前 Rattle 仍处于研究预览阶段，仓库包含带 Bug 的半成品，未经安全审计，官方明确不建议用于生产环境或验证不可信代码。尽管如此，该项目将形式化验证推进到机器码层级的尝试，为 AI 主导编码场景下的软件可靠性提供了新的技术参照。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, The Decoder, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>纳德拉呼吁前沿 AI 模型按成本价优先供给网安防御者</title><link>https://todayforai.com/en/story/story-2c2c59e3-03d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2c2c59e3-03d</guid>
 <pubDate>Mon, 21 Dec 2026 07:21:24 +0800</pubDate>
 <description>&lt;p&gt;微软 CEO 萨提亚·纳德拉公开警告，当前 AI 能力对网络攻击者的增益大于防御方，攻防失衡已成为现实风险。他呼吁前沿 AI 实验室限制高风险能力外溢，同时让网络安全防御人员优先、按成本价使用顶尖模型，并建立整合多模型的防御体系与行业标准。
@@ -50,6 +42,14 @@ Rattle 采用 requires/ensures 契约机制，支持零开销边界检查，并�
 纳德拉指出，AI 发现漏洞的速度已超过企业修复速度，企业每遇新模型发布就需追加安全支出才能维持原有防护水平。这一表态呼应了微软与 OpenAI 通过 Trusted Access 项目向微软提供网络防御模型的合作动向，也回应了摩根大通 CEO 戴蒙“向纵火犯买灭火器”的批评，延续了微软近期推动 AI 监管与自身安全加固的路线。
 
 此番呼吁将 AI 网络安全攻防失衡问题推向行业议程核心。若前沿实验室采纳按成本价优先供给防御者的模式，有望降低企业安全防御门槛，推动形成跨厂商的防御标准与协作生态，但也可能引发关于模型能力管控与商业模式的持续博弈。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
+<pubDate>Mon, 21 Dec 2026 18:12:44 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 以研究预览形式开源了类 Rust 的依赖类型编程语言 Rattle，目标是将程序正确性形式化验证从源码一路延伸至目标处理器可执行文件的每一个字节。项目同时发布了自举编译器、基于 Polonius 路线的借用检查器、自研证明助手 AnTT，以及基于 Lean 和 AnTT 的 x86 处理器与 Linux 进程形式化模型，并宣称调试构建速度可达 Rust 的 10 倍、增量编译低于 100 毫秒。
+
+Rattle 采用 requires/ensures 契约机制，支持零开销边界检查，并配备完全验证的自托管 O3 后端。其验证范围覆盖内存安全与大型系统功能正确性，面向内核、驱动与运行时等底层基础设施。项目配套 Agent Skills 指南，明确针对 AI 大量生成代码的时代提供可验证的安全开发路径。
+
+目前 Rattle 仍处于研究预览阶段，仓库包含带 Bug 的半成品，未经安全审计，官方明确不建议用于生产环境或验证不可信代码。尽管如此，该项目将形式化验证推进到机器码层级的尝试，为 AI 主导编码场景下的软件可靠性提供了新的技术参照。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, The Decoder, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 融资条件收紧 贷款期限缩至 3 年</title><link>https://todayforai.com/en/story/story-bc705d7f-744</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bc705d7f-744</guid>
 <pubDate>Mon, 21 Dec 2026 00:03:37 +0800</pubDate>
