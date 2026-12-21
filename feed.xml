@@ -1,19 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 06:14:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 07:17:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>四篇论文九组实验数据疑为同一序列仿射变换</title><link>https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</link><guid isPermaLink="true">https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</guid>
+<item><title>OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型</title><link>https://www.ithome.com/1/045/429.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/429.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:17:18 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 推出网络安全专用模型 GPT-6.2 Cyber，首批向 Daybreak Red 计划中通过审核的安全防御团队开放，并同步放宽现有模型的部分安全限制以支持红队测试。官方基准显示其在 ExploitBench Plus 上超过 GPT-6.3 Astra、Gemini Titanium 与 Claude Mythos 5.2，但完成测试的 Token 消耗为 Astra 的两倍。OpenAI 还宣布启动 Daybreak for Cryptography 试点，向筛选后的密码学研究者开放先进模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首次推出面向网络安全的专用模型并调整护栏策略，直接影响安全从业者与模型能力边界。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/429.htm">IT之家 · 智能时代</source>
+<category>大模型</category>
+<category>网络安全</category>
+<category>OpenAI</category>
+<category>红队测试</category>
+</item>
+<item><title>Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6 新增 3D 建模</title><link>https://www.ithome.com/1/045/428.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/428.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:06:08 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，距 5.5 仅约三个月，重点提升编程、法律等专业任务表现并加强安全防护，定价不变。两款模型新增名为 3D Builds 的交互式内容类型，用户可用自然语言生成、编辑并导出可 3D 打印的模型，Unity 已用 Opus 5.6 预发布版构建可实时渲染的办公室场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室在三个月内迭代两款主力模型，并首次把 3D 建模做成可导出 CAD 的独立内容类型，具备明确的新能力与产业影响。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/428.htm">IT之家 · 智能时代</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>3D 建模</category>
+<category>Claude</category>
+</item>
+<item><title>IACR Board Issues Statement on AI and Open Cryptography</title><link>https://iacr.org/policy/ai_statement.html</link><guid isPermaLink="true">https://iacr.org/policy/ai_statement.html</guid>
+<pubDate>Tue, 22 Dec 2026 06:56:11 +0800</pubDate>
+<description>&lt;p&gt;The IACR Board issued a statement responding to early December 2026 announcements from frontier AI labs and government agencies about AI-assisted discovery of weaknesses in deployed cryptographic systems. It stresses the urgency of post-quantum migration and argues that cryptographic research must remain open to secure digital infrastructure.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;IACR 就 AI 与密码学研究发表声明&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;权威密码学组织就 AI 冲击密码安全与开放研究生态表态，是 AI 与安全交叉领域的重要行业信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://iacr.org/policy/ai_statement.html">Hacker News AI</source>
+<category>AI 安全</category>
+<category>密码学</category>
+<category>后量子密码</category>
+<category>行业组织</category>
+</item>
+<item><title>Nine Datasets Across Four Papers Trace to One Shared Sequence</title><link>https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</link><guid isPermaLink="true">https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</guid>
 <pubDate>Tue, 22 Dec 2026 06:14:26 +0800</pubDate>
-<description>&lt;p&gt;一项独立分析称，四篇论文中九组实验数据可由同一数字序列的重叠子序列经仿射变换得到，涉及细胞荧光强度、生长曲线等不同测量。作者已在 GitHub 公开复现代码与数据表，但相关论文尚未回应，结论仍待同行验证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及多篇已发表生物医学论文的数据真实性问题，对科研诚信与 AI for Science 数据可信度具有实质影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;An independent analysis claims that nine datasets from four papers, spanning fluorescence intensity and cell growth curves, can be reproduced by affine transformations of overlapping subsequences of one shared number sequence. The author has published reproduction code and tables on GitHub, while the papers have not yet responded and the finding awaits peer verification.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;四篇论文九组实验数据疑为同一序列仿射变换&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及多篇已发表生物医学论文的数据真实性问题，对科研诚信与 AI for Science 数据可信度具有实质影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://liorpachter.wordpress.com/2026/12/21/affine-transformations/">Hacker News AI</source>
 <category>科研诚信</category>
 <category>数据造假</category>
 <category>生物医学</category>
 </item>
-<item><title>Meta 被指用 2000 台服务器做种 82 TiB 盗版书</title><link>https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</guid>
+<item><title>Meta Allegedly Seeded 82 TiB of Pirated Books via Anna&#x27;s Archive</title><link>https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</guid>
 <pubDate>Tue, 22 Dec 2026 06:00:36 +0800</pubDate>
-<description>&lt;p&gt;版权方在诉讼中指控 Meta 不仅下载了约 333 TiB 受版权保护的书籍用于训练 Llama，还动用约 2000 台 AWS 服务器通过 BT 做种分发其中约 82 TiB 数据，协助 Anna&amp;#x27;s Archive 这一大型盗版书库。此前法院已认定 Meta 将版权文本用于模型训练合法，但点对点分发行为正面临新的诉讼。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及大模型训练数据来源与版权合规的重大法律争议，对关注 AI 数据治理的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Rights holders suing Meta allege the company not only downloaded roughly 333 TiB of copyrighted books to train Llama, but also seeded about 82 TiB of that data across some 2,000 AWS servers, aiding the Anna&amp;#x27;s Archive piracy repository. Courts previously deemed Meta&amp;#x27;s use of copyrighted texts for model training lawful, but the alleged peer-to-peer distribution is now the subject of fresh litigation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 被指用 2000 台服务器做种 82 TiB 盗版书&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及大模型训练数据来源与版权合规的重大法律争议，对关注 AI 数据治理的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">Hacker News AI</source>
 <category>版权争议</category>
 <category>训练数据</category>
@@ -54,6 +81,15 @@
 <category>网络安全</category>
 <category>OpenAI</category>
 <category>模型安全</category>
+</item>
+<item><title>Calibrating LLM Judges with Expert Annotations in Bedrock AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/</guid>
+<pubDate>Tue, 22 Dec 2026 05:20:55 +0800</pubDate>
+<description>&lt;p&gt;Amazon Bedrock AgentCore evaluation now supports calibrating LLM-as-a-Judge scorers against subject matter expert labels via dataset generation, addressing judges that reward fluent but business-wrong agent responses. The post details the workflow and links a runnable sample in the AgentCore samples repository for continuous agent evaluation loops.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用专家标注校准 LLM 评审员&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向智能体评估的关键工程实践，提供可复用的评审员校准方法与官方示例代码。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/">AWS Machine Learning Blog</source>
+<category>智能体评估</category>
+<category>LLM-as-a-Judge</category>
+<category>Amazon Bedrock</category>
+<category>模型校准</category>
 </item>
 <item><title>Notre Dame Wins $50.8M Grant to Build Faith-Based AI Ethics Network</title><link>https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/</link><guid isPermaLink="true">https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/</guid>
 <pubDate>Tue, 22 Dec 2026 05:08:03 +0800</pubDate>
@@ -205,67 +241,31 @@
 <category>模型安全</category>
 <category>系统卡</category>
 </item>
-<item><title>NVIDIA and SpaceXSI Join the Frontier Model Forum</title><link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link><guid isPermaLink="true">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
+<item><title>英伟达与 SpaceXSI 加入前沿模型论坛</title><link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link><guid isPermaLink="true">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
 <pubDate>Tue, 22 Dec 2026 03:10:16 +0800</pubDate>
-<description>&lt;p&gt;The Frontier Model Forum (FMF) has welcomed NVIDIA and SpaceXSI as new members alongside Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. FMF says their full-stack experience building and deploying models and agents will strengthen early risk identification and safety best practices across the model lifecycle.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达与 SpaceXSI 加入前沿模型论坛&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型论坛迎来算力与全栈厂商新成员，反映 AI 安全治理组织正在向基础设施层扩展。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;前沿模型论坛（FMF）宣布英伟达与 SpaceXSI 成为新成员，与亚马逊、Anthropic、谷歌、Meta、微软和 OpenAI 共同推进前沿 AI 安全治理。FMF 表示，两家新成员在全栈模型与智能体开发部署上的经验，将帮助其更早识别风险并完善跨模型生命周期的防护最佳实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型论坛迎来算力与全栈厂商新成员，反映 AI 安全治理组织正在向基础设施层扩展。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/">Hacker News AI</source>
 <category>AI 安全</category>
 <category>行业组织</category>
 <category>英伟达</category>
 </item>
-<item><title>AWS Launches EFAv5 with 10x Message Rate and 4x Throughput</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</guid>
+<item><title>AWS 发布 EFAv5 网络适配器 消息速率提升 10 倍</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</guid>
 <pubDate>Tue, 22 Dec 2026 03:01:49 +0800</pubDate>
-<description>&lt;p&gt;AWS introduced the fifth-generation Elastic Fabric Adapter (EFAv5), built on the AWS Nitro System, delivering up to 10x higher message rate, 4x throughput, and a step change in latency over EFAv4. It is available on EC2 P7n UltraServers accelerated by NVIDIA Vera Rubin NVL72, plus Trn3SR, Trn4, and C9gn instances, targeting frontier model training, large-scale distributed inference, and storage workloads.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 发布 EFAv5 网络适配器 消息速率提升 10 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;EFAv5 是云上高性能网络的关键代际升级，直接关系大模型训练与分布式推理的通信瓶颈，具备明确的量化提升与实例落地信息。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS 推出第五代 Elastic Fabric Adapter（EFAv5），基于 AWS Nitro 系统构建，消息速率最高提升 10 倍、吞吐提升 4 倍，延迟显著下降。该适配器已随 EC2 P7n UltraServers（搭载 NVIDIA Vera Rubin NVL72）以及 Trn3SR、Trn4、C9gn 实例提供，面向大模型训练、大规模分布式推理与存储等负载。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;EFAv5 是云上高性能网络的关键代际升级，直接关系大模型训练与分布式推理的通信瓶颈，具备明确的量化提升与实例落地信息。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 74/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/">AWS Machine Learning Blog</source>
 <category>算力基础设施</category>
 <category>AWS</category>
 <category>高性能网络</category>
 <category>分布式训练</category>
 </item>
-<item><title>Encoding AI-Discovered Document Linkage Rules with Bedrock and Redshift</title><link>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</guid>
+<item><title>用 Bedrock 与 Redshift 编码 AI 发现的单据关联规则</title><link>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</guid>
 <pubDate>Tue, 22 Dec 2026 03:00:09 +0800</pubDate>
-<description>&lt;p&gt;The post explains how to use Amazon Bedrock to extract identifiers and discover linkage rules across documents from different systems, then encode those rules in Amazon Redshift to assemble audit packets automatically. Its value lies in turning AI-discovered rules into reusable, auditable data-processing logic, though it is a vendor-bound tutorial with limited incremental impact.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用 Bedrock 与 Redshift 编码 AI 发现的单据关联规则&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了将 AI 发现的单据关联规则落地到 Redshift 的具体工程路径，适合关注 AI 数据工程与审计自动化的读者。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;文章介绍如何用 Amazon Bedrock 从跨系统单据中提取标识并发现关联规则，再在 Amazon Redshift 中编码执行，以自动组装审计证据包。其价值在于把 AI 发现的规则沉淀为可复用、可审计的数据处理逻辑，但属于厂商绑定的技术教程，增量有限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了将 AI 发现的单据关联规则落地到 Redshift 的具体工程路径，适合关注 AI 数据工程与审计自动化的读者。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/">AWS Machine Learning Blog</source>
 <category>Amazon Bedrock</category>
 <category>Amazon Redshift</category>
 <category>数据工程</category>
 <category>审计自动化</category>
-</item>
-<item><title>Anthropic 发布 Opus 5.6 与 Sonnet 5.6 并限制 AI 研究用途</title><link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
-<pubDate>Tue, 22 Dec 2026 03:00:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 推出 Claude Opus 5.6 与 Claude Sonnet 5.6，主打日常编程与专业工作场景。更受关注的是其同步收紧模型使用边界，开始阻止 Claude 协助预训练等 AI 研究任务，以减缓 AI 自我改进速度，此举已引发广泛批评。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室发布新一代模型的同时首次系统性限制模型参与 AI 研发，直接影响研究者的工具选择与行业安全边界。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions">The Verge AI</source>
-<category>大模型</category>
-<category>Anthropic</category>
-<category>AI 安全</category>
-<category>模型发布</category>
-</item>
-<item><title>TrendAI 与 AWS 联合优化网络安全大模型长上下文推理</title><link>https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</guid>
-<pubDate>Tue, 22 Dec 2026 02:57:41 +0800</pubDate>
-<description>&lt;p&gt;TrendAI 与 AWS Forward Deployed Engineering 团队合作，针对网络安全遥测数据量大、误报与漏报成本高的痛点，训练定制化小模型并优化长上下文推理，使模型在给出判定时能基于证据进行推理并输出可解释结论。该方案旨在降低安全团队调查成本与延迟，并已在 TrendAI Vision One 平台落地。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章披露了网络安全场景下定制小模型与长上下文推理优化的具体工程实践，对关注垂直领域 LLM 落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/">AWS Machine Learning Blog</source>
-<category>网络安全</category>
-<category>长上下文推理</category>
-<category>模型定制</category>
-<category>AWS</category>
-</item>
-<item><title>GPT-Ada 攻克困扰专家多年的研究难题</title><link>https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/</link><guid isPermaLink="true">https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/</guid>
-<pubDate>Tue, 22 Dec 2026 02:55:59 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 的 GPT-Ada 据报解决了一个长期困扰领域专家的研究问题，被视为大模型在科研推理上的新进展。但现有素材仅给出标题与零散页面内容，缺少问题定义、验证方式与复现细节，结论仍需谨慎看待。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;大模型参与科研问题求解具有前沿信号价值，但素材缺少方法与验证细节，证据强度有限。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/">The Decoder</source>
-<category>大模型</category>
-<category>OpenAI</category>
-<category>科研推理</category>
-</item>
-<item><title>AWS 开源 macOS 本地 AI 应用，支持跨应用记忆</title><link>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</guid>
-<pubDate>Tue, 22 Dec 2026 02:55:13 +0800</pubDate>
-<description>&lt;p&gt;AWS Labs 开源了原生 macOS 应用 cross-app-local-ai，通过单一快捷键为支持辅助功能 API 或剪贴板的应用提供文本生成、语音转文字与文字转语音能力。其按应用记忆系统会学习用户的写作偏好并自动复用，所有能力默认在设备端运行，云端推理需主动开启 Amazon Bedrock。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向知识工作者的开源本地 AI 工具，跨应用调用与按应用记忆设计具备实际工程参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/">AWS Machine Learning Blog</source>
-<category>开源</category>
-<category>macOS</category>
-<category>本地推理</category>
-<category>语音</category>
-<category>开发者工具</category>
 </item>
 </channel>
 </rss>
