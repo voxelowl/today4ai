@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 17:32:34 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 21 Dec 2026 18:12:44 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 禁止外部用 Claude 研究大模型预训练</title><link>https://todayforai.com/en/story/story-0a893246-40b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a893246-40b</guid>
 <pubDate>Mon, 21 Dec 2026 17:32:34 +0800</pubDate>
@@ -34,6 +34,14 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 多方信源交叉验证显示，AOT 带来的收益在典型服务端场景中同样显著：AOT 版 Express 服务器首响应时间从 JIT 版的 78ms 降至 22ms，峰值内存从 88 MiB 降至 53 MiB，但预热后吞吐量略降 11%，表明该方案以峰值吞吐换取启动速度与资源效率。Bun 创始人 Jarred Sumner 表示，AI 智能体时代服务端 JavaScript 运行时必须更轻量，AOT 正是这一方向的关键一步。
 
 对开发者生态而言，Bun 1.5 将 AOT 编译带入稳定版，意味着 JS/TS 应用可以像 Go 或 Rust 程序一样分发为单一可执行文件，显著降低部署复杂度与冷启动开销。Claude Code 的实测数据也为 AI 编程工具的资源优化提供了可复用的工程路径，或将推动更多智能体工具链采用预编译方案。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 开源 Rattle 语言 形式化验证直达机器码</title><link>https://todayforai.com/en/story/story-a0919eb5-e7d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a0919eb5-e7d</guid>
+<pubDate>Mon, 21 Dec 2026 18:12:44 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 以研究预览形式开源了类 Rust 的依赖类型编程语言 Rattle，目标是将程序正确性形式化验证从源码一路延伸至目标处理器可执行文件的每一个字节。项目同时发布了自举编译器、基于 Polonius 路线的借用检查器、自研证明助手 AnTT，以及基于 Lean 和 AnTT 的 x86 处理器与 Linux 进程形式化模型，并宣称调试构建速度可达 Rust 的 10 倍、增量编译低于 100 毫秒。
+
+Rattle 采用 requires/ensures 契约机制，支持零开销边界检查，并配备完全验证的自托管 O3 后端。其验证范围覆盖内存安全与大型系统功能正确性，面向内核、驱动与运行时等底层基础设施。项目配套 Agent Skills 指南，明确针对 AI 大量生成代码的时代提供可验证的安全开发路径。
+
+目前 Rattle 仍处于研究预览阶段，仓库包含带 Bug 的半成品，未经安全审计，官方明确不建议用于生产环境或验证不可信代码。尽管如此，该项目将形式化验证推进到机器码层级的尝试，为 AI 主导编码场景下的软件可靠性提供了新的技术参照。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, The Decoder, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>纳德拉呼吁前沿 AI 模型按成本价优先供给网安防御者</title><link>https://todayforai.com/en/story/story-2c2c59e3-03d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-2c2c59e3-03d</guid>
 <pubDate>Mon, 21 Dec 2026 07:21:24 +0800</pubDate>
@@ -74,14 +82,6 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 据多方信源交叉验证，这三个算子已成为 DeepSeek-V4、GLM-5.3、混元 4 等主流模型的共同标配，此次开源意味着相关优化成果可被同行直接复用，为国产模型迁移至昇腾平台提供了现成的优化方案。盘古团队同时披露，5050 亿参数的 openPangu 2.0 Pro 已在昇腾上完成训练，算子库已开源至 AtomGit，昇腾 950 训推系统此前也已开源。
 
 从行业影响看，算子库开源降低了国产大模型适配昇腾的工程门槛，有助于缩短迁移周期、提升训练推理效率。在高端算力供给受限的背景下，以算子级优化释放存量硬件性能，是国产算力生态从“可用”走向“好用”的重要一步，也为开发者提供了可验证、可复用的底层优化参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
-</item>
-<item><title>优必选发布 Thinker-RSI 人形机器人自进化框架</title><link>https://todayforai.com/en/story/story-d4cb2a27-ebf</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d4cb2a27-ebf</guid>
-<pubDate>Sun, 20 Dec 2026 18:02:48 +0800</pubDate>
-<description>&lt;p&gt;优必选正式发布 Thinker-RSI 人形机器人自进化框架，首次将递归自我改进机制引入全身控制，试图解决人形机器人在真实环境中持续学习与策略迭代的难题。官方数据显示，搭载该框架的 Walker C1 真机抓放任务成功率从 6% 提升至 44%，叠碗与倒球任务在双闭环测试中达到 18/20，较此前 5/20 显著改善。
-
-该框架采用 S2 智能体层、S1 技能层与 S0 控制器三层架构，统一规划、记忆、检查与底层执行。其核心在于 Harness RSI 与 Policy RSI 双环机制：前者迭代校验标准与恢复策略，后者利用经验证片段训练 S1 技能模型，形成递归自进化闭环。同时，框架基于 Thinker-WM 的 Action2Video 模式预测未来视频，以世界模型减少试错与 Token 消耗，并借助多模态记忆实现持续学习。
-
-此次发布标志着人形机器人从预设程序控制向自主进化范式迈出关键一步。递归自我改进若能在真机场景稳定落地，将大幅降低机器人技能开发与部署成本，对工业分拣、家庭服务等长尾任务场景具有直接价值，也为具身智能赛道提供了新的技术路线参照。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
