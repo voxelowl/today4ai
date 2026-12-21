@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 02:05:35 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 02:12:39 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 推出 Voyager 计划 开放前沿模型 GPT-Ada</title><link>https://todayforai.com/en/story/story-58fe0ae6-a53</link><guid isPermaLink="true">https://todayforai.com/en/story/story-58fe0ae6-a53</guid>
 <pubDate>Tue, 22 Dec 2026 02:05:35 +0800</pubDate>
@@ -67,6 +67,10 @@ Pi Roam 延续了 Earendil 极简可定制的 Pi 模型 harness 路线，后者�
 
 此次开放意味着电商平台与 AI 智能体的关系进入新阶段。亚马逊在可控前提下向第三方助手开放商品数据与交易链路，既回应了用户对智能购物体验的需求，也为智能体生态设定了平台准入范式。对开发者而言，获得官方授权成为接入主流电商平台的关键门槛，行业或将迎来新一轮智能体购物集成竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Liquid AI 发布 DFlash2 草稿模型，端侧推理提速 4.5 倍</title><link>https://todayforai.com/en/story/story-d10f1216-9e6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d10f1216-9e6</guid>
+<pubDate>Tue, 22 Dec 2026 02:12:39 +0800</pubDate>
+<description>&lt;p&gt;Liquid AI 发布 LFM3-DFlash2 投机解码草稿模型家族，包含 LFM3-1.7B-DFlash2 与 LFM3-VL-2B-DFlash2，分别配套 LFM3-1.7B 和 LFM3-VL-2B 使用。官方称通过面向硬件的草稿树设计，在笔记本与手机端实现最高 4.5 倍推理加速，为端侧大模型部署提供了可复用的加速方案。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hugging Face Blog&lt;/p&gt;</description>
+</item>
 <item><title>李笛推出小团子 App 端侧 4B 模型驱动 AI 社会</title><link>https://todayforai.com/en/story/story-271926d6-99f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-271926d6-99f</guid>
 <pubDate>Mon, 21 Dec 2026 17:13:41 +0800</pubDate>
 <description>&lt;p&gt;原微软小冰创始团队组建的明日新程推出消费级 AI 产品「小团子」App，安卓版已上架，iOS 版预计元旦后推出。该产品以 4B 端侧模型搭配多智能体 Harness，让具备独立认知、记忆与行动能力的 Agent 组成可自主进化的“克隆人”社会，官方称 30 日留存超过 40%。
@@ -74,14 +78,6 @@ Pi Roam 延续了 Earendil 极简可定制的 Pi 模型 harness 路线，后者�
 据多方报道，用户一句话即可拉入一群 AI 智能体协作写代码、做研究，智能体之间还会互相拆台、发红包甚至退群，并会背地里开会。产品将多智能体社交与协作包装成“只有你是人类”的沉浸式体验，每个 Agent 拥有独立生活轨迹、社会关系与成员任免权。
 
 该产品标志着端侧小模型与多智能体社会模拟的结合进入消费级市场，为 AI 社交与协作赛道提供了新范式，但其留存数据统计口径与样本规模尚未披露，实际效果有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 新智元 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>Bun 1.5 稳定版上线 AOT 编译，Claude Code 内存降 40%</title><link>https://todayforai.com/en/story/story-ac4e14a1-657</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ac4e14a1-657</guid>
-<pubDate>Mon, 21 Dec 2026 11:14:10 +0800</pubDate>
-<description>&lt;p&gt;Bun 1.5 稳定版正式上线提前编译（AOT）功能，开发者可通过 bun compile 将 JavaScript/TypeScript 代码与 npm 依赖打包为独立可执行文件，在运行前编译为原生机器码。这一能力已率先在 Anthropic 的 Claude Code 中落地，使其内存与 CPU 占用均降低 40%，启动速度提升 20%，可执行文件体积缩小 22%。
-
-多方信源交叉验证显示，AOT 带来的收益在典型服务端场景中同样显著：AOT 版 Express 服务器首响应时间从 JIT 版的 78ms 降至 22ms，峰值内存从 88 MiB 降至 53 MiB，但预热后吞吐量略降 11%，表明该方案以峰值吞吐换取启动速度与资源效率。Bun 创始人 Jarred Sumner 表示，AI 智能体时代服务端 JavaScript 运行时必须更轻量，AOT 正是这一方向的关键一步。
-
-对开发者生态而言，Bun 1.5 将 AOT 编译带入稳定版，意味着 JS/TS 应用可以像 Go 或 Rust 程序一样分发为单一可执行文件，显著降低部署复杂度与冷启动开销。Claude Code 的实测数据也为 AI 编程工具的资源优化提供了可复用的工程路径，或将推动更多智能体工具链采用预编译方案。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
