@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 01:56:45 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 23 Dec 2026 02:13:58 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Hacker News Debates Quitting Claude Over Anti-Developer Moves</title><link>https://news.ycombinator.com/item?id=51010756</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51010756</guid>
+<pubDate>Wed, 23 Dec 2026 02:13:58 +0800</pubDate>
+<description>&lt;p&gt;A Hacker News thread reports that many users are cancelling personal Claude subscriptions over what they call anti-developer behavior, and asks whether developers will switch to alternatives like Neon or Astra at work. The post offers no concrete incident details or data, mainly reflecting community sentiment and migration intent.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;HN 热议是否因 Claude 反开发者行为停用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映开发者社区对 Claude 订阅政策的不满与替代方案迁移讨论，属生态与企业动向的舆情信号，但缺乏具体事实与数据支撑。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=51010756">Hacker News AI</source>
+<category>Anthropic</category>
+<category>Claude</category>
+<category>开发者生态</category>
+<category>订阅政策</category>
+</item>
 <item><title>Audit Finds Only 5.8% of Anthropic&#x27;s Rattle Is Net-New Code</title><link>https://www.garygitton.com/notes/rattle-lineage-audit</link><guid isPermaLink="true">https://www.garygitton.com/notes/rattle-lineage-audit</guid>
 <pubDate>Wed, 23 Dec 2026 01:56:45 +0800</pubDate>
 <description>&lt;p&gt;Anthropic released Rattle, a new programming language spanning 13.28M lines, on December 17, 2026. An independent audit comparing all 57,870 files against 68 cloned repositories found that 70.3% translates, ports, or re-implements 204+ open-source projects and Coq/Lean specs, 20.4% is AI-generated proof scripts built on published theorem plans, and only 5.8% (~773k lines) is genuinely net-new code and proofs. The audit also shows text scanners detect just 0.003% literal copy-paste, underscoring the need for semantic provenance analysis.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 新语言 Rattle 审计：仅 5.8% 为原创代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该审计以可复核的仓库比对数据量化了大型语言发布中开源复用与 AI 生成代码的占比，对评估 AI 辅助软件工程的真实原创性具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
@@ -22,6 +31,16 @@
 <category>AI 安全</category>
 <category>行业落地</category>
 </item>
+<item><title>Paraph Brings Self-Hosted Real-Time Markdown Collaboration</title><link>https://github.com/mr-karan/paraph</link><guid isPermaLink="true">https://github.com/mr-karan/paraph</guid>
+<pubDate>Wed, 23 Dec 2026 01:33:23 +0800</pubDate>
+<description>&lt;p&gt;Paraph is a self-hosted Markdown collaboration tool offering real-time editing, suggesting mode, margin comments, approvals and version history, with seamless switching between rich text and Markdown source. Its built-in MCP server lets agents such as Claude and Cursor propose changes via Suggest tokens, leaving final approval to humans.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Paraph 开源自托管 Markdown 实时协作工具&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向开发者的自托管协作工具，内置 MCP 智能体建议机制与审批版本追踪，具备明确的工程实践价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://github.com/mr-karan/paraph">Hacker News AI</source>
+<category>Markdown</category>
+<category>协作工具</category>
+<category>MCP</category>
+<category>自托管</category>
+<category>开源</category>
+</item>
 <item><title>Claude Opus 5.6 Requires Data Retention by Default</title><link>https://claude.com/changelog/claude-opus-5-6-data-retention</link><guid isPermaLink="true">https://claude.com/changelog/claude-opus-5-6-data-retention</guid>
 <pubDate>Wed, 23 Dec 2026 01:21:32 +0800</pubDate>
 <description>&lt;p&gt;Anthropic has updated Claude Opus 5.6 so that data retention is required by default, whether accessed directly or through a cloud provider; zero-data-retention accounts that are not eligible will receive errors until retention is enabled. Claude Sonnet 5.6 also now always has thinking on, requiring developers to update requests before switching.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude Opus 5.6 默认要求开启数据留存&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是影响企业合规与 API 接入方式的模型级策略变更，对使用 Claude 的开发者具有直接操作影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
@@ -30,6 +49,15 @@
 <category>数据留存</category>
 <category>API</category>
 <category>合规</category>
+</item>
+<item><title>Decision Models Hit 21% of OpenRouter Traffic as Self-Training Gains Traction</title><link>https://www.gradiated.com/library/train-your-own-decision-model/</link><guid isPermaLink="true">https://www.gradiated.com/library/train-your-own-decision-model/</guid>
+<pubDate>Wed, 23 Dec 2026 00:53:20 +0800</pubDate>
+<description>&lt;p&gt;Decision models are emerging as a specialized alternative to general-purpose LLMs for fixed workflows, returning structured outcomes with per-class probabilities. Requests to such models already account for 21% of all OpenRouter traffic just 13 weeks after Jev launched, and the author argues teams can train compact, self-hosted versions on their own data using Gradiated&amp;#x27;s recipe and Trainer API.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;决策模型占 OpenRouter 请求 21% 自训练成新选项&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 OpenRouter 实测流量占比为据，提出决策模型作为专用分类器的新范式，并给出可自训练、自托管的落地路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.gradiated.com/library/train-your-own-decision-model/">Hacker News AI</source>
+<category>决策模型</category>
+<category>OpenRouter</category>
+<category>模型训练</category>
+<category>分类器</category>
 </item>
 <item><title>AWS Ships Skill to Migrate Evaluators to AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</guid>
 <pubDate>Wed, 23 Dec 2026 00:48:34 +0800</pubDate>
@@ -201,18 +229,18 @@
 <category>提示注入</category>
 <category>AI 安全</category>
 </item>
-<item><title>Barclays Survey Finds 73% of Investors Expect AI Capex to Peak Within Two Years</title><link>https://www.ithome.com/1/045/950.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/950.htm</guid>
+<item><title>巴克莱调查显示 73% 投资者预计 AI 资本支出两年内见顶</title><link>https://www.ithome.com/1/045/950.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/950.htm</guid>
 <pubDate>Tue, 22 Dec 2026 21:56:43 +0800</pubDate>
-<description>&lt;p&gt;A Barclays survey of 288 investors found that 73% expect AI capital expenditure to peak within the next two years, while about a quarter see the peak in 2029 or later. More than half expect 2027 spending to fall short of forecasts and 70% expect 2028 spending below consensus, though 57% still believe AI infrastructure returns will exceed investment costs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;巴克莱调查显示 73% 投资者预计 AI 资本支出两年内见顶&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该调查直接反映市场对 AI 算力投资周期拐点的预期，是判断产业资本开支节奏的重要情绪指标。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;巴克莱对 288 名投资者的调查显示，73% 预计 AI 资本支出将在未来两年内见顶，约四分之一认为峰值要到 2029 年或更晚。超半数受访者认为 2027 年实际支出将低于预测，70% 认为 2028 年支出低于市场共识；但见顶不等于崩塌，57% 仍预计 AI 基础设施回报将超过投资成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该调查直接反映市场对 AI 算力投资周期拐点的预期，是判断产业资本开支节奏的重要情绪指标。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/950.htm">IT之家 · 智能时代</source>
 <category>AI 资本支出</category>
 <category>巴克莱</category>
 <category>算力基础设施</category>
 <category>市场预期</category>
 </item>
-<item><title>JPMorgan Cuts CoWoS Demand Forecast as Nvidia Rubin Ramp Slows</title><link>https://www.ithome.com/1/045/946.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/946.htm</guid>
+<item><title>摩根大通下调 CoWoS 需求预期 英伟达 Rubin 放量放缓</title><link>https://www.ithome.com/1/045/946.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/946.htm</guid>
 <pubDate>Tue, 22 Dec 2026 21:42:16 +0800</pubDate>
-<description>&lt;p&gt;JPMorgan cut its global CoWoS advanced packaging demand forecast for the first time since Q1 2025, lowering 2026-2028 estimates by 4%, 5% and 6%, citing slower-than-expected ramps for Nvidia&amp;#x27;s Rubin series and Amazon&amp;#x27;s Trainium 3. It still expects 2026 CoWoS demand of 1.204 million wafers, up 85% year over year, but growth slows to 37% in 2028 as OSAT capacity expansions close the supply gap.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;摩根大通下调 CoWoS 需求预期 英伟达 Rubin 放量放缓&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 算力供应链的关键前瞻信号：先进封装需求预期首次下修，直接反映头部 AI 芯片放量节奏变化。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;摩根大通自 2025 年一季度以来首次下调全球 CoWoS 先进封装需求预测，2026 至 2028 年分别下调 4%、5% 和 6%，主因是英伟达 Rubin 系列与亚马逊 Trainium 3 放量不及预期。该行仍预计 2026 年 CoWoS 需求达 120.4 万片、同比增长 85%，但 2028 年增速将放缓至 37%，且随着封测厂商扩产，供需缺口有望在 2028 年基本消除。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 算力供应链的关键前瞻信号：先进封装需求预期首次下修，直接反映头部 AI 芯片放量节奏变化。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/946.htm">IT之家 · 智能时代</source>
 <category>CoWoS</category>
 <category>先进封装</category>
@@ -220,9 +248,9 @@
 <category>台积电</category>
 <category>算力供应链</category>
 </item>
-<item><title>Indian Nonprofit Asks CCI to Block Meta&#x27;s Muse on WhatsApp</title><link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</guid>
+<item><title>印度非营利组织请求监管机构叫停 WhatsApp 上的 Muse</title><link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</guid>
 <pubDate>Tue, 22 Dec 2026 21:33:18 +0800</pubDate>
-<description>&lt;p&gt;Indian nonprofit Together We Fight Society has filed a 505-page complaint with the Competition Commission of India asking it to block Meta&amp;#x27;s AI assistant Muse on WhatsApp unless Meta restores access for rival third-party AI assistants and agents. The move follows Meta cutting off third-party AI agents from WhatsApp&amp;#x27;s Business API days before launching Muse in India, its largest market with over 500 million users.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;印度非营利组织请求监管机构叫停 WhatsApp 上的 Muse&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 助手平台反垄断争议的关键节点，直接关系到第三方 AI 智能体在超级应用生态中的准入与竞争格局。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;印度非营利组织 Together We Fight Society 向印度竞争委员会（CCI）提交 505 页投诉，要求叫停 Meta 在 WhatsApp 上推出 AI 助手 Muse，除非 Meta 恢复第三方 AI 助手与智能体对 WhatsApp 的访问。此举发生在 Meta 切断第三方 AI 智能体使用 WhatsApp Business API 后仅数日，正值 Muse 在拥有超 5 亿用户的印度市场落地。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 助手平台反垄断争议的关键节点，直接关系到第三方 AI 智能体在超级应用生态中的准入与竞争格局。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">TechCrunch AI</source>
 <category>AI 助手</category>
 <category>反垄断</category>
@@ -247,33 +275,6 @@
 <category>机器人仿真</category>
 <category>编程智能体</category>
 <category>开源</category>
-</item>
-<item><title>AudioMCQ 开源 57 万条音频多选题数据集</title><link>https://github.com/inclusionAI/AudioMCQ</link><guid isPermaLink="true">https://github.com/inclusionAI/AudioMCQ</guid>
-<pubDate>Tue, 22 Dec 2026 20:54:17 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI 开源 AudioMCQ 音频多选题数据集，含 57.1 万条样本，用于衡量音频输入对大音频语言模型正确率的贡献。项目论文已被 ICLR 2026 接收，并衍生出 5 万条带原生 CoT 推理的 StrongAC 子集，同时成为 DCASE 2026 任务 5 官方训练集。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向大音频语言模型的开源评测与训练数据集，具备明确规模、论文背书与竞赛落地，对多模态音频方向有实质参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://github.com/inclusionAI/AudioMCQ">蚂蚁 inclusionAI 官方仓库</source>
-<category>开源数据集</category>
-<category>多模态</category>
-<category>音频大模型</category>
-<category>ICLR 2026</category>
-</item>
-<item><title>OpenAI 发布 GPT-Ada，Anthropic 推出 Claude 5.6</title><link>https://www.ithome.com/1/045/939.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/939.htm</guid>
-<pubDate>Tue, 22 Dec 2026 20:43:44 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 通过 Voyager 计划发布首个模型 GPT-Ada，宣称在芯片设计、机器人、内核优化与软件工程等七个方向取得早期突破；Anthropic 随后推出 Claude Sonnet 5.6 与 Opus 5.6。两家公司在一夜之间密集更新前沿模型，但原文对具体参数、基准与可复现结果披露有限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两家头部实验室同日发布新一代前沿模型，属于大模型竞争的重要节点，但原文以转述和宣传性描述为主，缺少可验证参数与实测数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/939.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>模型发布</category>
-</item>
-<item><title>京东注资约 20 亿元 追觅回应将聚焦主业恢复生产</title><link>https://www.ithome.com/1/045/926.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/926.htm</guid>
-<pubDate>Tue, 22 Dec 2026 20:13:28 +0800</pubDate>
-<description>&lt;p&gt;京东宣布向追觅科技注资，据蓝鲸新闻爆料金额约 20 亿元，用于缓解阶段性资金压力、恢复经营连续性。追觅 CEO 俞浩回应称将深刻反思经营决策，聚焦主业、完善治理，优先恢复生产并稳住团队。京东称追觅困境牵涉上万名员工就业与数千家供应商应收账款，此次注资系完成尽调后作出。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;京东对追觅的实质性注资与经营纾困，牵涉上万员工与数千家供应商，属于产业与供应链层面的重要企业动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/926.htm">IT之家 · IT业界</source>
-<category>产业融资</category>
-<category>京东</category>
-<category>追觅</category>
-<category>供应链</category>
 </item>
 </channel>
 </rss>
