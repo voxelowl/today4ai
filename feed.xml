@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 00:48:34 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 23 Dec 2026 01:21:32 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Claude Opus 5.6 Requires Data Retention by Default</title><link>https://claude.com/changelog/claude-opus-5-6-data-retention</link><guid isPermaLink="true">https://claude.com/changelog/claude-opus-5-6-data-retention</guid>
+<pubDate>Wed, 23 Dec 2026 01:21:32 +0800</pubDate>
+<description>&lt;p&gt;Anthropic has updated Claude Opus 5.6 so that data retention is required by default, whether accessed directly or through a cloud provider; zero-data-retention accounts that are not eligible will receive errors until retention is enabled. Claude Sonnet 5.6 also now always has thinking on, requiring developers to update requests before switching.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude Opus 5.6 默认要求开启数据留存&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是影响企业合规与 API 接入方式的模型级策略变更，对使用 Claude 的开发者具有直接操作影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://claude.com/changelog/claude-opus-5-6-data-retention">Hacker News AI</source>
+<category>Claude</category>
+<category>数据留存</category>
+<category>API</category>
+<category>合规</category>
+</item>
 <item><title>AWS Ships Skill to Migrate Evaluators to AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</guid>
 <pubDate>Wed, 23 Dec 2026 00:48:34 +0800</pubDate>
 <description>&lt;p&gt;AWS has published a migrating-evaluators-to-agentcore skill in the agent-toolkit-for-aws repository, helping teams port custom evaluation scripts into Amazon Bedrock AgentCore Evaluations as LLM-as-a-Judge or code-based evaluators. The skill can be copied into Kiro or Claude Code skill directories and covers evaluator-type selection plus SDK/CLI wiring.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 发布评估器迁移技能，接入 AgentCore&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Agent 评估落地的可复用技能包，给出了具体迁移路径与安装方式，对使用 AgentCore 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
@@ -220,9 +229,9 @@
 <category>编程智能体</category>
 <category>开源</category>
 </item>
-<item><title>AudioMCQ Releases 571k Audio Multiple-Choice Dataset for LALMs</title><link>https://github.com/inclusionAI/AudioMCQ</link><guid isPermaLink="true">https://github.com/inclusionAI/AudioMCQ</guid>
+<item><title>AudioMCQ 开源 57 万条音频多选题数据集</title><link>https://github.com/inclusionAI/AudioMCQ</link><guid isPermaLink="true">https://github.com/inclusionAI/AudioMCQ</guid>
 <pubDate>Tue, 22 Dec 2026 20:54:17 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI has open-sourced AudioMCQ, a 571k-sample audio multiple-choice dataset designed to measure how much audio input contributes to large audio language model correctness. The accompanying paper was accepted at ICLR 2026, and the project now offers a 50k-sample StrongAC subset with native chain-of-thought reasoning, serving as the official training set for DCASE 2026 Task 5.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AudioMCQ 开源 57 万条音频多选题数据集&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向大音频语言模型的开源评测与训练数据集，具备明确规模、论文背书与竞赛落地，对多模态音频方向有实质参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;inclusionAI 开源 AudioMCQ 音频多选题数据集，含 57.1 万条样本，用于衡量音频输入对大音频语言模型正确率的贡献。项目论文已被 ICLR 2026 接收，并衍生出 5 万条带原生 CoT 推理的 StrongAC 子集，同时成为 DCASE 2026 任务 5 官方训练集。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向大音频语言模型的开源评测与训练数据集，具备明确规模、论文背书与竞赛落地，对多模态音频方向有实质参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/inclusionAI/AudioMCQ">蚂蚁 inclusionAI 官方仓库</source>
 <category>开源数据集</category>
 <category>多模态</category>
@@ -264,15 +273,6 @@
 <category>算力供应链</category>
 <category>AI 芯片</category>
 <category>IBIDEN</category>
-</item>
-<item><title>200 个智能体手工构建 1 亿参数语言模型</title><link>https://www.vals.ai/research/hand-built-language-model</link><guid isPermaLink="true">https://www.vals.ai/research/hand-built-language-model</guid>
-<pubDate>Tue, 22 Dec 2026 19:50:33 +0800</pubDate>
-<description>&lt;p&gt;一项实验让 200 个智能体在不使用梯度下降、不拟合样本、不依赖文本统计的情况下，手工设定 Transformer 权重，构建出最高 1 亿参数的语言模型。该工作旨在检验优化器之外的语言模型构造边界，作者明确表示其效果无法与常规训练竞争，但为理解权重可解释性与手工编程模型提供了新样本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 200 个智能体手工构建 1 亿参数 Transformer 的非常规实验，直接触及语言模型权重构造与优化器边界，具备明确技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.vals.ai/research/hand-built-language-model">Hacker News AI</source>
-<category>大模型</category>
-<category>智能体</category>
-<category>Transformer</category>
-<category>模型可解释性</category>
 </item>
 </channel>
 </rss>
