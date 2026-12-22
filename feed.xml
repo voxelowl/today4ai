@@ -1,20 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 07:17:18 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 07:47:39 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型</title><link>https://www.ithome.com/1/045/429.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/429.htm</guid>
+<item><title>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6</title><link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+<pubDate>Tue, 22 Dec 2026 07:47:39 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 同日发布 Claude Opus 5.6 与 Claude Sonnet 5.6，定价与前代持平但能力被描述为重大升级，并为订阅用户提供 2 倍用量额度与假期免费重置。此次发布同时被一项新政策盖过风头：Anthropic 宣布自下一代 Opus 起限制模型用于 LLM 预训练研究，理由是模型日益擅长发现“算力倍增器”类算法。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室发布新一代旗舰模型并同步收紧预训练研究用途，属于大模型时间线上的实质节点。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/21/claude-5-6/">Simon Willison 博客</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>Claude</category>
+<category>模型发布</category>
+<category>AI 安全</category>
+</item>
+<item><title>OpenAI 提议用困惑度给 AI 研发限速</title><link>https://www.ithome.com/1/045/437.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/437.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:45:45 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 首席科学家 Jakub Pachocki 提议以预训练困惑度作为前沿 AI 研发的共同限速标尺，并罕见公开多年内部数据；但 METR 的初步分析显示，推理能力差距显著的 GPT-4o 与 o1 基础模型困惑度完全一致，暴露该指标作为安全监管工具的盲点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 与 Anthropic 罕见公开内部预训练数据，围绕困惑度能否作为 AI 研发限速标尺展开实质讨论，对理解前沿模型进展与安全治理具有高信息增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/437.htm">IT之家 · 智能时代</source>
+<category>AI 安全</category>
+<category>预训练</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+<category>模型评估</category>
+</item>
+<item><title>Meta 推出 Muse Network 让智能体代约饭</title><link>https://www.ithome.com/1/045/435.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/435.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:36:10 +0800</pubDate>
+<description>&lt;p&gt;Meta 正式上线 Muse Network，允许用户个人 AI 智能体与好友的 Muse 直接协商日程，自动敲定聚餐时间，并支持按联系人粒度控制信息共享与实时查看对话。同步推出的共享空间功能让用户与朋友协作编辑旅行计划等文档，未来还将接入 WhatsApp。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是智能体间直接通信与协商的消费级落地案例，涉及隐私边界控制与跨应用扩展，对关注 Agent 生态的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/435.htm">IT之家 · 智能时代</source>
+<category>智能体</category>
+<category>Meta</category>
+<category>Agent 协作</category>
+</item>
+<item><title>谷歌 Antigravity 登陆手机端 支持远程指挥编程智能体</title><link>https://www.ithome.com/1/045/434.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/434.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:35:20 +0800</pubDate>
+<description>&lt;p&gt;谷歌将 AI 编程智能体工具 Antigravity 以原生应用形式推向 Android 与 iOS，用户可在手机上管理本地或云端任务、查看实时进度并审批终端命令。远程智能体模式在谷歌托管隔离环境中持续构建，远程控制模式则通过加密连接配对桌面端或命令行工具，由工作站承担重负载。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌将编程智能体延伸到移动端，补齐远程任务管理与审批闭环，对重度使用 AI 编程工具的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/434.htm">IT之家 · 智能时代</source>
+<category>AI 编程</category>
+<category>智能体</category>
+<category>谷歌</category>
+<category>移动开发</category>
+</item>
+<item><title>Nvidia CEO Jensen Huang Apologizes to Staff and Vows Full Commitment</title><link>https://www.ithome.com/1/045/433.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/433.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:32:10 +0800</pubDate>
+<description>&lt;p&gt;Nvidia CEO Jensen Huang apologized to employees in a memo for recent company turmoil, acknowledging personal shortcomings and pledging to rebuild trust. He cited this year&amp;#x27;s new PC, general-purpose processor and AI model launches, and said the company has tightened technology protection and compliance oversight.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;黄仁勋致全员信致歉 重申全力投入英伟达&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达核心管理层动荡与治理调整属于重大企业动向，对关注 AI 算力供应链的读者具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/433.htm">IT之家 · IT业界</source>
+<category>英伟达</category>
+<category>公司治理</category>
+<category>AI 算力</category>
+</item>
+<item><title>Google Cloud Deletes Blog Admitting AI Search Cuts Link Clicks</title><link>https://www.ithome.com/1/045/431.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/431.htm</guid>
+<pubDate>Tue, 22 Dec 2026 07:25:55 +0800</pubDate>
+<description>&lt;p&gt;A Google Cloud blog post acknowledging that AI search has sharply reduced clicks to original sources was deleted and apologized for after conflicting with the search division&amp;#x27;s official guidance. The episode exposes internal disagreement over AI Overviews&amp;#x27; traffic impact and highlights pressure on Google&amp;#x27;s search advertising model.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌云博客承认 AI 搜索减少点击后删文致歉&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌云博客意外承认 AI 搜索导致点击原文大幅减少，随后删文致歉，暴露了谷歌内部对 AI 摘要流量影响的分歧，是观察 AI 搜索商业模式变化的重要行业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/045/431.htm">IT之家 · IT业界</source>
+<category>AI 搜索</category>
+<category>谷歌</category>
+<category>AI 摘要</category>
+<category>搜索广告</category>
+<category>行业动态</category>
+</item>
+<item><title>OpenAI Releases GPT-6.2 Cyber for Network Security Defense</title><link>https://www.ithome.com/1/045/429.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/429.htm</guid>
 <pubDate>Tue, 22 Dec 2026 07:17:18 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 推出网络安全专用模型 GPT-6.2 Cyber，首批向 Daybreak Red 计划中通过审核的安全防御团队开放，并同步放宽现有模型的部分安全限制以支持红队测试。官方基准显示其在 ExploitBench Plus 上超过 GPT-6.3 Astra、Gemini Titanium 与 Claude Mythos 5.2，但完成测试的 Token 消耗为 Astra 的两倍。OpenAI 还宣布启动 Daybreak for Cryptography 试点，向筛选后的密码学研究者开放先进模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首次推出面向网络安全的专用模型并调整护栏策略，直接影响安全从业者与模型能力边界。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI has launched GPT-6.2 Cyber, a security-focused model initially available to vetted defense teams in its Daybreak Red program, while relaxing some safety restrictions on existing models to enable red-team testing. OpenAI benchmarks show it outperforming GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus, though it consumes twice the tokens of Astra. OpenAI also announced a Daybreak for Cryptography pilot for vetted cryptography researchers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿实验室首次推出面向网络安全的专用模型并调整护栏策略，直接影响安全从业者与模型能力边界。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/429.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>网络安全</category>
 <category>OpenAI</category>
 <category>红队测试</category>
 </item>
-<item><title>Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6 新增 3D 建模</title><link>https://www.ithome.com/1/045/428.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/428.htm</guid>
+<item><title>Anthropic Releases Claude Sonnet 5.6 and Opus 5.6 with 3D Builds</title><link>https://www.ithome.com/1/045/428.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/428.htm</guid>
 <pubDate>Tue, 22 Dec 2026 07:06:08 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，距 5.5 仅约三个月，重点提升编程、法律等专业任务表现并加强安全防护，定价不变。两款模型新增名为 3D Builds 的交互式内容类型，用户可用自然语言生成、编辑并导出可 3D 打印的模型，Unity 已用 Opus 5.6 预发布版构建可实时渲染的办公室场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室在三个月内迭代两款主力模型，并首次把 3D 建模做成可导出 CAD 的独立内容类型，具备明确的新能力与产业影响。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic released Claude Sonnet 5.6 and Opus 5.6 roughly three months after 5.5, improving coding and legal work while strengthening safety protections at unchanged pricing. Both models add a new interactive artifact type called 3D Builds, letting users generate, edit and export 3D-printable models from natural language; Unity has already used a pre-release Opus 5.6 to build a real-time rendered office scene.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6 新增 3D 建模&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室在三个月内迭代两款主力模型，并首次把 3D 建模做成可导出 CAD 的独立内容类型，具备明确的新能力与产业影响。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/428.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>Anthropic</category>
@@ -196,76 +251,23 @@
 <category>智能体</category>
 <category>成本</category>
 </item>
-<item><title>Anthropic Launches Opus 5.6 and Sonnet 5.6 Models</title><link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link><guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+<item><title>Anthropic 发布 Opus 5.6 与 Sonnet 5.6 双模型</title><link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link><guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
 <pubDate>Tue, 22 Dec 2026 03:36:02 +0800</pubDate>
-<description>&lt;p&gt;Anthropic is launching Claude Opus 5.6 and Claude Sonnet 5.6, both delivering higher intelligence at unchanged pricing. Opus 5.6 notably improves vision and spatial awareness for simulations, visualizations, front-end work, 3D modeling and media generation, while Sonnet 5.6 targets dependable high-volume work and becomes the default model on claude.ai&amp;#x27;s Free plan. Both roll out in the proactive agent Claude Duet, with the system card now reporting misalignment metrics by severity threshold.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Opus 5.6 与 Sonnet 5.6 双模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Anthropic 在同价位上发布两款主力模型升级，并同步更新智能体接入与安全评估口径，是值得关注的前沿模型节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 推出 Claude Opus 5.6 与 Claude Sonnet 5.6 两款新模型，均在同价位上实现智能提升。Opus 5.6 重点强化视觉与空间感知，在仿真、可视化、前端开发、3D 建模与图像视频生成上明显优于 Opus 5.5；Sonnet 5.6 更擅长高并发任务，并成为 claude.ai 免费版默认模型。两款模型同步接入主动式智能体 Claude Duet，系统卡改为按严重行为阈值统计 11 项失准指标。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Anthropic 在同价位上发布两款主力模型升级，并同步更新智能体接入与安全评估口径，是值得关注的前沿模型节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Hacker News AI</source>
 <category>大模型</category>
 <category>Anthropic</category>
 <category>Claude</category>
 <category>智能体</category>
 </item>
-<item><title>Anthropic Releases Sonnet and Opus 5.6 with 3D Modeling Skills</title><link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</guid>
+<item><title>Anthropic 发布 Sonnet 与 Opus 5.6 新增 3D 建模能力</title><link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</guid>
 <pubDate>Tue, 22 Dec 2026 03:30:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic updated Sonnet and Opus to version 5.6, emphasizing business skills such as coding and legal work with significantly higher benchmark scores than predecessors and added safeguards for cybersecurity, biology, cryptography research, and LLM pre-training tasks. The release also introduces a 3D Build artifact that lets Claude generate, edit, share, or export 3D models to standalone CAD programs, with pricing unchanged.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Sonnet 与 Opus 5.6 新增 3D 建模能力&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流前沿模型代际更新，新增 3D 建模产物并强化业务技能与安全防护，对关注大模型能力边界的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 将 Sonnet 与 Opus 更新至 5.6 版本，重点强化编程与法律等业务技能，相关基准成绩显著高于前代，并针对网络安全、生物、密码学研究和 LLM 预训练任务加设防护。新版本还引入名为 3D Build 的产物，可生成、编辑、分享或导出至独立 CAD 程序的 3D 模型，价格保持不变。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流前沿模型代际更新，新增 3D 建模产物并强化业务技能与安全防护，对关注大模型能力边界的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch AI</source>
 <category>大模型</category>
 <category>Anthropic</category>
 <category>3D 建模</category>
 <category>模型更新</category>
-</item>
-<item><title>OpenAI and Anthropic Reportedly Float Nine-Figure Exclusive Model Deals</title><link>https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/</link><guid isPermaLink="true">https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/</guid>
-<pubDate>Tue, 22 Dec 2026 03:28:37 +0800</pubDate>
-<description>&lt;p&gt;OpenAI and Anthropic are reportedly floating nine-figure deals granting exclusive access to unreleased AI models, signaling a new commercial model where frontier labs monetize early access. The report is secondhand and lacks deal terms or counterparties, so details remain unconfirmed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 与 Anthropic 传九位数独家模型授权交易&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿实验室商业模式与未发布模型授权，具有行业增量，但消息为转述且缺少交易细节。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">The Decoder</source>
-<category>产业融资</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>商业模式</category>
-</item>
-<item><title>Anthropic&#x27;s 250 AI Biology Conjectures Spark Debate Among Biologists</title><link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link><guid isPermaLink="true">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</guid>
-<pubDate>Tue, 22 Dec 2026 03:26:41 +0800</pubDate>
-<description>&lt;p&gt;Anthropic used Claude to generate over 250 unproven biological conjectures from genomic data, drawing both dismissal as AI slop and serious interest from researchers. The debate highlights growing tension between frontier labs and biologists over who drives scientific discovery and how AI-generated hypotheses get validated.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 250 条 AI 科学猜想引发生物学界激辩&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;报道聚焦前沿实验室用大模型批量生成科学假设引发的学界争议，涉及 AI for Science 的验证机制与科研分工，具备行业讨论价值。&lt;/p&gt;&lt;p&gt;MIT Technology Review · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/">MIT Technology Review</source>
-<category>AI for Science</category>
-<category>Anthropic</category>
-<category>大模型</category>
-<category>科研范式</category>
-</item>
-<item><title>Anthropic Releases System Card for Claude Opus 5.6 and Sonnet 5.6</title><link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link><guid isPermaLink="true">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</guid>
-<pubDate>Tue, 22 Dec 2026 03:20:53 +0800</pubDate>
-<description>&lt;p&gt;Anthropic published the system card for Claude Opus 5.6 and Claude Sonnet 5.6, upgrades to the 5.5 models with gains in scientific research, computer-aided design, simulated robotics and legal work; Opus 5.6 matches or exceeds Claude Fable 5.2 on many evaluations, while Sonnet 5.6 is close to Opus 5.5 in overall capability. The card also discloses that under its Responsible Scaling Policy, Opus 5.6 crosses the CB-2 threshold for novel chemical and biological weapons production, meaning that without safeguards it could substitute for scarce expertise needed to develop such weapons.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Opus 5.6 与 Sonnet 5.6 系统卡&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是前沿模型能力与安全阈值的官方一手披露，Opus 5.6 首次被判定越过 CB-2 化生风险阈值，对关注模型能力演进与安全治理的读者具有高信息增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf">Hacker News AI</source>
-<category>大模型</category>
-<category>Anthropic</category>
-<category>模型安全</category>
-<category>系统卡</category>
-</item>
-<item><title>英伟达与 SpaceXSI 加入前沿模型论坛</title><link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link><guid isPermaLink="true">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
-<pubDate>Tue, 22 Dec 2026 03:10:16 +0800</pubDate>
-<description>&lt;p&gt;前沿模型论坛（FMF）宣布英伟达与 SpaceXSI 成为新成员，与亚马逊、Anthropic、谷歌、Meta、微软和 OpenAI 共同推进前沿 AI 安全治理。FMF 表示，两家新成员在全栈模型与智能体开发部署上的经验，将帮助其更早识别风险并完善跨模型生命周期的防护最佳实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型论坛迎来算力与全栈厂商新成员，反映 AI 安全治理组织正在向基础设施层扩展。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/">Hacker News AI</source>
-<category>AI 安全</category>
-<category>行业组织</category>
-<category>英伟达</category>
-</item>
-<item><title>AWS 发布 EFAv5 网络适配器 消息速率提升 10 倍</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</guid>
-<pubDate>Tue, 22 Dec 2026 03:01:49 +0800</pubDate>
-<description>&lt;p&gt;AWS 推出第五代 Elastic Fabric Adapter（EFAv5），基于 AWS Nitro 系统构建，消息速率最高提升 10 倍、吞吐提升 4 倍，延迟显著下降。该适配器已随 EC2 P7n UltraServers（搭载 NVIDIA Vera Rubin NVL72）以及 Trn3SR、Trn4、C9gn 实例提供，面向大模型训练、大规模分布式推理与存储等负载。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;EFAv5 是云上高性能网络的关键代际升级，直接关系大模型训练与分布式推理的通信瓶颈，具备明确的量化提升与实例落地信息。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 74/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/">AWS Machine Learning Blog</source>
-<category>算力基础设施</category>
-<category>AWS</category>
-<category>高性能网络</category>
-<category>分布式训练</category>
-</item>
-<item><title>用 Bedrock 与 Redshift 编码 AI 发现的单据关联规则</title><link>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</guid>
-<pubDate>Tue, 22 Dec 2026 03:00:09 +0800</pubDate>
-<description>&lt;p&gt;文章介绍如何用 Amazon Bedrock 从跨系统单据中提取标识并发现关联规则，再在 Amazon Redshift 中编码执行，以自动组装审计证据包。其价值在于把 AI 发现的规则沉淀为可复用、可审计的数据处理逻辑，但属于厂商绑定的技术教程，增量有限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了将 AI 发现的单据关联规则落地到 Redshift 的具体工程路径，适合关注 AI 数据工程与审计自动化的读者。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/">AWS Machine Learning Blog</source>
-<category>Amazon Bedrock</category>
-<category>Amazon Redshift</category>
-<category>数据工程</category>
-<category>审计自动化</category>
 </item>
 </channel>
 </rss>
