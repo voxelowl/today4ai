@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 11:07:57 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 11:18:21 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 发布 Claude Opus 5.6 登顶智能指数 成本减半</title><link>https://todayforai.com/en/story/story-605603e0-e41</link><guid isPermaLink="true">https://todayforai.com/en/story/story-605603e0-e41</guid>
 <pubDate>Tue, 22 Dec 2026 08:09:39 +0800</pubDate>
@@ -51,6 +51,14 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 
 该政策在开发者生态引发强烈反弹。Yann LeCun、马斯克、Hugging Face CEO 及 Epic Games CEO 等公开批评其涉嫌反竞争与权力集中，EXO Labs 的 Alex Cheema 提出“去 Claude 化”倡议并获广泛转发。批评者认为，安全叙事被用于维持自身研发优势，此举将直接影响高校、创业公司与独立开发者的预训练研究路径与工具选择。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), TechCrunch AI, Anthropic News, IT之家 · 智能时代, Interconnects (Nathan Lambert), The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 发布 Opus 5.6 与 Sonnet 5.6 同等智能成本降 10 倍</title><link>https://todayforai.com/en/story/story-5b93911a-e71</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5b93911a-e71</guid>
+<pubDate>Tue, 22 Dec 2026 11:18:21 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 正式发布 Claude Opus 5.6 与 Claude Sonnet 5.6 两款新模型，在维持原有定价与 100 万 Token 上下文窗口不变的前提下，将同等智能水平的推理成本压低约 10 倍。其中 Opus 5.6 以 65 分登顶 Artificial Analysis 智能指数，成为当前公开模型中综合能力最强的版本。
+
+据官方公告，两款模型重点强化了编程、分析与设计任务的表现，并在高风险领域部署了更严格的安全防护机制。定价方面，Opus 5.6 维持每百万输入/输出 Token 4/20 美元，Sonnet 5.6 为 2/10 美元，配合 1M 上下文能力，意味着开发者可以在不增加预算的情况下处理更长的代码库与文档。Latent Space 指出，此次发布是 Anthropic 内部 Model 6/Model 7 路线中的首个公开版本，距离其限制外部大模型预训练研究引发 #DeClaude 争议仅三天。
+
+成本骤降与能力登顶的组合，直接冲击了当前大模型市场的性价比竞争格局。在 OpenAI、Google 等对手持续压低推理价格的背景下，Anthropic 选择以“同等智能、十分之一成本”作为核心卖点，既回应了开发者对高昂 API 账单的抱怨，也试图在争议之后用产品力重新锚定市场信心。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Latent Space&lt;/p&gt;</description>
+</item>
 <item><title>Meta 开源 300 亿参数本地智能体模型 Muse Glimmer 1.5</title><link>https://todayforai.com/en/story/story-00a714b1-05a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-00a714b1-05a</guid>
 <pubDate>Tue, 22 Dec 2026 10:48:23 +0800</pubDate>
 <description>&lt;p&gt;Meta 正式开源 300 亿参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 许可开放权重，主打在单张消费级 GPU 或 Mac 上完全离线运行。该模型原生支持图像与视频输入，32GB 显存即可承载百万词元上下文，并已适配 llama.cpp 与 ExecuTorch 推理栈，提供全精度及 INT4、NVFP4 量化版本。
@@ -74,14 +82,6 @@ Anthropic 联合创始人 Sam McCandlish 表示，此举旨在防止“算力倍
 多源信息交叉验证显示，两款模型已在 OpenRouter 上线，每 Token 价格与 5.5 版本持平。在 FrontierCode 2.0 中等推理强度测试中，Sonnet 得分从 15% 跃升至 47%，Opus 从 31% 提升至 56%，性能增量高度集中于编码任务。官方演示中，Opus 5.6 在三维拼图任务上 5 次全部完成，视觉空间推理能力明显增强。
 
 此次发布延续了 Anthropic 以编码能力为核心、不涨价扩容的竞争策略。在上下文长度与输出上限双双翻倍的前提下保持定价不变，直接对标 OpenAI 最新模型，有望进一步巩固其在开发者工具与智能体编程场景中的份额，同时将长上下文与多模态空间理解推向新的行业基准。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, OpenRouter (@OpenRouter)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 发布 GPT-6.2 Cyber 强化自主漏洞挖掘与修复</title><link>https://todayforai.com/en/story/story-0b728fd2-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b728fd2-724</guid>
-<pubDate>Tue, 22 Dec 2026 07:17:18 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式发布网络安全专用模型 GPT-6.2 Cyber，主打在无源码条件下完成从漏洞利用到修复验证的闭环，并能对自身生成的补丁进行红队测试。该模型仅面向通过审核的 Daybreak Red 计划成员开放，同时放宽了安全从业者使用其模型的部分护栏，并附带 GPT-6.3 Astra 的更低拒答访问权限。
-
-据 OpenAI 官方博客与 TechCrunch AI 报道，GPT-6.2 Cyber 在 ExploitBench Plus 基准上超过 GPT-6.3 Astra、Gemini Titanium 与 Claude Mythos 5.2；其早期版本已发现某主流移动操作系统的多个漏洞以及 Windows 内核漏洞。客户可通过 Amazon Bedrock 等渠道接入，OpenAI 另设密码学研究试点计划。
-
-此举将自主漏洞挖掘与修复验证推向安全运营一线，有望缩短零日漏洞响应周期，但也意味着高能力安全模型的分发与护栏策略进入更精细的审核制阶段，对防御方工具链和模型安全治理提出新要求。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, OpenAI 官方博客, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
