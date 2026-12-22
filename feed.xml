@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 23 Dec 2026 00:48:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>AWS Ships Skill to Migrate Evaluators to AgentCore</title><link>https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/</guid>
+<pubDate>Wed, 23 Dec 2026 00:48:34 +0800</pubDate>
+<description>&lt;p&gt;AWS has published a migrating-evaluators-to-agentcore skill in the agent-toolkit-for-aws repository, helping teams port custom evaluation scripts into Amazon Bedrock AgentCore Evaluations as LLM-as-a-Judge or code-based evaluators. The skill can be copied into Kiro or Claude Code skill directories and covers evaluator-type selection plus SDK/CLI wiring.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS 发布评估器迁移技能，接入 AgentCore&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Agent 评估落地的可复用技能包，给出了具体迁移路径与安装方式，对使用 AgentCore 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>Agent 评估</category>
+<category>AWS</category>
+<category>AgentCore</category>
+<category>开发者工具</category>
+</item>
+<item><title>Cognition Brings AI Coding Agent Devin to iPhone and iPad</title><link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</guid>
+<pubDate>Wed, 23 Dec 2026 00:41:50 +0800</pubDate>
+<description>&lt;p&gt;Cognition has launched Devin on the App Store, letting developers start coding sessions, receive alerts when the agent needs attention, and review or merge pull requests from an iPhone or iPad. The company says one of Devin&amp;#x27;s bots built its Android app, now in open testing on Google Play. The move marks another step in AI coding agents shifting from desktop to mobile with human oversight.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cognition 将 AI 编程智能体 Devin 带到 iPhone 与 iPad&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 编程智能体首次以完整移动端形态落地，且附带智能体自建应用的实证，具备产品与工程生态增量。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch AI</source>
+<category>AI 编程</category>
+<category>智能体</category>
+<category>Cognition</category>
+<category>Devin</category>
+<category>移动端</category>
+</item>
 <item><title>GitHub Analytics Agent Learns Between Requests via Automated Loops</title><link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link><guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
 <description>&lt;p&gt;GitHub built two automated learning loops that run between requests for Qubot, its internal data analytics agent, mining daily queries and session logs to avoid costly history searches. The post details how the loops work, how lessons are selected for reuse, and how much Qubot improved on hard questions, framing it as a first step toward a self-improving agent.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GitHub 数据分析智能体在请求间隙自动学习&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;GitHub 公开了内部数据分析智能体在请求间隙自动提炼经验的双回路设计，属于智能体自改进的工程实践，具有可借鉴的技术增量。&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML · agent · signal 68/100&lt;/p&gt;</description>
@@ -20,6 +39,15 @@
 <category>Mistral</category>
 <category>开源模型</category>
 <category>科研团队</category>
+</item>
+<item><title>Google Unveils Embedding-Free Topic Discovery for Shopping Queries</title><link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link><guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+<pubDate>Tue, 22 Dec 2026 23:57:40 +0800</pubDate>
+<description>&lt;p&gt;Google researchers introduce CA-LIOP, an embedding-free topic discovery framework that uses LLMs entirely in the discrete text domain to recursively partition topics across abstraction, synthesis, and assignment stages. It powers privacy-preserving shopper intent intelligence over billions of Google Shopping queries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌提出无嵌入主题发现框架，覆盖十亿级购物查询&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌提出不依赖向量嵌入的 LLM 主题发现框架，并已在十亿级购物查询上落地，兼具方法创新与大规模工程验证价值。&lt;/p&gt;&lt;p&gt;Google Research · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/">Google Research</source>
+<category>大模型</category>
+<category>主题发现</category>
+<category>Google Shopping</category>
+<category>查询理解</category>
 </item>
 <item><title>Google Refunds Cross-Region AI Pro Subscriptions in Sweep</title><link>https://www.ithome.com/1/045/997.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/997.htm</guid>
 <pubDate>Tue, 22 Dec 2026 23:57:13 +0800</pubDate>
@@ -127,6 +155,15 @@
 <category>Kimi</category>
 <category>开源权重</category>
 </item>
+<item><title>Berkeley Professor Uses ChatGPT Astra to Beat PhD Student to Proof</title><link>https://www.qbitai.com/2026/12/518871.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518871.html</guid>
+<pubDate>Tue, 22 Dec 2026 22:06:26 +0800</pubDate>
+<description>&lt;p&gt;A UC Berkeley math professor and postdoc used ChatGPT Astra to complete a proof on homological mirror symmetry for acyclic cluster varieties in a weekend, submitting to arXiv about 19 hours before the PhD student who had worked on it for over a year. The dispute, publicized by Caltech professor Lior Pachter, has sparked debate over AI-accelerated research competition, credit, and priority rules.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;伯克利教授用 ChatGPT Astra 抢先证明博士生课题&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该事件以具体邮件与时间线呈现 AI 参与数学证明后引发的科研优先权冲突，具有行业讨论价值。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 72/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/518871.html">量子位官网</source>
+<category>AI 科研</category>
+<category>ChatGPT Astra</category>
+<category>学术伦理</category>
+<category>数学证明</category>
+</item>
 <item><title>Google DeepMind Adds Real-Time Security Oversight to AI Agents</title><link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link><guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
 <pubDate>Tue, 22 Dec 2026 22:02:46 +0800</pubDate>
 <description>&lt;p&gt;Google DeepMind shared an early assessment of a built-in security oversight agent that protects autonomous agents from indirect prompt injection while they run commands, read external content, and access files. The hybrid approach combines AI reasoning with classic security rules and Google security ecosystem tools, arguing that static rules struggle with open-ended tasks while standalone AI monitors can themselves be fooled.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google DeepMind 为 AI 智能体引入实时安全监督&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能体安全监督是当前 Agent 落地的关键瓶颈，该文给出了混合规则与 AI 推理的具体防护思路，具备实质技术增量。&lt;/p&gt;&lt;p&gt;Google DeepMind · agent · signal 74/100&lt;/p&gt;</description>
@@ -192,36 +229,36 @@
 <category>音频大模型</category>
 <category>ICLR 2026</category>
 </item>
-<item><title>OpenAI Unveils GPT-Ada as Anthropic Releases Claude 5.6</title><link>https://www.ithome.com/1/045/939.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/939.htm</guid>
+<item><title>OpenAI 发布 GPT-Ada，Anthropic 推出 Claude 5.6</title><link>https://www.ithome.com/1/045/939.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/939.htm</guid>
 <pubDate>Tue, 22 Dec 2026 20:43:44 +0800</pubDate>
-<description>&lt;p&gt;OpenAI launched GPT-Ada as the first model under its Voyager program, claiming early breakthroughs across seven areas including chip design, robotics, kernel optimization and software engineering. Anthropic followed with Claude Sonnet 5.6 and Opus 5.6, intensifying the frontier model race while leaving detailed parameters and reproducible benchmarks undisclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 发布 GPT-Ada，Anthropic 推出 Claude 5.6&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两家头部实验室同日发布新一代前沿模型，属于大模型竞争的重要节点，但原文以转述和宣传性描述为主，缺少可验证参数与实测数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 通过 Voyager 计划发布首个模型 GPT-Ada，宣称在芯片设计、机器人、内核优化与软件工程等七个方向取得早期突破；Anthropic 随后推出 Claude Sonnet 5.6 与 Opus 5.6。两家公司在一夜之间密集更新前沿模型，但原文对具体参数、基准与可复现结果披露有限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;两家头部实验室同日发布新一代前沿模型，属于大模型竞争的重要节点，但原文以转述和宣传性描述为主，缺少可验证参数与实测数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/939.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>OpenAI</category>
 <category>Anthropic</category>
 <category>模型发布</category>
 </item>
-<item><title>JD.com Invests About $280M in Dreame as CEO Vows Recovery</title><link>https://www.ithome.com/1/045/926.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/926.htm</guid>
+<item><title>京东注资约 20 亿元 追觅回应将聚焦主业恢复生产</title><link>https://www.ithome.com/1/045/926.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/926.htm</guid>
 <pubDate>Tue, 22 Dec 2026 20:13:28 +0800</pubDate>
-<description>&lt;p&gt;JD.com announced an investment in Dreame Technology to ease its short-term funding pressure and restore operational continuity, with Lanjinger reporting the amount at roughly RMB 2 billion. Dreame CEO Yu Hao said the company will reflect on past management decisions, refocus on its core business, and prioritize resuming production and stabilizing its team. JD.com said the investment followed due diligence and cited the risk to over 10,000 employees and thousands of suppliers.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;京东注资约 20 亿元 追觅回应将聚焦主业恢复生产&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;京东对追觅的实质性注资与经营纾困，牵涉上万员工与数千家供应商，属于产业与供应链层面的重要企业动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;京东宣布向追觅科技注资，据蓝鲸新闻爆料金额约 20 亿元，用于缓解阶段性资金压力、恢复经营连续性。追觅 CEO 俞浩回应称将深刻反思经营决策，聚焦主业、完善治理，优先恢复生产并稳住团队。京东称追觅困境牵涉上万名员工就业与数千家供应商应收账款，此次注资系完成尽调后作出。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;京东对追觅的实质性注资与经营纾困，牵涉上万员工与数千家供应商，属于产业与供应链层面的重要企业动向。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/926.htm">IT之家 · IT业界</source>
 <category>产业融资</category>
 <category>京东</category>
 <category>追觅</category>
 <category>供应链</category>
 </item>
-<item><title>Anthropic&#x27;s Pledge to Slow Frontier AI Research Draws Scrutiny</title><link>https://www.ithome.com/1/045/925.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/925.htm</guid>
+<item><title>Anthropic 放缓研发承诺遭质疑 六周暂停被指走过场</title><link>https://www.ithome.com/1/045/925.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/925.htm</guid>
 <pubDate>Tue, 22 Dec 2026 20:10:45 +0800</pubDate>
-<description>&lt;p&gt;Axios, citing 12 people familiar with the matter, reports that Anthropic&amp;#x27;s high-profile pledge to slow frontier AI development has not actually reduced its research pace, with one source calling a six-week training pause &amp;#x27;meaningless.&amp;#x27; METR estimated in November that Anthropic&amp;#x27;s internal AI progress may have doubled, driven by internal AI use and R&amp;amp;D automation. The dispute highlights the tension between safety commitments and competitive pressure at leading labs, and raises concerns about the threshold of recursive self-improvement.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 放缓研发承诺遭质疑 六周暂停被指走过场&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室安全承诺与实际研发节奏的落差，是判断前沿 AI 治理可信度的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;据 Axios 援引 12 名知情人士报道，Anthropic 此前高调承诺放缓前沿 AI 研发，但实际训练节奏并未真正放慢，六周训练暂停被内部人士称为“毫无意义”。AI 评估机构 METR 估计，Anthropic 内部 AI 技术进步速度可能已翻倍，主要得益于内部 AI 使用与研发自动化。这一争议凸显头部实验室在安全承诺与竞争压力之间的张力，也引发对“递归自我改进”临界点的担忧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室安全承诺与实际研发节奏的落差，是判断前沿 AI 治理可信度的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/925.htm">IT之家 · 智能时代</source>
 <category>Anthropic</category>
 <category>AI 安全</category>
 <category>前沿模型</category>
 <category>行业动态</category>
 </item>
-<item><title>IBIDEN Says Packaging Substrate Capacity Sold Out Through 2035</title><link>https://www.ithome.com/1/045/921.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/921.htm</guid>
+<item><title>IBIDEN 封装基板产能已售罄至 2035 年</title><link>https://www.ithome.com/1/045/921.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/921.htm</guid>
 <pubDate>Tue, 22 Dec 2026 19:55:32 +0800</pubDate>
-<description>&lt;p&gt;IBIDEN CEO Koji Kawashima said the Japanese packaging substrate maker has essentially sold out capacity through 2035, with customers prepaying to lock supply. The company plans a 2 trillion yen expansion releasing capacity from fiscal 2030, but lines are already at full load and industry-wide supply still cannot meet AI chip demand.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;IBIDEN 封装基板产能已售罄至 2035 年&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;封装基板是 AI 芯片供应链的关键瓶颈，头部厂商产能售罄至 2035 年并获预付款锁定，是判断算力供给约束的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;日本封装基板厂商 IBIDEN 首席执行官川岛浩二称，公司直至 2035 年的产能已基本被客户预付款锁定，2035 年剩余少量产能或于 2026 年内售罄。公司计划投入 2 万亿日元扩产，新增产能自 2030 财年起释放，但产线已满负荷运行，行业整体供给仍无法满足 AI 芯片需求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;封装基板是 AI 芯片供应链的关键瓶颈，头部厂商产能售罄至 2035 年并获预付款锁定，是判断算力供给约束的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/045/921.htm">IT之家 · IT业界</source>
 <category>封装基板</category>
 <category>算力供应链</category>
@@ -236,41 +273,6 @@
 <category>智能体</category>
 <category>Transformer</category>
 <category>模型可解释性</category>
-</item>
-<item><title>Anthropic 发布 Opus 5.6 提示词指南</title><link>https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/</link><guid isPermaLink="true">https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/</guid>
-<pubDate>Tue, 22 Dec 2026 19:47:55 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 随 Claude Opus 5.6 发布配套提示词指南，核心建议是一次性交付更大任务，并让模型自行设定可验证的完成标准。由于 Opus 5.6 比前代更频繁地自检，指南建议在 CLAUDE.md 中限制重复测试与基准对比，以减少小任务上的时间浪费。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方提示词实践直接针对新模型的过度自检行为，对使用 Claude Code 的开发者有可立即落地的参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">The Decoder</source>
-<category>提示词工程</category>
-<category>Claude Code</category>
-<category>Anthropic</category>
-</item>
-<item><title>谷歌 Gemini 灰度测试闲时提额机制</title><link>https://www.ithome.com/1/045/916.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/916.htm</guid>
-<pubDate>Tue, 22 Dec 2026 19:45:39 +0800</pubDate>
-<description>&lt;p&gt;谷歌 Gemini 客户端正灰度测试闲时提额机制，在太平洋时间中午 12 点至晚 10 点（北京时间凌晨 4 点至下午 2 点）向用户提供更高使用限额。谷歌尚未公布提额幅度、适用套餐与正式开放时间，官方帮助页仅说明限额会随容量与活动量动态调整。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映大模型厂商以分时定价与配额调度缓解算力压力的运营趋势，但处于灰度阶段且缺少具体参数。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/916.htm">IT之家 · 智能时代</source>
-<category>谷歌</category>
-<category>Gemini</category>
-<category>算力调度</category>
-<category>配额</category>
-</item>
-<item><title>自变量发布椰仔机器人 原生搭载 WALL-B 模型</title><link>https://www.qbitai.com/2026/12/518834.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/518834.html</guid>
-<pubDate>Tue, 22 Dec 2026 19:40:54 +0800</pubDate>
-<description>&lt;p&gt;自变量机器人推出首款原生搭载世界统一模型 WALL-B 的服务机器人椰仔（XCOCOBOT），采用轮式底盘、自研夹爪与可选三指灵巧手，放弃双足与五指结构。该产品体现以通用模型反向定义硬件本体的思路，WALL-B 此前已在家庭机器人量子2号与物流分拣双臂机器人上验证跨本体泛化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能头部玩家以通用模型反向定义机器人本体，是模型决定硬件这一路线的重要落地样本。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/518834.html">量子位官网</source>
-<category>具身智能</category>
-<category>服务机器人</category>
-<category>世界模型</category>
-<category>自变量机器人</category>
-</item>
-<item><title>豆包工作接入 Kimi K3.2 Flash 模型</title><link>https://www.ithome.com/1/045/910.htm</link><guid isPermaLink="true">https://www.ithome.com/1/045/910.htm</guid>
-<pubDate>Tue, 22 Dec 2026 19:15:20 +0800</pubDate>
-<description>&lt;p&gt;豆包工作宣布接入月之暗面首个 Flash 模型 Kimi K3.2 Flash，面向高频任务场景，在性能、速度与成本之间提供均衡选择。该模型支持 100 万 tokens 上下文与原生图片、视频输入，并已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产大模型首次推出 Flash 轻量系列并完成多款国产芯片适配，同时被主流办公产品接入，反映国内模型生态与算力适配的实质进展。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/045/910.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>月之暗面</category>
-<category>豆包工作</category>
-<category>国产芯片</category>
 </item>
 </channel>
 </rss>
