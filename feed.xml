@@ -1,8 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 02:51:10 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 04:23:10 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic 内部 AI 智能体承担大部分工作</title><link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link><guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
+<pubDate>Thu, 24 Dec 2026 04:23:10 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 可扩展监督负责人 Samuel Marks 披露，公司内部已由大规模 AI 智能体集群承担大部分工作，员工不再直接读写代码，而是与负责写代码的智能体对话。这一内部实践展示了 AI 原生企业的运作方式，也暴露出智能体协作混乱、对齐评估难以跟上技术变化等治理挑战。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自前沿实验室内部的一手观察，具体呈现多智能体承担核心研发工作的真实状态及其治理难题，对关注智能体系统与 AI 原生组织演进的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 68/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/">The Decoder</source>
+<category>智能体</category>
+<category>Anthropic</category>
+<category>AI 原生组织</category>
+<category>对齐安全</category>
+</item>
+<item><title>Firecracker 与 gVisor 智能体沙箱隔离对比</title><link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link><guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+<pubDate>Thu, 24 Dec 2026 03:56:25 +0800</pubDate>
+<description>&lt;p&gt;文章对比了 AI 智能体沙箱的两种隔离路线：Firecracker 为每个沙箱提供独立 Linux 内核的硬件虚拟化微虚拟机，适合需要安装依赖、运行 Docker Compose 的通用智能体；gVisor 以 Go 编写的用户态内核拦截系统调用，更适合工具链固定且需在无 KVM 云主机或 GPU 环境运行的场景。E2B 采用每沙箱一个 Firecracker 微虚拟机，并支持任务中途暂停后保留内存恢复。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕智能体沙箱隔离这一工程核心问题给出可操作的选型对比，对构建安全代码执行环境的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Hacker News AI</source>
+<category>智能体</category>
+<category>沙箱隔离</category>
+<category>Firecracker</category>
+<category>gVisor</category>
+<category>E2B</category>
+</item>
+<item><title>Claude Opus 5.6 Debuts at No. 2 on Agent Arena Coding Index</title><link>https://x.com/arena/status/2135822497161626084</link><guid isPermaLink="true">https://x.com/arena/status/2135822497161626084</guid>
+<pubDate>Thu, 24 Dec 2026 03:38:59 +0800</pubDate>
+<description>&lt;p&gt;Claude Opus 5.6 (High) enters the Agent Arena Coding Index at No. 2 with 1441 points at a $5.22 median cost per task. That is 20 points above Opus 5.5 (Max) at 65% lower cost, reshaping the Pareto frontier.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude Opus 5.6 登顶 Agent Arena 编码榜第二&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新模型在真实编码智能体评测中同时实现分数提升与成本大幅下降，是值得关注的模型迭代信号。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/arena/status/2135822497161626084">Arena.ai (@arena)</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>智能体</category>
+<category>编码评测</category>
+</item>
 <item><title>Anthropic Runs a 10x Agent Shadow Company Inside the Lab</title><link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
 <pubDate>Thu, 24 Dec 2026 02:51:10 +0800</pubDate>
 <description>&lt;p&gt;Anthropic employees and two independent reports reveal that the frontier lab now runs on tens of thousands of AI agents, forming a shadow company roughly 10x the size of its human workforce and operating substantially faster. METR gained unprecedented access to internal systems and burned through roughly $100 million in API-equivalent tokens to audit agent control and model alignment, finding no high-level misbehavior.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 内部智能体规模达人类十倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以内部审计数据揭示前沿实验室中智能体规模化接管工作的真实形态，对理解智能体治理与对齐具有高参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · agent · signal 78/100&lt;/p&gt;</description>
@@ -201,6 +229,15 @@
 <category>行业预测</category>
 <category>摩根士丹利</category>
 </item>
+<item><title>Kimi K3.2 Flash Tops Open-Weight Code Arena Leaderboard</title><link>https://x.com/arena/status/2135758675507810588</link><guid isPermaLink="true">https://x.com/arena/status/2135758675507810588</guid>
+<pubDate>Wed, 23 Dec 2026 23:25:23 +0800</pubDate>
+<description>&lt;p&gt;Moonshot&amp;#x27;s Kimi K3.2 Flash (Max) debuted on the Code Arena: WebDev leaderboard at 1776 points, its highest score to date, ranking #1 among open-weight models and #5 overall. It leads the second open-weight model, DeepSeek V4.1 Flash (Max), by more than 70 points.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Kimi K3.2 Flash 登顶开源模型代码竞技场&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源权重模型在代码竞技场刷新榜首，且领先幅度超过 70 分，是值得关注的开源模型竞争格局变化。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/arena/status/2135758675507810588">Arena.ai (@arena)</source>
+<category>大模型</category>
+<category>开源模型</category>
+<category>代码生成</category>
+<category>月之暗面</category>
+</item>
 <item><title>Google Debuts Multi-Agent System to Decode NMR Spectra</title><link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link><guid isPermaLink="true">https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
 <pubDate>Wed, 23 Dec 2026 23:21:10 +0800</pubDate>
 <description>&lt;p&gt;Google researchers introduce a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity&amp;#x27;s /teamwork multi-agent harness to decode raw NMR spectra into precise molecular structures. The system targets the slow, error-prone structure elucidation bottleneck in drug discovery and materials science, demonstrating multi-agent collaboration in scientific workflows.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌推出多智能体系统解析核磁共振谱图&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;多智能体系统直接用于核磁共振谱图到分子结构的解析，属于 AI for Science 的实质技术进展，具备明确方法与可验证产出。&lt;/p&gt;&lt;p&gt;Google Research · agent · signal 78/100&lt;/p&gt;</description>
@@ -211,18 +248,18 @@
 <category>分子结构解析</category>
 <category>Google Research</category>
 </item>
-<item><title>Moonshot AI Scraps Weekly Caps on Legacy Kimi Plans</title><link>https://www.ithome.com/1/046/596.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/596.htm</guid>
+<item><title>Kimi 取消老套餐周额度限制并重置全体用户额度</title><link>https://www.ithome.com/1/046/596.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/596.htm</guid>
 <pubDate>Wed, 23 Dec 2026 23:15:34 +0800</pubDate>
-<description>&lt;p&gt;Moonshot AI scrapped weekly usage caps on legacy Kimi subscription plans and reset one week of quota for all subscribers, a day after launching K3.2 Flash. The company admitted the legacy weekly cap was poorly designed and said it will gradually align old and new plans by raising new-user quotas rather than cutting existing ones.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Kimi 取消老套餐周额度限制并重置全体用户额度&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商因新模型上线而调整订阅额度体系，反映模型成本与商业化定价的博弈，对关注 AI 产品商业模式的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;月之暗面在 K3.2 Flash 上线次日发布套餐额度调整说明，取消老订阅套餐的周额度限制，并为全体订阅用户统一重置一周额度。官方承认老套餐周额度设计考虑不周，并明确新老套餐将逐步向统一方向调整，而非削减老用户额度。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商因新模型上线而调整订阅额度体系，反映模型成本与商业化定价的博弈，对关注 AI 产品商业模式的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/046/596.htm">IT之家 · 智能时代</source>
 <category>Kimi</category>
 <category>月之暗面</category>
 <category>订阅套餐</category>
 <category>商业化</category>
 </item>
-<item><title>Anthropic Ships Claude 5.6 With Tighter Math and Bio Safeguards</title><link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
+<item><title>Anthropic 发布 Claude 5.6 并收紧数学与生物安全限制</title><link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
 <pubDate>Wed, 23 Dec 2026 23:13:22 +0800</pubDate>
-<description>&lt;p&gt;Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but throttled them with conservative safeguards in high-risk domains such as mathematics and biology, and blocked them from helping pretrain new AI models. Researchers argue the math restrictions make Opus 5.6 useless for most mathematicians, amid industry fears that models are nearing the ability to break modern encryption.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 发布 Claude 5.6 并收紧数学与生物安全限制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型发布叠加安全能力限制，直接触及模型能力边界与加密安全风险，是值得持续关注的核心议题。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6，同时以“保守”安全策略限制模型在数学、生物等高风险领域的输出，并禁止其协助预训练新模型。数学限制引发研究者不满，认为这会让 Opus 5.6 对多数数学家失去实用价值。此举源于业界对模型逼近破解现代加密的担忧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿模型发布叠加安全能力限制，直接触及模型能力边界与加密安全风险，是值得持续关注的核心议题。&lt;/p&gt;&lt;p&gt;The Verge AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge AI</source>
 <category>大模型</category>
 <category>Anthropic</category>
@@ -237,42 +274,6 @@
 <category>编程智能体</category>
 <category>微软</category>
 <category>研究</category>
-</item>
-<item><title>OpenAI 详解持久模式与语音智能体实践</title><link>https://latent.space/p/openai-agentic-modes/</link><guid isPermaLink="true">https://latent.space/p/openai-agentic-modes/</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 开发者体验负责人 Vaibhav Srivastav 分享了 GPT-6.3 Astra 持久模式、语音优化 Computer Use 产品 Skydive 及个人智能体 dots 的实践建议。文章重点讨论长时运行智能体工作负载的最佳实践，以及 Skydive 可能如何改变 2027 年的应用开发方式。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 OpenAI 长时运行智能体与语音 Computer Use 的开发者实践展开，具有明确的技术参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 68/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/openai-agentic-modes/">Latent Space</source>
-<category>OpenAI</category>
-<category>智能体</category>
-<category>持久模式</category>
-<category>Computer Use</category>
-<category>开发者实践</category>
-</item>
-<item><title>智谱开源 754B 参数 GLM-5.4 旗舰模型</title><link>https://www.ithome.com/1/046/592.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/592.htm</guid>
-<pubDate>Wed, 23 Dec 2026 22:53:13 +0800</pubDate>
-<description>&lt;p&gt;智谱已将 GLM-5.4 权重在 Hugging Face 与 ModelScope 开放，总参数 754B。该模型是智谱首代采用 Loop Transformer 架构的旗舰模型，官方称其智能水平达到 2-3T 级模型，并具备原生多模态与复杂工作流自主规划能力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;754B 参数旗舰模型开源权重，且采用全新 Loop Transformer 架构，对开源大模型生态与推理架构演进具有实质影响。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 86/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/592.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>开源</category>
-<category>智谱</category>
-<category>多模态</category>
-</item>
-<item><title>智谱开源 GLM-5.4 权重 采用 Loop Transformer 架构</title><link>https://huggingface.co/zai-org/GLM-5.4</link><guid isPermaLink="true">https://huggingface.co/zai-org/GLM-5.4</guid>
-<pubDate>Wed, 23 Dec 2026 22:42:01 +0800</pubDate>
-<description>&lt;p&gt;智谱发布 GLM-5.4 并公开模型权重，这是其首个基于 Loop Transformer 架构的旗舰模型，官方称智能水平可比 2T-3T 参数级模型。模型已接入 Z.ai API 平台，并给出 SGLang、vLLM 等本地部署方案，配套技术报告同步公开。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;旗舰模型权重开源并伴随新架构与技术报告，是可直接部署验证的大模型节点性发布。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://huggingface.co/zai-org/GLM-5.4">Hacker News AI</source>
-<category>大模型</category>
-<category>开源模型</category>
-<category>模型架构</category>
-<category>智谱</category>
-</item>
-<item><title>Calgary 压缩挑战赛重启 新纪录降至 548 KB</title><link>https://mattmahoney.net/dc/calgary.html</link><guid isPermaLink="true">https://mattmahoney.net/dc/calgary.html</guid>
-<pubDate>Wed, 23 Dec 2026 22:32:22 +0800</pubDate>
-<description>&lt;p&gt;Calgary 压缩挑战赛在停办十年后以无奖金形式重启，目标是把 14 个文件的 Calgary 语料压缩到最小。最新纪录为 548447 字节，由结合在线训练 LSTM、神经缓存、PPM 与自适应上下文混合的压缩器创造，Linux 自解压包运行耗时 67 分钟、占用 3.123 GB 内存。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;经典无损压缩基准的长期纪录被神经压缩方法刷新，对关注数据压缩与神经建模的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://mattmahoney.net/dc/calgary.html">Hacker News AI</source>
-<category>数据压缩</category>
-<category>神经压缩</category>
-<category>基准测试</category>
 </item>
 </channel>
 </rss>
