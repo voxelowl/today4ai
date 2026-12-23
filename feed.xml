@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 21:06:11 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 23 Dec 2026 21:19:20 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic Drops Guaranteed JSON Outputs in Claude 5.6</title><link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
+<pubDate>Wed, 23 Dec 2026 21:19:20 +0800</pubDate>
+<description>&lt;p&gt;Anthropic quietly updated its Structured Outputs documentation to warn that models after Claude 5.5 may never match a developer&amp;#x27;s schema, with Claude 5.6 the first affected. Failed requests still return success and are billed, surfacing only a schema_enforcement_failed flag, which can leave apps with empty responses, truncated JSON, or dropped tool calls. Claude 5.5, Fable 5.2, and Mythos Preview remain unaffected unless explicitly routed to newer models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude 5.6 取消 JSON 输出保证 失败仍计费&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是对依赖结构化输出的生产系统影响直接的 API 契约变更，且失败仍计费，值得开发者立即评估。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Hacker News AI</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>结构化输出</category>
+<category>API</category>
+</item>
 <item><title>AMD and Panmnesia Explore Cross-Rack CXL Memory Sharing</title><link>https://www.ithome.com/1/046/567.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/567.htm</guid>
 <pubDate>Wed, 23 Dec 2026 21:06:11 +0800</pubDate>
 <description>&lt;p&gt;AMD and Korean interconnect firm Panmnesia are partnering to pair the PCIe 6.4-CXL 3.2 Fusion Switch with sixth-generation EPYC 9006 processors, extending CXL memory sharing from a single server to multiple racks. The switch has taped out and is available in pre-release form, featuring a low-latency CXL controller and port-based routing for large-scale AI data center memory pooling.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AMD 联合 Panmnesia 探索跨机架 CXL 内存共享&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;CXL 跨机架内存池化是 AI 数据中心基础设施的关键演进方向，此次合作给出了具体芯片与处理器组合方案。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
@@ -149,18 +158,27 @@
 <category>监管备案</category>
 <category>中国</category>
 </item>
-<item><title>模型与 Harness 谁更重要 宝玉给出判断</title><link>https://x.com/dotey/status/2135676036016669092</link><guid isPermaLink="true">https://x.com/dotey/status/2135676036016669092</guid>
+<item><title>Author Builds openINTJ Agent Through Nine Months of Experiments</title><link>https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846</guid>
 <pubDate>Wed, 23 Dec 2026 17:57:00 +0800</pubDate>
-<description>&lt;p&gt;针对“模型重要还是 Harness 重要”的提问，宝玉给出明确结论：模型更重要。他以 Codex 与 Antigravity 为例，指出 Harness 设计优秀但底层模型变弱时用户会流失，而 Harness 粗糙但模型变强后体验仍可接受。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 Agent 产品中模型能力与工程外壳的权重之争给出鲜明判断，虽为个人观点但切中智能体产品设计的核心权衡。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 34/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Using his own INTJ working style as a research sample, the author spent nine months exploring agent loops, memory, context, task scheduling, skill learning, and governance, then built openINTJ around those questions. The value lies in turning personal work habits into concrete agent-architecture problems rather than presenting another chatbot.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;INTJ 作者用 9 个月实验构建 openINTJ Agent&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章围绕单一 Agent 项目展开，提供了从个人工作方式到系统设计的长期实验脉络，对 Agent 架构研究有参考价值。&lt;/p&gt;&lt;p&gt;腾讯技术工程 (微信公众号) · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846">腾讯技术工程 (微信公众号)</source>
+<category>Agent</category>
+<category>openINTJ</category>
+<category>智能体架构</category>
+<category>任务调度</category>
+</item>
+<item><title>Model Quality Outweighs Harness Design, Says Bao Yu</title><link>https://x.com/dotey/status/2135676036016669092</link><guid isPermaLink="true">https://x.com/dotey/status/2135676036016669092</guid>
+<pubDate>Wed, 23 Dec 2026 17:57:00 +0800</pubDate>
+<description>&lt;p&gt;Asked whether the model or the harness matters more, Bao Yu argues the model dominates. He cites Codex, whose harness design is widely copied yet loses users when the underlying GPT model weakens, and Antigravity, whose rough harness becomes tolerable once Gemini improves.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;模型与 Harness 谁更重要 宝玉给出判断&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 Agent 产品中模型能力与工程外壳的权重之争给出鲜明判断，虽为个人观点但切中智能体产品设计的核心权衡。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 34/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2135676036016669092">宝玉 (@dotey)</source>
 <category>智能体</category>
 <category>Harness</category>
 <category>模型能力</category>
 <category>产品设计</category>
 </item>
-<item><title>SDD 规范驱动开发是否值得引入团队</title><link>https://x.com/dotey/status/2135673800440127872</link><guid isPermaLink="true">https://x.com/dotey/status/2135673800440127872</guid>
+<item><title>Is Spec-Driven Development Worth Adopting for AI Coding Teams</title><link>https://x.com/dotey/status/2135673800440127872</link><guid isPermaLink="true">https://x.com/dotey/status/2135673800440127872</guid>
 <pubDate>Wed, 23 Dec 2026 17:48:07 +0800</pubDate>
-<description>&lt;p&gt;针对团队是否应引入 SDD（规范驱动开发）的提问，作者认为不必为流程而流程：写规范的价值在于帮人理清业务逻辑与边界条件，而非替 Agent 规定实现步骤。更有效的做法是把问题定义、验收标准和验证方式讲清楚，让 Agent 自行探索代码库、跑测试并迭代，同时警惕文档随代码变动迅速过期。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 AI 编程工作流中 SDD 与 Plan 模式的取舍给出可操作的一线判断，对正在落地 Agent 开发的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Asked whether teams should adopt Spec-Driven Development for AI coding, the author argues against process for its own sake: specs help humans clarify business logic and edge cases, but they should not dictate implementation steps to the agent. The more effective approach is to define the problem, acceptance criteria, and verification method, letting the agent explore the codebase, run tests, and iterate, while guarding against docs that go stale as code changes.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SDD 规范驱动开发是否值得引入团队&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 AI 编程工作流中 SDD 与 Plan 模式的取舍给出可操作的一线判断，对正在落地 Agent 开发的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2135673800440127872">宝玉 (@dotey)</source>
 <category>AI 编程</category>
 <category>Agent</category>
@@ -205,18 +223,18 @@
 <category>WhatsApp</category>
 <category>印度</category>
 </item>
-<item><title>Stanford Researcher Challenges AI-Generated Hypotheses Over the Word May</title><link>https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</link><guid isPermaLink="true">https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</guid>
+<item><title>斯坦福研究者以“可能”一词质疑 AI 生成假说</title><link>https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</link><guid isPermaLink="true">https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</guid>
 <pubDate>Wed, 23 Dec 2026 16:35:56 +0800</pubDate>
-<description>&lt;p&gt;Stanford researcher Tuomo Kiiskinen used a Gemini model to verify his own formal Lean 4 interpretation of the first published Claude Conjecture, arguing that the word may sets the proof bar so low that computation alone suffices. The critique lands as Anthropic&amp;#x27;s Claude Conjectures program publishes hundreds of AI-generated biology hypotheses backed by up to $100 million in funding.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;斯坦福研究者以“可能”一词质疑 AI 生成假说&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文围绕 AI 生成科学假说的可验证性展开具体争议，涉及形式化证明与资助机制，具备实质行业讨论价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;斯坦福研究者 Tuomo Kiiskinen 用 Gemini 模型核验了自己对首个公开“Claude Conjecture”的形式化解读，指出“may”一词把证明门槛设得过低，仅靠计算即可满足。该争议发生在 Anthropic 的 Claude Conjectures 计划背景下，该计划已发布数百条 AI 生成的生物学假说，并提供最高 1 亿美元资助。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文围绕 AI 生成科学假说的可验证性展开具体争议，涉及形式化证明与资助机制，具备实质行业讨论价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/">The Decoder</source>
 <category>AI for Science</category>
 <category>形式化验证</category>
 <category>Anthropic</category>
 <category>Gemini</category>
 </item>
-<item><title>China Backs Private Firms Leading AI and Embodied Intelligence Projects</title><link>https://www.ithome.com/1/046/362.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/362.htm</guid>
+<item><title>八部门发文支持民企牵头人工智能等重大项目</title><link>https://www.ithome.com/1/046/362.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/362.htm</guid>
 <pubDate>Wed, 23 Dec 2026 16:30:08 +0800</pubDate>
-<description>&lt;p&gt;Eight Chinese ministries, led by the National Development and Reform Commission, issued a plan to let private firms initiate major national projects in AI, integrated circuits, embodied intelligence and biomanufacturing. The plan also widens private participation in infrastructure, frontier research and 15th Five-Year Plan projects, while barring unlawful entry barriers and protecting shareholder rights.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;八部门发文支持民企牵头人工智能等重大项目&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国家级政策首次明确支持民企主动发起人工智能、具身智能等重大项目，直接影响国内 AI 产业准入与资源配置。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;国家发展改革委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，明确支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目。方案同时扩大基础设施、科技创新与“十五五”规划重大工程参与范围，并强调严禁违法违规设置参与障碍、保障民企股东权利。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国家级政策首次明确支持民企主动发起人工智能、具身智能等重大项目，直接影响国内 AI 产业准入与资源配置。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/046/362.htm">IT之家 · 智能时代</source>
 <category>政策</category>
 <category>具身智能</category>
@@ -259,24 +277,6 @@
 <category>开源数据集</category>
 <category>遥感</category>
 <category>微软</category>
-</item>
-<item><title>LM Studio 推出 iOS 智能体应用 Bionic 支持远程调用电脑算力</title><link>https://www.ithome.com/1/046/341.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/341.htm</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:00 +0800</pubDate>
-<description>&lt;p&gt;LM Studio 在 iOS 平台推出 AI 智能体应用 Bionic，用户可在 iPhone 或 iPad 上远程调用 Mac 或 Windows 电脑的算力执行任务。应用基于 LM Link 与 Swift 原生开发，并支持云端模型订阅及部分模型的本地部署。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;LM Studio 将本地智能体能力延伸到移动端，提供远程算力调用与本地部署选项，对关注端侧 AI 与智能体工具链的读者具有实用价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/341.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>端侧 AI</category>
-<category>LM Studio</category>
-<category>iOS</category>
-</item>
-<item><title>inclusionAI 开源 Uni-merge 免训练模型合并工具包</title><link>https://github.com/inclusionAI/Uni-merge</link><guid isPermaLink="true">https://github.com/inclusionAI/Uni-merge</guid>
-<pubDate>Wed, 23 Dec 2026 15:31:42 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI 发布 Uni-merge，一套面向大语言模型与多模态大模型的免训练模型合并工具包，内置 17 种合并基线方法，并同步开放 6 个合并权重检查点。项目还提供 Auto-Merge Agent 技能与多 GPU 并行执行能力，降低了模型合并的工程门槛。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源模型合并工具包同时提供多种基线方法与开放权重，对关注模型融合与开源生态的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://github.com/inclusionAI/Uni-merge">蚂蚁 inclusionAI 官方仓库</source>
-<category>开源</category>
-<category>模型合并</category>
-<category>大模型</category>
-<category>多模态</category>
 </item>
 </channel>
 </rss>
