@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 23:13:22 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 02:13:49 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 登顶智能指数</title><link>https://todayforai.com/en/story/story-605603e0-e41</link><guid isPermaLink="true">https://todayforai.com/en/story/story-605603e0-e41</guid>
 <pubDate>Wed, 23 Dec 2026 23:13:22 +0800</pubDate>
@@ -26,6 +26,10 @@
 综合多方信源，Cherny 将“软件奇点”定义为 AI 把想法转化为可运行软件的速度已快于人类决定下一步做什么，而非机器智能超越人类。他披露模型可独立完成的任务时长已从约 50 分钟提升至 30 至 40 小时，生产环境缺陷明显减少；Google 的 AI 生成代码占比也在一年半内翻三倍至 75%。与此同时，团队已放弃六个月路线图，迭代周期从 4 至 6 个月压缩到一个月，重心转向持续打磨流程。Cherny 也承认，无缺陷代码与可用产品仍需大量人工投入，大型基础设施与跨团队协调仍需数月。
 
 这一披露标志着 AI 编程从辅助工具走向核心生产环节，行业瓶颈正从代码复杂性转向人类提出问题的能力。对开发者生态而言，竞争焦点将转向需求定义、流程编排与质量把关，而非手写代码本身。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, 量子位官网, Simon Willison 博客, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>Kling 4.5 Preview 登顶文生视频与图生视频双榜</title><link>https://todayforai.com/en/story/story-9a697e11-06a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9a697e11-06a</guid>
+<pubDate>Thu, 24 Dec 2026 02:13:49 +0800</pubDate>
+<description>&lt;p&gt;Artificial Analysis 评测显示，Kling 4.5 Preview 在文生视频与图生视频两项榜单均升至第一，图生视频领先优势尤为明显。该模型单次可生成最长 45 秒带对白、配乐、音效与双声道立体声的视频，定价为每分钟 14.76 美元，约为 Dreamina Seedance 2.5 的一半。目前仅支持文生视频与图生视频，已向 Kling AI 订阅用户及第三方 API 开放。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 <item><title>智谱开源 754B 参数 GLM-5.4 旗舰模型</title><link>https://todayforai.com/en/story/story-1e01cd08-306</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e01cd08-306</guid>
 <pubDate>Wed, 23 Dec 2026 22:53:13 +0800</pubDate>
@@ -70,14 +74,6 @@ Voyager 计划按具体用例审批访问权限，部分合作方由 OpenAI 研�
 根据多方信源交叉验证，当 Schema 校验失败时，API 仍返回成功状态并照常计费，仅在响应中附带 schema_enforcement_failed 标记；官方 SDK 不会自动重试，开发者需自行校验输出并承担成本。Claude 5.5、Fable 5.2 与 Mythos Preview 不受影响，除非开发者显式路由到新模型。不同接入方式行为亦有差异：Amazon Bedrock 会直接拒绝错误调用，而 OpenAI 兼容方案则误报为长度上限。
 
 此举对依赖结构化输出的企业级应用冲击显著。开发者原本将 JSON Schema 视为可靠契约，如今必须在应用层增加校验与重试逻辑，失败请求仍计费更放大了成本风险。在智能体与工具调用日益普及的背景下，输出格式的确定性直接关系到生产系统的稳定性，Anthropic 的这一调整可能促使部分团队重新评估模型选型或引入外部校验层。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>Meta 推出 Muse Network 让个人智能体互联协作</title><link>https://todayforai.com/en/story/story-3c231cfa-839</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c231cfa-839</guid>
-<pubDate>Tue, 22 Dec 2026 23:45:15 +0800</pubDate>
-<description>&lt;p&gt;Meta 本周正式上线 Muse Network，一个专为个人 AI 智能体之间协作与通信设计的网络。用户可将自己的 Muse 智能体与信任对象的智能体连接，让双方在后台自动比对日历、协调会面时间、传递信息并跟进缺失事项，覆盖日程安排、旅行规划与后续追问等场景。该功能定位为智能体协作网络而非社交娱乐平台，后续将直接集成进 WhatsApp。
-
-在隐私与安全设计上，Muse Network 强调用户对自身偏好与上下文的独立管理权。智能体通过加密通道通信，共享细节的粒度由用户关系决定，例如与伴侣的智能体协作时可比与同事更开放。每条外发消息均由第二个模型复核，邀请关系限定在 Facebook 好友或 Instagram 互关用户之间。用户可按联系人粒度控制信息共享，并实时查看、引导智能体之间的完整对话。同步推出的共享空间功能还支持与未加入网络的好友协作编辑旅行计划等文档。
-
-这是 Meta 将个人智能体从单用户工具推向多人协作场景的第一步。通过将智能体互联能力嵌入 WhatsApp 等核心社交产品，Meta 试图在智能体协作赛道抢占入口，同时以关系分层和消息复核机制回应外界对隐私与失控风险的关切。该模式能否在亲友、同事等多元关系中跑通，将影响个人智能体从助手向社交基础设施演进的节奏。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, TechCrunch AI, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
