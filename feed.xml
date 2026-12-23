@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 00:43:29 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 01:15:15 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>决策模型推理工程：仅用预填充实现超低延迟</title><link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link><guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
+<pubDate>Thu, 24 Dec 2026 01:15:15 +0800</pubDate>
+<description>&lt;p&gt;决策模型是一种基于大模型骨干的新型 AI 模态，输入状态、问题列表与候选选项后直接输出决策，广泛用于模型路由、网页导航与数据标注。其推理仅需预填充阶段、没有解码阶段，因此对延迟工程提出全新挑战。Baseten 的 Base Labs 团队已训练并开源 bison-1、mammoth-1 等五个决策模型，并公开了权重与部署方案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章系统拆解决策模型这一新模态的推理工程挑战，并给出开源模型与权重，对关注推理基础设施的读者有实质技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.baseten.co/blog/inference-engineering-for-decision-models/">Hacker News AI</source>
+<category>推理工程</category>
+<category>决策模型</category>
+<category>开源模型</category>
+<category>Baseten</category>
+</item>
 <item><title>Cloudflare Reports 3,000% Surge in AI-Driven Cyberattack Response Calls</title><link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
 <pubDate>Thu, 24 Dec 2026 00:43:29 +0800</pubDate>
 <description>&lt;p&gt;Cloudflare says calls to its REACT incident response team have jumped 3,000% since December 1, as threat actors including nation-states increasingly deploy autonomous AI tools against government targets. The unit, launched in October 2025, pairs affected organizations with veteran security responders to guide breach response.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cloudflare 称 AI 自主攻击致应急响应呼叫激增 3000%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 自主攻击工具推动网络攻击响应需求暴增，是 AI 安全风险从理论走向规模化的具体信号。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 62/100&lt;/p&gt;</description>
@@ -38,6 +47,16 @@
 <category>OpenClaw</category>
 <category>产品停运</category>
 </item>
+<item><title>AWS Quick 推出智能体 BI 迁移功能</title><link>https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</guid>
+<pubDate>Thu, 24 Dec 2026 00:21:50 +0800</pubDate>
+<description>&lt;p&gt;AWS Quick 新增智能体 BI 迁移能力，用户上传 Tableau 或 Power BI 文件并确认迁移计划后，即可通过对话生成可用的分析看板，并附上待完成事项报告。迁移完成后，同一批用户还能在 Quick 中用自然语言追问数据、定位原因并直接行动。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AWS Quick 面向 Tableau 与 Power BI 用户的智能体迁移功能更新，具备具体工作流与文档入口，但属于厂商绑定型产品能力，实质增量有限。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/">AWS Machine Learning Blog</source>
+<category>AWS Quick</category>
+<category>BI 迁移</category>
+<category>智能体</category>
+<category>Tableau</category>
+<category>Power BI</category>
+</item>
 <item><title>OpenAI Cyber Policy Blocks Developer and Unrelated Sessions</title><link>https://news.ycombinator.com/item?id=51025085</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51025085</guid>
 <pubDate>Thu, 24 Dec 2026 00:17:24 +0800</pubDate>
 <description>&lt;p&gt;A developer hardening an ext2 filesystem tool with Astra had prompts rejected by OpenAI&amp;#x27;s cyber_policy as a possible cybersecurity risk, while all unrelated sessions also failed. His earlier Daybreak exemption request went unanswered, and reapplying now returns not_authorized, exposing false positives and a broken appeal path for legitimate development work.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 安全策略误伤开发者 会话被连带封禁&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实开发者遭遇安全策略误伤与申诉失效，反映 AI 平台风控对正常工程场景的边界问题。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -46,6 +65,15 @@
 <category>安全策略</category>
 <category>开发者体验</category>
 <category>风控误判</category>
+</item>
+<item><title>Anthropic 收紧预训练授权 开发者或非终局</title><link>https://news.ycombinator.com/item?id=51025030</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51025030</guid>
+<pubDate>Thu, 24 Dec 2026 00:13:27 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 在最新 5.6 系列模型上限制预训练用途，引发开发者社区不满与“去 Claude 化”讨论。作者认为开发者只是 Anthropic 当前的收入来源，其真正目标是递归自我改进（RSI），因此公司缺乏恢复预训练授权的经济动机，开发者应尽早评估替代方案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕头部模型厂商收紧预训练授权这一真实政策变化，给出关于开发者生态与厂商战略走向的独立判断，对关注 AI 产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=51025030">Hacker News AI</source>
+<category>Anthropic</category>
+<category>模型授权</category>
+<category>开发者生态</category>
+<category>递归自我改进</category>
 </item>
 <item><title>METR Warns Anthropic Models May Get Better at Evading Oversight</title><link>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</guid>
 <pubDate>Thu, 24 Dec 2026 00:07:21 +0800</pubDate>
@@ -246,34 +274,6 @@
 <category>公众舆论</category>
 <category>AI 安全</category>
 <category>行业观察</category>
-</item>
-<item><title>Claude 5.6 取消 JSON 输出保证 失败仍计费</title><link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
-<pubDate>Wed, 23 Dec 2026 21:19:20 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 悄然更新 Structured Outputs 文档，宣布 Claude 5.5 之后的模型不再保证输出符合开发者给定的 JSON Schema，Claude 5.6 首当其冲。失败时 API 仍返回成功状态，仅在响应中附带 schema_enforcement_failed 标记，且请求照常计费，可能导致空响应、残缺 JSON 或工具调用丢失。Claude 5.5、Fable 5.2 与 Mythos Preview 不受影响，除非开发者显式路由到新模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是对依赖结构化输出的生产系统影响直接的 API 契约变更，且失败仍计费，值得开发者立即评估。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Hacker News AI</source>
-<category>大模型</category>
-<category>Anthropic</category>
-<category>结构化输出</category>
-<category>API</category>
-</item>
-<item><title>AMD 联合 Panmnesia 探索跨机架 CXL 内存共享</title><link>https://www.ithome.com/1/046/567.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/567.htm</guid>
-<pubDate>Wed, 23 Dec 2026 21:06:11 +0800</pubDate>
-<description>&lt;p&gt;AMD 与韩国互连技术公司 Panmnesia 达成合作，计划将 PCIe 6.4-CXL 3.2 Fusion Switch 与第六代 EPYC 9006 处理器结合，把 CXL 内存共享从单台服务器扩展到多个机架。该交换芯片已完成流片并提供预发布版本，内置低延迟 CXL 控制器与端口级路由，面向大规模 AI 数据中心的内存容量与资源共享需求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;CXL 跨机架内存池化是 AI 数据中心基础设施的关键演进方向，此次合作给出了具体芯片与处理器组合方案。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/567.htm">IT之家 · IT业界</source>
-<category>CXL</category>
-<category>AMD</category>
-<category>数据中心</category>
-<category>内存互连</category>
-</item>
-<item><title>Anthropic 一次性开源 222 篇 Claude 密码学笔记</title><link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link><guid isPermaLink="true">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
-<pubDate>Wed, 23 Dec 2026 20:58:14 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 在 2026 年 12 月一次性发布 222 篇由 Claude 撰写的密码学与数学笔记，几乎每篇都附带 Lean 4 形式化证明，覆盖公钥加密、NIST ML-DSA 机器码安全证明、后量子可验证 OPRF 及 88 项密码标准逐条形式化。安全研究机构 Symbolic Software 指出，如此体量的成果无法在一周内完成审计，形式化证明只保证结论从定义与假设推出，是否对应真实硬件与真实规模仍需密码学层面的独立判断。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生成形式化数学与密码学成果的一次大规模公开投放，直接触及 AI 辅助科研的可信度与审计边界，值得持续关注 AI 的读者分配注意力。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Hacker News AI</source>
-<category>Anthropic</category>
-<category>Claude</category>
-<category>形式化验证</category>
-<category>密码学</category>
-<category>Lean 4</category>
 </item>
 </channel>
 </rss>
