@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 01:15:15 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 01:46:50 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>决策模型推理工程：仅用预填充实现超低延迟</title><link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link><guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
+<item><title>Show HN Tracks HN Sentiment on AI Labs and Models</title><link>https://www.adriankrebs.ch/hn-lab-sentiment/</link><guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+<pubDate>Thu, 24 Dec 2026 01:46:50 +0800</pubDate>
+<description>&lt;p&gt;A Show HN project tracks monthly discussion volume and net sentiment for AI labs named in Hacker News comments, covering OpenAI, Anthropic, Google, DeepSeek, Qwen and others. Figures come from a sample of roughly 1,000 stories and comments with 95% sampling error bands, and the author cautions this reflects HN opinion only, not developers broadly.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Show HN 追踪 HN 对 AI 实验室与模型的情绪&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一个可复用的社区情绪观测视角，对追踪 AI 实验室舆论变化有参考价值，但属于个人数据可视化项目，证据与影响力有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.adriankrebs.ch/hn-lab-sentiment/">Hacker News AI</source>
+<category>Hacker News</category>
+<category>情绪分析</category>
+<category>AI 实验室</category>
+<category>数据可视化</category>
+</item>
+<item><title>Inference Engineering for Decision Models with Prefill-Only Serving</title><link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link><guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
 <pubDate>Thu, 24 Dec 2026 01:15:15 +0800</pubDate>
-<description>&lt;p&gt;决策模型是一种基于大模型骨干的新型 AI 模态，输入状态、问题列表与候选选项后直接输出决策，广泛用于模型路由、网页导航与数据标注。其推理仅需预填充阶段、没有解码阶段，因此对延迟工程提出全新挑战。Baseten 的 Base Labs 团队已训练并开源 bison-1、mammoth-1 等五个决策模型，并公开了权重与部署方案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章系统拆解决策模型这一新模态的推理工程挑战，并给出开源模型与权重，对关注推理基础设施的读者有实质技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Decision models are a new AI modality built on LLM backbones that output fast, cheap decisions from a state, a list of questions, and candidate options, serving use cases from model routing to web navigation and data labeling. Because inference uses only the prefill phase with no decode, they introduce novel latency engineering challenges. Baseten&amp;#x27;s Base Labs team has trained and open-sourced five decision models, including bison-1 and mammoth-1, and released weights and deployment options.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;决策模型推理工程：仅用预填充实现超低延迟&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章系统拆解决策模型这一新模态的推理工程挑战，并给出开源模型与权重，对关注推理基础设施的读者有实质技术增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.baseten.co/blog/inference-engineering-for-decision-models/">Hacker News AI</source>
 <category>推理工程</category>
 <category>决策模型</category>
@@ -47,9 +56,9 @@
 <category>OpenClaw</category>
 <category>产品停运</category>
 </item>
-<item><title>AWS Quick 推出智能体 BI 迁移功能</title><link>https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</guid>
+<item><title>AWS Quick Adds Agentic BI Migration for Tableau and Power BI</title><link>https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</guid>
 <pubDate>Thu, 24 Dec 2026 00:21:50 +0800</pubDate>
-<description>&lt;p&gt;AWS Quick 新增智能体 BI 迁移能力，用户上传 Tableau 或 Power BI 文件并确认迁移计划后，即可通过对话生成可用的分析看板，并附上待完成事项报告。迁移完成后，同一批用户还能在 Quick 中用自然语言追问数据、定位原因并直接行动。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AWS Quick 面向 Tableau 与 Power BI 用户的智能体迁移功能更新，具备具体工作流与文档入口，但属于厂商绑定型产品能力，实质增量有限。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AWS Quick now offers agentic BI migration: users upload a Tableau or Power BI file, approve a plan, and receive a working analysis plus a report of remaining work. Once migrated, the same users can query the data in natural language, investigate drivers, and act in one place.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AWS Quick 推出智能体 BI 迁移功能&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AWS Quick 面向 Tableau 与 Power BI 用户的智能体迁移功能更新，具备具体工作流与文档入口，但属于厂商绑定型产品能力，实质增量有限。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/">AWS Machine Learning Blog</source>
 <category>AWS Quick</category>
 <category>BI 迁移</category>
@@ -66,9 +75,9 @@
 <category>开发者体验</category>
 <category>风控误判</category>
 </item>
-<item><title>Anthropic 收紧预训练授权 开发者或非终局</title><link>https://news.ycombinator.com/item?id=51025030</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51025030</guid>
+<item><title>Anthropic Tightens Pretraining Terms as Developers Lose Priority</title><link>https://news.ycombinator.com/item?id=51025030</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51025030</guid>
 <pubDate>Thu, 24 Dec 2026 00:13:27 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 在最新 5.6 系列模型上限制预训练用途，引发开发者社区不满与“去 Claude 化”讨论。作者认为开发者只是 Anthropic 当前的收入来源，其真正目标是递归自我改进（RSI），因此公司缺乏恢复预训练授权的经济动机，开发者应尽早评估替代方案。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕头部模型厂商收紧预训练授权这一真实政策变化，给出关于开发者生态与厂商战略走向的独立判断，对关注 AI 产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic has restricted pretraining use cases on its latest 5.6 models, prompting developer backlash and calls to de-Claude. The author argues developers are only a temporary customer base while Anthropic pursues recursive self-improvement, so the company has little economic incentive to reverse the restriction and developers should consider alternatives early.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 收紧预训练授权 开发者或非终局&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕头部模型厂商收紧预训练授权这一真实政策变化，给出关于开发者生态与厂商战略走向的独立判断，对关注 AI 产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://news.ycombinator.com/item?id=51025030">Hacker News AI</source>
 <category>Anthropic</category>
 <category>模型授权</category>
@@ -220,36 +229,36 @@
 <category>摩托罗拉</category>
 <category>联想</category>
 </item>
-<item><title>Classic ML Surrogates Reveal What Drives Agent Eval Scores</title><link>https://www.langchain.com/blog/machine-learning-eval-scores</link><guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
+<item><title>用经典机器学习诊断智能体评测分数</title><link>https://www.langchain.com/blog/machine-learning-eval-scores</link><guid isPermaLink="true">https://www.langchain.com/blog/machine-learning-eval-scores</guid>
 <pubDate>Wed, 23 Dec 2026 22:04:36 +0800</pubDate>
-<description>&lt;p&gt;LangChain proposes training a surrogate model on existing eval scores to identify which trace features drive each evaluator&amp;#x27;s verdict and where their effect changes. The approach also surfaces evaluator bugs, such as one evaluator on Chat LangChain passing nearly every trace that ended in an error with no answer. Findings are associations only and should be validated on a golden dataset before shipping.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用经典机器学习诊断智能体评测分数&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把经典机器学习用于评测可观测性，提供可复用的评测器诊断与对齐方法，对构建智能体评测体系的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;LangChain 提出用代理模型（surrogate）拟合已有评测分数，从 trace 中识别驱动每个评测器判定的特征及其阈值区间。该方法还能暴露评测器本身的偏差，例如 Chat LangChain 上一个评测器几乎放行了所有以报错且无答案结束的 trace。所有发现仅为相关性，上线前需在黄金数据集上验证。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;把经典机器学习用于评测可观测性，提供可复用的评测器诊断与对齐方法，对构建智能体评测体系的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;LangChain Blog · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.langchain.com/blog/machine-learning-eval-scores">LangChain Blog</source>
 <category>智能体评测</category>
 <category>可观测性</category>
 <category>LangChain</category>
 <category>机器学习</category>
 </item>
-<item><title>Friend AI Pendant Jumps to $999 a Month</title><link>https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</guid>
+<item><title>Friend AI 吊坠月费涨至 999 美元</title><link>https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</guid>
 <pubDate>Wed, 23 Dec 2026 22:03:21 +0800</pubDate>
-<description>&lt;p&gt;Friend, the AI companionship pendant startup, has relaunched as a \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Friend AI 吊坠月费涨至 999 美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该案例直观暴露了 AI 陪伴硬件在推理成本与订阅定价之间的商业张力，对关注 AI 硬件落地与单位经济模型的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AI 陪伴硬件 Friend 完成“更高端”改版，硬件加软件订阅月费从 249 美元涨至 999 美元，网页版聊天服务也从 9.99 美元涨到 199 美元。创始人 Avi Schiffmann 称推理成本是主要压力，公司每位活跃用户每月成本约 500 至 900 美元，并预期未来推理价格会下降。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该案例直观暴露了 AI 陪伴硬件在推理成本与订阅定价之间的商业张力，对关注 AI 硬件落地与单位经济模型的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999">The Verge AI</source>
 <category>AI 硬件</category>
 <category>订阅定价</category>
 <category>推理成本</category>
 <category>AI 陪伴</category>
 </item>
-<item><title>Faraday Future Starts Trial Production at California Robot Plant</title><link>https://www.ithome.com/1/046/581.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/581.htm</guid>
+<item><title>法拉第未来加州机器人工厂启动试产 设计产能 1 万台</title><link>https://www.ithome.com/1/046/581.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/581.htm</guid>
 <pubDate>Wed, 23 Dec 2026 22:02:11 +0800</pubDate>
-<description>&lt;p&gt;Faraday Future&amp;#x27;s FF EAI Robotics Ecosystem has begun trial production and testing at its new San Bernardino, California robot factory, designed for an eventual capacity of 10,000 robots. The site will host a flexible line supporting multiple robot bodies, starting with security and inspection prototypes. The move follows the company&amp;#x27;s exit from vehicle manufacturing to focus on robotics and Physical AI.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;法拉第未来加州机器人工厂启动试产 设计产能 1 万台&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能机器人产线落地与整车业务退出的战略转向，具备产业动向价值，但尚处试产阶段且缺乏具体产品参数。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 52/100&lt;/p&gt;</description>
+<description>&lt;p&gt;法拉第未来旗下 FF EAI Robotics Ecosystem 位于加州圣贝纳迪诺的机器人新工厂正式投入运营，启动试生产与测试，设计产能 1 万台机器人。该工厂将建设支持多款机器人本体的柔性产线，先期聚焦安防与巡检样机验证。此前公司已宣布退出整车制造，全面转向机器人产业链与 Physical AI 业务。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能机器人产线落地与整车业务退出的战略转向，具备产业动向价值，但尚处试产阶段且缺乏具体产品参数。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 52/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/046/581.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>机器人</category>
 <category>法拉第未来</category>
 <category>产业动向</category>
 </item>
-<item><title>Tencent Denies 40% Hunyuan Layoffs, Cites Post-Merger Adjustments</title><link>https://www.ithome.com/1/046/578.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/578.htm</guid>
+<item><title>腾讯混元否认裁员 40% 称系架构合并后局部调整</title><link>https://www.ithome.com/1/046/578.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/578.htm</guid>
 <pubDate>Wed, 23 Dec 2026 21:56:07 +0800</pubDate>
-<description>&lt;p&gt;Tencent insiders denied rumors of 40% layoffs at its Hunyuan team, calling them false and attributing the changes to localized role adjustments after the July merger of its LLM and multimodal model units into a Foundation Model Department, plus normal attrition. The team is still hiring, with the official careers site posting multimodal foundation-model roles on December 11 and 15.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;腾讯混元否认裁员 40% 称系架构合并后局部调整&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及腾讯核心大模型团队的组织变动与招聘动向，是观察头部厂商模型研发资源配置的行业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;针对脉脉流传的腾讯混元团队裁员 40% 说法，知情人士向观察者网否认并称其为谣言，实际是 7 月大语言模型部与多模态模型部合并为基础模型部后的局部岗位调整叠加正常人员流动。混元团队仍在持续招聘，官网 12 月 11 日与 15 日更新了多模态生成基模研究员等岗位。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及腾讯核心大模型团队的组织变动与招聘动向，是观察头部厂商模型研发资源配置的行业信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/046/578.htm">IT之家 · IT业界</source>
 <category>腾讯混元</category>
 <category>组织架构</category>
@@ -265,15 +274,6 @@
 <category>Rust</category>
 <category>MoE</category>
 <category>开源</category>
-</item>
-<item><title>AI 能力外溢将引发全球公众恐慌</title><link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link><guid isPermaLink="true">https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
-<pubDate>Wed, 23 Dec 2026 21:24:42 +0800</pubDate>
-<description>&lt;p&gt;作者认为，除技术能力外溢之外，还存在一个被忽视的“公众外溢”：AI 已在物质层面快速改变普通人的生活，而支持 AI 的论据要么薄弱要么令人恐惧，因此未来一年内可能爆发大规模公众恐慌。文章警告 AI 安全研究者，若继续忽视公众情绪、不把这场恐慌纳入规划，其治理方案将被公众直接推翻。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 AI 治理与公众接受度的前瞻性评论，提出“公众外溢”这一被忽视的风险变量，对关注 AI 社会影响的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/">Hacker News AI</source>
-<category>AI 治理</category>
-<category>公众舆论</category>
-<category>AI 安全</category>
-<category>行业观察</category>
 </item>
 </channel>
 </rss>
