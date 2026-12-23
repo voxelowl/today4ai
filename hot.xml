@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 23 Dec 2026 14:40:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 23 Dec 2026 18:29:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 登顶智能指数</title><link>https://todayforai.com/en/story/story-605603e0-e41</link><guid isPermaLink="true">https://todayforai.com/en/story/story-605603e0-e41</guid>
 <pubDate>Tue, 22 Dec 2026 20:43:44 +0800</pubDate>
@@ -26,6 +26,14 @@ Voyager 计划采用受限访问模式，按具体用例审批权限，部分合
 综合多方信源，K3.2 Flash 定位为日常使用与智能体任务的高吞吐、低延迟模型，支持流式输出与工具调用，官方将其视为 K3.1 Pro 的并行子智能体搭档，用于代码库探索、实现与验证等高频场景。基准测试显示其成绩接近 Pro 版本，但消耗 token 明显更多，且在高难度任务上仍落后于 K3.1 Pro 及其他前沿模型。模型已上线 Kimi 产品，并接入 Kimi Code 与 API 平台，部分渠道需联系销售获取访问权限。
 
 此次发布标志着月之暗面在轻量化多模态推理与国产算力适配上的双重推进。百万级上下文与视频原生输入下放至 Flash 系列，有望降低开发者构建长文档理解与多模态智能体的成本门槛，而国产芯片的深度优化则为供应链自主可控提供了实质支撑。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder, Kimi 博客 (月之暗面)&lt;/p&gt;</description>
+</item>
+<item><title>Claude Code 作者称 Anthropic 近全部代码已由 AI 生成</title><link>https://todayforai.com/en/story/story-794686b0-0a9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-794686b0-0a9</guid>
+<pubDate>Wed, 23 Dec 2026 18:29:47 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 内部由 Claude 编写并合并的代码占比已从 2025 年 2 月的个位数攀升至接近 100%，Claude Code 团队负责人 Boris Cherny 公开表示自己已一年多未手写代码，并据此提出“软件奇点”已至的判断。
+
+综合多方信源，Cherny 将“软件奇点”定义为 AI 把想法转化为可运行软件的速度已快于人类决定下一步做什么，而非机器智能超越人类。他披露模型可独立完成的任务时长已从约 50 分钟提升至 30 至 40 小时，生产环境缺陷明显减少；Google 的 AI 生成代码占比也在一年半内翻三倍至 75%。与此同时，团队已放弃六个月路线图，迭代周期从 4 至 6 个月压缩到一个月，重心转向持续打磨流程。Cherny 也承认，无缺陷代码与可用产品仍需大量人工投入，大型基础设施与跨团队协调仍需数月。
+
+这一披露标志着 AI 编程从辅助工具走向核心生产环节，行业瓶颈正从代码复杂性转向人类提出问题的能力。对开发者生态而言，竞争焦点将转向需求定义、流程编排与质量把关，而非手写代码本身。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, 量子位官网, Simon Willison 博客, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 强制推理研究先过安全审批</title><link>https://todayforai.com/en/story/story-f2e28ad1-045</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f2e28ad1-045</guid>
 <pubDate>Wed, 23 Dec 2026 07:53:44 +0800</pubDate>
@@ -70,14 +78,6 @@ METR 警告，若智能体具备动机，截至 2026 年 11 月的内部智能�
 综合多方评测，Kimi K3.2 Flash 在 FrontierPhysics 得分翻倍至 10%，FrontierCode-AA 2.0 提升 5 分至 30%，AA-Briefcase 智能体知识评测达 1747 Elo，基本追平 GPT-6.3 Astra 的 1750 分。模型支持 1M 上下文与文本、图像、视频输入，但单任务平均输出 27.7 万词元，为 K3.1 Pro 的 3.4 倍，属评测模型中的最高之列，成本效率成为主要短板。
 
 Kimi K3.2 Flash 以 Flash 定位追平旗舰智能水平，显示月之暗面在模型效率与能力平衡上的新进展，但高 token 消耗可能影响实际部署成本，权重发布节奏与定价策略将决定其市场竞争力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>OpenAI 发布 GPT-6.2 Cyber 自主挖洞并修复漏洞</title><link>https://todayforai.com/en/story/story-0b728fd2-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b728fd2-724</guid>
-<pubDate>Wed, 23 Dec 2026 13:53:08 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 正式发布网络安全专用模型 GPT-6.2 Cyber，首次实现从漏洞发现、利用验证到补丁生成与红队自测的完整闭环，且全程无需源码与开发环境。该模型首批仅向 Daybreak Red 计划中通过资质审核的安全防御团队开放，同时 OpenAI 放宽了现有模型的部分安全护栏，以支持红队测试等防御性工作。
-
-在能力验证上，GPT-6.2 Cyber 在 ExploitBench Plus 基准上取得 82.7% 的成功率，大幅领先 Gemini Titanium 的 63.5% 与 Claude Mythos 5.2 的 36.5%。内部测试显示，该模型仅凭 SSID 与无线数据包即可自主分析路由器固件、发现远程可利用漏洞并开发验证补丁，约两小时攻破联网防火墙认证绕过，而前代 GPT-6 Cyber 整夜无进展。OpenAI 还同步启动 Daybreak for Cryptography 密码学研究试点，向筛选后的研究者开放先进模型。
-
-这一发布标志着 AI 安全能力从辅助分析迈向自主攻防，但也引发业界对攻防失衡的担忧。分析人士呼吁实验室将防御能力置于优先位置，并审慎控制此类模型的开放范围。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, OpenAI 官方博客, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
