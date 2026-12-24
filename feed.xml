@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 21:32:38 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 21:33:24 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Loyal Puli 1.5 Packs a 30B Ternary Model into 6.9 GB</title><link>https://loyal.ai/puli1.5</link><guid isPermaLink="true">https://loyal.ai/puli1.5</guid>
+<pubDate>Thu, 24 Dec 2026 21:33:24 +0800</pubDate>
+<description>&lt;p&gt;Loyal released Puli 1.5, a 30B model built on Muse Glimmer 1.5 30B that stores nearly all weights as -1, 0 or +1, shrinking the download from 55.71 GB at 16-bit to 6.9 GB, about 8x smaller. It keeps the 131K context, thinks before answering and calls tools, and the vendor reports roughly 90% of the 16-bit scores averaged over seven tests, making it viable as a local personal assistant.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Loyal Puli 1.5 发布 30B 三值模型压缩至 6.9 GB&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三值权重把 30B 模型压到 6.9 GB 并保留工具调用与长上下文，是本地部署路线的一次有分量的量化实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://loyal.ai/puli1.5">Hacker News AI</source>
+<category>大模型</category>
+<category>量化</category>
+<category>本地部署</category>
+<category>开源模型</category>
+</item>
 <item><title>Google Open-Sources VROOOM, a Rust CPU Vulkan Driver</title><link>https://www.ithome.com/1/047/200.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/200.htm</guid>
 <pubDate>Thu, 24 Dec 2026 21:32:38 +0800</pubDate>
 <description>&lt;p&gt;Google has open-sourced VROOOM, a Rust-written Vulkan 1.4 software driver that runs graphics workloads on the CPU without depending on Mesa. It uses the Cranelift JIT to compile SPIR-V shaders into native instructions, accelerates compute with SIMD, and schedules rendering across CPU cores via an out-of-order multi-core scheduler, targeting Linux and Android on x86_64 and ARM64. The project already implements features such as 4x MSAA, geometry shaders, and ray tracing extensions, though Khronos conformance certification is not yet complete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌开源 Rust 编写的 CPU Vulkan 驱动 VROOOM&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌开源纯 Rust 的 CPU Vulkan 驱动，为无 GPU 环境提供软件渲染方案，对图形栈与开源生态有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 62/100&lt;/p&gt;</description>
@@ -203,9 +212,9 @@
 <category>Anthropic</category>
 <category>可验证性</category>
 </item>
-<item><title>Hands-On Large Language Models Guide Surpasses 30,000 Stars</title><link>https://github.com/HandsOnLLM/Hands-On-Large-Language-Models</link><guid isPermaLink="true">https://github.com/HandsOnLLM/Hands-On-Large-Language-Models</guid>
+<item><title>开源大模型实战教程获 3 万星标</title><link>https://github.com/HandsOnLLM/Hands-On-Large-Language-Models</link><guid isPermaLink="true">https://github.com/HandsOnLLM/Hands-On-Large-Language-Models</guid>
 <pubDate>Thu, 24 Dec 2026 17:35:23 +0800</pubDate>
-<description>&lt;p&gt;The open-source Hands-On-Large-Language-Models repository has surpassed 30,000 GitHub stars, offering a structured tutorial from core concepts to building large language models. Maintained by Jay Alammar and Maarten Grootendorst with an accompanying DeepLearning.AI course, it gives developers a step-by-step path through LLM fundamentals and engineering practice.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;开源大模型实战教程获 3 万星标&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该项目是面向大模型学习者的高星开源教程，具备可独立使用的知识体系与课程配套，值得关注。&lt;/p&gt;&lt;p&gt;GitHub Trending AI · opensource · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;开源项目 Hands-On-Large-Language-Models 在 GitHub 获得超过 3 万星标，提供从基础概念到实际构建大语言模型的系统化教程。该项目由 Jay Alammar 与 Maarten Grootendorst 维护，并配套 DeepLearning.AI 课程，适合开发者按步骤学习大模型原理与工程实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该项目是面向大模型学习者的高星开源教程，具备可独立使用的知识体系与课程配套，值得关注。&lt;/p&gt;&lt;p&gt;GitHub Trending AI · opensource · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/HandsOnLLM/Hands-On-Large-Language-Models">GitHub Trending AI</source>
 <category>大模型</category>
 <category>开源教程</category>
@@ -264,14 +273,6 @@
 <category>腾讯</category>
 <category>组织调整</category>
 <category>AI 实验室</category>
-</item>
-<item><title>豆包工作工作台新增短剧、营销与金融场景</title><link>https://www.ithome.com/1/046/971.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/971.htm</guid>
-<pubDate>Thu, 24 Dec 2026 16:14:14 +0800</pubDate>
-<description>&lt;p&gt;豆包工作升级“工作台”，新增可视化操作面板，并上线即梦短剧、营销增长、金融投研与游戏制作等场景化工作台。营销工作台接入抖音热榜与蝉妈妈数据，金融工作台可免费查看 Wind 市场与个股数据，游戏工作台支持对话式生成与调整。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是豆包工作面向多行业场景的功能扩展，展示了 AI 工作台在短剧、营销、金融与游戏中的具体落地形态。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/971.htm">IT之家 · 智能时代</source>
-<category>AI 工作台</category>
-<category>豆包工作</category>
-<category>场景化应用</category>
 </item>
 </channel>
 </rss>
