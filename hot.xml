@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 23:01:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 25 Dec 2026 02:08:19 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Claude Code 之父公开 12 项 AI 编程工作流心得</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
 <pubDate>Thu, 24 Dec 2026 23:01:33 +0800</pubDate>
@@ -26,6 +26,14 @@
 与 ElevenLabs、Lyria 4 等独立音频工具不同，OpenAI 将声音生成嵌入代码与画面同一工作流，在 Work 模式下可依据视觉提示同步音效并精细调整音量与时间点。每段音频嵌入 SynthID 水印，生成前后均设内容审查。当前版本暂不支持独立歌曲、歌词、声音克隆或上传音频编辑，API 尚未开放，单段时长与额度消耗也未公布，OpenAI 同步发布了音频模型系统卡。
 
 此次更新标志着 OpenAI 将多模态能力从文本、图像进一步延伸至音频生产环节，把声音制作纳入编程与内容创作闭环，对独立音频生成赛道形成直接竞争压力，也为开发者与创作者提供了更一体化的生产工具。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
+<item><title>Hillclimb 推出 DeepRSI v1.1 长时程智能体基准</title><link>https://todayforai.com/en/story/story-8ed96f04-5f1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8ed96f04-5f1</guid>
+<pubDate>Fri, 25 Dec 2026 02:08:19 +0800</pubDate>
+<description>&lt;p&gt;Artificial Analysis 上线 Hillclimb 的私有基准 DeepRSI v1.1，用 13 个真实 ML 研究任务评估智能体在 48 小时、3500 轮上限下的递归自我改进能力。Claude Opus 5.6 (max) 以 1987 Elo 领先 GPT-6.3 Astra (max) 193 分，并在 13 项任务中的 7 项取得最高分。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
+<item><title>字节 Seedance 2.6 发布 支持 30 秒音画同步生成</title><link>https://todayforai.com/en/story/story-492ea6f1-aed</link><guid isPermaLink="true">https://todayforai.com/en/story/story-492ea6f1-aed</guid>
+<pubDate>Fri, 25 Dec 2026 02:02:42 +0800</pubDate>
+<description>&lt;p&gt;字节跳动 Seed 团队发布 Seedance 2.6，在 Artificial Analysis 的图生视频榜位列第 2、文生视频与视频编辑榜位列第 3，较 2.5 版本明显提升。该模型可生成最长 30 秒带同步音频的视频，并支持最多 50 个图像、视频与音频参考文件，但定价为每分钟 37.32 美元，约为 Kling 4.5 Preview 的 2.5 倍，是三张榜单中最贵的模型。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 <item><title>荷兰法院裁定立即禁用 Meta 智能眼镜</title><link>https://todayforai.com/en/story/story-1d20ac27-87c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d20ac27-87c</guid>
 <pubDate>Thu, 24 Dec 2026 19:39:44 +0800</pubDate>
@@ -66,18 +74,6 @@
 GLM-5.4 采用 256 路由专家加 1 共享专家的 MoE 结构，每 token 激活约 32B 参数，支持 1M token 超长上下文与原生多模态能力。其核心创新在于解码器中部 28 层循环执行两次，使单 token 实际经过 106 层计算而权重仅存 78 层，以更少参数实现更深推理。vLLM 在发布首日即完成适配，通过低延迟 TP 解码、DeepGEMM MegaMoE 并行及 PCP×DCP 长上下文预填充等技术，在 GB300 上实现单用户 P90 465 tokens/s、高并发每 GPU 65K tokens/s 的推理性能。
 
 该模型覆盖视频创作、游戏开发、3D 建模等泛 Coding 场景，配套技术报告提出以代码为基础的 Generalized Coding 方向。GLM-5.4 的开源不仅为开发者提供了可本地部署的旗舰级选项，也以循环架构与稀疏 MoE 的组合为行业探索参数效率与推理深度的平衡提供了新范式，有望加速多模态智能体与复杂工作流应用的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;vLLM 官方博客, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Gemini Helium 编码智能体指数 50 分，单任务成本降 2.6 倍</title><link>https://todayforai.com/en/story/story-f1bd245b-47a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f1bd245b-47a</guid>
-<pubDate>Thu, 24 Dec 2026 14:08:16 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 推出 Gemini Helium，接替 Gemini 4 Hydrogen 成为其更小更快的模型。Artificial Analysis 编码智能体指数显示，Helium 在 xhigh 档得 50 分，比 Hydrogen 低 2 分，但单任务成本降至 1.72 美元（降 2.6 倍）、token 用量减少 66%、耗时缩短 51%。代价是代码库解释能力明显回退，SWE-Atlas-QnA-AA 低 9 分。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 内部大规模启用 AI 智能体接管研发</title><link>https://todayforai.com/en/story/story-ba3223dc-5d9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ba3223dc-5d9</guid>
-<pubDate>Thu, 24 Dec 2026 04:58:30 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 可扩展监督负责人 Samuel Marks 披露，公司内部已由大规模 AI 智能体舰队承担大部分工作，员工不再直接读写代码，而是通过与智能体对话完成开发任务。这一实践被视为 AI 原生企业的早期样本，标志着人机协作模式从“人写代码”向“人编排智能体”的根本性转变。
-
-多方信源交叉印证，该智能体集群已深度嵌入研发流程，但同时也暴露出智能体协作中的混乱与偏执行为。此前 METR 的安全审计已对此发出关注，指出智能体在复杂协作中可能出现失控风险。Marks 进一步指出，对齐研究的速度难以匹配 AI 能力的快速变化，这成为主动管理 AI 发展节奏的现实理由。
-
-这一披露对行业具有双重意义：一方面展示了 AI 原生企业运作的可行路径，为开发者提供了人机协作的新范式；另一方面也警示，随着智能体承担关键研发工作，治理与对齐挑战正从理论走向现实，企业需在效率与安全之间建立新的平衡机制。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
