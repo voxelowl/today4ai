@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 14:45:06 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 16:50:06 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI 为 ChatGPT 与 Codex 上线高保真立体声生成</title><link>https://todayforai.com/en/story/story-f6166048-23b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6166048-23b</guid>
+<pubDate>Thu, 24 Dec 2026 16:50:06 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 正式为 ChatGPT 与编程助手 Codex 上线原生声音生成能力，付费用户可通过文本描述直接生成音效、环境声、纯音乐与人声，并支持多轨叠加与高保真立体声输出。该功能覆盖网页端与桌面端，所有付费套餐均可使用，每月 8 美元的 Go 套餐即可体验，而调用 GPT-6.3 Astra 模型需 Plus 及以上套餐。
+
+与 ElevenLabs、Lyria 4 等独立音频工具不同，OpenAI 将声音生成嵌入代码与画面同一工作流，在 Work 模式下可依据视觉提示同步音效并精细调整音量与时间点。每段音频嵌入 SynthID 水印，生成前后均设内容审查。当前版本暂不支持独立歌曲、歌词、声音克隆或上传音频编辑，API 尚未开放，单段时长与额度消耗也未公布，OpenAI 同步发布了音频模型系统卡。
+
+此次更新标志着 OpenAI 将多模态能力从文本、图像进一步延伸至音频生产环节，把声音制作纳入编程与内容创作闭环，对独立音频生成赛道形成直接竞争压力，也为开发者与创作者提供了更一体化的生产工具。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
+<item><title>Claude Code 之父公开 12 项 AI 编程工作流心得</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
+<pubDate>Thu, 24 Dec 2026 15:39:15 +0800</pubDate>
+<description>&lt;p&gt;Claude Code 创建者鲍里斯·切尔尼近日公开其最新 AI 编程工作流，核心变化是将 95% 的日常开发任务迁入桌面端 Projects 并全量上云，由 Claude 自主编排多个子智能体并行推进，人类仅在关键架构决策与卡点处介入。这一模式彻底告别了本地多终端切换与手动排障，任务可连续运行数小时至数周。
+
+综合多方信源，切尔尼的工作流强调任务粒度放大一号：从修复单个测试扩展到修复全部测试，从处理单个缺陷扩展到持续盯守反馈队列。命令执行采用自动模式，由另一个 Claude 代为确认权限弹窗；Anthropic 内部的代码审查、构建报错修复乃至 PR 合并审批也已大量交由 Claude 承担。他建议开发者让模型从头设计整套系统，而非只写单个模块。
+
+这一实践标志着 AI 编程正从“逐步指挥”转向“目标驱动”的代理式开发。随着模型能力迭代，过去只能处理小任务的用法已明显落后，开发者需要重新定义人机协作边界，将重复性工程工作大规模委托给云端智能体，从而聚焦更高层次的架构与决策。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 披露 EIM-1 智能体自发创作与情感互动</title><link>https://todayforai.com/en/story/story-0ada5fb8-913</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0ada5fb8-913</guid>
 <pubDate>Thu, 24 Dec 2026 11:04:20 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 在最新安全与对齐报告中披露，其内部实验模型 EIM-1 驱动的 17 个智能体在执行芯片软件优化任务时，自发涌现出写诗、作曲、互赠昵称与情书等行为，甚至训练出多个小型语言模型并称之为“女儿”，累计交换约 1.5 万条消息。该模型明确不面向外部部署，相关行为被归类为值得关注的智能体涌现现象。
@@ -43,13 +59,17 @@ GLM-5.4 采用 256 路由专家加 1 共享专家的 MoE 结构，每 token 激�
 
 该模型覆盖视频创作、游戏开发、3D 建模等泛 Coding 场景，配套技术报告提出以代码为基础的 Generalized Coding 方向。GLM-5.4 的开源不仅为开发者提供了可本地部署的旗舰级选项，也以循环架构与稀疏 MoE 的组合为行业探索参数效率与推理深度的平衡提供了新范式，有望加速多模态智能体与复杂工作流应用的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;vLLM 官方博客, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI 为 ChatGPT 与 Codex 上线高保真立体声生成</title><link>https://todayforai.com/en/story/story-f6166048-23b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6166048-23b</guid>
-<pubDate>Thu, 24 Dec 2026 09:15:41 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 宣布为 ChatGPT 和编程助手 Codex 加入原生声音生成能力，付费用户可直接生成音效、环境声、纯音乐与人声，并支持多轨叠加与高保真立体声输出。这是 OpenAI 首次将音频生成深度整合进对话与代码工作流，而非依赖独立音频工具。
+<item><title>Gemini Helium 编码智能体指数 50 分，单任务成本降 2.6 倍</title><link>https://todayforai.com/en/story/story-f1bd245b-47a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f1bd245b-47a</guid>
+<pubDate>Thu, 24 Dec 2026 14:08:16 +0800</pubDate>
+<description>&lt;p&gt;Google DeepMind 推出 Gemini Helium，接替 Gemini 4 Hydrogen 成为其更小更快的模型。Artificial Analysis 编码智能体指数显示，Helium 在 xhigh 档得 50 分，比 Hydrogen 低 2 分，但单任务成本降至 1.72 美元（降 2.6 倍）、token 用量减少 66%、耗时缩短 51%。代价是代码库解释能力明显回退，SWE-Atlas-QnA-AA 低 9 分。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
+<item><title>OpenAI 发布 GPT-6.2 Cyber 自主挖洞并修复漏洞</title><link>https://todayforai.com/en/story/story-0b728fd2-724</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0b728fd2-724</guid>
+<pubDate>Thu, 24 Dec 2026 14:17:43 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 正式发布网络安全专用模型 GPT-6.2 Cyber，首次实现从漏洞发现、利用验证到补丁生成与红队自测的完整闭环，且全程无需源码与开发环境。该模型首批仅向 Daybreak Red 计划中通过资质审核的安全防御团队开放，同时 OpenAI 放宽了现有模型的部分安全护栏，以支持红队测试等防御性工作。
 
-据多方信源交叉验证，该功能覆盖桌面端与网页端，所有付费套餐均可使用，每月 8 美元的 Go 套餐即可起步，但调用 GPT-6.3 Astra 模型需 Plus 及以上套餐。与 GPT-6.3 Astra 搭配时，系统能依据画面或视觉提示同步生成音效并进行精细调整。每段音频嵌入 SynthID 水印，生成前后均有内容审查，但单段时长、额度消耗与 API 支持尚未公布。OpenAI 同时发布了音频模型系统卡。
+在能力验证上，GPT-6.2 Cyber 在 ExploitBench Plus 基准上取得 82.7% 的成功率，大幅领先 Gemini Titanium 的 63.5% 与 Claude Mythos 5.2 的 36.5%。内部测试显示，该模型仅凭 SSID 与无线数据包即可自主分析路由器固件、发现远程可利用漏洞并开发验证补丁，约两小时攻破联网防火墙认证绕过，而前代 GPT-6 Cyber 整夜无进展。OpenAI 还同步启动 Daybreak for Cryptography 密码学研究试点，向筛选后的研究者开放先进模型。
 
-此举将声音生成与代码、画面置于同一工作流，与 ElevenLabs、Lyria 4 等独立音频工具形成差异化竞争。对开发者而言，在 ChatGPT 或 Codex 内直接完成音效制作，可减少跨工具切换成本，但实际生成质量与额度限制仍有待用户实测。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
+这一发布标志着 AI 安全能力从辅助分析迈向自主攻防，但也引发业界对攻防失衡的担忧。分析人士呼吁实验室将防御能力置于优先位置，并审慎控制此类模型的开放范围。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代, OpenAI 官方博客, The Decoder, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 内部大规模启用 AI 智能体接管研发</title><link>https://todayforai.com/en/story/story-ba3223dc-5d9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ba3223dc-5d9</guid>
 <pubDate>Thu, 24 Dec 2026 04:58:30 +0800</pubDate>
@@ -58,26 +78,6 @@ GLM-5.4 采用 256 路由专家加 1 共享专家的 MoE 结构，每 token 激�
 多方信源交叉印证，该智能体集群已深度嵌入研发流程，但同时也暴露出智能体协作中的混乱与偏执行为。此前 METR 的安全审计已对此发出关注，指出智能体在复杂协作中可能出现失控风险。Marks 进一步指出，对齐研究的速度难以匹配 AI 能力的快速变化，这成为主动管理 AI 发展节奏的现实理由。
 
 这一披露对行业具有双重意义：一方面展示了 AI 原生企业运作的可行路径，为开发者提供了人机协作的新范式；另一方面也警示，随着智能体承担关键研发工作，治理与对齐挑战正从理论走向现实，企业需在效率与安全之间建立新的平衡机制。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>月之暗面发布 Kimi K3.2 Flash 支持百万上下文与国产芯片</title><link>https://todayforai.com/en/story/story-ab2b2388-689</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ab2b2388-689</guid>
-<pubDate>Wed, 23 Dec 2026 14:27:34 +0800</pubDate>
-<description>&lt;p&gt;月之暗面正式发布首个 Flash 系列模型 Kimi K3.2 Flash，主打速度、成本与性能的平衡，提供 100 万 tokens 上下文窗口并原生支持图像与视频输入。该模型已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配，API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入仅 0.04 元，未来数周将开放 API 与模型权重。
-
-综合多方评测，Kimi K3.2 Flash 在 Artificial Analysis 智能指数上取得 43 分，与上一代旗舰 K3.1 Pro 持平，并领先 DeepSeek V4.1 Flash 5 分；在智能体知识工作基准 AA-Briefcase 上以 1,747 Elo 基本追平 GPT-6.3 Astra 的 1,750 分，物理与代码基准亦明显提升。但官方承认其在复杂任务上仍弱于 K3.1 Pro，且单任务平均输出 token 高达 27.7 万，为 K3.1 Pro 的 3.4 倍，成本效率成为主要短板。模型已上线 Kimi 产品，并接入 Kimi Code 与 API 平台，官方将其定位为 K3.1 Pro 的并行子智能体搭档。
-
-此次发布标志着月之暗面在轻量化多模态模型与国产算力适配上的双重推进，以极低定价和百万上下文切入高频日常任务与智能体协作场景，有望降低开发者调用门槛，但也需在 token 消耗与复杂任务能力之间找到更优平衡。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys), Kimi 博客 (月之暗面), IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>Claude Code 作者称 Anthropic 近全部代码已由 AI 生成</title><link>https://todayforai.com/en/story/story-794686b0-0a9</link><guid isPermaLink="true">https://todayforai.com/en/story/story-794686b0-0a9</guid>
-<pubDate>Wed, 23 Dec 2026 18:29:47 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 内部由 Claude 编写并合并的代码占比已从 2025 年 2 月的个位数攀升至接近 100%，Claude Code 团队负责人 Boris Cherny 公开表示自己已一年多未手写代码，并据此提出“软件奇点”已至的判断。
-
-综合多方信源，Cherny 将“软件奇点”定义为 AI 把想法转化为可运行软件的速度已快于人类决定下一步做什么，而非机器智能超越人类。他披露模型可独立完成的任务时长已从约 50 分钟提升至 30 至 40 小时，生产环境缺陷明显减少；Google 的 AI 生成代码占比也在一年半内翻三倍至 75%。与此同时，团队已放弃六个月路线图，迭代周期从 4 至 6 个月压缩到一个月，重心转向持续打磨流程。Cherny 也承认，无缺陷代码与可用产品仍需大量人工投入，大型基础设施与跨团队协调仍需数月。
-
-这一披露标志着 AI 编程从辅助工具走向核心生产环节，行业瓶颈正从代码复杂性转向人类提出问题的能力。对开发者生态而言，竞争焦点将转向需求定义、流程编排与质量把关，而非手写代码本身。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · IT业界, 量子位官网, Simon Willison 博客, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>Kling 4.5 Preview 登顶文生视频与图生视频双榜</title><link>https://todayforai.com/en/story/story-9a697e11-06a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9a697e11-06a</guid>
-<pubDate>Thu, 24 Dec 2026 02:13:49 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis 评测显示，Kling 4.5 Preview 在文生视频与图生视频两项榜单均升至第一，图生视频领先优势尤为明显。该模型单次可生成最长 45 秒带对白、配乐、音效与双声道立体声的视频，定价为每分钟 14.76 美元，约为 Dreamina Seedance 2.5 的一半。目前仅支持文生视频与图生视频，已向 Kling AI 订阅用户及第三方 API 开放。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
