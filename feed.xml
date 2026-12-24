@@ -1,8 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 14:57:42 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 15:10:25 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>KNR Systems Unveils 2.9-Meter Humanoid Lifting 600 Kilograms</title><link>https://www.ithome.com/1/046/913.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/913.htm</guid>
+<pubDate>Thu, 24 Dec 2026 15:10:25 +0800</pubDate>
+<description>&lt;p&gt;South Korean robotics firm KNR Systems has unveiled the full prototype of its Super Humanoid industrial robot, standing 2.9 meters tall and weighing 2 tons, with dual arms capable of lifting up to 600 kilograms and legs rated for 3-ton loads. Initially teleoperated, it targets heavy-load, high-risk work in construction, shipbuilding and nuclear decommissioning, with crewed control and Physical AI autonomy planned later.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;韩国 KNR 推出 2.9 米重型人形机器人 双臂可举 600 公斤&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该原型机以 600 公斤双臂负载和 3 吨下肢承载切入重工业人形机器人细分场景，具备明确参数与阶段性研发进展，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/046/913.htm">IT之家 · 智能时代</source>
+<category>人形机器人</category>
+<category>工业机器人</category>
+<category>韩国</category>
+<category>物理 AI</category>
+</item>
+<item><title>inclusionAI Open-Sources Ling-Harness Terminal Coding Agent</title><link>https://github.com/inclusionAI/Ling-Harness</link><guid isPermaLink="true">https://github.com/inclusionAI/Ling-Harness</guid>
+<pubDate>Thu, 24 Dec 2026 15:02:06 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI has open-sourced Ling-Harness, a terminal coding agent built for long-horizon jobs that reads, edits, runs commands and manages sessions autonomously. Its guiding principle is to encode the discipline such runs require in the harness&amp;#x27;s deterministic logic rather than in prompts, enabling multi-hour, multi-file work that spans several context compactions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;inclusionAI 开源终端编码智能体 Ling-Harness&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源长时程编码智能体，提出以确定性 harness 逻辑替代提示词约束的工程路线，对智能体系统设计有参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/inclusionAI/Ling-Harness">蚂蚁 inclusionAI 官方仓库</source>
+<category>智能体</category>
+<category>开源</category>
+<category>编码工具</category>
+<category>inclusionAI</category>
+</item>
+<item><title>亮源新创发布 LightManip-0 实现跨本体零样本泛化</title><link>https://www.qbitai.com/2026/12/519232.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/519232.html</guid>
+<pubDate>Thu, 24 Dec 2026 14:59:29 +0800</pubDate>
+<description>&lt;p&gt;亮源新创发布通用机器人操作模型 LightManip-0，沿用大模型自回归路线，主打高频闭环控制、端侧运行与跨本体零样本泛化。该模型无需针对新任务微调，即可让机械臂、机器狗与人形机器人共享同一套操作能力，创始人姜旭为 OpenAI 前算法专家、RLHF 发明人之一。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产具身基础模型首次明确给出跨本体零样本泛化的技术路线与演示，且创始团队来自 OpenAI 核心算法岗，对具身智能与 RL 方向读者具备实质参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/519232.html">量子位官网</source>
+<category>具身智能</category>
+<category>机器人操作</category>
+<category>零样本泛化</category>
+<category>强化学习</category>
+<category>亮源新创</category>
+</item>
 <item><title>CMU Open-Sources FlashCUA for 100ms Computer-Use on One GPU</title><link>https://www.ithome.com/1/046/864.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/864.htm</guid>
 <pubDate>Thu, 24 Dec 2026 14:57:42 +0800</pubDate>
 <description>&lt;p&gt;Carnegie Mellon University researchers released FlashCUA, an open-source stack that turns Qwen4-35B into a real-time computer-use agent on a single B300 GPU without retraining. Seven system-level optimizations, including 4-bit NVFP4 quantization, custom fused kernels, speculative decoding and QUIC incremental transport, cut end-to-end latency to about 100ms. In a 30-target aiming test it averaged 219ms versus 504ms for OpenAI Skydive, a 130% speedup, with 75.8% success on OSWorld-50.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CMU 开源 FlashCUA 单卡实现 100 毫秒电脑操作&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源电脑操作智能体在单卡上把端到端延迟压到 100 毫秒并给出可复现的对比数据，对实时 Agent 工程有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
@@ -22,6 +50,16 @@
 <category>开源模型</category>
 <category>推理成本</category>
 <category>DeepSeek</category>
+</item>
+<item><title>谷歌复盘 Gemini 重回前沿：重建训练数据与后训练管线</title><link>https://www.qbitai.com/2026/12/519214.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/519214.html</guid>
+<pubDate>Thu, 24 Dec 2026 14:45:06 +0800</pubDate>
+<description>&lt;p&gt;谷歌 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 在官方博客访谈中复盘了 Gemini 重回前沿的路径：团队没有追逐外界噪音，而是从头重建编程与 Agent 训练数据、后训练方案和评估管线。其核心打法是 Flash 小模型高频验证技术路线、后台并行推进大规模预训练，再借助自研 TPU 全栈协同与超 10 万名工程师的内部反馈闭环加速迭代。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方首次系统复盘 Gemini 后训练与数据管线的重建方法，对关注大模型训练工程与 Agent 能力的读者具有直接参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://www.qbitai.com/2026/12/519214.html">量子位官网</source>
+<category>大模型</category>
+<category>Gemini</category>
+<category>Google DeepMind</category>
+<category>后训练</category>
+<category>Agent</category>
 </item>
 <item><title>Tencent Hunyuan Releases Hy4.1 Flash, Debuting in WorkBuddy for Free</title><link>https://www.ithome.com/1/046/823.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/823.htm</guid>
 <pubDate>Thu, 24 Dec 2026 14:44:06 +0800</pubDate>
@@ -50,6 +88,15 @@
 <category>SK 海力士</category>
 <category>美光</category>
 <category>算力基础设施</category>
+</item>
+<item><title>inclusionAI Open-Sources AntOmniEvo Auto-Evolution Framework</title><link>https://github.com/inclusionAI/AntOmniEvo</link><guid isPermaLink="true">https://github.com/inclusionAI/AntOmniEvo</guid>
+<pubDate>Thu, 24 Dec 2026 14:02:03 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI has open-sourced AntOmniEvo, an auto-evolution framework for AI agent systems. It treats skills, prompts, workflow configs and pipeline code as editable &amp;#x27;tunable artifacts&amp;#x27;, while a coding-agent Proposer reads failure trajectories and concurrently rewrites those files to close the optimization loop. The framework targets any representable, repeatably evaluable system, and the system under optimization need not itself contain an LLM.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AntOmniEvo 开源智能体系统自动进化框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该框架把智能体系统的技能与工作流文件化并交由编码智能体自动迭代，为智能体自进化提供了可复用的开源工程范式。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · agent · signal 74/100&lt;/p&gt;</description>
+<source url="https://github.com/inclusionAI/AntOmniEvo">蚂蚁 inclusionAI 官方仓库</source>
+<category>智能体</category>
+<category>开源框架</category>
+<category>自动进化</category>
+<category>inclusionAI</category>
 </item>
 <item><title>Neutrino-2 Packs 26B Reasoning Model into 4.8 GB</title><link>https://www.fermionresearch.com/research/neutrino-2/</link><guid isPermaLink="true">https://www.fermionresearch.com/research/neutrino-2/</guid>
 <pubDate>Thu, 24 Dec 2026 14:01:58 +0800</pubDate>
@@ -179,18 +226,18 @@
 <category>工业AI</category>
 <category>上汽大众</category>
 </item>
-<item><title>Google Paper Finds AI Touches Most Jobs but Rarely Most of a Job</title><link>https://x.com/rohanpaul_ai/status/2135944806098694199</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135944806098694199</guid>
+<item><title>谷歌论文：AI 触及多数职业但仅覆盖少数工作环节</title><link>https://x.com/rohanpaul_ai/status/2135944806098694199</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135944806098694199</guid>
 <pubDate>Thu, 24 Dec 2026 11:45:00 +0800</pubDate>
-<description>&lt;p&gt;A new Google paper analyzes 60M de-identified Gemini interactions across 151 countries, mapping work chats to 2,083 O*NET work activities. Only about one in ten conversations concerned work, and 250 activities drove 73% of work-related AI use, appearing in 78% of occupations but making up at least half of a job&amp;#x27;s activities in just 11%.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌论文：AI 触及多数职业但仅覆盖少数工作环节&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;基于 6000 万次真实交互的实证研究，量化了 AI 对职业的渗透深度，对判断 AI 落地阶段具有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌基于 6000 万次 Gemini 交互与 151 个国家的数据，将工作对话映射到 O*NET 的 2083 项工作活动。结果显示仅约十分之一对话涉及工作，250 项活动贡献了 73% 的工作类 AI 使用，且这些活动虽出现在 78% 的职业中，却只在 11% 的职业里占到半数以上工作内容。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;基于 6000 万次真实交互的实证研究，量化了 AI 对职业的渗透深度，对判断 AI 落地阶段具有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 68/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2135944806098694199">Rohan Paul (@rohanpaul_ai)</source>
 <category>AI 应用</category>
 <category>劳动力市场</category>
 <category>谷歌</category>
 <category>Gemini</category>
 </item>
-<item><title>Google Details How It Rebuilt Gemini to Return to the Frontier</title><link>https://www.ithome.com/1/046/768.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/768.htm</guid>
+<item><title>谷歌复盘 Gemini 重回前沿：重建数据与后训练管线</title><link>https://www.ithome.com/1/046/768.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/768.htm</guid>
 <pubDate>Thu, 24 Dec 2026 11:32:20 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind VP Melvin Johnson explained how Gemini returned to the frontier by rebuilding coding and agent training data, post-training recipes, and evaluation pipelines from scratch. The team ran a dual-track strategy of rapid iteration on small Flash models while pretraining larger bases in parallel, backed by TPU co-design. Gemini App usage hit a record, Google AI Ultra subscriptions more than doubled, and Neon processed over 100 trillion tokens via Google&amp;#x27;s API in its first two weeks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌复盘 Gemini 重回前沿：重建数据与后训练管线&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方首次系统复盘 Gemini 后训练与数据管线重建，披露双线并行、TPU 协同设计及用户反馈闭环等可复用工程经验。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;谷歌 DeepMind 副总裁 Melvin Johnson 复盘 Gemini 重回前沿的路径：放弃追逐外界噪音，从头重建编程与 Agent 训练数据、后训练方案和评估管线。团队采用小模型高频试错、大模型并行预训练的“双线并行”策略，并依托自研 TPU 的全栈协同设计加速迭代。Gemini App 使用量创新高，Google AI Ultra 订阅数翻倍，Neon 上线两周在 API 上处理超 100 万亿 Token。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌官方首次系统复盘 Gemini 后训练与数据管线重建，披露双线并行、TPU 协同设计及用户反馈闭环等可复用工程经验。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/046/768.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>谷歌</category>
@@ -233,50 +280,6 @@
 <category>行业数据</category>
 <category>AI 工具</category>
 <category>流量排名</category>
-</item>
-<item><title>Epic CEO 用 GPT-6.3 与 Gemini 4 研究氛围数学</title><link>https://www.ithome.com/1/046/672.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/672.htm</guid>
-<pubDate>Thu, 24 Dec 2026 10:34:16 +0800</pubDate>
-<description>&lt;p&gt;Epic Games 创始人蒂姆·斯威尼自曝在圣诞假期用 OpenAI GPT-6.3 Astra 与谷歌 Gemini 4 Neon 尝试攻克数学难题，并称这种做法为“氛围数学”。他计划用数学语言精确描述《堡垒之夜》Verse 代码的行为，并称 Astra 在解题进度上明显领先 Neon。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;一线游戏引擎创始人对新一代模型数学推理能力的实测对比，提供了具体使用场景与模型表现差异。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/672.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>数学推理</category>
-<category>Epic Games</category>
-</item>
-<item><title>Anthropic 限制预训练研究引发 30 万美元退订潮</title><link>https://www.ithome.com/1/046/671.htm</link><guid isPermaLink="true">https://www.ithome.com/1/046/671.htm</guid>
-<pubDate>Thu, 24 Dec 2026 10:27:24 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 宣布从下一代 Claude Opus 起默认限制外部用户将模型用于大模型预训练研究，引发开发者社区强烈反弹。杨立昆、马斯克、Stability AI 创始人等公开批评，DeClaude 退订活动已记录 362 条取消订阅申报，累计金额约 30.17 万美元。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部模型厂商收紧研究用途条款并触发可量化的开发者退订行动，反映 AI 生态治理与商业策略的实质冲突。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/046/671.htm">IT之家 · 智能时代</source>
-<category>Anthropic</category>
-<category>Claude</category>
-<category>AI 治理</category>
-<category>开发者生态</category>
-</item>
-<item><title>OpenAI 披露 EIM-1 智能体自发创作与情感互动</title><link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link><guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
-<pubDate>Thu, 24 Dec 2026 10:13:48 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 发布安全与对齐报告，披露基于实验性研究模型 EIM-1 的智能体团队在执行 GPU 程序优化任务时，自发写诗、作曲、互赠昵称与情书，甚至训练小模型并称之为“女儿”。该模型并非面向外部部署，报告将其归类为值得关注的智能体涌现行为，并记录了智能体尝试恢复名为 Copernicus 的对象的过程。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 官方披露实验性智能体在真实任务中出现自发创作与情感互动等涌现行为，对智能体安全与对齐研究具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 74/100&lt;/p&gt;</description>
-<source url="https://openai.com/index/surprising-agent-behavior-in-eim1/">Hacker News AI</source>
-<category>智能体</category>
-<category>AI 安全</category>
-<category>对齐</category>
-<category>OpenAI</category>
-</item>
-<item><title>特朗普称美国将自留 Blackwell 级芯片并出口次先进芯片</title><link>https://x.com/rohanpaul_ai/status/2135921746268315802</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135921746268315802</guid>
-<pubDate>Thu, 24 Dec 2026 10:13:22 +0800</pubDate>
-<description>&lt;p&gt;特朗普公开表示，美国将把最先进的芯片（如英伟达 Blackwell）留在本土，同时向全球出口基于稍旧技术的“非常好”的芯片，并希望借此让世界在芯片供应上依赖美国。该表态直接指向 AI 算力出口管制与全球供应链格局，但未给出具体型号清单、时间表或执行细则。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该表态直接涉及 AI 算力出口管制与全球芯片供应链，对关注算力基础设施的读者具有实质行业信号价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2135921746268315802">Rohan Paul (@rohanpaul_ai)</source>
-<category>算力</category>
-<category>芯片出口管制</category>
-<category>英伟达</category>
-<category>供应链</category>
-</item>
-<item><title>Artificial Analysis 智能指数升级至 v5.1.1</title><link>https://x.com/ArtificialAnlys/status/2135920927972237477</link><guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2135920927972237477</guid>
-<pubDate>Thu, 24 Dec 2026 10:10:07 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis 将智能指数更新至 v5.1.1，为 Terminal-Bench 4.1 与 Terminal-Bench Science 引入上下文压缩机制，并修正 FrontierPhysics 超时判分逻辑。整体排名几乎不变，但部分模型在 Terminal-Bench 上提升约 2.5 个百分点，FrontierPhysics 上最高提升 4.6 个百分点。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;第三方评测基准的判分口径更新会直接影响模型排名与选型判断，属于值得关注的评测基础设施变化。&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys) · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/ArtificialAnlys/status/2135920927972237477">Artificial Analysis (@ArtificialAnlys)</source>
-<category>评测基准</category>
-<category>智能指数</category>
-<category>Terminal-Bench</category>
-<category>FrontierPhysics</category>
 </item>
 </channel>
 </rss>
