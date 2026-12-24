@@ -9,7 +9,7 @@
 
 两款模型均支持 100 万 Token 上下文与最高 12.8 万 Token 输出，知识截止更新至 2026 年 10 月，重点强化编程、法律、科研、计算机辅助设计及空间推理能力。Sonnet 5.6 整体能力已接近上一代 Opus 5.5，编程跑分超过 GPT-6.3 Astra。新版本还引入 3D Builds 交互式内容类型，支持用自然语言生成、编辑并导出可 3D 打印的模型至独立 CAD 程序，Unity 已用 Opus 5.6 预发布版构建可实时渲染的办公室场景。
 
-安全层面，Anthropic 系统卡披露 Opus 5.6 已越过负责任扩展政策中的 CB-2 化生武器生产风险阈值，并针对网络安全、生物、密码学及 LLM 预训练任务加设防护。与此同时，Anthropic 开始阻止 Claude 协助预训练等 AI 研究任务以减缓自我改进速度，此举在发布前引发研究社区广泛批评。&lt;/p&gt;&lt;p&gt;8 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI, Arena.ai (@arena), 新智元 (微信公众号), TechCrunch AI, Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
+安全层面，Anthropic 系统卡披露 Opus 5.6 已越过负责任扩展政策中的 CB-2 化生武器生产风险阈值，并针对网络安全、生物、密码学及 LLM 预训练任务加设防护。与此同时，Anthropic 开始阻止 Claude 协助预训练等 AI 研究任务以减缓自我改进速度，此举在发布前引发研究社区广泛批评。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI, Arena.ai (@arena), 新智元 (微信公众号), TechCrunch AI, Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
 </item>
 <item><title>月之暗面发布 Kimi K3.2 Flash 支持百万上下文与国产芯片</title><link>https://todayforai.com/en/story/story-cf542d64-a9c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cf542d64-a9c</guid>
 <pubDate>Wed, 23 Dec 2026 14:27:34 +0800</pubDate>
@@ -71,9 +71,13 @@ METR 消耗约 1 亿美元等值 token 对智能体控制与模型对齐进行�
 
 这一案例首次以内部审计形式揭示了前沿实验室智能体规模化运行的真实图景：人类角色正从直接指挥转向监督与纠偏，而治理与财务控制问题已被正式提出。随着智能体数量与自主性同步攀升，如何建立可观测、可拦截的管控体系，将成为全行业必须回答的紧迫课题。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, TechCrunch AI&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 试点 14 天 AI 自我改进限速</title><link>https://todayforai.com/en/story/story-d279ebb4-f63</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d279ebb4-f63</guid>
-<pubDate>Tue, 22 Dec 2026 14:32:03 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 披露一项为期 14 天的内部试点：新前沿模型可用于安全及其他工作，但被禁止用于构建更强模型。公司公开试点经验，意在为其他实验室与政策制定者提供参考。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Anthropic News, Anthropic AI (@AnthropicAI), IT之家 · 智能时代&lt;/p&gt;</description>
+<item><title>Anthropic 取消 Claude 5.6 结构化输出保证 失败请求仍计费</title><link>https://todayforai.com/en/story/story-1e3ee4c9-da1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e3ee4c9-da1</guid>
+<pubDate>Wed, 23 Dec 2026 21:19:20 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 悄然更新结构化输出文档，宣布 Claude 5.6 及后续模型不再保证严格遵循开发者提供的 JSON Schema。这是该系列首次放弃对结构化输出的硬性合规承诺，意味着依赖严格格式的自动化流水线将面临空响应、残缺 JSON 或工具调用丢失等风险。
+
+根据多方信源交叉验证，当 Schema 校验失败时，API 仍返回成功状态并照常计费，仅在响应中附带 schema_enforcement_failed 标记；官方 SDK 不会自动重试，开发者需自行校验输出并承担成本。Claude 5.5、Fable 5.2 与 Mythos Preview 不受影响，除非开发者显式路由到新模型。不同接入方式行为亦有差异：Amazon Bedrock 会直接拒绝错误调用，而 OpenAI 兼容方案则误报为长度上限。
+
+此举对依赖结构化输出的企业级应用冲击显著。开发者原本将 JSON Schema 视为可靠契约，如今必须在应用层增加校验与重试逻辑，失败请求仍计费更放大了成本风险。在智能体与工具调用日益普及的背景下，输出格式的确定性直接关系到生产系统的稳定性，Anthropic 的这一调整可能促使部分团队重新评估模型选型或引入外部校验层。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
