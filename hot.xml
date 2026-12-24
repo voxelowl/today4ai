@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 19:39:44 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 23:01:33 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>Claude Code 之父公开 12 项 AI 编程工作流心得</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
+<pubDate>Thu, 24 Dec 2026 23:01:33 +0800</pubDate>
+<description>&lt;p&gt;Claude Code 创建者鲍里斯·切尔尼近日公开其最新 AI 编程工作流，核心变化是将 95% 的日常开发任务迁至云端，由 Claude 自主编排子智能体完成，人类仅在关键架构决策与卡点处介入。他不再维护多个本地终端会话，仅保留 5% 的工作通过 Slack 触发，命令行使用大幅减少。
+
+切尔尼建议开发者将任务规模放大一号，从修复单个测试扩展到修复全部测试，从处理单个缺陷扩展到持续盯守反馈队列。他透露，Anthropic 内部的代码审查、构建报错修复乃至 PR 合并审批已大量交由 Claude 承担，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，内部已形成由代理构成的“影子公司”式协作网络，部分同事已数月未亲手读写代码。
+
+这一工作流标志着 AI 编程从“逐步指挥”转向“给出高层次目标、由模型自行拆解执行”的代理式开发范式。随着模型能力迭代，过去只能处理小任务的用法已明显落后，开发者需要重新校准任务粒度与协作方式，将精力集中于系统设计与关键决策。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, 宝玉 (@dotey), The Decoder&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 呼吁设立联邦 AI 监管机构</title><link>https://todayforai.com/en/story/story-5ca932c8-974</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5ca932c8-974</guid>
 <pubDate>Thu, 24 Dec 2026 17:55:58 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 首席执行官 Sam Altman 公开呼吁美国联邦政府设立一个专门监管机构，负责监管少数开发最强 AI 系统的公司，以防范灾难性风险并确保技术普惠。Altman 表示，当前模型已在数学、编程等关键领域超越人类，AI 发展进入需要政府介入的质变时刻。
@@ -18,14 +26,6 @@
 与 ElevenLabs、Lyria 4 等独立音频工具不同，OpenAI 将声音生成嵌入代码与画面同一工作流，在 Work 模式下可依据视觉提示同步音效并精细调整音量与时间点。每段音频嵌入 SynthID 水印，生成前后均设内容审查。当前版本暂不支持独立歌曲、歌词、声音克隆或上传音频编辑，API 尚未开放，单段时长与额度消耗也未公布，OpenAI 同步发布了音频模型系统卡。
 
 此次更新标志着 OpenAI 将多模态能力从文本、图像进一步延伸至音频生产环节，把声音制作纳入编程与内容创作闭环，对独立音频生成赛道形成直接竞争压力，也为开发者与创作者提供了更一体化的生产工具。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>Claude Code 之父公开 12 项 AI 编程工作流心得</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
-<pubDate>Thu, 24 Dec 2026 15:39:15 +0800</pubDate>
-<description>&lt;p&gt;Claude Code 创建者鲍里斯·切尔尼近日公开其最新 AI 编程工作流，核心变化是将 95% 的日常开发任务迁入桌面端 Projects 并全量上云，由 Claude 自主编排多个子智能体并行推进，人类仅在关键架构决策与卡点处介入。这一模式彻底告别了本地多终端切换与手动排障，任务可连续运行数小时至数周。
-
-综合多方信源，切尔尼的工作流强调任务粒度放大一号：从修复单个测试扩展到修复全部测试，从处理单个缺陷扩展到持续盯守反馈队列。命令执行采用自动模式，由另一个 Claude 代为确认权限弹窗；Anthropic 内部的代码审查、构建报错修复乃至 PR 合并审批也已大量交由 Claude 承担。他建议开发者让模型从头设计整套系统，而非只写单个模块。
-
-这一实践标志着 AI 编程正从“逐步指挥”转向“目标驱动”的代理式开发。随着模型能力迭代，过去只能处理小任务的用法已明显落后，开发者需要重新定义人机协作边界，将重复性工程工作大规模委托给云端智能体，从而聚焦更高层次的架构与决策。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>荷兰法院裁定立即禁用 Meta 智能眼镜</title><link>https://todayforai.com/en/story/story-1d20ac27-87c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d20ac27-87c</guid>
 <pubDate>Thu, 24 Dec 2026 19:39:44 +0800</pubDate>
