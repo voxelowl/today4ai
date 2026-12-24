@@ -35,6 +35,14 @@
 
 商业化与模型迭代形成正反馈：Google AI Ultra 付费订阅自 Gemini 4 Argon 发布以来翻倍以上，Gemini App 使用量创新高，Neon 上线两周在 API 上处理超 100 万亿 Token。这一复盘表明，头部厂商的竞争焦点正从单点模型能力转向数据、后训练与评估管线的系统性重建能力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>智谱开源 754B 参数 GLM-5.4 旗舰模型</title><link>https://todayforai.com/en/story/story-1e01cd08-306</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e01cd08-306</guid>
+<pubDate>Wed, 23 Dec 2026 22:53:13 +0800</pubDate>
+<description>&lt;p&gt;智谱正式开源其新一代旗舰模型 GLM-5.4，总参数达 754B，并首次采用 Loop Transformer 架构。官方宣称其智能水平可对标 2T 至 3T 参数级模型，模型权重已在 Hugging Face 与 ModelScope 同步开放，同时接入 Z.ai API 平台，标志着国产大模型在架构创新与开源生态上迈出关键一步。
+
+GLM-5.4 采用 256 路由专家加 1 共享专家的 MoE 结构，每 token 激活约 32B 参数，支持 1M token 超长上下文与原生多模态能力。其核心创新在于解码器中部 28 层循环执行两次，使单 token 实际经过 106 层计算而权重仅存 78 层，以更少参数实现更深推理。vLLM 在发布首日即完成适配，通过低延迟 TP 解码、DeepGEMM MegaMoE 并行及 PCP×DCP 长上下文预填充等技术，在 GB300 上实现单用户 P90 465 tokens/s、高并发每 GPU 65K tokens/s 的推理性能。
+
+该模型覆盖视频创作、游戏开发、3D 建模等泛 Coding 场景，配套技术报告提出以代码为基础的 Generalized Coding 方向。GLM-5.4 的开源不仅为开发者提供了可本地部署的旗舰级选项，也以循环架构与稀疏 MoE 的组合为行业探索参数效率与推理深度的平衡提供了新范式，有望加速多模态智能体与复杂工作流应用的落地。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;vLLM 官方博客, Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 为 ChatGPT 与 Codex 上线高保真立体声生成</title><link>https://todayforai.com/en/story/story-f6166048-23b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6166048-23b</guid>
 <pubDate>Thu, 24 Dec 2026 09:15:41 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 宣布为 ChatGPT 和编程助手 Codex 加入原生声音生成能力，付费用户可直接生成音效、环境声、纯音乐与人声，并支持多轨叠加与高保真立体声输出。这是 OpenAI 首次将音频生成深度整合进对话与代码工作流，而非依赖独立音频工具。
@@ -70,10 +78,6 @@
 <item><title>Kling 4.5 Preview 登顶文生视频与图生视频双榜</title><link>https://todayforai.com/en/story/story-9a697e11-06a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-9a697e11-06a</guid>
 <pubDate>Thu, 24 Dec 2026 02:13:49 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 评测显示，Kling 4.5 Preview 在文生视频与图生视频两项榜单均升至第一，图生视频领先优势尤为明显。该模型单次可生成最长 45 秒带对白、配乐、音效与双声道立体声的视频，定价为每分钟 14.76 美元，约为 Dreamina Seedance 2.5 的一半。目前仅支持文生视频与图生视频，已向 Kling AI 订阅用户及第三方 API 开放。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>AntOmniEvo 开源智能体系统自动进化框架</title><link>https://todayforai.com/en/story/story-57a863c3-c27</link><guid isPermaLink="true">https://todayforai.com/en/story/story-57a863c3-c27</guid>
-<pubDate>Thu, 24 Dec 2026 14:02:03 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI 开源 AntOmniEvo，一个面向 AI 智能体系统的自动进化框架。它把技能、提示词、工作流配置与流水线代码抽象为可编辑的“可调产物”，由编码智能体 Proposer 读取失败轨迹并并发改写这些文件，从而完成优化闭环。该框架强调可表示、可重复评估的系统均可被优化，且被优化系统本身不必包含大模型。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
