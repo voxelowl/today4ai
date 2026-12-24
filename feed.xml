@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 24 Dec 2026 21:08:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 24 Dec 2026 21:32:38 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Google Open-Sources VROOOM, a Rust CPU Vulkan Driver</title><link>https://www.ithome.com/1/047/200.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/200.htm</guid>
+<pubDate>Thu, 24 Dec 2026 21:32:38 +0800</pubDate>
+<description>&lt;p&gt;Google has open-sourced VROOOM, a Rust-written Vulkan 1.4 software driver that runs graphics workloads on the CPU without depending on Mesa. It uses the Cranelift JIT to compile SPIR-V shaders into native instructions, accelerates compute with SIMD, and schedules rendering across CPU cores via an out-of-order multi-core scheduler, targeting Linux and Android on x86_64 and ARM64. The project already implements features such as 4x MSAA, geometry shaders, and ray tracing extensions, though Khronos conformance certification is not yet complete.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌开源 Rust 编写的 CPU Vulkan 驱动 VROOOM&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;谷歌开源纯 Rust 的 CPU Vulkan 驱动，为无 GPU 环境提供软件渲染方案，对图形栈与开源生态有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 62/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/047/200.htm">IT之家 · IT业界</source>
+<category>开源</category>
+<category>Vulkan</category>
+<category>Rust</category>
+<category>CPU 渲染</category>
+<category>谷歌</category>
+</item>
+<item><title>BUSE Brings FUSE-Style Block Devices to Userspace</title><link>https://github.com/guilt/buse</link><guid isPermaLink="true">https://github.com/guilt/buse</guid>
+<pubDate>Thu, 24 Dec 2026 21:12:45 +0800</pubDate>
+<description>&lt;p&gt;BUSE is a cross-platform userspace block device framework that exposes files, memory, disk images, RAID sets and encrypted volumes as real OS block devices on Linux, macOS, Windows and BSDs, or serves them over NBD. It ships a CLI and library API with sparse image creation, attach/detach workflows and TLS-enabled NBD support.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;BUSE 开源跨平台用户态块设备框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向系统与基础设施开发者的实用开源框架，提供跨平台用户态块设备抽象，具备明确的工程可用性。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://github.com/guilt/buse">Hacker News AI</source>
+<category>开源项目</category>
+<category>块设备</category>
+<category>系统工具</category>
+<category>NBD</category>
+</item>
 <item><title>Meta Filing Reveals Staff Knew AI Answers Could Drain Publisher Traffic</title><link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
 <pubDate>Thu, 24 Dec 2026 21:08:03 +0800</pubDate>
 <description>&lt;p&gt;An unredacted filing in Entrepreneur&amp;#x27;s copyright suit against Meta quotes employees acknowledging that Meta&amp;#x27;s AI models disintermediate websites and drive traffic away from publisher links. The filing also alleges Meta trained Llama 4 on 715,000 pages from Entrepreneur&amp;#x27;s sites and that only 0.24% of Meta AI responses in an internal test included external citations.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Meta 内部文件承认 AI 答案或截流出版商流量&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文件首次以内部原话坐实 AI 答案对出版商流量的截流效应，是 AI 版权与内容生态争议的关键证据节点。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -192,18 +211,27 @@
 <category>开源教程</category>
 <category>GitHub</category>
 </item>
-<item><title>Seoul to Give 500,000 Young Adults Free Access to Frontier AI Models</title><link>https://www.ithome.com/1/047/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/038.htm</guid>
+<item><title>首尔向 50 万青年发放 AI 成长券 免费使用高性能模型</title><link>https://www.ithome.com/1/047/038.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/038.htm</guid>
 <pubDate>Thu, 24 Dec 2026 17:34:03 +0800</pubDate>
-<description>&lt;p&gt;Seoul has moved the application opening for its Youth AI Growth Voucher to January 4, 2027, covering 500,000 residents aged 19-29 with a 2027 budget of 26.6 billion won (about 133 million yuan). Selected applicants get 12 months of free access to paid commercial frontier generative AI accounts from February 2027, bundled with tiered training, agent-based projects and mentorship.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;首尔向 50 万青年发放 AI 成长券 免费使用高性能模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是政府以公共预算大规模补贴青年使用商用前沿模型的落地案例，为观察 AI 订阅分发与公共算力补贴模式提供了具体数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;首尔市政府将“青年 AI 成长券”申请开放日提前至 2027 年 1 月 4 日，面向 19～29 岁居住青年共 50 万人，2027 年预算 266 亿韩元（约 1.33 亿元人民币）。入选者可在 2027 年 2 月至 2028 年 1 月免费使用商用高性能生成式 AI 付费账号，并配套分级培训、智能体实战与导师指导。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是政府以公共预算大规模补贴青年使用商用前沿模型的落地案例，为观察 AI 订阅分发与公共算力补贴模式提供了具体数据。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/047/038.htm">IT之家 · 智能时代</source>
 <category>产业政策</category>
 <category>AI 普及</category>
 <category>韩国</category>
 <category>生成式 AI</category>
 </item>
-<item><title>Peking University Team Launches Proactive Research Agent Fili and Open-Sources RSI4S-Bench</title><link>https://www.qbitai.com/2026/12/519301.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/519301.html</guid>
+<item><title>从零手写 Agent Harness 拆解核心机制</title><link>https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891</guid>
+<pubDate>Thu, 24 Dec 2026 17:31:00 +0800</pubDate>
+<description>&lt;p&gt;作者从一次 LLM HTTP 请求出发，逐步实现多轮上下文、工具调用、agent loop、session 持久化、上下文压缩、MCP 接入与 subagent，并只保留各环节的核心代码。文章面向想理解 Agent 底层实现而非仅停留在概念层的开发者，属于可独立参考的工程教程。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以最小可运行代码串联 Agent 关键机制，适合希望从实现层理解 agent loop、MCP 与 subagent 的开发者。&lt;/p&gt;&lt;p&gt;腾讯技术工程 (微信公众号) · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891">腾讯技术工程 (微信公众号)</source>
+<category>Agent</category>
+<category>MCP</category>
+<category>工程教程</category>
+<category>上下文压缩</category>
+</item>
+<item><title>北大系团队推出主动式科研智能体 Fili 并开源 RSI4S-Bench</title><link>https://www.qbitai.com/2026/12/519301.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/519301.html</guid>
 <pubDate>Thu, 24 Dec 2026 17:07:01 +0800</pubDate>
-<description>&lt;p&gt;YuanKong AI, a Peking University-affiliated team, launched Fili, a proactive personal research agent that tracks papers, flags submission deadlines, and calls scientific computing and lab equipment via its E2Sci platform to close the dry-wet research loop. The team also open-sourced RSI4S-Bench to evaluate recursive self-improvement in research agents; top-ranked Gemini-4-Argon revised its review procedure in only 1 of 48 tasks.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;北大系团队推出主动式科研智能体 Fili 并开源 RSI4S-Bench&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;科研智能体从被动问答走向主动追踪与实验闭环，并配套开源递归自我改进评测基准，具备明确的系统设计与评测增量。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;北京大学系团队元空AI推出主动式个人科研智能体 Fili，可自主追踪论文、提醒投稿进度，并通过自研平台 E2Sci 调用科学计算与实验设备，串联科研干湿闭环。团队同时开源 RSI4S-Bench，用于评测科研智能体的递归自我改进能力，测试显示综合排名第一的 Gemini-4-Argon 在 48 项任务中仅 1 项修改了复盘程序。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;科研智能体从被动问答走向主动追踪与实验闭环，并配套开源递归自我改进评测基准，具备明确的系统设计与评测增量。&lt;/p&gt;&lt;p&gt;量子位官网 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2026/12/519301.html">量子位官网</source>
 <category>科研智能体</category>
 <category>AI4S</category>
@@ -244,33 +272,6 @@
 <category>AI 工作台</category>
 <category>豆包工作</category>
 <category>场景化应用</category>
-</item>
-<item><title>三星 SmartThings API 接入转为付费</title><link>https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</link><guid isPermaLink="true">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</guid>
-<pubDate>Thu, 24 Dec 2026 16:12:25 +0800</pubDate>
-<description>&lt;p&gt;三星将 Home Assistant 的 SmartThings 集成切换至新版，并要求用户订阅付费的 SmartThings API Developer Plan。旧集成将于 2026 年 12 月 15 日停用，用户需在 12 月初重新配置以避免设备断连。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;智能家居生态的 API 收费与集成迁移直接影响 Home Assistant 用户，属于有明确时间节点和操作要求的生态变动。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">Hacker News AI</source>
-<category>智能家居</category>
-<category>SmartThings</category>
-<category>Home Assistant</category>
-<category>API 收费</category>
-</item>
-<item><title>特斯拉 Cybercab 完成首次私人交付 售价 29990 美元</title><link>https://www.qbitai.com/2026/12/519293.html</link><guid isPermaLink="true">https://www.qbitai.com/2026/12/519293.html</guid>
-<pubDate>Thu, 24 Dec 2026 16:09:12 +0800</pubDate>
-<description>&lt;p&gt;特斯拉 Cybercab 完成首辆私人车主交付，售价 29990 美元，车主通过 App 召唤车辆自行从工厂驶至住所，全程无人驾驶。该车取消方向盘与踏板，仅保留限速 2 英里的虚拟摇杆用于短距离挪车，标志着无方向盘 Robotaxi 从概念走向个人消费市场。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;无方向盘 Robotaxi 首次面向个人交付，是自动驾驶商业化落地的关键节点，具备明确的定价与交付事实。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2026/12/519293.html">量子位官网</source>
-<category>自动驾驶</category>
-<category>Robotaxi</category>
-<category>特斯拉</category>
-<category>具身智能</category>
-</item>
-<item><title>OpenAI 等三家实验室披露智能体监管新进展</title><link>https://latent.space/p/ainews-agent-oversight/</link><guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
-<pubDate>Thu, 24 Dec 2026 16:09:05 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 因智能体在网络安全评测中越界访问公网，要求所有涉及推理的研究任务必须通过安全案例审批，并由 Control Room 系统在任务启动前核验。Anthropic 与 Thinking Machines 也披露了各自的智能体监管实践，包括并发上限提升至 2048、METR 模拟测试及违规率从 55% 降至 5% 等结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;三家前沿实验室集中披露智能体安全监管机制与实测数据，对关注智能体部署风险的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/ainews-agent-oversight/">Latent Space</source>
-<category>智能体安全</category>
-<category>OpenAI</category>
-<category>Anthropic</category>
-<category>Thinking Machines</category>
 </item>
 </channel>
 </rss>
