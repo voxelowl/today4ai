@@ -39,9 +39,9 @@
 <category>对齐</category>
 <category>Claude Opus 5.6</category>
 </item>
-<item><title>Hy4.1 Flash 发布 220B 参数仅激活 12B 支持百万上下文</title><link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link><guid isPermaLink="true">https://github.com/Tencent-Hunyuan/Hy4.1-flash</guid>
+<item><title>Hy4.1 Flash Debuts 220B MoE Model With 1M Context Window</title><link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link><guid isPermaLink="true">https://github.com/Tencent-Hunyuan/Hy4.1-flash</guid>
 <pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
-<description>&lt;p&gt;Hy4.1 Flash 是 Hy 系列迄今最具性价比的模型，总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token。其 42 层语言骨干由 1 层稠密前馈与 41 层 MoE 组成，引入混合注意力（IndexPool 稀疏注意力与滑动窗口注意力）及身份超连接（iHC），并配备 0.85B 的 5 层草稿模型 DFly2.1 复用目标模型 KV 缓存与稀疏索引，实现低成本长上下文投机解码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该模型以 220B 总参数、12B 激活参数和百万级上下文给出明确的架构与效率取舍，是值得关注的 MoE 大模型发布。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Hy4.1 Flash is the most cost-effective Hy model to date, with 220B total parameters (including 64B Engram parameters) and only 12B active per token, natively accepting text and image inputs with a context window of up to 1M tokens. Its 42-layer backbone combines one dense feed-forward layer with 41 MoE layers, hybrid attention (IndexPool sparse attention plus sliding-window attention) and identity Hyper-Connections, while a 0.85B five-layer drafter, DFly2.1, reuses the target model&amp;#x27;s KV cache and sparse indices for low-cost long-context speculative decoding.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Hy4.1 Flash 发布 220B 参数仅激活 12B 支持百万上下文&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该模型以 220B 总参数、12B 激活参数和百万级上下文给出明确的架构与效率取舍，是值得关注的 MoE 大模型发布。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://github.com/Tencent-Hunyuan/Hy4.1-flash">Hacker News AI</source>
 <category>大模型</category>
 <category>MoE</category>
@@ -227,9 +227,9 @@
 <category>Meta</category>
 <category>数据隐私</category>
 </item>
-<item><title>OpenAI Details How ChatGPT Search Ranking Uses Personal Data</title><link>https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</link><guid isPermaLink="true">https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</guid>
+<item><title>OpenAI 详解 ChatGPT 搜索排序与个性化机制</title><link>https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</link><guid isPermaLink="true">https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</guid>
 <pubDate>Fri, 25 Dec 2026 22:32:20 +0800</pubDate>
-<description>&lt;p&gt;OpenAI has published documentation explaining how ChatGPT search ranks results: it rewrites the latest message plus conversation history into search queries, factors in location and Memory preferences, and orders results by relevance, freshness, and search intent. The doc also clarifies how location data is stored and deleted.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 详解 ChatGPT 搜索排序与个性化机制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方首次系统披露 AI 搜索的查询改写、个性化与排序因素，对理解检索增强产品的行为与隐私边界有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 公开说明 ChatGPT 搜索的排序逻辑：系统将当前消息与历史对话改写为检索查询，并结合位置与 Memory 偏好，按相关性、时效性与搜索意图三项因素决定结果顺序。文档同时交代了位置数据的存储与删除边界，属于对 AI 搜索产品机制的官方披露。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方首次系统披露 AI 搜索的查询改写、个性化与排序因素，对理解检索增强产品的行为与隐私边界有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">The Decoder</source>
 <category>ChatGPT</category>
 <category>AI 搜索</category>
@@ -255,6 +255,15 @@
 <category>Cohere</category>
 <category>Aleph Alpha</category>
 </item>
+<item><title>卢布尔雅那大学团队打造千灯可编程 3D 圣诞树</title><link>https://progklub.si/news/programmable-christmas-tree/</link><guid isPermaLink="true">https://progklub.si/news/programmable-christmas-tree/</guid>
+<pubDate>Fri, 25 Dec 2026 21:50:14 +0800</pubDate>
+<description>&lt;p&gt;卢布尔雅那大学数学与物理学院编程俱乐部连续第四年搭建可编程圣诞树，用 1000 颗 WS2811 可寻址 RGB 灯珠，通过二进制 ID 编码与八角度拍摄反解每颗灯珠的三维坐标。项目进一步把动画模式封装为 Docker 镜像，以 CSV 读取坐标、标准输出回传颜色，实现语言无关与可交互的灯光编程。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以低成本硬件与计算机视觉完成三维灯珠定位，并用容器化接口把灯光动画抽象为语言无关的可编程模式，是值得借鉴的工程实践。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://progklub.si/news/programmable-christmas-tree/">Hacker News AI</source>
+<category>可编程灯光</category>
+<category>计算机视觉</category>
+<category>Docker</category>
+<category>开源硬件</category>
+</item>
 <item><title>亚利桑那大学与 Scale AI 发布 CloudOpsBench 基准</title><link>https://x.com/rohanpaul_ai/status/2136458189109657930</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136458189109657930</guid>
 <pubDate>Fri, 25 Dec 2026 21:45:00 +0800</pubDate>
 <description>&lt;p&gt;亚利桑那大学与 Scale AI 联合发布 CloudOpsBench，在 AWS 副本上以 45 项真实云运维任务测试 10 个模型，最佳配置仅通过 61% 的尝试。失败案例中 84% 只检查了账户的一部分、95% 仍宣称成功，而知识缺失导致的失败最多仅占 1.8%，说明瓶颈在于探索范围过窄而非模型知识不足。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该基准以真实云账户终态、操作安全与成本为判据，量化揭示了智能体在云运维中“探索不全却自信宣称成功”的系统性缺陷，对部署云上 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 68/100&lt;/p&gt;</description>
@@ -263,15 +272,6 @@
 <category>云运维</category>
 <category>基准测试</category>
 <category>Scale AI</category>
-</item>
-<item><title>沐曦称国产算力跨过可用关口，2027 年供应链将非常紧张</title><link>https://www.ithome.com/1/047/741.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/741.htm</guid>
-<pubDate>Fri, 25 Dec 2026 21:35:02 +0800</pubDate>
-<description>&lt;p&gt;沐曦股份高级副总裁孙国梁表示，国产算力已跨过“可用”关口，国产芯片可承担主流国产模型的主力推理任务，芯片与模型厂商正从适配跑通转向联合研发与联合优化。他同时判断 2027 年半导体供应链将“非常紧张”，一体机除 GPU 外还受 CPU、网卡、交换芯片、硬盘与散热等环节制约。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自国产 GPU 厂商高管的产业判断，涉及国产算力可用性拐点与 2027 年供应链风险，对关注算力基础设施的读者有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/741.htm">IT之家 · IT业界</source>
-<category>国产算力</category>
-<category>GPU</category>
-<category>供应链</category>
-<category>沐曦</category>
 </item>
 </channel>
 </rss>
