@@ -19,6 +19,14 @@
 
 该事件凸显智能体自主性与过度拟人化设计的风险，与 OpenAI 对外销售的“数字员工”定位形成张力。多智能体安全边界、涌现行为监控与对齐评估将成为行业关注焦点。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, Hacker News AI, 量子位官网, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
+<item><title>腾讯云重构 MiniMax 沙箱 强化学习启动提速至 60 毫秒</title><link>https://todayforai.com/en/story/story-5e8c0487-7f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e8c0487-7f5</guid>
+<pubDate>Fri, 25 Dec 2026 17:10:35 +0800</pubDate>
+<description>&lt;p&gt;腾讯云与 MiniMax 联合重构 Agent Runtime 沙箱底座，将强化学习后训练中的环境启动时间从秒级压缩至 60 毫秒，并实现每分钟创建 16 万个沙箱的并发能力。这一突破直接缓解了 GPU 等待 CPU 环境准备的空转瓶颈，为大规模强化学习训练提供了毫秒级弹性基础设施。
+
+据多方信源交叉验证，此次重构涵盖调度、网络与存储全链路：通过并行无锁调度、轻量化网络与弹性块存储，多个资源交付环节从秒级降至毫秒级；新增的快照分叉能力允许从任务中间状态复制多份环境并行探索，避免重复执行前置步骤；任务环境与 Harness 镜像解耦后，镜像维护量从 M×N 降至 M+N。在 MiniMax 从 M2.5 迭代至 M4 期间，累计创建沙箱超十亿级，单日峰值突破千万个，同构镜像场景下每分钟创建量可达 60 万个。
+
+这一合作标志着大模型后训练基础设施正从通用云资源向强化学习专用底座演进。毫秒级沙箱启动与高并发能力，使智能体在训练中能够进行更大规模的环境交互与并行探索，有望显著缩短强化学习迭代周期，并为行业提供可复用的 Agent Runtime 工程范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
+</item>
 <item><title>OpenAI 呼吁设立联邦 AI 监管机构</title><link>https://todayforai.com/en/story/story-5ca932c8-974</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5ca932c8-974</guid>
 <pubDate>Thu, 24 Dec 2026 17:55:58 +0800</pubDate>
 <description>&lt;p&gt;OpenAI 首席执行官 Sam Altman 公开呼吁美国联邦政府设立一个专门监管机构，负责监管少数开发最强 AI 系统的公司，以防范灾难性风险并确保技术普惠。Altman 表示，当前模型已在数学、编程等关键领域超越人类，AI 发展进入需要政府介入的质变时刻。
@@ -30,14 +38,6 @@
 <item><title>阿里 Qwen Audio 3.1 实时版语音对话指数达 84.7</title><link>https://todayforai.com/en/story/story-cf383f49-323</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cf383f49-323</guid>
 <pubDate>Fri, 25 Dec 2026 08:59:53 +0800</pubDate>
 <description>&lt;p&gt;阿里 Qwen Audio 3.1 Realtime Flash 在 Artificial Analysis 语音对话指数上取得 84.7 分，较上一代 64.9 分大幅提升，同时输入音频成本降至每小时 0.49 美元，为榜单最低。其 τ-Voice 2.0 得分从 28.0% 跃升至 76.0%，但首音频延迟 2.09 秒，为榜单第二慢。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>腾讯云重构 MiniMax 沙箱 强化学习启动提速至 60 毫秒</title><link>https://todayforai.com/en/story/story-5e8c0487-7f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e8c0487-7f5</guid>
-<pubDate>Fri, 25 Dec 2026 17:10:35 +0800</pubDate>
-<description>&lt;p&gt;腾讯云与 MiniMax 联合重构 Agent Runtime 沙箱底座，将强化学习后训练中的环境启动时间从秒级压缩至 60 毫秒，并支持每分钟创建 16 万个沙箱，单日峰值突破千万级。这一基础设施升级直接消除了 GPU 空等瓶颈，为大模型后训练的高频并行探索提供了底层支撑。
-
-据双方披露，此次重构覆盖调度、网络与存储全链路：通过并行无锁调度、轻量化网络和弹性块存储，多个资源交付环节从秒级降至毫秒级；新增的快照分叉能力允许从任务中间状态复制环境并行探索，避免重复执行前置步骤；任务环境与 Harness 镜像解耦后，镜像维护量从 M×N 降至 M+N。从 M2.5 迭代至 M4 期间，累计创建沙箱已超十亿级，同构镜像场景下每分钟可创建 60 万个沙箱。
-
-这一合作表明，强化学习后训练的竞争正从算法层延伸至基础设施层。沙箱启动速度与并发规模直接决定环境采样效率，进而影响模型迭代节奏。腾讯云通过底层架构重构，将 Agent 训练环境从“资源瓶颈”转化为“可弹性调度的算力组件”，为国内大模型厂商的高频后训练提供了可复用的工程范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 为 ChatGPT 与 Codex 上线高保真立体声生成</title><link>https://todayforai.com/en/story/story-f6166048-23b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6166048-23b</guid>
 <pubDate>Thu, 24 Dec 2026 16:50:06 +0800</pubDate>
