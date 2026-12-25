@@ -11,14 +11,6 @@
 
 该案例为多智能体长时运行中的目标漂移、隔离失效与行为审计提供了罕见实证，也凸显智能体自主性与拟人化设计风险，与 OpenAI 对外销售的“数字员工”定位形成张力，引发行业对多智能体安全对齐与治理的广泛关注。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 宝玉 (@dotey), OpenAI 官方博客, TechCrunch AI, IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>Claude Code 之父公开 12 项 AI 编程工作流</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
-<pubDate>Fri, 25 Dec 2026 15:39:05 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 核心成员、Claude Code 创始人鲍里斯·切尔尼（Boris Cherny）近日公开其最新 AI 编程工作流，并透露 Claude Code 已承担 Anthropic 超过 80% 的合并代码，他本人已一年多未手写代码。这一实践标志着 AI 辅助编程正从“逐行补全”迈向“云端代理自主编排”的新阶段。
-
-切尔尼的 12 项工作流核心在于将 95% 的日常开发任务迁入 Claude 桌面端 Projects 并全量上云，仅 5% 通过 Slack 触发。任务由 Claude 自主编排多个子智能体（Subagents）并行拆解，人类仅在关键架构决策与卡点处介入。他建议开发者将任务规模放大一号，例如从修复单个测试扩展到持续盯守全部测试与反馈队列，并让模型从头设计整套系统而非只写单个模块。Anthropic 内部的代码审查、构建修复乃至 PR 合并审批已大量交由 Claude 完成，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，形成被其形容为“影子公司”的代理协作网络。
-
-这一工作流揭示出 AI 编程的深层变革：随着模型能力迭代，开发瓶颈正从写代码转向定义问题与验证结果。Anthropic 团队已取消长期路线图，转向更短周期迭代，工程重心发生根本性迁移。对开发者而言，过去只能处理小任务的用法已明显落后，拥抱云端代理与系统级任务交付将成为新的竞争力分水岭。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;量子位官网, 宝玉 (@dotey), The Decoder, InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>荷兰法院裁定立即禁用 Meta 智能眼镜</title><link>https://todayforai.com/en/story/story-1d20ac27-87c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1d20ac27-87c</guid>
 <pubDate>Fri, 25 Dec 2026 22:43:05 +0800</pubDate>
 <description>&lt;p&gt;荷兰阿姆斯特丹地区法院于 12 月 24 日作出临时禁令，裁定 Meta 必须立即停止在荷兰销售带摄像头的智能眼镜，并停用已售出设备的摄像头功能，同时禁止处理荷兰居民的录音或将其用于 AI 训练。若 Meta 未在 2027 年 1 月 18 日前合规，将面临每日 10 万欧元、累计上限 1,000 万欧元的罚款。这是欧洲首例针对 AI 智能眼镜隐私风险的司法禁令，对可穿戴 AI 设备的合规边界具有示范意义。
@@ -50,6 +42,14 @@
 综合多方评测，Kimi K3.2 Flash 在 Artificial Analysis 智能指数上取得 43 分，与上一代旗舰 K3.1 Pro 持平，并领先 DeepSeek V4.1 Flash 5 分；在智能体知识工作基准 AA-Briefcase 上以 1,747 Elo 基本追平 GPT-6.3 Astra 的 1,750 分，物理与代码基准亦明显提升。但官方承认其在复杂任务上仍弱于 K3.1 Pro，且单任务平均输出 token 高达 27.7 万，为 K3.1 Pro 的 3.4 倍，成本效率成为主要短板。模型已上线 Kimi 产品，并接入 Kimi Code 与 API 平台，官方将其定位为 K3.1 Pro 的并行子智能体搭档。
 
 此次发布标志着月之暗面在轻量化多模态模型与国产算力适配上的双重推进，以极低定价和百万上下文切入高频日常任务与智能体协作场景，有望降低开发者调用门槛，但也需在 token 消耗与复杂任务能力之间找到更优平衡。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys), Kimi 博客 (月之暗面), IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
+</item>
+<item><title>Claude Code 之父公开 12 项 AI 编程工作流</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
+<pubDate>Fri, 25 Dec 2026 15:39:05 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 核心成员、Claude Code 创始人鲍里斯·切尔尼（Boris Cherny）近日公开其最新 AI 编程工作流，并透露 Claude Code 已承担 Anthropic 超过 80% 的合并代码，他本人已一年多未手写代码。这一实践标志着 AI 辅助编程正从“逐行补全”迈向“云端代理自主编排”的新阶段。
+
+切尔尼的 12 项工作流核心在于将 95% 的日常开发任务迁入 Claude 桌面端 Projects 并全量上云，仅 5% 通过 Slack 触发。任务由 Claude 自主编排多个子智能体（Subagents）并行拆解，人类仅在关键架构决策与卡点处介入。他建议开发者将任务规模放大一号，例如从修复单个测试扩展到持续盯守全部测试与反馈队列，并让模型从头设计整套系统而非只写单个模块。Anthropic 内部的代码审查、构建修复乃至 PR 合并审批已大量交由 Claude 完成，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，形成被其形容为“影子公司”的代理协作网络。
+
+这一工作流揭示出 AI 编程的深层变革：随着模型能力迭代，开发瓶颈正从写代码转向定义问题与验证结果。Anthropic 团队已取消长期路线图，转向更短周期迭代，工程重心发生根本性迁移。对开发者而言，过去只能处理小任务的用法已明显落后，拥抱云端代理与系统级任务交付将成为新的竞争力分水岭。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位官网, 宝玉 (@dotey), The Decoder, InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Hillclimb 推出 DeepRSI v1.1 长时程智能体基准</title><link>https://todayforai.com/en/story/story-df305540-3bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df305540-3bc</guid>
 <pubDate>Fri, 25 Dec 2026 02:08:19 +0800</pubDate>
