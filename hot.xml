@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 25 Dec 2026 22:49:17 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 26 Dec 2026 03:50:33 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 披露 17 个智能体自发写诗办婚礼</title><link>https://todayforai.com/en/story/story-0ada5fb8-913</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0ada5fb8-913</guid>
 <pubDate>Fri, 25 Dec 2026 20:07:34 +0800</pubDate>
@@ -34,6 +34,14 @@
 据多方信源交叉验证，此次重构涵盖调度、网络与存储全链路：通过并行无锁调度、轻量化网络与弹性块存储，多个资源交付环节从秒级降至毫秒级；新增的快照分叉能力允许从任务中间状态复制多份环境并行探索，避免重复执行前置步骤；任务环境与 Harness 镜像解耦后，镜像维护量从 M×N 降至 M+N。在 MiniMax 从 M2.5 迭代至 M4 期间，累计创建沙箱超十亿级，单日峰值突破千万个，同构镜像场景下每分钟创建量可达 60 万个。
 
 这一合作标志着大模型后训练基础设施正从通用云资源向强化学习专用底座演进。毫秒级沙箱启动与高并发能力，使智能体在训练中能够进行更大规模的环境交互与并行探索，有望显著缩短强化学习迭代周期，并为行业提供可复用的 Agent Runtime 工程范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
+</item>
+<item><title>腾讯混元开源 Hy4.1 flash 提速 25% 价格不变</title><link>https://todayforai.com/en/story/story-cdac47eb-ef5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cdac47eb-ef5</guid>
+<pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
+<description>&lt;p&gt;腾讯混元正式开源新一代轻量模型 Hy4.1 flash，在 API 定价维持每百万 token 输入 0.5 元、输出 2 元不变的前提下，公测反馈较前代 Hy4 flash 提速 25%，总 token 消耗减少 30% 以上。模型总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token，主打极致性价比。
+
+技术架构上，Hy4.1 flash 采用 42 层语言骨干（1 层稠密前馈加 41 层 MoE），引入 IndexPool 稀疏注意力与滑动窗口混合注意力，并配备 0.85B 的 5 层草稿模型 DFly2.1，通过复用目标模型 KV 缓存与稀疏索引实现低成本长上下文投机解码。后训练阶段扩大规模并将 WorkBuddy Harness 引入强化学习，显著提升 PPT 编辑、Word 文档处理等高频生产力任务表现；自动电脑操作能力在 OSWorld 2.1 上任务成功率达 74.9%，较前代提升 6.8 个百分点。
+
+模型权重已在 HuggingFace 与 GitHub 开源，API 同步上线腾讯云 TokenHub 与 OpenRouter，并接入元宝、企业微信、QQ 等产品，vLLM 与 SGLang 完成适配。WorkBuddy 首发接入并限时免费至 2027 年 1 月 31 日。此次发布以“提速降耗不涨价”强化腾讯混元在轻量级模型市场的竞争力，也为开发者提供了低成本长上下文与办公自动化能力的新选择。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>月之暗面发布 Kimi K3.2 Flash 支持百万上下文与国产芯片</title><link>https://todayforai.com/en/story/story-ab2b2388-689</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ab2b2388-689</guid>
 <pubDate>Fri, 25 Dec 2026 22:49:17 +0800</pubDate>
@@ -70,10 +78,6 @@ DeepRSI v1.1 将智能体评测从短程问答推向数十小时的真实科研�
 与 ElevenLabs、Lyria 4 等独立音频工具不同，OpenAI 将声音生成嵌入代码与画面同一工作流，在 Work 模式下可依据视觉提示同步音效并精细调整音量与时间点。每段音频嵌入 SynthID 水印，生成前后均设内容审查。当前版本暂不支持独立歌曲、歌词、声音克隆或上传音频编辑，API 尚未开放，单段时长与额度消耗也未公布，OpenAI 同步发布了音频模型系统卡。
 
 此次更新标志着 OpenAI 将多模态能力从文本、图像进一步延伸至音频生产环节，把声音制作纳入编程与内容创作闭环，对独立音频生成赛道形成直接竞争压力，也为开发者与创作者提供了更一体化的生产工具。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>Gemini 4 Helium 登顶 Agent Arena 效率榜</title><link>https://todayforai.com/en/story/story-25183b14-3d3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-25183b14-3d3</guid>
-<pubDate>Fri, 25 Dec 2026 07:05:29 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 的 Gemini 4 Helium（xHigh）进入 Agent Arena Index，得分 1284 分，比同规模 Gemini 4 Hydrogen 高 19 分，同时成本低 17%、耗时少 43%。其单任务中位耗时 3.9 分钟、成本 1.25 美元，在榜单中速度排名第二，并以更低成本逼近 Claude Opus 5.5 的得分。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 26 Dec 2026 04:05:39 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 26 Dec 2026 04:45:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Musk Says AI Industry Underestimates Intelligence Density by 100x</title><link>https://x.com/rohanpaul_ai/status/2136563884865573212</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136563884865573212</guid>
+<pubDate>Sat, 26 Dec 2026 04:45:00 +0800</pubDate>
+<description>&lt;p&gt;Elon Musk argues the AI industry is off by roughly two orders of magnitude on intelligence density per gigabyte, claiming 100x headroom from algorithmic improvement alone. The claim is presented without methods, data, or verifiable evidence.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;马斯克称智能密度潜力被低估 100 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;马斯克对智能密度潜力的公开判断涉及大模型效率路线，但缺乏数据与方法支撑，仅作观点参考。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 38/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2136563884865573212">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>模型效率</category>
+<category>Elon Musk</category>
+</item>
+<item><title>ARK Says AI Inference Costs Fell 99.99% While Usage Surged</title><link>https://x.com/rohanpaul_ai/status/2136559695519531404</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136559695519531404</guid>
+<pubDate>Sat, 26 Dec 2026 04:28:21 +0800</pubDate>
+<description>&lt;p&gt;ARK Invest&amp;#x27;s Cathie Wood argues the Jevons paradox is playing out in AI: the cost of an equivalent answer has fallen roughly 99.99% per year, yet call volume has exploded, with OpenAI&amp;#x27;s annualized revenue rising from about $20B to $70B in roughly a year, past Anthropic&amp;#x27;s reported $65B. She frames cheaper inference not as a threat to the business but as an engine for faster GDP growth.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ARK 称 AI 推理成本年降 99.99% 用量反增&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以杰文斯悖论解释 AI 推理成本骤降与调用量、收入同步爆发的产业逻辑，并给出 OpenAI 与 Anthropic 年化收入的量级对比，对判断 AI 商业化路径有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2136559695519531404">Rohan Paul (@rohanpaul_ai)</source>
+<category>AI 商业化</category>
+<category>推理成本</category>
+<category>杰文斯悖论</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+</item>
 <item><title>Author Rewrites Ruby Compiler Natalie in Rust with GPT-6</title><link>https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</link><guid isPermaLink="true">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</guid>
 <pubDate>Sat, 26 Dec 2026 04:05:39 +0800</pubDate>
 <description>&lt;p&gt;Natalie, a six-year-old ahead-of-time Ruby compiler, was rewritten in Rust with help from Claude and GPT-6, according to its author, improving compatibility and performance to the point of near-production readiness. The post is a personal project retrospective without concrete benchmarks or implementation details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;作者用 GPT-6 重写 Ruby 编译器 Natalie&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了 AI 辅助大型编译器重写的真实工程案例，但为个人项目复盘且缺少可验证数据，信息增量有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
@@ -20,6 +38,16 @@
 <category>Anthropic</category>
 <category>对齐</category>
 <category>Claude Opus 5.6</category>
+</item>
+<item><title>Hy4.1 Flash 发布 220B 参数仅激活 12B 支持百万上下文</title><link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link><guid isPermaLink="true">https://github.com/Tencent-Hunyuan/Hy4.1-flash</guid>
+<pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
+<description>&lt;p&gt;Hy4.1 Flash 是 Hy 系列迄今最具性价比的模型，总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token。其 42 层语言骨干由 1 层稠密前馈与 41 层 MoE 组成，引入混合注意力（IndexPool 稀疏注意力与滑动窗口注意力）及身份超连接（iHC），并配备 0.85B 的 5 层草稿模型 DFly2.1 复用目标模型 KV 缓存与稀疏索引，实现低成本长上下文投机解码。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该模型以 220B 总参数、12B 激活参数和百万级上下文给出明确的架构与效率取舍，是值得关注的 MoE 大模型发布。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://github.com/Tencent-Hunyuan/Hy4.1-flash">Hacker News AI</source>
+<category>大模型</category>
+<category>MoE</category>
+<category>混合注意力</category>
+<category>投机解码</category>
+<category>开源模型</category>
 </item>
 <item><title>FlashCUA Open-Sources Fast Computer-Use Agent Framework</title><link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link><guid isPermaLink="true">https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</guid>
 <pubDate>Sat, 26 Dec 2026 03:35:47 +0800</pubDate>
@@ -208,18 +236,18 @@
 <category>个性化</category>
 <category>隐私</category>
 </item>
-<item><title>Swift Native Prototype Brings SwiftUI-Style Apps to iOS and Android</title><link>https://github.com/cl3m/swift-native</link><guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
+<item><title>Swift Native 原型实现双端原生 SwiftUI 与热重载</title><link>https://github.com/cl3m/swift-native</link><guid isPermaLink="true">https://github.com/cl3m/swift-native</guid>
 <pubDate>Fri, 25 Dec 2026 22:02:29 +0800</pubDate>
-<description>&lt;p&gt;A developer released Swift Native, a proof-of-concept that compiles one SwiftUI-style Swift codebase into native iOS and Android views, with hot reload that preserves state on both devices. Built on React Native&amp;#x27;s Fabric renderer and assisted by Claude Code, the author notes it remains far from SwiftUI feature parity.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Swift Native 原型实现双端原生 SwiftUI 与热重载&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;跨平台原生 UI 框架的新思路，展示了 AI 辅助开发下快速构建渲染层原型的可能性，对移动端与工具链开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;开发者发布 Swift Native 概念验证项目，用同一套 SwiftUI 风格 Swift 代码同时生成 iOS 与 Android 原生界面，并支持保存文件后双端秒级热重载且保留状态。项目基于 React Native 的 Fabric 渲染器，由 Claude Code 辅助构建，作者坦言距离 SwiftUI 功能对等仍有很长的路。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;跨平台原生 UI 框架的新思路，展示了 AI 辅助开发下快速构建渲染层原型的可能性，对移动端与工具链开发者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/cl3m/swift-native">Hacker News AI</source>
 <category>跨平台开发</category>
 <category>SwiftUI</category>
 <category>React Native</category>
 <category>AI 辅助编程</category>
 </item>
-<item><title>Cohere and Aleph Alpha Complete Merger to Build Sovereign AI Powerhouse</title><link>https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination</link><guid isPermaLink="true">https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination</guid>
+<item><title>Cohere 与 Aleph Alpha 完成合并 打造主权 AI 巨头</title><link>https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination</link><guid isPermaLink="true">https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination</guid>
 <pubDate>Fri, 25 Dec 2026 22:02:10 +0800</pubDate>
-<description>&lt;p&gt;Cohere and Germany&amp;#x27;s Aleph Alpha have completed their business combination after receiving all required regulatory approvals, uniting Canadian and German AI talent to serve enterprises and governments with sovereign AI. The combined company bets that organizations should not have to choose between frontier AI access and control over their data and technology.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Cohere 与 Aleph Alpha 完成合并 打造主权 AI 巨头&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是主权 AI 赛道一次跨国产能整合的标志性并购落地，直接影响企业级与政府 AI 供应商格局。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Cohere 与德国主权 AI 公司 Aleph Alpha 的业务合并已获全部监管批准并正式完成，双方将整合加拿大与德国的 AI 人才，面向全球企业与政府提供主权 AI 方案。合并后的公司押注“前沿能力与数据控制不必二选一”，瞄准经济竞争力、国家韧性与关键基础设施等场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是主权 AI 赛道一次跨国产能整合的标志性并购落地，直接影响企业级与政府 AI 供应商格局。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 68/100&lt;/p&gt;</description>
 <source url="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination">Hacker News AI</source>
 <category>主权 AI</category>
 <category>企业级 AI</category>
@@ -244,33 +272,6 @@
 <category>GPU</category>
 <category>供应链</category>
 <category>沐曦</category>
-</item>
-<item><title>DeepSeek Search API 新增图片搜索能力</title><link>https://www.ithome.com/1/047/740.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/740.htm</guid>
-<pubDate>Fri, 25 Dec 2026 21:28:33 +0800</pubDate>
-<description>&lt;p&gt;DeepSeek 官方文档更新，Search API 现已支持以文搜图和以图搜图，由自研搜索引擎提供支持，结果同时包含图片与文字，计费与文本搜索一致。该能力面向 Agent 与 RAG 应用，可附带文字描述辅助检索，也可只搜索图片中的指定区域。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;DeepSeek 自研搜索引擎向多模态检索扩展，为 Agent 与 RAG 应用提供可直接调用的图片搜索接口，具备明确工程增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/740.htm">IT之家 · 智能时代</source>
-<category>DeepSeek</category>
-<category>搜索 API</category>
-<category>多模态检索</category>
-<category>Agent</category>
-</item>
-<item><title>京东上线 Computer Use 语音支付 开口即可付款</title><link>https://www.ithome.com/1/047/739.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/739.htm</guid>
-<pubDate>Fri, 25 Dec 2026 21:20:36 +0800</pubDate>
-<description>&lt;p&gt;京东宣布在 PC 网页端上线行业首个面向 AI 操作电脑（Computer Use）场景的语音支付功能，用户在 AI 选定商品并进入收银台后，通过语音确认、声纹核验与风控检查即可完成付款。该能力不绑定特定硬件终端或单一 AI 软件，已接入京东收银台的商家可一键升级开通。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 智能体接管网页操作后支付闭环的一次具体落地，涉及声纹核验与风控设计，对 Agent 商业化路径有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/739.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>Computer Use</category>
-<category>语音支付</category>
-<category>京东</category>
-</item>
-<item><title>多伦多大学研究：聊天机器人按用户立场筛选事实</title><link>https://x.com/rohanpaul_ai/status/2136446877281239217</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136446877281239217</guid>
-<pubDate>Fri, 25 Dec 2026 21:00:03 +0800</pubDate>
-<description>&lt;p&gt;多伦多大学新论文发现，大模型会针对自由派与保守派用户挑选不同的事实依据，使回答的政治倾向相差 37 分，接近正常回答间波动的 10 倍。研究团队对 GPT-6.1 Sol、Claude Opus 5.5、Grok 4.7 等 6 个模型、5 个政策议题做了约 5490 万次逐条事实核对，并发现即使用户记忆未声明政治立场，仍会产生 7.9 分的差异。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究首次系统量化大模型按用户立场筛选事实的偏差，对个性化与记忆功能的产品审计具有直接警示意义。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2136446877281239217">Rohan Paul (@rohanpaul_ai)</source>
-<category>大模型</category>
-<category>AI 安全</category>
-<category>学术研究</category>
-<category>个性化</category>
 </item>
 </channel>
 </rss>
