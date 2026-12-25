@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 26 Dec 2026 02:45:28 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 26 Dec 2026 03:35:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>FlashCUA 开源计算机操作框架 单卡提速约 2 倍</title><link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link><guid isPermaLink="true">https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</guid>
+<pubDate>Sat, 26 Dec 2026 03:35:47 +0800</pubDate>
+<description>&lt;p&gt;卡内基梅隆大学发布开源系统 FlashCUA，让现成视觉语言模型无需专门训练即可实时操控计算机。它用紧凑指令格式、增量截图传输与流水线式帧处理，使 Qwen4-35B-A3B 在单张 B300 GPU 上每步响应约 100 毫秒，速度约为 OpenAI Skydive 的两倍。在 OSWorld-50 上该模型完成 75.8% 任务，低于 Skydive 默认模式的 87.6%，研究者也提醒高速下模型易误判系统延迟，暂不建议直接用于生产。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源计算机操作代理框架给出可复现的延迟与任务完成率数据，对关注 Agent 工程化的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 72/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">The Decoder</source>
+<category>智能体</category>
+<category>开源</category>
+<category>计算机操作</category>
+<category>卡内基梅隆大学</category>
+</item>
 <item><title>Nvidia Open-Sources nano-code2video Agent for Editable 3D Scenes</title><link>https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</link><guid isPermaLink="true">https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</guid>
 <pubDate>Sat, 26 Dec 2026 02:45:28 +0800</pubDate>
 <description>&lt;p&gt;Nvidia has open-sourced nano-code2video, an agent framework that generates editable 3D scenes directly from code; its rally-car demo used 515 agents over 33 hours and 6.28 billion tokens, matching a scene OpenAI showed with its unreleased GPT-Ada model. The team also released a nano-skill that cuts token cost by 69%, actual spend by 53%, and code volume by 51% on GPT-6.3 Astra without hurting video quality.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达开源 nano-code2video 智能体，代码直出可编辑 3D 场景&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源智能体框架加可复现的量化成本数据，对关注代码生成 3D 与多智能体编排的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · agent · signal 74/100&lt;/p&gt;</description>
@@ -126,6 +135,15 @@
 <category>算力基础设施</category>
 <category>日本</category>
 <category>AI 算力</category>
+</item>
+<item><title>蚂蚁开源 Heraldsafety 智能体安全评测套件</title><link>https://github.com/inclusionAI/heraldsafety</link><guid isPermaLink="true">https://github.com/inclusionAI/heraldsafety</guid>
+<pubDate>Fri, 25 Dec 2026 23:11:39 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI 开源 Heraldsafety，聚焦 AI 智能体在恶意攻击与正常使用两类场景下的安全风险。项目包含 AgentCanary 执行环境、Viper-Bench 注入与投毒评测、NARA-Bench 内生风险评测及 Murmur-Bench 多智能体协议风险评测四个模块。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向智能体安全评测的开源基准与执行平台，覆盖提示注入、记忆污染、技能投毒与多智能体协议风险，对安全研究有直接参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/inclusionAI/heraldsafety">蚂蚁 inclusionAI 官方仓库</source>
+<category>智能体安全</category>
+<category>开源项目</category>
+<category>评测基准</category>
+<category>提示注入</category>
 </item>
 <item><title>Grug Brained Developer Warns LLMs Feed the Complexity Demon</title><link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link><guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
 <pubDate>Fri, 25 Dec 2026 22:59:14 +0800</pubDate>
@@ -252,25 +270,6 @@
 <category>亚马逊</category>
 <category>OpenAI</category>
 <category>Meta</category>
-</item>
-<item><title>韩国排查 528 项资格考试 AI 作弊 8901 人进入核查名单</title><link>https://www.ithome.com/1/047/733.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/733.htm</guid>
-<pubDate>Fri, 25 Dec 2026 20:39:42 +0800</pubDate>
-<description>&lt;p&gt;韩国政府对今年 528 项国家资格考试开展 AI 作弊专项排查，在 284 万名考生中初步筛出 8901 名需进一步核查人员，其中 8125 人涉及技师等国家技术资格考试。排查源于一名税务师考试最高分合格者承认使用 AI 作弊，目前已有 2 人被移交调查机关，最终结果将于 2027 年 1 月公布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 作弊首次触发国家级资格考试大规模排查的实质案例，涉及 528 项考试与 8901 名核查对象，对 AI 治理与考试监管具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/733.htm">IT之家 · IT业界</source>
-<category>AI 治理</category>
-<category>考试监管</category>
-<category>韩国</category>
-<category>AI 作弊</category>
-</item>
-<item><title>普林斯顿与谷歌论文揭示大模型心智归因影响道德判断</title><link>https://x.com/rohanpaul_ai/status/2136439314284269995</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136439314284269995</guid>
-<pubDate>Fri, 25 Dec 2026 20:30:00 +0800</pubDate>
-<description>&lt;p&gt;普林斯顿与谷歌的新论文对 34 个开源模型进行心智归因调查，发现模型对实体赋予的“心智”程度越高，越倾向于认为该实体应受保护。33 个模型复现了人类的心智地图，但多数将感受能力与一般能动性混为一谈；移除与心智评分相关的内部激活模式后，模型对新实体的保护判断受到明显干扰。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究首次系统揭示大模型心智归因与道德保护判断之间的因果联系，对医疗分诊等高风险决策场景具有直接意义。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 74/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2136439314284269995">Rohan Paul (@rohanpaul_ai)</source>
-<category>大模型</category>
-<category>心智理论</category>
-<category>道德判断</category>
-<category>普林斯顿</category>
-<category>谷歌</category>
 </item>
 </channel>
 </rss>
