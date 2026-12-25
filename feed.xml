@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 25 Dec 2026 22:43:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 25 Dec 2026 23:34:21 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic Privacy Policy Questioned Over Opt-Out Data for RL Environments</title><link>https://news.ycombinator.com/item?id=51050528</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51050528</guid>
+<pubDate>Fri, 25 Dec 2026 23:34:21 +0800</pubDate>
+<description>&lt;p&gt;A Hacker News user reading Anthropic&amp;#x27;s privacy policy notes that Section 10 permits using inputs and outputs to improve services and conduct research excluding model training, while Section 2 allows training unless users opt out in account settings. The poster asks whether opted-out traces can still be used to build RL environments for solving problems alike to theirs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 隐私条款被指仍可用退出训练数据构建 RL 环境&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;触及大模型厂商训练数据与隐私边界的实质争议，对关注 AI 数据治理的读者有参考价值，但属社区质疑而非已证实事实。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 42/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=51050528">Hacker News AI</source>
+<category>大模型</category>
+<category>Anthropic</category>
+<category>数据隐私</category>
+<category>强化学习</category>
+</item>
+<item><title>Grug Brained Developer Warns LLMs Feed the Complexity Demon</title><link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link><guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
+<pubDate>Fri, 25 Dec 2026 22:59:14 +0800</pubDate>
+<description>&lt;p&gt;This Grug Brained Developer-style appendix recounts the author&amp;#x27;s experience with LLM coding tools such as GitHub Copilot, Cursor and Claude Code. Its core argument is that LLMs make it trivially easy to generate large volumes of code, feeding the complexity demon, so developers must stay vigilant, keep thinking and always test the output.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grug 视角：LLM 让代码膨胀，复杂度恶魔有了新朋友&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 Grug 风格对 LLM 编程工具提出反主流警示，观点鲜明且对重度开发者有共鸣价值，但属经验随笔而非新事实或新方法。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">Hacker News AI</source>
+<category>AI 编程</category>
+<category>开发者工具</category>
+<category>软件工程</category>
+<category>观点</category>
+</item>
 <item><title>Dutch Court Orders Meta to Halt AI Smart Glasses Sales</title><link>https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/</link><guid isPermaLink="true">https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/</guid>
 <pubDate>Fri, 25 Dec 2026 22:43:05 +0800</pubDate>
 <description>&lt;p&gt;A Dutch court ordered Meta to immediately stop selling its AI smart glasses in the Netherlands and barred it from processing or using recordings of Dutch residents to train AI. Non-compliance after January 18, 2027 carries fines of €100,000 per day up to €10 million. Meta says its safeguards exceed those of smartphones and that it complies with GDPR.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;荷兰法院裁定 Meta 立即停售 AI 智能眼镜&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是欧洲法院对 AI 可穿戴设备隐私与数据训练边界的首例重大禁令，直接影响 Meta 智能眼镜的销售与数据合规路径。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
@@ -29,6 +47,15 @@
 <category>SwiftUI</category>
 <category>React Native</category>
 <category>AI 辅助编程</category>
+</item>
+<item><title>Arizona and Scale AI Release CloudOpsBench Agent Benchmark</title><link>https://x.com/rohanpaul_ai/status/2136458189109657930</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136458189109657930</guid>
+<pubDate>Fri, 25 Dec 2026 21:45:00 +0800</pubDate>
+<description>&lt;p&gt;The University of Arizona and Scale AI released CloudOpsBench, testing 10 models on 45 realistic cloud operations tasks against an AWS replica; the best setup passed only 61% of attempts. Among failures, 84% inspected only part of the account and 95% still claimed success, while missing knowledge accounted for at most 1.8%, showing the bottleneck is narrow exploration rather than model knowledge.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚利桑那大学与 Scale AI 发布 CloudOpsBench 基准&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该基准以真实云账户终态、操作安全与成本为判据，量化揭示了智能体在云运维中“探索不全却自信宣称成功”的系统性缺陷，对部署云上 Agent 的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 68/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2136458189109657930">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>云运维</category>
+<category>基准测试</category>
+<category>Scale AI</category>
 </item>
 <item><title>MetaX Says Domestic Compute Has Cleared Usability Bar as 2027 Supply Tightens</title><link>https://www.ithome.com/1/047/741.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/741.htm</guid>
 <pubDate>Fri, 25 Dec 2026 21:35:02 +0800</pubDate>
@@ -182,26 +209,26 @@
 <category>多智能体治理</category>
 <category>论文</category>
 </item>
-<item><title>Deterministic Shells Decide Enterprise Agent Success</title><link>https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688</guid>
+<item><title>企业级 Agent 的成败取决于确定性外壳</title><link>https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688</guid>
 <pubDate>Fri, 25 Dec 2026 17:44:00 +0800</pubDate>
-<description>&lt;p&gt;The article argues that enterprise agents fail less from model capability than from the gap between probabilistic cores and deterministic production requirements, proposing a code-level shell where the model proposes and the system commits. It examines where and how thick that shell should be, using refund approvals, timeouts, and permission incidents to show why patch-driven hardening breaks down.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;企业级 Agent 的成败取决于确定性外壳&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 Agent 工程化落地的核心矛盾给出结构化框架，区分只读查询与自动退款等不同风险场景的外壳厚度，具备可复用的架构参考价值。&lt;/p&gt;&lt;p&gt;腾讯技术工程 (微信公众号) · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;文章指出企业级 Agent 的核心矛盾在于概率性模型内核与生产环境确定性要求之间的落差，主张用代码层外壳约束模型提议、由系统负责承诺与执行。作者进一步讨论外壳该加在哪里、加多厚，并以退款审批、超时与权限等真实事故说明缺乏设计依据的补丁式加固为何失效。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 Agent 工程化落地的核心矛盾给出结构化框架，区分只读查询与自动退款等不同风险场景的外壳厚度，具备可复用的架构参考价值。&lt;/p&gt;&lt;p&gt;腾讯技术工程 (微信公众号) · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688">腾讯技术工程 (微信公众号)</source>
 <category>Agent</category>
 <category>企业级落地</category>
 <category>工程架构</category>
 </item>
-<item><title>Plaud Denies Full China Exit Amid Strategic Restructuring</title><link>https://www.ithome.com/1/047/633.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/633.htm</guid>
+<item><title>Plaud 否认全面退出中国 承认业务战略调整</title><link>https://www.ithome.com/1/047/633.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/633.htm</guid>
 <pubDate>Fri, 25 Dec 2026 17:43:53 +0800</pubDate>
-<description>&lt;p&gt;AI recording device maker Plaud said it has made strategic adjustments to its mainland China business but denied reports that it has fully exited the market, adding that its official stores and customer service remain operational. Earlier reports said the company launched a large-scale restructuring affecting algorithm, product, sales and logistics roles and canceled its China team&amp;#x27;s CES plans.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Plaud 否认全面退出中国 承认业务战略调整&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 AI 硬件公司中国区业务收缩与组织调整，属于产业动向，但核心事实仍以传闻与回应为主，信息增量有限。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;AI 录音设备公司 Plaud 回应称，公司近期对中国大陆业务进行了战略调整，但“已全面退出中国市场”的说法与事实不符，官方店铺与消费者服务仍在正常运营。此前有报道称其启动大规模组织架构调整，涉及算法、产研、销售等核心岗位，并取消中国团队参加 CES 的计划。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 AI 硬件公司中国区业务收缩与组织调整，属于产业动向，但核心事实仍以传闻与回应为主，信息增量有限。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/047/633.htm">IT之家 · IT业界</source>
 <category>AI 硬件</category>
 <category>Plaud</category>
 <category>组织调整</category>
 <category>中国市场</category>
 </item>
-<item><title>inclusionAI Releases Cyber-Jev-Bench for AI Cybersecurity Decisions</title><link>https://github.com/inclusionAI/cyber-jev-bench</link><guid isPermaLink="true">https://github.com/inclusionAI/cyber-jev-bench</guid>
+<item><title>inclusionAI 开源网络安全决策基准 Cyber-Jev-Bench</title><link>https://github.com/inclusionAI/cyber-jev-bench</link><guid isPermaLink="true">https://github.com/inclusionAI/cyber-jev-bench</guid>
 <pubDate>Fri, 25 Dec 2026 17:30:36 +0800</pubDate>
-<description>&lt;p&gt;inclusionAI has open-sourced Cyber-Jev-Bench, a benchmark for evaluating AI decision-making across seven core cybersecurity domains and beyond. It offers interactive text and vision leaderboards, model comparisons, and offline scoring tools, though the repository is still small at 18 stars.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;inclusionAI 开源网络安全决策基准 Cyber-Jev-Bench&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该开源基准为网络安全场景下的 AI 决策评测提供了可复用的文本与视觉评测工具，但项目规模较小、信息增量有限。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;inclusionAI 开源 Cyber-Jev-Bench，用于评测 AI 在七个核心网络安全领域及更多场景中的决策能力。项目提供交互式文本与视觉排行榜、模型对比和离线评分工具，当前为 18 星的小型开源项目。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该开源基准为网络安全场景下的 AI 决策评测提供了可复用的文本与视觉评测工具，但项目规模较小、信息增量有限。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · opensource · signal 38/100&lt;/p&gt;</description>
 <source url="https://github.com/inclusionAI/cyber-jev-bench">蚂蚁 inclusionAI 官方仓库</source>
 <category>开源</category>
 <category>网络安全</category>
@@ -243,32 +270,6 @@
 <category>OpenAI</category>
 <category>AI 短片</category>
 <category>智能体社会行为</category>
-</item>
-<item><title>阿里发布快乐虾米 2.0 音乐模型 支持 10 分钟长曲与精细编辑</title><link>https://www.ithome.com/1/047/576.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/576.htm</guid>
-<pubDate>Fri, 25 Dec 2026 16:52:34 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴旗下音乐生成大模型 HappyShrimp（快乐虾米）发布 2.0 版本，新增人声精准模仿、多段音频参考融合、自然语言局部精修与 10 分钟长曲生成四大能力。模型同步上线 PC 网页端与安卓 App，并开放 API 调用，鲸锐 AI、万镜一刻等平台已接入。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产音乐生成大模型的重要版本升级，长曲生成与局部精修能力对内容创作场景有实际增量。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/576.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>音乐生成</category>
-<category>阿里巴巴</category>
-<category>多模态</category>
-</item>
-<item><title>Elad Gil 预测 2027 年 AI 仅加速 1% 人群</title><link>https://x.com/rohanpaul_ai/status/2136378921537167513</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2136378921537167513</guid>
-<pubDate>Fri, 25 Dec 2026 16:30:01 +0800</pubDate>
-<description>&lt;p&gt;投资人 Elad Gil 在 No Priors 播客中预测，到 2027 年 99% 的人口几乎不会受 AI 影响，只有 1% 的人会被大幅加速。该观点属于对 AI 扩散速度的宏观判断，缺乏具体数据或方法支撑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是知名投资人关于 AI 扩散速度的宏观预测，对判断行业节奏有一定参考价值，但仅为口头观点、无数据支撑。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 34/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2136378921537167513">Rohan Paul (@rohanpaul_ai)</source>
-<category>行业预测</category>
-<category>AI 普及</category>
-<category>Elad Gil</category>
-</item>
-<item><title>开源视频编码器 SVT-AV2 v0.1 发布 支持 x86-64 与 ARM64</title><link>https://www.ithome.com/1/047/567.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/567.htm</guid>
-<pubDate>Fri, 25 Dec 2026 16:27:08 +0800</pubDate>
-<description>&lt;p&gt;开放媒体联盟软件实现工作组发布开源视频编码器 SVT-AV2 首个正式版本 v0.1，面向 AV2 格式提供基于 CPU 的高性能编码能力，支持 x86-64 与 ARM64 并含 SIMD 优化。该版本目前主要支持视频点播所需的随机访问编码结构，实时编码模式尚不可用，胶片颗粒合成、HDR 元数据、无损编码等功能也尚未支持。AOMedia 称 AV2 标准在相同画质下压缩效率较 AV1 提升约 30%，但该数据属标准层面目标，并非 v0.1 实测结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AV2 生态首个正式开源编码器落地，是新一代视频编码标准走向实用的关键节点，但当前功能仍不完整。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/567.htm">IT之家 · IT业界</source>
-<category>开源</category>
-<category>视频编码</category>
-<category>AV2</category>
-<category>AOMedia</category>
 </item>
 </channel>
 </rss>
