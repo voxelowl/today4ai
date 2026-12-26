@@ -59,29 +59,25 @@ Ling-3.3-flash 已在 Hugging Face 与魔搭社区上线，其开源策略与国
 
 业内分析认为，联网搜索正从附属插件演变为决定 Agent 可靠性下限的核心基础设施。腾讯元宝搜索 API 此次跻身全球第一梯队，不仅标志着国内搜索 API 在质量与成本上具备国际竞争力，也为开发者构建高可靠 Agent 提供了新的基础设施选择，有望推动搜索 API 在智能体生态中的规模化应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), InfoQ 中文&lt;/p&gt;</description>
 </item>
-<item><title>腾讯云重构 MiniMax 沙箱 强化学习启动提速至 60 毫秒</title><link>https://todayforai.com/en/story/story-5e8c0487-7f5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-5e8c0487-7f5</guid>
-<pubDate>Fri, 25 Dec 2026 17:10:35 +0800</pubDate>
-<description>&lt;p&gt;腾讯云与 MiniMax 联合重构 Agent Runtime 沙箱底座，将强化学习后训练中的环境启动时间从秒级压缩至 60 毫秒，并实现每分钟创建 16 万个沙箱的并发能力。这一突破直接缓解了 GPU 等待 CPU 环境准备的空转瓶颈，为大规模强化学习训练提供了毫秒级弹性基础设施。
-
-据多方信源交叉验证，此次重构涵盖调度、网络与存储全链路：通过并行无锁调度、轻量化网络与弹性块存储，多个资源交付环节从秒级降至毫秒级；新增的快照分叉能力允许从任务中间状态复制多份环境并行探索，避免重复执行前置步骤；任务环境与 Harness 镜像解耦后，镜像维护量从 M×N 降至 M+N。在 MiniMax 从 M2.5 迭代至 M4 期间，累计创建沙箱超十亿级，单日峰值突破千万个，同构镜像场景下每分钟创建量可达 60 万个。
-
-这一合作标志着大模型后训练基础设施正从通用云资源向强化学习专用底座演进。毫秒级沙箱启动与高并发能力，使智能体在训练中能够进行更大规模的环境交互与并行探索，有望显著缩短强化学习迭代周期，并为行业提供可复用的 Agent Runtime 工程范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
+<item><title>蚂蚁开源 Ling-3.3-flash 560B 多模态 MoE 模型</title><link>https://todayforai.com/en/story/story-0a2b0345-963</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a2b0345-963</guid>
+<pubDate>Sat, 26 Dec 2026 03:44:32 +0800</pubDate>
+<description>&lt;p&gt;蚂蚁 Ling 团队开源 Ling-3.3-flash，一款原生多模态 MoE 模型，总参数 560B、每 token 激活 25B，支持 1M token 上下文窗口。官方展示了其构建 3D 游戏、复刻故宫与分析 PDF 的能力，API 即将上线。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;AntLing (@AntLingAGI)&lt;/p&gt;</description>
 </item>
-<item><title>月之暗面发布 Kimi K3.2 Flash 支持百万上下文与国产芯片</title><link>https://todayforai.com/en/story/story-ab2b2388-689</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ab2b2388-689</guid>
-<pubDate>Fri, 25 Dec 2026 22:49:17 +0800</pubDate>
-<description>&lt;p&gt;月之暗面正式发布首个 Flash 系列模型 Kimi K3.2 Flash，主打速度、成本与性能的平衡，提供 100 万 tokens 上下文窗口并原生支持图像与视频输入。该模型已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配，API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入仅 0.04 元，未来数周将开放 API 与模型权重。
+<item><title>Dataify 推出 AI Web API 为智能体提供实时网页数据</title><link>https://todayforai.com/en/story/story-75bb7eab-a8b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-75bb7eab-a8b</guid>
+<pubDate>Sat, 26 Dec 2026 14:40:41 +0800</pubDate>
+<description>&lt;p&gt;Dataify 正式推出面向 AI Agent 的 AI Web API，将搜索、网页正文提取与站点发现三项能力封装为可直接调用的工具，旨在解决智能体获取实时网页数据时上下文冗余与信息过时的问题。该 API 让 Agent 直接获取清洗后的网页正文而非原始 HTML，从而减少无关导航、广告与推荐内容对上下文窗口的占用，降低 Token 消耗并避免干扰模型判断。
 
-综合多方评测，Kimi K3.2 Flash 在 Artificial Analysis 智能指数上取得 43 分，与上一代旗舰 K3.1 Pro 持平，并领先 DeepSeek V4.1 Flash 5 分；在智能体知识工作基准 AA-Briefcase 上以 1,747 Elo 基本追平 GPT-6.3 Astra 的 1,750 分，物理与代码基准亦明显提升。但官方承认其在复杂任务上仍弱于 K3.1 Pro，且单任务平均输出 token 高达 27.7 万，为 K3.1 Pro 的 3.4 倍，成本效率成为主要短板。模型已上线 Kimi 产品，并接入 Kimi Code 与 API 平台，官方将其定位为 K3.1 Pro 的并行子智能体搭档。
+从实测披露的细节看，AI Web API 提供 Search、Extract、Map 三项核心能力，分别对应实时搜索、正文提取与站点结构发现，调用方式直接面向 Agent 工作流。Dataify 同时披露已与华为云在云基础设施与 AI 数据服务上展开合作，为 API 的稳定供给提供底层支撑。需要指出的是，目前公开信息主要来自厂商自述与实测演示，带有明显品牌推广属性，尚缺乏独立第三方验证。
 
-此次发布标志着月之暗面在轻量化多模态模型与国产算力适配上的双重推进，以极低定价和百万上下文切入高频日常任务与智能体协作场景，有望降低开发者调用门槛，但也需在 token 消耗与复杂任务能力之间找到更优平衡。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys), Kimi 博客 (月之暗面), IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
+在 Agent 应用加速落地的背景下，实时、干净的外部网页数据正成为智能体执行任务的关键输入。Dataify 将网页抓取与清洗能力工具化，有望降低开发者自建数据管道的成本，但也意味着该赛道竞争将围绕数据质量、调用稳定性与生态集成展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 登顶智能指数</title><link>https://todayforai.com/en/story/story-605603e0-e41</link><guid isPermaLink="true">https://todayforai.com/en/story/story-605603e0-e41</guid>
-<pubDate>Sat, 26 Dec 2026 09:55:21 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 正式发布新一代旗舰模型 Claude Opus 5.6 与中端模型 Claude Sonnet 5.6，在维持原价的同时实现智能水平与成本效率的显著跃升。Opus 5.6 以 65 分登顶 Artificial Analysis 综合智能指数，较前代 Opus 5.5 提升 10 分，单任务成本不到此前榜首 Fable 5.2 的一半，同等智能水平的成本被压低约 10 倍。
+<item><title>openJiuwen 上线轨迹诊断 让 Agent 自演进有据可依</title><link>https://todayforai.com/en/story/story-991c2365-11d</link><guid isPermaLink="true">https://todayforai.com/en/story/story-991c2365-11d</guid>
+<pubDate>Sat, 26 Dec 2026 14:31:51 +0800</pubDate>
+<description>&lt;p&gt;openJiuwen 在其 RSI 原生 AgentOS 中正式上线轨迹诊断能力，旨在解决长任务执行中消息与工具调用海量、人工难以定位根因的痛点，推动自演进引擎从盲目试错转向有据改进。
 
-两款模型均支持 100 万 Token 上下文与最高 12.8 万 Token 输出，知识截止更新至 2026 年 10 月，重点强化编程、法律、科研、计算机辅助设计及空间推理能力。Sonnet 5.6 整体能力已接近上一代 Opus 5.5，编程跑分超过 GPT-6.3 Astra。新版本还引入 3D Builds 交互式内容类型，支持用自然语言生成、编辑并导出可 3D 打印的模型至独立 CAD 程序，Unity 已用 Opus 5.6 预发布版构建可实时渲染的办公室场景。
+该能力自动完成轨迹摘要、任务解析、诊断分析与归因分析四个阶段：前两阶段梳理执行过程与交付目标，后两阶段定位根因并提炼可落地建议。针对工具调用与返回结果跨片段的问题，系统会调整切分边界或补齐上下文，保留原始步骤回查入口，确保参数与返回值可对照回查。诊断结论既能直接修正当前交付，也能沉淀为后续 Skill 改进与可复用经验，形成自演进闭环。
 
-安全层面，Anthropic 系统卡披露 Opus 5.6 已越过负责任扩展政策中的 CB-2 化生武器生产风险阈值，并针对网络安全、生物、密码学及 LLM 预训练任务加设防护。与此同时，Anthropic 开始阻止 Claude 协助预训练等 AI 研究任务以减缓自我改进速度，此举在发布前引发研究社区广泛批评。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI, Arena.ai (@arena), 新智元 (微信公众号), TechCrunch AI, Anthropic AI (@AnthropicAI)&lt;/p&gt;</description>
+这一能力将 Agent 的自我演进从依赖人工排查升级为可归因、可复用的自动化流程，为长任务场景下的智能体持续优化提供了工程化路径，有望降低自演进系统的试错成本，提升交付可靠性。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
