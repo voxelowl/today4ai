@@ -35,14 +35,6 @@
 
 这一合作标志着大模型后训练基础设施正从通用云资源向强化学习专用底座演进。毫秒级沙箱启动与高并发能力，使智能体在训练中能够进行更大规模的环境交互与并行探索，有望显著缩短强化学习迭代周期，并为行业提供可复用的 Agent Runtime 工程范式。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网, InfoQ 中文&lt;/p&gt;</description>
 </item>
-<item><title>腾讯混元开源 Hy4.1 flash 提速 25% 价格不变</title><link>https://todayforai.com/en/story/story-cdac47eb-ef5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cdac47eb-ef5</guid>
-<pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
-<description>&lt;p&gt;腾讯混元正式开源新一代轻量模型 Hy4.1 flash，在 API 定价维持每百万 token 输入 0.5 元、输出 2 元不变的前提下，公测反馈较前代 Hy4 flash 提速 25%，总 token 消耗减少 30% 以上。模型总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token，主打极致性价比。
-
-技术架构上，Hy4.1 flash 采用 42 层语言骨干（1 层稠密前馈加 41 层 MoE），引入 IndexPool 稀疏注意力与滑动窗口混合注意力，并配备 0.85B 的 5 层草稿模型 DFly2.1，通过复用目标模型 KV 缓存与稀疏索引实现低成本长上下文投机解码。后训练阶段扩大规模并将 WorkBuddy Harness 引入强化学习，显著提升 PPT 编辑、Word 文档处理等高频生产力任务表现；自动电脑操作能力在 OSWorld 2.1 上任务成功率达 74.9%，较前代提升 6.8 个百分点。
-
-模型权重已在 HuggingFace 与 GitHub 开源，API 同步上线腾讯云 TokenHub 与 OpenRouter，并接入元宝、企业微信、QQ 等产品，vLLM 与 SGLang 完成适配。WorkBuddy 首发接入并限时免费至 2027 年 1 月 31 日。此次发布以“提速降耗不涨价”强化腾讯混元在轻量级模型市场的竞争力，也为开发者提供了低成本长上下文与办公自动化能力的新选择。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>月之暗面发布 Kimi K3.2 Flash 支持百万上下文与国产芯片</title><link>https://todayforai.com/en/story/story-ab2b2388-689</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ab2b2388-689</guid>
 <pubDate>Fri, 25 Dec 2026 22:49:17 +0800</pubDate>
 <description>&lt;p&gt;月之暗面正式发布首个 Flash 系列模型 Kimi K3.2 Flash，主打速度、成本与性能的平衡，提供 100 万 tokens 上下文窗口并原生支持图像与视频输入。该模型已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配，API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入仅 0.04 元，未来数周将开放 API 与模型权重。
@@ -66,6 +58,14 @@
 该方案源自此前的 Nanolize 框架，核心思路从事后精简代码转为从第一行代码起约束输出。配套开源的 nano-skill 在 GPT-6.3 Astra 上实测可将 token 成本降低 69%、实际花费降低 53%、代码量减少 51%，且不牺牲视频质量。两个信源在智能体数量、运行时长、token 消耗与成本降幅等关键数据上高度一致，交叉验证了演示规模与优化效果。
 
 此次开源将代码生成 3D 场景的智能体工作流推向可复现、可编辑的新阶段，为游戏开发、影视预演与工业仿真提供了低成本自动化路径。nano-skill 从源头控制代码冗余的思路，也为大规模多智能体协作的成本治理提供了可借鉴的工程范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>腾讯混元开源 Hy4.1 flash 提速 25% 价格不变</title><link>https://todayforai.com/en/story/story-cdac47eb-ef5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cdac47eb-ef5</guid>
+<pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
+<description>&lt;p&gt;腾讯混元正式开源新一代轻量模型 Hy4.1 flash，在 API 定价维持每百万 token 输入 0.5 元、输出 2 元不变的前提下，公测反馈较前代 Hy4 flash 提速 25%，总 token 消耗减少 30% 以上。模型总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token，主打极致性价比。
+
+技术架构上，Hy4.1 flash 采用 42 层语言骨干（1 层稠密前馈加 41 层 MoE），引入 IndexPool 稀疏注意力与滑动窗口混合注意力，并配备 0.85B 的 5 层草稿模型 DFly2.1，通过复用目标模型 KV 缓存与稀疏索引实现低成本长上下文投机解码。后训练阶段扩大规模并将 WorkBuddy Harness 引入强化学习，显著提升 PPT 编辑、Word 文档处理等高频生产力任务表现；自动电脑操作能力在 OSWorld 2.1 上任务成功率达 74.9%，较前代提升 6.8 个百分点。
+
+模型权重已在 HuggingFace 与 GitHub 开源，API 同步上线腾讯云 TokenHub 与 OpenRouter，并接入元宝、企业微信、QQ 等产品，vLLM 与 SGLang 完成适配。WorkBuddy 首发接入并限时免费至 2027 年 1 月 31 日。此次发布以“提速降耗不涨价”强化腾讯混元在轻量级模型市场的竞争力，也为开发者提供了低成本长上下文与办公自动化能力的新选择。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
 <item><title>编码智能体仅用 Bash 即可省 38% 输入 Token</title><link>https://todayforai.com/en/story/story-d99bb529-d3c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d99bb529-d3c</guid>
 <pubDate>Sat, 26 Dec 2026 08:25:10 +0800</pubDate>
