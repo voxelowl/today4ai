@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 04:23:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 27 Dec 2026 05:18:28 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>56 Neurons Drive Buffer Overflow Detection in Qwen3-32B</title><link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link><guid isPermaLink="true">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</guid>
+<pubDate>Sun, 27 Dec 2026 05:18:28 +0800</pubDate>
+<description>&lt;p&gt;A neuron-level interpretability study of Qwen3-32B finds that a cluster of just 56 neurons carries most of the model&amp;#x27;s buffer overflow detection on small C programs. Ablating the cluster removes roughly two-thirds of the verdict, while ablating the same number of random neurons leaves answers unchanged, suggesting code security concepts are sparsely and locally represented.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;56 个神经元主导 Qwen3-32B 缓冲区溢出检测&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体消融实验揭示大模型代码安全能力的神经元级定位，对模型可解释性与 AI 安全审计具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">Hacker News AI</source>
+<category>可解释性</category>
+<category>代码安全</category>
+<category>Qwen3-32B</category>
+<category>神经元消融</category>
+</item>
 <item><title>FTLC Compiler Claims 405x Faster C and C++ Builds</title><link>https://rysana.com/ftlc</link><guid isPermaLink="true">https://rysana.com/ftlc</guid>
 <pubDate>Sun, 27 Dec 2026 04:23:20 +0800</pubDate>
 <description>&lt;p&gt;FTLC is a C/C++ compiler for x86-64, arm64 and WebAssembly that claims to collapse the traditional pipeline—no repeated header parsing, object files, assembler or linker—cutting a RocksDB -O3 build from GCC&amp;#x27;s 19 minutes to 2 seconds, while producing binaries that run 1.21x faster and are 1.74x smaller. The pitch also targets millisecond build loops for AI agents and CI.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;FTLC 编译器宣称构建提速 405 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;若数据成立，这是编译工具链层面的重大工程突破，且直接指向智能体开发循环的瓶颈，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -212,9 +221,9 @@
 <category>安全对齐</category>
 <category>多轮对话</category>
 </item>
-<item><title>Bain Survey Finds 25% of US and UK PC and Console Gamers Reject AI-Generated Games</title><link>https://www.ithome.com/1/047/978.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/978.htm</guid>
+<item><title>贝恩调查：美英 25% 主机玩家拒绝 AI 生成游戏</title><link>https://www.ithome.com/1/047/978.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/978.htm</guid>
 <pubDate>Sat, 26 Dec 2026 21:13:53 +0800</pubDate>
-<description>&lt;p&gt;A Bain survey of 1,000 consumers each in the US and UK finds that 25% of weekly PC and console gamers now refuse to engage with fully or partly AI-generated games, up from 18% in 2025, while mobile gamers&amp;#x27; rejection rate rose to 23%. Overall resistance to AI-generated content climbed sharply, with US rejection rising from 27% to 38% across all ages and younger consumers especially opposed. The report also notes that aversion peaks when AI is used in core creative work, and that Eastern markets are more accepting than Western ones.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;贝恩调查：美英 25% 主机玩家拒绝 AI 生成游戏&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该调查提供了美英消费者对 AI 生成内容抵触情绪上升的一手量化数据，对游戏与内容产业的 AI 落地策略具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;贝恩对美英各 1,000 名消费者的调查显示，拒绝接触完全或部分由 AI 生成游戏的 PC 与主机玩家比例从 2025 年的 18% 升至 25%，手游玩家升至 23%。整体上，美英消费者对 AI 生成内容的抵触明显上升，美国全年龄段拒绝比例由 27% 升至 38%，年轻人抵触尤为突出。报告还指出，AI 介入核心创作环节时反感度最高，而东方市场接受度高于西方。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该调查提供了美英消费者对 AI 生成内容抵触情绪上升的一手量化数据，对游戏与内容产业的 AI 落地策略具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/047/978.htm">IT之家 · IT业界</source>
 <category>AI 生成内容</category>
 <category>游戏产业</category>
@@ -229,6 +238,15 @@
 <category>显示技术</category>
 <category>CES 2027</category>
 <category>天马微电子</category>
+</item>
+<item><title>2026 年 AI 工程五大转向：模型之外才是主战场</title><link>https://x.com/Marktechpost/status/2136789820915732800</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2136789820915732800</guid>
+<pubDate>Sat, 26 Dec 2026 19:42:47 +0800</pubDate>
+<description>&lt;p&gt;文章认为 2026 年 AI 竞争焦点已从“选哪个模型”转向模型周边的工程栈：专用决策模型替代常规 LLM 调用、Agent Harness 对分数与 token 成本影响巨大、验证成为新瓶颈。文中援引 GitHub 上 Agent 发起 40%+ PR、OpenRouter 上开源权重模型占 78% token 等数据支撑这一判断。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;对 AI 工程栈重心迁移给出了带具体数据的结构化判断，对关注 Agent 与推理成本的读者有参考价值，但属观点综述且正文有截断。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/Marktechpost/status/2136789820915732800">Marktechpost (@Marktechpost)</source>
+<category>Agent</category>
+<category>AI 工程</category>
+<category>开源模型</category>
+<category>推理成本</category>
 </item>
 <item><title>AI 伪造引文超 10 万条，同行评审漏检近半</title><link>https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/</link><guid isPermaLink="true">https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/</guid>
 <pubDate>Sat, 26 Dec 2026 19:32:50 +0800</pubDate>
@@ -246,23 +264,6 @@
 <category>AI 编程</category>
 <category>软件工程</category>
 <category>行业观点</category>
-</item>
-<item><title>Logic Theorist 1956 年证明 38 条数学定理</title><link>https://en.wikipedia.org/wiki/Logic_Theorist</link><guid isPermaLink="true">https://en.wikipedia.org/wiki/Logic_Theorist</guid>
-<pubDate>Sat, 26 Dec 2026 18:52:03 +0800</pubDate>
-<description>&lt;p&gt;Logic Theorist 是 Allen Newell、Herbert A. Simon 与 Cliff Shaw 于 1956 年完成的程序，被广泛视为首个专门为自动推理而设计的人工智能程序。它证明了《数学原理》第二章前 52 条定理中的 38 条，并为定理 2.85 找到更短的新证明。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;作为 AI 史上首个自动推理程序，Logic Theorist 是理解符号主义与自动定理证明起源的基础性节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 38/100&lt;/p&gt;</description>
-<source url="https://en.wikipedia.org/wiki/Logic_Theorist">Hacker News AI</source>
-<category>自动推理</category>
-<category>符号主义</category>
-<category>AI 历史</category>
-</item>
-<item><title>三星人形机器人将在 CES 2027 表演 K-POP 舞蹈</title><link>https://www.ithome.com/1/047/960.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/960.htm</guid>
-<pubDate>Sat, 26 Dec 2026 18:32:20 +0800</pubDate>
-<description>&lt;p&gt;三星计划在 CES 2027 上展示自研人形机器人，并安排多台机器人随 K-POP 音乐同步跳舞，还聘请专业编舞师指导训练。报道称三星正筹备两款机器人：结构紧凑、能完成高难度动作的 HE 型，以及面向制造与物流、与真人大小相当的 HR 型；跳舞演示预计由较小的 HE 型承担。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是三星人形机器人路线与 CES 2027 演示的早期爆料，涉及 HE/HR 两款机型定位，但尚无参数、时间表或可验证细节。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/047/960.htm">IT之家 · 智能时代</source>
-<category>人形机器人</category>
-<category>三星</category>
-<category>CES 2027</category>
-<category>具身智能</category>
 </item>
 </channel>
 </rss>
