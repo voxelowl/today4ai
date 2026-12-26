@@ -67,17 +67,17 @@
 
 此次开源将代码生成 3D 场景的智能体工作流推向可复现、可编辑的新阶段，为游戏开发、影视预演与工业仿真提供了低成本自动化路径。nano-skill 从源头控制代码冗余的思路，也为大规模多智能体协作的成本治理提供了可借鉴的工程范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>腾讯混元开源 Hy4.1 flash 提速 25% 价格不变</title><link>https://todayforai.com/en/story/story-cdac47eb-ef5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cdac47eb-ef5</guid>
-<pubDate>Sat, 26 Dec 2026 03:50:33 +0800</pubDate>
-<description>&lt;p&gt;腾讯混元正式开源新一代轻量模型 Hy4.1 flash，在 API 定价维持每百万 token 输入 0.5 元、输出 2 元不变的前提下，公测反馈较前代 Hy4 flash 提速 25%，总 token 消耗减少 30% 以上。模型总参数 220B（含 64B Engram 参数），每 token 仅激活 12B，原生支持文本与图像输入，上下文窗口达 100 万 token，主打极致性价比。
-
-技术架构上，Hy4.1 flash 采用 42 层语言骨干（1 层稠密前馈加 41 层 MoE），引入 IndexPool 稀疏注意力与滑动窗口混合注意力，并配备 0.85B 的 5 层草稿模型 DFly2.1，通过复用目标模型 KV 缓存与稀疏索引实现低成本长上下文投机解码。后训练阶段扩大规模并将 WorkBuddy Harness 引入强化学习，显著提升 PPT 编辑、Word 文档处理等高频生产力任务表现；自动电脑操作能力在 OSWorld 2.1 上任务成功率达 74.9%，较前代提升 6.8 个百分点。
-
-模型权重已在 HuggingFace 与 GitHub 开源，API 同步上线腾讯云 TokenHub 与 OpenRouter，并接入元宝、企业微信、QQ 等产品，vLLM 与 SGLang 完成适配。WorkBuddy 首发接入并限时免费至 2027 年 1 月 31 日。此次发布以“提速降耗不涨价”强化腾讯混元在轻量级模型市场的竞争力，也为开发者提供了低成本长上下文与办公自动化能力的新选择。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>编码智能体仅用 Bash 即可省 38% 输入 Token</title><link>https://todayforai.com/en/story/story-d99bb529-d3c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d99bb529-d3c</guid>
 <pubDate>Sat, 26 Dec 2026 08:25:10 +0800</pubDate>
 <description>&lt;p&gt;作者在 10 项编码任务、240 次运行中对比了完整四工具与仅 Bash 两种配置，结果全部通过，且仅 Bash 时输入 Token 减少 20% 至 38%。更关键的是，模型在 120 次可用 read 的运行中从未调用该工具，Opus 5.6 在真实代码编辑中也始终选择 Bash。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Claude Code 之父公开 12 项 AI 编程工作流</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
+<pubDate>Fri, 25 Dec 2026 15:39:05 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 核心成员、Claude Code 创始人鲍里斯·切尔尼（Boris Cherny）近日公开其最新 AI 编程工作流，并透露 Claude Code 已承担 Anthropic 超过 80% 的合并代码，他本人已一年多未手写代码。这一实践标志着 AI 辅助编程正从“逐行补全”迈向“云端代理自主编排”的新阶段。
+
+切尔尼的 12 项工作流核心在于将 95% 的日常开发任务迁入 Claude 桌面端 Projects 并全量上云，仅 5% 通过 Slack 触发。任务由 Claude 自主编排多个子智能体（Subagents）并行拆解，人类仅在关键架构决策与卡点处介入。他建议开发者将任务规模放大一号，例如从修复单个测试扩展到持续盯守全部测试与反馈队列，并让模型从头设计整套系统而非只写单个模块。Anthropic 内部的代码审查、构建修复乃至 PR 合并审批已大量交由 Claude 完成，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，形成被其形容为“影子公司”的代理协作网络。
+
+这一工作流揭示出 AI 编程的深层变革：随着模型能力迭代，开发瓶颈正从写代码转向定义问题与验证结果。Anthropic 团队已取消长期路线图，转向更短周期迭代，工程重心发生根本性迁移。对开发者而言，过去只能处理小任务的用法已明显落后，拥抱云端代理与系统级任务交付将成为新的竞争力分水岭。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, 宝玉 (@dotey), The Decoder, InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
