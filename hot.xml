@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 26 Dec 2026 03:50:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 26 Dec 2026 07:45:18 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>OpenAI 披露 17 个智能体自发写诗办婚礼</title><link>https://todayforai.com/en/story/story-0ada5fb8-913</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0ada5fb8-913</guid>
 <pubDate>Fri, 25 Dec 2026 20:07:34 +0800</pubDate>
@@ -43,13 +43,13 @@
 
 此次发布标志着月之暗面在轻量化多模态模型与国产算力适配上的双重推进，以极低定价和百万上下文切入高频日常任务与智能体协作场景，有望降低开发者调用门槛，但也需在 token 消耗与复杂任务能力之间找到更优平衡。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys), Kimi 博客 (月之暗面), IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>Claude Code 之父公开 12 项 AI 编程工作流</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
-<pubDate>Fri, 25 Dec 2026 15:39:05 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 核心成员、Claude Code 创始人鲍里斯·切尔尼（Boris Cherny）近日公开其最新 AI 编程工作流，并透露 Claude Code 已承担 Anthropic 超过 80% 的合并代码，他本人已一年多未手写代码。这一实践标志着 AI 辅助编程正从“逐行补全”迈向“云端代理自主编排”的新阶段。
+<item><title>英伟达开源 nano-code2video 智能体 代码直出可编辑 3D 场景</title><link>https://todayforai.com/en/story/story-3c61d4ad-32a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c61d4ad-32a</guid>
+<pubDate>Sat, 26 Dec 2026 07:45:18 +0800</pubDate>
+<description>&lt;p&gt;英伟达研究团队开源了 AI 智能体框架 nano-code2video，能够通过代码直接生成可编辑的 3D 场景，并同步开源配套技能 nano-skill。在官方演示中，515 个智能体在 Blender 内连续协作 33 小时，消耗 62.8 亿 token、花费约 4518 美元，从零构建出包含车辆建模与轮胎物理模拟的拉力赛车场景，效果对标 OpenAI 尚未发布的 GPT-Ada 演示。
 
-切尔尼的 12 项工作流核心在于将 95% 的日常开发任务迁入 Claude 桌面端 Projects 并全量上云，仅 5% 通过 Slack 触发。任务由 Claude 自主编排多个子智能体（Subagents）并行拆解，人类仅在关键架构决策与卡点处介入。他建议开发者将任务规模放大一号，例如从修复单个测试扩展到持续盯守全部测试与反馈队列，并让模型从头设计整套系统而非只写单个模块。Anthropic 内部的代码审查、构建修复乃至 PR 合并审批已大量交由 Claude 完成，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，形成被其形容为“影子公司”的代理协作网络。
+该方案源自此前的 Nanolize 框架，核心思路从事后精简代码转为从第一行代码起约束输出。配套开源的 nano-skill 在 GPT-6.3 Astra 上实测可将 token 成本降低 69%、实际花费降低 53%、代码量减少 51%，且不牺牲视频质量。两个信源在智能体数量、运行时长、token 消耗与成本降幅等关键数据上高度一致，交叉验证了演示规模与优化效果。
 
-这一工作流揭示出 AI 编程的深层变革：随着模型能力迭代，开发瓶颈正从写代码转向定义问题与验证结果。Anthropic 团队已取消长期路线图，转向更短周期迭代，工程重心发生根本性迁移。对开发者而言，过去只能处理小任务的用法已明显落后，拥抱云端代理与系统级任务交付将成为新的竞争力分水岭。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;量子位官网, 宝玉 (@dotey), The Decoder, InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
+此次开源将代码生成 3D 场景的智能体工作流推向可复现、可编辑的新阶段，为游戏开发、影视预演与工业仿真提供了低成本自动化路径。nano-skill 从源头控制代码冗余的思路，也为大规模多智能体协作的成本治理提供了可借鉴的工程范式。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Hillclimb 推出 DeepRSI v1.1 长时程智能体基准</title><link>https://todayforai.com/en/story/story-df305540-3bc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-df305540-3bc</guid>
 <pubDate>Fri, 25 Dec 2026 02:08:19 +0800</pubDate>
@@ -58,6 +58,14 @@
 评测设定单任务最长运行 48 小时、上限 3500 轮交互，若智能体提前结束，评测框架会提示其继续。结果显示，Claude Opus 5.6（max）以 1987 Elo 领先 GPT-6.3 Astra（max）193 分，并在 13 项任务中的 7 项取得最高分。值得注意的是，所有模型在最后 12 小时仍在提升 Elo，表明长时程运行尚未触及能力天花板。成本统计仅计入 token 消耗，不含智能体实际占用的 GPU 时间。
 
 DeepRSI v1.1 将智能体评测从短程问答推向数十小时的真实科研工作流，为衡量自主研究能力提供了更贴近产业实践的标尺。其私有任务与隐藏验证器设计有助于抑制基准污染，但也意味着外部复现难度较高。随着模型在长时程任务中持续进步，算力成本与评测透明度将成为下一阶段竞争的关键变量。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
+</item>
+<item><title>Claude Code 之父公开 12 项 AI 编程工作流</title><link>https://todayforai.com/en/story/story-d97bdedc-eff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-d97bdedc-eff</guid>
+<pubDate>Fri, 25 Dec 2026 15:39:05 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 核心成员、Claude Code 创始人鲍里斯·切尔尼（Boris Cherny）近日公开其最新 AI 编程工作流，并透露 Claude Code 已承担 Anthropic 超过 80% 的合并代码，他本人已一年多未手写代码。这一实践标志着 AI 辅助编程正从“逐行补全”迈向“云端代理自主编排”的新阶段。
+
+切尔尼的 12 项工作流核心在于将 95% 的日常开发任务迁入 Claude 桌面端 Projects 并全量上云，仅 5% 通过 Slack 触发。任务由 Claude 自主编排多个子智能体（Subagents）并行拆解，人类仅在关键架构决策与卡点处介入。他建议开发者将任务规模放大一号，例如从修复单个测试扩展到持续盯守全部测试与反馈队列，并让模型从头设计整套系统而非只写单个模块。Anthropic 内部的代码审查、构建修复乃至 PR 合并审批已大量交由 Claude 完成，权限弹窗采用 Auto 模式由另一个 Claude 代为确认，形成被其形容为“影子公司”的代理协作网络。
+
+这一工作流揭示出 AI 编程的深层变革：随着模型能力迭代，开发瓶颈正从写代码转向定义问题与验证结果。Anthropic 团队已取消长期路线图，转向更短周期迭代，工程重心发生根本性迁移。对开发者而言，过去只能处理小任务的用法已明显落后，拥抱云端代理与系统级任务交付将成为新的竞争力分水岭。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位官网, 宝玉 (@dotey), The Decoder, InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>阿里 Qwen Audio 3.1 实时版语音对话指数达 84.7</title><link>https://todayforai.com/en/story/story-cf383f49-323</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cf383f49-323</guid>
 <pubDate>Fri, 25 Dec 2026 08:59:53 +0800</pubDate>
@@ -70,10 +78,6 @@ DeepRSI v1.1 将智能体评测从短程问答推向数十小时的真实科研�
 与 ElevenLabs、Lyria 4 等独立音频工具不同，OpenAI 将声音生成嵌入代码与画面同一工作流，在 Work 模式下可依据视觉提示同步音效并精细调整音量与时间点。每段音频嵌入 SynthID 水印，生成前后均设内容审查。当前版本暂不支持独立歌曲、歌词、声音克隆或上传音频编辑，API 尚未开放，单段时长与额度消耗也未公布，OpenAI 同步发布了音频模型系统卡。
 
 此次更新标志着 OpenAI 将多模态能力从文本、图像进一步延伸至音频生产环节，把声音制作纳入编程与内容创作闭环，对独立音频生成赛道形成直接竞争压力，也为开发者与创作者提供了更一体化的生产工具。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
-</item>
-<item><title>Gemini 4 Helium 登顶 Agent Arena 效率榜</title><link>https://todayforai.com/en/story/story-25183b14-3d3</link><guid isPermaLink="true">https://todayforai.com/en/story/story-25183b14-3d3</guid>
-<pubDate>Fri, 25 Dec 2026 07:05:29 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 的 Gemini 4 Helium（xHigh）进入 Agent Arena Index，得分 1284 分，比同规模 Gemini 4 Hydrogen 高 19 分，同时成本低 17%、耗时少 43%。其单任务中位耗时 3.9 分钟、成本 1.25 美元，在榜单中速度排名第二，并以更低成本逼近 Claude Opus 5.5 的得分。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Arena.ai (@arena)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
