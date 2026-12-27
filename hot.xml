@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 07:44:20 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:25:33 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>《科学》研究揭 AI 问诊遭质疑后超八成改口</title><link>https://todayforai.com/en/story/story-3a8f8096-498</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3a8f8096-498</guid>
 <pubDate>Sun, 27 Dec 2026 05:35:56 +0800</pubDate>
@@ -59,6 +59,10 @@
 
 Ling-3.3-flash 已在 Hugging Face 与魔搭社区上线，其开源策略与国产芯片适配同步推进，为开发者提供了兼具长上下文、多模态与低幻觉率的高性价比基座选择，有望加速智能体应用在国产算力生态中的落地。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>新模型衰减：25 周内榜首更替 10 次</title><link>https://todayforai.com/en/story/story-289e8c43-180</link><guid isPermaLink="true">https://todayforai.com/en/story/story-289e8c43-180</guid>
+<pubDate>Sun, 27 Dec 2026 12:25:33 +0800</pubDate>
+<description>&lt;p&gt;一位重度用户基于 7 月至 12 月的完整使用日志发现，25 周内其主力模型更替了 10 次，18 个新发布模型中仅 5 个在第四周仍承担至少五分之一的工作量。作者将这一现象称为“新模型衰减”，指出厂商热衷发布而用户留存才是关键。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>腾讯元宝搜索 API 跻身全球第一梯队</title><link>https://todayforai.com/en/story/story-f6328e86-b3c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f6328e86-b3c</guid>
 <pubDate>Sat, 26 Dec 2026 16:03:04 +0800</pubDate>
 <description>&lt;p&gt;腾讯元宝搜索 API 在权威测评中首次进入全球第一梯队。根据 Artificial Analysis Search Index 最新结果，元宝搜索旗舰版以 82 分位列全球第一梯队、国内第一，超过 Brave、OpenAI Web Search 与 You.com 等海外主流服务；通用版得分 80 分，在 16 家服务商 29 款 Search API 中同样位居国内首位。
@@ -66,14 +70,6 @@ Ling-3.3-flash 已在 Hugging Face 与魔搭社区上线，其开源策略与国
 测评细节显示，元宝搜索旗舰版在 BrowseComp 多跳网页检索任务中准确度达 92 分，并列全场第三，验证了其在复杂信息检索场景下的可靠性。成本与效率方面，通用版每任务平均成本仅 0.022 美元、耗时 18.7 秒，单次调用低至 4 元每千次，在同类产品中具备显著性价比优势。InfoQ 进一步拆解了 Agent 场景下搜索 API 的工程要求，指出核心指标正从传统相关性转向证据效用、延迟与上下文占用成本，并提供了接入 Agent 的完整实操路径。
 
 业内分析认为，联网搜索正从附属插件演变为决定 Agent 可靠性下限的核心基础设施。腾讯元宝搜索 API 此次跻身全球第一梯队，不仅标志着国内搜索 API 在质量与成本上具备国际竞争力，也为开发者构建高可靠 Agent 提供了新的基础设施选择，有望推动搜索 API 在智能体生态中的规模化应用。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), InfoQ 中文&lt;/p&gt;</description>
-</item>
-<item><title>Dataify 推出 AI Web API 为智能体提供实时网页数据</title><link>https://todayforai.com/en/story/story-75bb7eab-a8b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-75bb7eab-a8b</guid>
-<pubDate>Sat, 26 Dec 2026 14:40:41 +0800</pubDate>
-<description>&lt;p&gt;Dataify 正式推出面向 AI Agent 的 AI Web API，将搜索、网页正文提取与站点发现三项能力封装为可直接调用的工具，旨在解决智能体获取实时网页数据时上下文冗余与信息过时的问题。该 API 让 Agent 直接获取清洗后的网页正文而非原始 HTML，从而减少无关导航、广告与推荐内容对上下文窗口的占用，降低 Token 消耗并避免干扰模型判断。
-
-从实测披露的细节看，AI Web API 提供 Search、Extract、Map 三项核心能力，分别对应实时搜索、正文提取与站点结构发现，调用方式直接面向 Agent 工作流。Dataify 同时披露已与华为云在云基础设施与 AI 数据服务上展开合作，为 API 的稳定供给提供底层支撑。需要指出的是，目前公开信息主要来自厂商自述与实测演示，带有明显品牌推广属性，尚缺乏独立第三方验证。
-
-在 Agent 应用加速落地的背景下，实时、干净的外部网页数据正成为智能体执行任务的关键输入。Dataify 将网页抓取与清洗能力工具化，有望降低开发者自建数据管道的成本，但也意味着该赛道竞争将围绕数据质量、调用稳定性与生态集成展开。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
