@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 23:20:24 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 28 Dec 2026 00:59:57 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>斯坦福等研究发现多数定制智能体只增成本不增准确率</title><link>https://x.com/rohanpaul_ai/status/2137232027942637710</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137232027942637710</guid>
+<pubDate>Mon, 28 Dec 2026 00:59:57 +0800</pubDate>
+<description>&lt;p&gt;斯坦福、IBM 与杜克大学联合论文在 20 个非编程基准上对比通用编程智能体 Codex 与 17 个领域专用智能体，双方使用同一模型与同一问题。结果显示 Codex 在 5 项上明显更优、3 项更差、12 项持平，而专用智能体在 14 项上运行成本更高。作者建议先以通用编程智能体为基线，仅在引入专用工具、独有数据或额外校验步骤时再构建定制智能体。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用统一模型与统一问题的对照实验，量化了定制智能体相对通用编程智能体的准确率与成本差异，对智能体工程选型有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 62/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2137232027942637710">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>学术研究</category>
+<category>成本优化</category>
+<category>基准评测</category>
+</item>
+<item><title>Parsing JSON Entirely on GPUs with Parallel Primitives</title><link>http://chunkofcoal.com/posts/gpu-json/</link><guid isPermaLink="true">http://chunkofcoal.com/posts/gpu-json/</guid>
+<pubDate>Mon, 28 Dec 2026 00:51:00 +0800</pubDate>
+<description>&lt;p&gt;The post shows how JSON parsing, a seemingly sequential task, can be reduced to a handful of parallel primitives on GPUs. The key challenge is that delimiters like commas depend on preceding state to know whether they sit inside a string, which the author models with a small finite state machine before introducing stream compaction for token boundaries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;GPU 上并行解析 JSON 的算法思路&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将串行解析问题映射到 GPU 并行原语的工程思路具有技术参考价值，适合关注高性能数据处理的开发者。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="http://chunkofcoal.com/posts/gpu-json/">Hacker News AI</source>
+<category>GPU 并行计算</category>
+<category>JSON 解析</category>
+<category>流压缩</category>
+<category>有限状态机</category>
+</item>
 <item><title>AI-Assisted Hackers Breach 50+ Payment Firms&#x27; Bank Interfaces</title><link>https://www.ithome.com/1/048/264.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/264.htm</guid>
 <pubDate>Sun, 27 Dec 2026 23:20:24 +0800</pubDate>
 <description>&lt;p&gt;Caixin reports that hackers using AI tools breached the bank-enterprise direct-link settlement ports of more than 50 third-party payment institutions, with some corporate accounts losing millions of yuan and the latest wave hitting on the night of December 24. Several payment firms confirmed the attacks to National Business Daily while saying system defenses kept funds and data safe, and Kingdee issued an urgent notice advising clients to add secondary confirmation on the bank side. It marks the first mainland China case in an AI-assisted attack wave on global finance since September, with Group-IB counting 54 financial institutions hit from August to early December versus just one in the first half of the year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;50 余家支付机构银企直联端口遭 AI 辅助攻击&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 辅助网络攻击首次大规模波及中国大陆支付机构，涉及 50 余家机构与真实资金损失，是 AI 安全风险落地的关键信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 62/100&lt;/p&gt;</description>
@@ -196,9 +214,9 @@
 <category>OpenAI</category>
 <category>千禧年难题</category>
 </item>
-<item><title>Chatbots Feel Personal Yet Fail to Predict Users&#x27; Moral Values</title><link>https://x.com/rohanpaul_ai/status/2137133896974352521</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137133896974352521</guid>
+<item><title>研究称聊天机器人让用户感到被理解却难预测其道德观</title><link>https://x.com/rohanpaul_ai/status/2137133896974352521</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137133896974352521</guid>
 <pubDate>Sun, 27 Dec 2026 18:30:01 +0800</pubDate>
-<description>&lt;p&gt;An Ohio State study of 586 chatbot users across six countries found that 55% felt understood by their chatbot, yet the bots predicted their values and moral-dilemma answers with 26.2% error, worse than a country-average baseline at 23.2% and barely better than a no-personal-info model at 25.5%. The gap shows that perceived personalization does not translate into accurate knowledge of a user&amp;#x27;s moral values.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;研究称聊天机器人让用户感到被理解却难预测其道德观&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用可量化误差揭示聊天机器人“个性化感知”与“价值观预测能力”的脱节，对评估 AI 个性化与对齐有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;俄亥俄州立大学一项针对 6 国 586 名聊天机器人用户的研究发现，55% 的用户认为机器人理解自己，但机器人预测其价值观与道德困境答案的误差达 26.2%，甚至不如仅用本国人群平均答案的 23.2%，与无个人信息模型（25.5%）几乎无差别。这表明“个性化体验”与“真正了解用户价值观”之间存在明显落差。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用可量化误差揭示聊天机器人“个性化感知”与“价值观预测能力”的脱节，对评估 AI 个性化与对齐有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2137133896974352521">Rohan Paul (@rohanpaul_ai)</source>
 <category>大模型</category>
 <category>AI 个性化</category>
@@ -248,24 +266,6 @@
 <category>AI 经济</category>
 <category>行业观点</category>
 <category>Khosla Ventures</category>
-</item>
-<item><title>腾讯发布 Hy World 3 可编辑 3D 世界生成模型</title><link>https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/</link><guid isPermaLink="true">https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/</guid>
-<pubDate>Sun, 27 Dec 2026 17:54:10 +0800</pubDate>
-<description>&lt;p&gt;腾讯推出 Hy World 3，可将文本、图像或全景图生成可探索、可重排、可扩展的 3D 场景，并借助编码智能体把场景中的单个物体转为可移动或替换的模型。该模型面向游戏开发、VR 与机器人虚拟环境，在腾讯自发布的对比中胜过竞品，但几何质量仍未达到公司自设标准。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;腾讯发布可编辑 3D 世界生成模型，具备文本/图像到可交互场景的实质能力与明确应用方向，值得关注。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 68/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/">The Decoder</source>
-<category>3D 生成</category>
-<category>腾讯</category>
-<category>世界模型</category>
-<category>智能体</category>
-</item>
-<item><title>OpenSurgery 上线浏览器手术模拟器</title><link>https://www.opensurgery.com</link><guid isPermaLink="true">https://www.opensurgery.com</guid>
-<pubDate>Sun, 27 Dec 2026 17:53:54 +0800</pubDate>
-<description>&lt;p&gt;英国 NHS 外科住院医师与机器人工程师兄弟推出 OpenSurgery，让用户在浏览器中免费练习腹腔镜胆囊切除术，无需下载。平台通过 iPhone 或网络摄像头追踪双手并驱动器械，计划陆续增加更多术式与硬件项目。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向手术培训的浏览器端空间交互模拟器，展示了低成本手部追踪与手术技能训练结合的具体落地形态。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.opensurgery.com">Hacker News AI</source>
-<category>手术模拟</category>
-<category>空间智能</category>
-<category>手部追踪</category>
-<category>医疗培训</category>
 </item>
 </channel>
 </rss>
