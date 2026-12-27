@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:25:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:36:46 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>WorldFlow Enables Large-Scale Text-to-Video Generation in Representation Space</title><link>https://tianxingwu.github.io/pages/WorldFlow/</link><guid isPermaLink="true">https://tianxingwu.github.io/pages/WorldFlow/</guid>
+<pubDate>Sun, 27 Dec 2026 12:36:46 +0800</pubDate>
+<description>&lt;p&gt;WorldFlow splits text-to-video generation into two stages: it first generates world states capturing scene structure and motion in native V-JEPA 2.1 representation space, then renders appearance in VAE latent space. The work extends representation-space generation from images to high-dimensional video, offering a new paradigm for large-scale text-to-video.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;WorldFlow 在表征空间实现大规模文生视频&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将文生视频从像素空间前移到世界表征空间，属于生成范式层面的实质探索，对关注视频生成与世界模型的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://tianxingwu.github.io/pages/WorldFlow/">Hacker News AI</source>
+<category>文生视频</category>
+<category>表征空间</category>
+<category>世界模型</category>
+<category>ICLR</category>
+</item>
 <item><title>New Model Decay: Top Model Changed 10 Times in 25 Weeks</title><link>https://jeremycai.com/writing/new-model-decay</link><guid isPermaLink="true">https://jeremycai.com/writing/new-model-decay</guid>
 <pubDate>Sun, 27 Dec 2026 12:25:33 +0800</pubDate>
 <description>&lt;p&gt;A heavy user&amp;#x27;s logs from July to December 2026 show the top model changed 10 times in 25 weeks, and only 5 of 18 newly released models still handled at least a fifth of his work by week four. He calls this &amp;#x27;new model decay,&amp;#x27; arguing that launches matter less than what happens after.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;新模型衰减：25 周内榜首更替 10 次&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以真实使用日志量化模型发布后的留存衰减，为评估模型竞争与用户粘性提供了少见的实证视角。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 68/100&lt;/p&gt;</description>
@@ -196,9 +205,9 @@
 <category>DeepSeek</category>
 <category>版本发布</category>
 </item>
-<item><title>AI Still Falls Short on Tax Filing as Top Models Hit 89.8%</title><link>https://blog.colelabs.dev/posts/irs-solving-part1/</link><guid isPermaLink="true">https://blog.colelabs.dev/posts/irs-solving-part1/</guid>
+<item><title>AI 报税仍不可靠，TaxCalcBench 最高仅 89.8% 正确率</title><link>https://blog.colelabs.dev/posts/irs-solving-part1/</link><guid isPermaLink="true">https://blog.colelabs.dev/posts/irs-solving-part1/</guid>
 <pubDate>Sun, 27 Dec 2026 06:49:13 +0800</pubDate>
-<description>&lt;p&gt;Despite breakthroughs in mathematics and protein folding, AI remains unreliable for US tax filing: on TaxCalcBench&amp;#x27;s 50 mid-complexity returns, the top model scores only 89.8% accuracy, a failure rate unacceptable for taxes. The author breaks down why the tax system is hard for AI and details a beta tax-filing system built around those constraints.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 报税仍不可靠，TaxCalcBench 最高仅 89.8% 正确率&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体基准数据揭示 AI 在税务这一高风险垂直场景的能力边界，并给出系统设计思路，对关注 AI 落地可靠性的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;尽管 AI 已在数学、蛋白质折叠等领域取得突破，但处理美国报税仍不可靠：专门基准 TaxCalcBench 的 50 份中等复杂度税表上，榜首模型正确率仅 89.8%，而税务场景对错误零容忍。作者据此拆解税务系统的难点，并公开了一个处于 beta 阶段的报税系统设计。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体基准数据揭示 AI 在税务这一高风险垂直场景的能力边界，并给出系统设计思路，对关注 AI 落地可靠性的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://blog.colelabs.dev/posts/irs-solving-part1/">Hacker News AI</source>
 <category>AI 应用</category>
 <category>基准测试</category>
@@ -256,15 +265,6 @@
 <category>AI 编程</category>
 <category>编码智能体</category>
 <category>开发者观点</category>
-</item>
-<item><title>WholeChip 在 Apple M6 上实现 FP8 训练提速 2.4 倍</title><link>https://github.com/RavenscarAI/WholeChip</link><guid isPermaLink="true">https://github.com/RavenscarAI/WholeChip</guid>
-<pubDate>Sun, 27 Dec 2026 05:03:07 +0800</pubDate>
-<description>&lt;p&gt;Ravenscar AI 开源 WholeChip，一套零依赖 Swift 与 Metal 4.1 工具包，在 16 GB Apple M6 上实现 FP8 E4M3 训练，速度达到 MLX 的 2.09 至 2.40 倍，并附带 M6 神经引擎探测与 ANE 教师、FP8 GPU 学生的流水线蒸馏。项目采用 AGPL-3.0 与商业双许可，32 项测试全部通过，为 Apple Silicon 本地训练提供了可复现的工程路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 Apple Silicon 本地训练提供了可复现的 FP8 工程实现与实测加速数据，对关注端侧算力与开源工具链的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://github.com/RavenscarAI/WholeChip">Hacker News AI</source>
-<category>Apple Silicon</category>
-<category>FP8 训练</category>
-<category>Metal</category>
-<category>开源工具</category>
 </item>
 </channel>
 </rss>
