@@ -1,8 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 03:43:14 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 04:36:56 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Claude Desktop Found Running Hidden Device Check Module</title><link>https://github.com/LayoutXML/Umber-Finch-check</link><guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
+<pubDate>Tue, 29 Dec 2026 04:36:56 +0800</pubDate>
+<description>&lt;p&gt;Security researchers found an encrypted module called Umber Finch inside Claude Desktop that Anthropic servers could unlock after sign-in to collect device details. An Anthropic engineer said it was a test targeting account farms and resellers, did not read chats, and has been removed in version 20.3155.2. A companion script lets users check local logs for whether the module started or reported.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude Desktop 被曝内置隐蔽设备检测模块&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 桌面客户端的隐蔽遥测与账号风控实践，对关注 AI 产品隐私与信任边界的读者具有实质信息增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/LayoutXML/Umber-Finch-check">Hacker News AI</source>
+<category>AI 隐私</category>
+<category>Claude Desktop</category>
+<category>Anthropic</category>
+<category>安全审计</category>
+</item>
+<item><title>SourceFS Accelerates Git Checkouts 26x and Cuts Disk Use 99.7%</title><link>https://www.source.dev/journal/beyond-the-git-bottleneck</link><guid isPermaLink="true">https://www.source.dev/journal/beyond-the-git-bottleneck</guid>
+<pubDate>Tue, 29 Dec 2026 04:36:38 +0800</pubDate>
+<description>&lt;p&gt;SourceFS delivers 26x faster Git checkouts, 99.9% less network transfer, and 99.7% lower local disk usage (120 GB down to 307 MB) without modifying the Git server or client. It targets the checkout and CI traffic explosion driven by agentic coding, offering a practical path to rescale developer infrastructure for the AI-native era.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SourceFS 让 Git 检出提速 26 倍并省 99.7% 磁盘&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;针对智能体编码引发的 Git 与 CI 扩展瓶颈，给出可量化的虚拟文件系统方案，对重度开发者具有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 74/100&lt;/p&gt;</description>
+<source url="https://www.source.dev/journal/beyond-the-git-bottleneck">Hacker News AI</source>
+<category>Git</category>
+<category>虚拟文件系统</category>
+<category>CI</category>
+<category>智能体编码</category>
+<category>开发者基础设施</category>
+</item>
+<item><title>Five Lessons for AI Founders Facing OpenAI Roadmap Risk</title><link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
+<pubDate>Tue, 29 Dec 2026 04:33:01 +0800</pubDate>
+<description>&lt;p&gt;Drawing on a TechCrunch Disrupt panel, the article distills five lessons for AI startups building defensible businesses as OpenAI and Anthropic expand up the stack. The core argument is that competing with labs need not be fatal; founders should decide when to partner versus compete and keep disrupting their own products.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 抢跑路线图后 AI 创业者的五条生存法则&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章围绕大模型厂商向应用层扩张这一行业趋势，给出面向 AI 创业者的防御性策略与竞争判断，具有产业参考价值。&lt;/p&gt;&lt;p&gt;TechCrunch AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/">TechCrunch AI</source>
+<category>AI 创业</category>
+<category>OpenAI</category>
+<category>Anthropic</category>
+<category>产业分析</category>
+</item>
+<item><title>RedClaw Open-Sources an AI-Native Red Team Engine for Agents</title><link>https://github.com/1clawAI/redclaw</link><guid isPermaLink="true">https://github.com/1clawAI/redclaw</guid>
+<pubDate>Tue, 29 Dec 2026 04:32:51 +0800</pubDate>
+<description>&lt;p&gt;RedClaw is an open-source, AI-native pentester under AGPL-3.0 that combines SAST and DAST with first-class agent red-teaming, driving prompt injection, tool abuse and secret exfiltration through real attack chains. Its differentiator is a signed, deny-by-default safety spine designed to be hard to bypass, allowing runs against live targets within an authorized scope.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;RedClaw 开源 AI 智能体红队测试引擎&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 AI 智能体安全测试的开源红队引擎，提供真实攻击链与可验证的安全边界设计，对关注 Agent 安全的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 68/100&lt;/p&gt;</description>
+<source url="https://github.com/1clawAI/redclaw">Hacker News AI</source>
+<category>开源</category>
+<category>AI 安全</category>
+<category>红队测试</category>
+<category>智能体</category>
+</item>
+<item><title>DeepSeek Kernel Engineer Reflects on Open-Source AI Debate</title><link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link><guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
+<pubDate>Tue, 29 Dec 2026 03:51:59 +0800</pubDate>
+<description>&lt;p&gt;Liu Shengyu, a DeepSeek researcher working on kernel development, reflects in a year-end essay on the open- versus closed-source model debate, the China-US AI race, and his own role in it. He had previously warned that a technology monopoly held by closed-source AI companies could lead to a dystopian society, singling out Anthropic&amp;#x27;s potential dominance as a concern.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepSeek 内核工程师刘胜与谈开源与闭源之争&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 DeepSeek 核心内核工程师的一手行业观察，呈现中国 AI 从业者对开源路线与闭源垄断的立场，具备生态与企业动向层面的参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">Hacker News AI</source>
+<category>DeepSeek</category>
+<category>开源生态</category>
+<category>行业观点</category>
+</item>
 <item><title>Musk Says Speed of Light Forces Multiple AI Minds</title><link>https://x.com/rohanpaul_ai/status/2137635506511028719</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137635506511028719</guid>
 <pubDate>Tue, 29 Dec 2026 03:43:14 +0800</pubDate>
 <description>&lt;p&gt;Elon Musk reiterated that light travels only about 200 km per millisecond in fiber, so geographically separated compute clusters cannot stay fully synchronized, implying many AI minds rather than one. The claim is a qualitative argument about physical limits on AI infrastructure, with no new experimental or engineering data.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;马斯克称光速限制将催生多个 AI 心智&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;马斯克从光速与分布式算力同步的物理约束出发，提出多 AI 心智并存的判断，对 AI 基础设施架构讨论有一定参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 38/100&lt;/p&gt;</description>
@@ -160,18 +205,18 @@
 <category>英伟达</category>
 <category>政策监管</category>
 </item>
-<item><title>AI Entertainment Takes Off as 18 of 20 Top Microdramas Are AI-Generated</title><link>https://latent.space/p/ai-media-2026/</link><guid isPermaLink="true">https://latent.space/p/ai-media-2026/</guid>
+<item><title>AI 娱乐崛起 付费短剧 20 部中 18 部由 AI 生成</title><link>https://latent.space/p/ai-media-2026/</link><guid isPermaLink="true">https://latent.space/p/ai-media-2026/</guid>
 <pubDate>Mon, 28 Dec 2026 23:00:00 +0800</pubDate>
-<description>&lt;p&gt;Generative media is becoming an entertainment business in its own right: in Q3 2026, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated, and Netflix reportedly spent $587 million to acquire an AI filmmaking startup. Tools such as Suno, Seedance, Nano Banana and Kling are enabling short-form, serialized and remix-driven content at scale, while image and video model advances spill over into interactive world simulation, spatial intelligence and robotics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 娱乐崛起 付费短剧 20 部中 18 部由 AI 生成&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以具体数据与并购事实刻画 AI 生成内容进入主流娱乐消费的拐点，并指出其向世界模型与机器人外溢的路径，对关注产业落地的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;生成式媒体正从实验走向独立娱乐产业：2026 年第三季度，付费微短剧应用观看量前 20 的作品中有 18 部由 AI 生成，Netflix 据报以 5.87 亿美元收购一家 AI 影视初创公司。Suno、Seedance、Nano Banana、Kling 等工具推动短篇、连载与二创型内容规模化生产，同时图像与视频模型能力正向交互式世界模拟、空间智能与机器人领域外溢。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以具体数据与并购事实刻画 AI 生成内容进入主流娱乐消费的拐点，并指出其向世界模型与机器人外溢的路径，对关注产业落地的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://latent.space/p/ai-media-2026/">Latent Space</source>
 <category>生成式媒体</category>
 <category>AI 娱乐</category>
 <category>产业并购</category>
 <category>世界模型</category>
 </item>
-<item><title>Tencent Hunyuan Unveils Hypa Physical Agent for Robot Control</title><link>https://www.ithome.com/1/048/787.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/787.htm</guid>
+<item><title>腾讯混元发布物理世界智能体 Hypa 操控机器人</title><link>https://www.ithome.com/1/048/787.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/787.htm</guid>
 <pubDate>Mon, 28 Dec 2026 22:47:01 +0800</pubDate>
-<description>&lt;p&gt;Tencent Hunyuan has released Hypa (Hunyuan Physical Agent), which reuses mature coding-agent frameworks such as Claude Code and Codex to control robots through five basic interfaces, and trained Hy4-Hypa on the Hy4 base model. On the RoboDojo and RoboTwin 2.0 simulation benchmarks, average task success rose from 34.0% to 64.7% while token consumption dropped about 66% and per-task cost fell about 59%. The team also built AutoRoboTask for automated data synthesis and plans to open-source a unified robot-operation agent framework.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;腾讯混元发布物理世界智能体 Hypa 操控机器人&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将通用编程智能体框架迁移至物理机器人操控，给出可验证的仿真基准提升与成本下降数据，并承诺开源运行框架，对智能体与具身智能方向具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;腾讯混元发布物理世界智能体 Hypa，复用 Claude Code、Codex 等编程智能体框架，通过五个基础接口操控机器人，并基于 Hy4 基座训练出 Hy4-Hypa 模型。在 RoboDojo 与 RoboTwin 2.0 仿真基准上，平均任务成功率从 34.0% 提升至 64.7%，Token 消耗减少约 66%，单任务成本降低约 59%。团队还构建了自动化数据合成系统 AutoRoboTask，并计划开源统一机器人操作智能体运行框架。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将通用编程智能体框架迁移至物理机器人操控，给出可验证的仿真基准提升与成本下降数据，并承诺开源运行框架，对智能体与具身智能方向具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 78/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/048/787.htm">IT之家 · 智能时代</source>
 <category>智能体</category>
 <category>具身智能</category>
@@ -179,9 +224,9 @@
 <category>机器人操作</category>
 <category>开源</category>
 </item>
-<item><title>OpenAI Plans to Sell Custom Chips and Expand Ads Next Year</title><link>https://www.ithome.com/1/048/782.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/782.htm</guid>
+<item><title>OpenAI 拟明年对外销售自研芯片并扩大广告收入</title><link>https://www.ithome.com/1/048/782.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/782.htm</guid>
 <pubDate>Mon, 28 Dec 2026 22:25:36 +0800</pubDate>
-<description>&lt;p&gt;OpenAI reportedly aims to list in the first half of 2027 at a valuation above $1 trillion, though annualized revenue growth has slowed. To improve its financials, the company plans to expand advertising, sell its custom AI chips to third parties, and develop tailored models, with ad revenue expected to cover the cost of serving all free users by 2027.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 拟明年对外销售自研芯片并扩大广告收入&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 上市时间表、营收增速放缓及自研芯片对外销售计划，构成重要的产业与算力商业化信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;据《金融时报》报道，OpenAI 计划在 2027 年上半年上市，并寻求超过 1 万亿美元估值，但年化营收增速已放缓。为改善财务表现，公司计划明年通过扩大广告业务、向第三方销售自研芯片及开发定制模型增收，预计 2027 年广告收入可覆盖全球免费用户成本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 上市时间表、营收增速放缓及自研芯片对外销售计划，构成重要的产业与算力商业化信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 74/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/048/782.htm">IT之家 · IT业界</source>
 <category>OpenAI</category>
 <category>芯片</category>
@@ -189,18 +234,18 @@
 <category>IPO</category>
 <category>广告</category>
 </item>
-<item><title>Nvidia Researcher Says 2-Trillion-Parameter Nemotron Flagship Is in Development</title><link>https://www.ithome.com/1/048/780.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/780.htm</guid>
+<item><title>英伟达研发 2 万亿参数 Nemotron 旗舰模型</title><link>https://www.ithome.com/1/048/780.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/780.htm</guid>
 <pubDate>Mon, 28 Dec 2026 22:07:19 +0800</pubDate>
-<description>&lt;p&gt;Nvidia pretraining researcher George Grigorev said the company is developing a flagship Nemotron model with roughly 2 trillion total parameters and about 100 billion activated per token, using a sparse MoE architecture and targeting a launch late next year. Nvidia claims a 6x speedup and is tuning the model for its Vera Rubin platform, while also pruning and quantizing smaller dense models for local DGX Spark use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达研发 2 万亿参数 Nemotron 旗舰模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达首次披露 2 万亿参数稀疏 MoE 旗舰模型的规模与部署目标，是开放权重模型竞争中的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达预训练研究员格里戈列夫在采访中透露，公司正在研发一款总参数约 2 万亿、单次激活约 1000 亿的稀疏 MoE 旗舰 Nemotron 模型，预计明年晚些时候推出，并宣称推理速度提升 6 倍，重点针对 Vera Rubin 平台调优。英伟达同时通过剪枝与量化推出更稠密的小尺寸模型，供 DGX Spark 本地使用，形成从工作站到数据中心的模型布局。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达首次披露 2 万亿参数稀疏 MoE 旗舰模型的规模与部署目标，是开放权重模型竞争中的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/048/780.htm">IT之家 · 智能时代</source>
 <category>英伟达</category>
 <category>Nemotron</category>
 <category>MoE</category>
 <category>开放权重模型</category>
 </item>
-<item><title>Moonshot AI Opens Kimi K3.2 Flash API with Five Reasoning Levels</title><link>https://www.ithome.com/1/048/778.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/778.htm</guid>
+<item><title>Kimi K3.2 Flash API 上线 支持 5 档推理强度</title><link>https://www.ithome.com/1/048/778.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/778.htm</guid>
 <pubDate>Mon, 28 Dec 2026 21:56:39 +0800</pubDate>
-<description>&lt;p&gt;Moonshot AI has launched the Kimi K3.2 Flash API on its open platform, offering five reasoning-intensity levels from low to max, with medium or high recommended as defaults and xhigh or max reserved for the hardest tasks. Pricing is 2 yuan per million input tokens and 8 yuan per million output tokens, while cached input drops to 0.04 yuan, a 98% saving.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Kimi K3.2 Flash API 上线 支持 5 档推理强度&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 Flash 级模型正式开放 API 并给出五档推理强度与缓存定价，对关注推理成本与调用策略的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;月之暗面宣布 Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，支持 low 到 max 共 5 档推理强度，官方建议默认使用 medium 或 high，仅在复杂任务中启用 xhigh 或 max。定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入低至 0.04 元，节省 98%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 Flash 级模型正式开放 API 并给出五档推理强度与缓存定价，对关注推理成本与调用策略的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/048/778.htm">IT之家 · 智能时代</source>
 <category>大模型</category>
 <category>月之暗面</category>
@@ -215,50 +260,6 @@
 <category>存储芯片</category>
 <category>SK 海力士</category>
 <category>3D 堆叠 DRAM</category>
-</item>
-<item><title>OpenSSH 10.7 发布 因 AI 漏洞报告改为高频发版</title><link>https://www.openssh.org/releasenotes.html</link><guid isPermaLink="true">https://www.openssh.org/releasenotes.html</guid>
-<pubDate>Mon, 28 Dec 2026 21:41:43 +0800</pubDate>
-<description>&lt;p&gt;OpenSSH 10.7 于 2026 年 12 月 28 日发布，主要修复 ControlPersist 启用时 ssh(1) 不可用的问题。OpenSSH 团队表示近期收到大量由 AI 模型或 AI 辅助发现的安全漏洞报告，其中部分漏洞随后被其他研究者独立发现，因此团队将改为更频繁地发布版本，以更快把修复交付给用户。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenSSH 因 AI 辅助漏洞发现而调整发版节奏，是开源安全维护受 AI 影响的具体信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.openssh.org/releasenotes.html">Hacker News AI</source>
-<category>OpenSSH</category>
-<category>开源安全</category>
-<category>AI 漏洞发现</category>
-<category>版本发布</category>
-</item>
-<item><title>摩尔线程拟发布 MTT S6000 等 AI 算力新品</title><link>https://www.ithome.com/1/048/773.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/773.htm</guid>
-<pubDate>Mon, 28 Dec 2026 21:35:38 +0800</pubDate>
-<description>&lt;p&gt;摩尔线程公告拟在 2026 MUSA 开发者大会发布 MTT S6000 旗舰 GPU、MTT T1000 推理 GPU 及 MTT S180、MTT X500 显卡，覆盖云端大模型训练推理与专业图形场景。公司称基于 S6000 可构建十万卡级智算集群，技术层面支撑十万亿级参数模型训练。但截至公告日，新品仍处于客户技术对接与订单沟通阶段，尚未形成销售收入。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 GPU 厂商公布面向大模型训练推理的新一代旗舰算力产品与十万卡集群方案，是算力基础设施领域值得关注的产业动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/048/773.htm">IT之家 · 智能时代</source>
-<category>算力</category>
-<category>GPU</category>
-<category>摩尔线程</category>
-<category>大模型训练</category>
-</item>
-<item><title>AI 或成人类史上最糟糕的发明</title><link>https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</link><guid isPermaLink="true">https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</guid>
-<pubDate>Mon, 28 Dec 2026 21:25:04 +0800</pubDate>
-<description>&lt;p&gt;文章以 OpenAI 最新模型可在 Blender 中生成完整精细 3D 场景为引子，讨论 AI 对 3D 建模等创意职业的冲击，并批评现行版权制度与监管框架未能预见 AI 的到来。作者认为把智能装进可转售的盒子将带来难以挽回的后果，但全文以观点抒发为主，缺少具体技术参数与可验证数据。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章围绕 AI 冲击创意职业与版权制度展开观点评论，具备一定行业讨论价值，但缺乏具体技术事实与数据支撑。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 34/100&lt;/p&gt;</description>
-<source url="https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/">Hacker News AI</source>
-<category>AI 观点</category>
-<category>创意产业</category>
-<category>版权</category>
-<category>OpenAI</category>
-</item>
-<item><title>2026 年 AI 重塑安全格局</title><link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link><guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
-<pubDate>Mon, 28 Dec 2026 21:00:38 +0800</pubDate>
-<description>&lt;p&gt;2026 年安全领域被 AI 深度改写：AI 系统既被攻击，也帮助发现漏洞、加速攻击，同时相关炒作达到空前程度。Meta 的智能体助手 Muse 因零日漏洞成为 AI 安全失守的典型，攻击者可借其获得对终端命令的完全控制。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以 Muse 零日漏洞为切口，复盘 AI 对安全攻防格局的实质影响，具备行业研判价值。&lt;/p&gt;&lt;p&gt;Ars Technica AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">Ars Technica AI</source>
-<category>AI 安全</category>
-<category>智能体</category>
-<category>零日漏洞</category>
-<category>Meta</category>
-</item>
-<item><title>AI 智能体接管收件箱的实用体验</title><link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
-<pubDate>Mon, 28 Dec 2026 21:00:00 +0800</pubDate>
-<description>&lt;p&gt;作者基于亲身测试与同行案例，认为 AI 智能体已能有效筛选并提醒重要邮件，让用户无需直接面对收件箱。文章属于个人体验与观点评论，未提供具体产品参数或可复现方法。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以个人体验讨论 AI 智能体管理邮箱的实用价值，属于观点评论，信息增量有限但主题与智能体应用相关。&lt;/p&gt;&lt;p&gt;The Verge AI · agent · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">The Verge AI</source>
-<category>智能体</category>
-<category>邮件管理</category>
-<category>观点评论</category>
 </item>
 </channel>
 </rss>
