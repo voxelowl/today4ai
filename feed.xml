@@ -1,11 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 00:52:49 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 01:52:41 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Claymation 为 Three.js 与编程智能体提供黏土动画工具包</title><link>https://github.com/fournarin/claymation</link><guid isPermaLink="true">https://github.com/fournarin/claymation</guid>
+<item><title>LeCun 关于大模型能力边界的 79 条判断被逐条对照</title><link>https://yann.ml/</link><guid isPermaLink="true">https://yann.ml/</guid>
+<pubDate>Tue, 29 Dec 2026 01:52:41 +0800</pubDate>
+<description>&lt;p&gt;一篇汇编文章逐条梳理 Yann LeCun 多年来关于语言模型能力边界的公开判断，并用后续模型进展逐项对照，涵盖物理直觉、长答案、工具使用、数学与自主行动等方向。文章以时间线方式呈现这些判断与反驳，属于观点性整理而非新研究或新模型发布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以时间线逐条对照 LeCun 对语言模型能力边界的判断与后续进展，对关注大模型能力演进的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://yann.ml/">Hacker News AI</source>
+<category>大模型</category>
+<category>观点分析</category>
+<category>Yann LeCun</category>
+</item>
+<item><title>Ansible Galaxy 遭零日漏洞攻破 官方仓库下线</title><link>https://lava.security/blog/ansible-galaxy-compromise</link><guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
+<pubDate>Tue, 29 Dec 2026 01:00:54 +0800</pubDate>
+<description>&lt;p&gt;安全公司 Lava 于 12 月 26 日发现攻击者利用零日漏洞入侵 Ansible Galaxy 生产基础设施，攻击自 12 月 7 日即已开始，Red Hat 已公开确认事件并让站点持续下线。风险在于恶意更新可能通过受信任的 collection 分发，凡在 12 月 7 日后下载过 collection 的组织都应校验完整性。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流开源软件仓库遭零日漏洞攻破，直接影响依赖 Ansible Galaxy 的开发者与供应链安全，具备实质行业影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<source url="https://lava.security/blog/ansible-galaxy-compromise">Hacker News AI</source>
+<category>开源安全</category>
+<category>供应链攻击</category>
+<category>Ansible Galaxy</category>
+<category>零日漏洞</category>
+</item>
+<item><title>Claymation Brings Clay Animation Kit to Three.js and Coding Agents</title><link>https://github.com/fournarin/claymation</link><guid isPermaLink="true">https://github.com/fournarin/claymation</guid>
 <pubDate>Tue, 29 Dec 2026 00:52:49 +0800</pubDate>
-<description>&lt;p&gt;Claymation 是一个面向 Three.js 的黏土动画工具包，并附带可教会编程智能体使用它的技能包。用户描述场景后，智能体可完成建模、布光、每秒 12 帧动画与视频渲染，全程由代码生成形状，不依赖下载模型或视频 AI。项目支持 Claude Code、Codex、Cursor 等智能体，需 Node 22.20+ 与 ffmpeg。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该项目把 Three.js 黏土动画能力封装为可复用技能包，展示了编程智能体在程序化 3D 内容生成与视频渲染上的实用工作流。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Claymation is a clay-animation kit for Three.js with a skill that teaches coding agents to use it. After a scene is described, the agent sculpts, lights, animates at twelve poses per second, and renders video, with every shape generated in code and no downloaded models or video AI. It works with Claude Code, Codex, Cursor and others, requiring Node 22.20+ and ffmpeg.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claymation 为 Three.js 与编程智能体提供黏土动画工具包&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该项目把 Three.js 黏土动画能力封装为可复用技能包，展示了编程智能体在程序化 3D 内容生成与视频渲染上的实用工作流。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://github.com/fournarin/claymation">Hacker News AI</source>
 <category>Three.js</category>
 <category>编程智能体</category>
@@ -37,15 +54,6 @@
 <category>Claude</category>
 <category>隐私</category>
 <category>数据采集</category>
-</item>
-<item><title>LeCun&#x27;s Language Model Limits Challenged Point by Point</title><link>https://yann.ml/</link><guid isPermaLink="true">https://yann.ml/</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:27 +0800</pubDate>
-<description>&lt;p&gt;A compiled rebuttal tracks Yann LeCun&amp;#x27;s public claims since 2022 about what language models cannot do, pairing each with later evidence such as GPT-4, IMO gold medals, and world maps found inside models. It frames the ongoing debate over whether language models can reach general intelligence.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;LeCun 语言模型局限论遭逐条反驳&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以时间线逐条对照 LeCun 对语言模型能力边界的公开论断与后续实证进展，是理解大模型路线之争的高密度论战素材。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://yann.ml/">Hacker News AI</source>
-<category>大模型</category>
-<category>Yann LeCun</category>
-<category>通用人工智能</category>
-<category>路线之争</category>
 </item>
 <item><title>Users May Bear Legal Liability for AI Agent Actions</title><link>https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</link><guid isPermaLink="true">https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</guid>
 <pubDate>Mon, 28 Dec 2026 23:14:57 +0800</pubDate>
@@ -219,9 +227,9 @@
 <category>南京</category>
 <category>词元券</category>
 </item>
-<item><title>DeepMind Model Says AI Coordination Gap Delays Job Disruption</title><link>https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</link><guid isPermaLink="true">https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</guid>
+<item><title>DeepMind 研究称 AI 协作短板延缓就业冲击</title><link>https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</link><guid isPermaLink="true">https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</guid>
 <pubDate>Mon, 28 Dec 2026 19:11:06 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind researchers propose a theoretical model arguing that AI&amp;#x27;s weak multi-agent coordination, not raw task performance, is why the economy has not yet been upended. They note most benchmarks measure a single system in isolation, ignoring firm-level and market-level collaboration shaped by supply and demand.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 研究称 AI 协作短板延缓就业冲击&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从协作能力角度解释 AI 经济影响为何滞后，为评估智能体系统与基准设计提供了新视角。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google DeepMind 研究者提出一个理论模型，认为 AI 虽在单项任务上追平甚至超越人类，但难以在企业与市场层面完成多主体协作，因此经济冲击被推迟。该研究把“协调能力”列为当前 AI 的关键短板，并指出多数基准只测孤立单系统表现，忽略了供需与组织协同。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;从协作能力角度解释 AI 经济影响为何滞后，为评估智能体系统与基准设计提供了新视角。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/">The Decoder</source>
 <category>AI 研究</category>
 <category>Google DeepMind</category>
@@ -252,23 +260,6 @@
 <category>英伟达</category>
 <category>芯片测试</category>
 <category>算力基础设施</category>
-</item>
-<item><title>实测 CPU 三级缓存延迟：L1 命中 0.79 纳秒</title><link>https://david.alvarezrosa.com/posts/exploring-cpu-caches/</link><guid isPermaLink="true">https://david.alvarezrosa.com/posts/exploring-cpu-caches/</guid>
-<pubDate>Mon, 28 Dec 2026 18:30:31 +0800</pubDate>
-<description>&lt;p&gt;作者在 AMD Ryzen 7 PRO 8700GE 上实测三级缓存与主存延迟，L1d 命中仅 0.79 纳秒，L2 为 2.61 纳秒，L3 为 9.79 纳秒，超出 16 MiB 后每次访问都落到 107 纳秒的 DRAM。文章用 64 字节缓存行与链表遍历实验说明，现代 CPU 的性能瓶颈已从算力转向数据访问延迟。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以可复现的实测数据量化 CPU 缓存层级延迟，对关注算力与性能工程的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 34/100&lt;/p&gt;</description>
-<source url="https://david.alvarezrosa.com/posts/exploring-cpu-caches/">Hacker News AI</source>
-<category>CPU 缓存</category>
-<category>性能工程</category>
-<category>基准测试</category>
-</item>
-<item><title>AI 智能体正重塑科研统计方法标准</title><link>https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/</link><guid isPermaLink="true">https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/</guid>
-<pubDate>Mon, 28 Dec 2026 18:24:36 +0800</pubDate>
-<description>&lt;p&gt;一项覆盖 140 万篇预印本与 51.2 万条公开评审的大规模研究显示，AI 智能体在论文写作、数据分析与同行评审中反复偏好相同的统计检验，形成作者与评审之间的反馈闭环，正在悄然统一各学科的统计方法标准。研究者警告，这种趋同可能让少数商业大模型的方法偏好未经质疑地成为科学规范，对研究质量影响喜忧参半。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;基于百万级预印本与评审数据的实证研究，揭示 AI 智能体正在系统性改变科研方法与同行评审生态，对关注 AI for Science 的读者具有重要参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/">The Decoder</source>
-<category>AI for Science</category>
-<category>智能体</category>
-<category>同行评审</category>
-<category>科研方法</category>
 </item>
 </channel>
 </rss>
