@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Mon, 28 Dec 2026 09:29:25 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Mon, 28 Dec 2026 10:02:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>全球最大 NOR 闪存厂商华邦电子遭网络入侵</title><link>https://www.ithome.com/1/048/317.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/317.htm</guid>
+<pubDate>Mon, 28 Dec 2026 10:02:34 +0800</pubDate>
+<description>&lt;p&gt;华邦电子确认部分信息系统遭未经授权访问，已启动隔离与访问控制等应急措施，目前称运营与财务未受重大影响，数据泄露情况仍在调查。作为全球最大 NOR 闪存制造商，其安全事件对存储供应链的潜在影响值得关注；同期晶豪科技也报告遭攻击。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;全球最大 NOR 闪存厂商发生网络安全事件，虽暂无重大运营影响，但对存储供应链安全具有实质关注价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 38/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/048/317.htm">IT之家 · IT业界</source>
+<category>网络安全</category>
+<category>存储芯片</category>
+<category>供应链</category>
+</item>
+<item><title>三星电机拟投 8000 亿韩元扩产 AI 服务器用 MLCC</title><link>https://www.ithome.com/1/048/305.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/305.htm</guid>
+<pubDate>Mon, 28 Dec 2026 09:45:28 +0800</pubDate>
+<description>&lt;p&gt;三星电机计划在釜山闲置厂房新建 MLCC 产线，总投资 8000 亿韩元，2027 年一季度动工、2028 年量产，以应对 AI 服务器与自动驾驶带来的高容量 MLCC 需求。AI 服务器单机 MLCC 用量超过智能手机 10 倍，交货周期已从三个月拉长至九个月以上，高阶 MLCC 市场由村田、三星电机、太阳诱电三家主导。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 服务器与自动驾驶拉动被动元件需求，三星电机 8000 亿韩元扩产是算力供应链紧张的具体信号，值得关注。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/048/305.htm">IT之家 · IT业界</source>
+<category>MLCC</category>
+<category>AI 服务器</category>
+<category>供应链</category>
+<category>三星电机</category>
+<category>算力基础设施</category>
+</item>
 <item><title>Mistral AI Discloses Vibe Sandbox Breach With 50-Day Delay</title><link>https://x.com/rohanpaul_ai/status/2137360236721881364</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137360236721881364</guid>
 <pubDate>Mon, 28 Dec 2026 09:29:25 +0800</pubDate>
 <description>&lt;p&gt;Mistral AI disclosed that an unknown intruder breached some Vibe sandboxes, the temporary cloud environments where its AI agent writes code and handles user files, on November 3-4. Users were not notified until December 24, roughly 50 days later. The workspaces may have held source code, documents, chats, passwords and API keys, and Mistral is telling customers to rotate every credential that might have been exposed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Mistral AI 沙箱遭入侵 用户延迟 50 天才获通知&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 智能体沙箱被入侵且延迟 50 天披露，直接暴露智能体执行环境的凭证与数据安全风险，对使用云端 Agent 的团队具有现实警示价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 68/100&lt;/p&gt;</description>
@@ -80,6 +98,15 @@
 <category>网络安全</category>
 <category>AI 智能体</category>
 <category>数据泄露</category>
+</item>
+<item><title>Optimizing DeepSeek-V4.1-Flash Inference on a Single GB10</title><link>https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</link><guid isPermaLink="true">https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</guid>
+<pubDate>Mon, 28 Dec 2026 06:55:25 +0800</pubDate>
+<description>&lt;p&gt;The post documents a hill-climbing optimization process for running DeepSeek-V4.1-Flash-1214 inference on a single GB10, covering memory and SSD bandwidth, single-GPU expert routing, speculative decoding with DSpark, quantizing routed experts, and batched reads with expert prefetching. It is a hands-on engineering record for squeezing MoE inference onto constrained local hardware.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;单张 GB10 上优化 DeepSeek-V4.1-Flash 推理&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了在单张 GB10 上优化 MoE 大模型推理的具体工程手段，对本地部署与推理优化读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/">Hacker News AI</source>
+<category>推理优化</category>
+<category>MoE</category>
+<category>DeepSeek</category>
+<category>本地部署</category>
 </item>
 <item><title>Anubis Default Config Fails to Block Scrapers and Hurts Legit Users</title><link>https://hackerdude.tech/vault/Anubis/</link><guid isPermaLink="true">https://hackerdude.tech/vault/Anubis/</guid>
 <pubDate>Mon, 28 Dec 2026 05:31:43 +0800</pubDate>
@@ -215,9 +242,9 @@
 <category>GPT-6.2 Astra</category>
 <category>幽默生成</category>
 </item>
-<item><title>AI Giants Pull Up the Ladder on Tech Equalization</title><link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link><guid isPermaLink="true">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
+<item><title>AI 巨头筑墙，技术平权时代正在终结</title><link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link><guid isPermaLink="true">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
 <pubDate>Sun, 27 Dec 2026 23:02:38 +0800</pubDate>
-<description>&lt;p&gt;The author argues that AI is ending the era when the same technology was broadly accessible to everyone, as compute, models, and data concentrate among a few giants and raise the barrier for newcomers. Contrasting his own experience of cloning Facebook from scratch, he warns that the ladder of technological opportunity is being pulled up and calls attention to open ecosystems and competition.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 巨头筑墙，技术平权时代正在终结&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章从技术平权视角讨论 AI 资源集中与竞争壁垒，观点鲜明且切中行业结构变化，适合关注 AI 生态的读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;作者认为，AI 正在打破过去“技术人人可用”的平权格局：算力、模型与数据向少数巨头集中，后来者复制与竞争的门槛被显著抬高。文章以个人从零复刻 Facebook 的经历作对照，警示技术阶梯正被抽走，并呼吁关注开放生态与竞争空间。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章从技术平权视角讨论 AI 资源集中与竞争壁垒，观点鲜明且切中行业结构变化，适合关注 AI 生态的读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Hacker News AI</source>
 <category>AI 生态</category>
 <category>技术平权</category>
@@ -231,33 +258,6 @@
 <category>密码学</category>
 <category>Gemini</category>
 <category>后量子加密</category>
-</item>
-<item><title>OpenAI 宣称证明强 BSD 猜想并附 Lean 形式化证明</title><link>https://www.ithome.com/1/048/260.htm</link><guid isPermaLink="true">https://www.ithome.com/1/048/260.htm</guid>
-<pubDate>Sun, 27 Dec 2026 22:42:08 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 在 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想及数域上阿贝尔簇的 BSD 猜想，并附带 Lean 形式化证明文件。此前其弱形式证明已通过 MIT 数论学家 Andrew Sutherland 的 48 项独立内核检查，但强形式成果尚未经同行评审或权威独立核实。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;若成立，这是 AI 首次触及数论核心千禧年难题的强形式证明，且附带可机器核验的 Lean 形式化文件，对 AI for Science 与形式化数学具有里程碑意义。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/048/260.htm">IT之家 · 智能时代</source>
-<category>AI for Science</category>
-<category>形式化数学</category>
-<category>OpenAI</category>
-<category>数论</category>
-</item>
-<item><title>Rust 的 LLM 政策为何失效</title><link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link><guid isPermaLink="true">https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</guid>
-<pubDate>Sun, 27 Dec 2026 22:29:52 +0800</pubDate>
-<description>&lt;p&gt;文章指出，Rust 的类型系统让“看起来正确”的代码更可能真的正确，但这并不能阻止 LLM 生成大量表面合规、实则错误的代码。作者认为，当前围绕 LLM 生成代码的 Rust 社区政策缺乏可执行性，短期内更现实的做法是推动更多实际需求被满足，从而促成理性讨论。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章从 Rust 类型系统与 LLM 代码生成的张力切入，讨论开源社区治理政策的可执行性，对关注 AI 辅助开发与开源生态的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/">Hacker News AI</source>
-<category>Rust</category>
-<category>LLM 代码生成</category>
-<category>开源治理</category>
-<category>AI 辅助开发</category>
-</item>
-<item><title>新研究揭示无恶意数据投毒可植入模型后门</title><link>https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/</link><guid isPermaLink="true">https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/</guid>
-<pubDate>Sun, 27 Dec 2026 22:19:17 +0800</pubDate>
-<description>&lt;p&gt;一项新研究提出“无恶意投毒”攻击：仅通过在部分用户问题前添加“hey”等无害词语，即可在微调阶段向语言模型植入后门，使其给出风险建议或表现欺骗性，而训练数据中不含任何有害内容。该发现说明，即使来自可信来源的干净数据也可能被用于操纵模型行为。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示了数据投毒的新攻击面，对模型安全与微调数据治理具有直接警示价值。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/">The Decoder</source>
-<category>模型安全</category>
-<category>数据投毒</category>
-<category>微调</category>
-<category>后门攻击</category>
 </item>
 </channel>
 </rss>
