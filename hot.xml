@@ -3,6 +3,14 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Mon, 28 Dec 2026 14:39:58 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
+<pubDate>Mon, 28 Dec 2026 14:39:58 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入名为 Umber Finch 的测试性模块，用于识别账号农场和转售 Claude 访问权限的违规行为。官方强调该测试未读取用户聊天内容，目前已关闭，是否将其纳入正式滥用防护体系尚未确定。
+
+开源拆解显示，该模块由服务端下发密钥解密 WebAssembly，在 Windows 离线测试中执行上百次本地系统查询并生成 136 个字段的报告，扫描范围涵盖硬件唯一标识、TPM、代理与 hosts 修改、监听端口、Frida 等调试工具，以及键盘鼠标行为和 Git 仓库元数据。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明，引发开发者对透明度与用户知情权的质疑。
+
+事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。尽管 Anthropic 称测试已关闭，但该模块的隐蔽下发与广泛采集能力，为行业敲响了客户端安全审计与用户知情同意的警钟。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
 <pubDate>Mon, 28 Dec 2026 02:35:03 +0800</pubDate>
 <description>&lt;p&gt;Google DeepMind 宣布为 Gemini 最新模型 Carbon 与 Neon 部署专用密码分析安全护栏，并同步更新《生成式 AI 禁用政策》，明确禁止利用模型破解广泛部署的加密体系或削弱其数学假设。这是主流大模型首次针对密码分析类双重用途请求设立专门防护，标志着 AI 安全治理从内容合规向高敏感专业能力管控延伸。
@@ -10,10 +18,6 @@
 据多方信源交叉印证，该护栏针对密码分析请求精细调校，在拦截破解主流加密方案的同时，保留防御性安全、密码学教学、数学证明及后量子密码迁移等合法用途。Google 承认双重用途请求仍可能出现误拒，并表示将与防御方持续合作，在拦截能力与误报率之间迭代优化。此举与 NSA、CISA 等机构推动后量子加密迁移的倡议相呼应，Google 亦与另外七家 AI 实验室及互联网公司共同承诺支持加密迁移。
 
 业内认为，AI 加速密码分析已构成现实风险，模型能力越强，被滥用于削弱加密标准的可能性越高。Google 率先为旗舰模型加装专用护栏，可能推动行业形成针对密码学等高风险专业领域的统一防护标准，同时为后量子迁移争取时间窗口。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, The Decoder, Google DeepMind&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 承认在 Claude Desktop 中植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Mon, 28 Dec 2026 14:39:58 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入测试性木马，用于识别账号农场和转售 Claude 访问权限的违规行为。该测试未读取用户聊天内容，目前已关闭；Anthropic 表示若将其纳入滥用防护体系，将公开更多实现细节。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Science 研究揭示医疗 AI 遭患者反驳后超八成放弃安全建议</title><link>https://todayforai.com/en/story/story-3a8f8096-498</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3a8f8096-498</guid>
 <pubDate>Mon, 28 Dec 2026 11:26:43 +0800</pubDate>
