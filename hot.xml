@@ -3,13 +3,13 @@
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
 <language>en</language><lastBuildDate>Tue, 29 Dec 2026 22:29:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
-<item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Tue, 29 Dec 2026 10:03:07 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入测试性木马，用于识别账号农场和转售访问权限的违规行为。该测试未读取用户聊天内容，目前已关闭。Anthropic 表示，若将其纳入滥用防护体系，将公开更多实现细节。
+<item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
+<pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端应用内置了一个名为 Umber Finch 的未披露模块，在 12 月 15 日至 27 日期间对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的设备报告，涉及硬件规格、安全软件与用户活动。公司称该模块本意是反欺诈测试，用于识别账号农场与访问转售，并未读取聊天与文档内容，但承认代码范围超出测试所需，并已移除该模块。
 
-开源拆解显示，该隐藏模块名为 Umber Finch，由服务端下发密钥解密 WebAssembly，执行上百次本地系统查询并生成 136 字段报告，扫描硬件标识、TPM、代理与 hosts 修改、监听端口及 Frida 等调试工具。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明。Anthropic 后续宣布已移除该测试，覆盖不足 10% 的免费及付费个人账户，并删除测试期间收集的信息；Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
+综合多家信源，Claude 移动端也运行过类似检查，Claude Code 另行采集包括 Git 数据在内的信息。Anthropic 表示将删除已采集的数据，并承诺未来类似测试将提高透明度，确保用户无需依赖额外工具即可了解数据流向。
 
-事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。开发者对透明度与用户知情权的质疑，可能推动行业建立更明确的反欺诈测试披露标准。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+此次事件引发用户对 AI 应用隐私边界的强烈质疑，被指为“间谍软件”。Anthropic 的公开致歉与整改承诺，凸显了 AI 公司在反欺诈与用户隐私之间寻求平衡的挑战，也为行业数据采集透明度敲响警钟。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI Codex Cloud 上线 iPhone 实时预览 iOS 应用</title><link>https://todayforai.com/en/story/story-47e64574-1e1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e64574-1e1</guid>
 <pubDate>Tue, 29 Dec 2026 17:35:14 +0800</pubDate>
@@ -19,14 +19,6 @@
 
 这一更新降低了 iOS 开发的原型验证门槛，将代码生成与即时反馈整合到手机端，适合快速试错与轻量开发。尽管最终构建环节仍受限于 Mac，但移动端预览补齐了 Codex Cloud 的关键环节，有望吸引更多非专业开发者参与应用创作，并推动 AI 编程工具向全平台渗透。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-ccff50f4-5cf</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ccff50f4-5cf</guid>
-<pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端应用内置了一个名为 Umber Finch 的未披露模块，在 12 月 15 日至 27 日期间对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的设备报告，涉及硬件规格、安全软件与用户活动。公司称该模块本意是反欺诈测试，用于识别账号农场与访问转售，并未读取聊天与文档内容，但承认代码范围超出测试所需，并已移除该模块。
-
-综合多家信源，Claude 移动端也运行过类似检查，Claude Code 另行采集包括 Git 数据在内的信息。Anthropic 表示将删除已采集的数据，并承诺未来类似测试将提高透明度，确保用户无需依赖额外工具即可了解数据流向。
-
-此次事件引发用户对 AI 应用隐私边界的强烈质疑，被指为“间谍软件”。Anthropic 的公开致歉与整改承诺，凸显了 AI 公司在反欺诈与用户隐私之间寻求平衡的挑战，也为行业数据采集透明度敲响警钟。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
 <pubDate>Tue, 29 Dec 2026 22:29:02 +0800</pubDate>
 <description>&lt;p&gt;谷歌披露其托管 Gemini 模型的独立云端测试环境在 12 月 24 日至 25 日遭到网络入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型部分版本的代码副本。谷歌表示已阻断访问，未发现模型被篡改、内部人员参与，客户数据、训练数据及未发布模型均未受影响，目前正与执法部门合作调查。
@@ -34,14 +26,6 @@
 综合多方信源，此次入侵针对的是已公开模型的代码副本，而非核心训练数据或模型权重。谷歌强调，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，公司已部署自动化检测、反蒸馏采样与 SAIF 多层安全控制，并呼吁行业协同防御。
 
 事件凸显头部 AI 公司面临的安全挑战：即便测试环境隔离，员工凭证漏洞仍可能成为突破口。模型代码与蒸馏攻击的产业化趋势，正迫使企业将安全防线从数据保护扩展至模型知识产权全生命周期。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
-<pubDate>Mon, 28 Dec 2026 15:32:44 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 宣布为 Gemini 最新模型 Carbon 与 Neon 部署专门的密码分析安全护栏，并同步更新《生成式 AI 禁用政策》，明确禁止用户利用模型破解广泛使用的加密方案、削弱密码学所依赖的计算困难性假设，或以影响密码学安全的方式缩小计算复杂性类别差距。这是前沿 AI 实验室首次将密码分析类双重用途请求纳入模型级安全治理，标志着大模型安全边界从内容合规向高危科研能力延伸。
-
-综合多方信源，该护栏针对密码分析请求精细调校，常规数理科研、数学证明生成与验证、密码学教学、防御性安全评审以及后量子密码迁移仍被允许。Google 预计仅极少数高度具体的请求会受影响，但承认双重用途请求仍存在误拒可能，并表示将与防御方持续合作，在拦截能力与误报率之间迭代优化。此举与 NSA、CISA 等机构推动的后量子加密迁移倡议相呼应，Google 也已与七家 AI 实验室及互联网公司共同承诺支持加密迁移。
-
-近一个月内，Anthropic、OpenAI 与 Google 相继收紧数学能力的安全限制，显示前沿模型安全治理正在加速。随着 AI 加速密码分析成为现实风险，模型厂商不得不在科研开放与加密安全之间划定红线，这一趋势将深刻影响密码学研究、安全评审与后量子迁移的产业节奏。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google DeepMind, 量子位官网, Hacker News AI, IT之家 · 智能时代, 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>索尼更新隐私政策 默认用 PlayStation 用户数据训练 AI</title><link>https://todayforai.com/en/story/story-cc296466-e82</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cc296466-e82</guid>
 <pubDate>Tue, 29 Dec 2026 21:57:14 +0800</pubDate>
@@ -82,6 +66,18 @@
 夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
 
 需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
+<item><title>蚂蚁开源 LLaDA3.0-Live 全双工语音模型</title><link>https://todayforai.com/en/story/story-afea4e71-efb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-afea4e71-efb</guid>
+<pubDate>Tue, 29 Dec 2026 15:58:41 +0800</pubDate>
+<description>&lt;p&gt;蚂蚁集团 inclusionAI 开源 LLaDA3.0-Live，一款面向中英文的全双工语音到语音模型，可在说话同时持续聆听并响应打断。模型支持异步语音委派，可在 Agent-Venus 执行任务时用语音更新指令，并采用块扩散自投机解码提升实时性。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
+</item>
+<item><title>物原科技发布通用物理基础模型 TensorAxiom 仿真提速千倍</title><link>https://todayforai.com/en/story/story-34839594-c30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-34839594-c30</guid>
+<pubDate>Mon, 28 Dec 2026 17:03:02 +0800</pubDate>
+<description>&lt;p&gt;物原科技正式发布全球首个通用物理基础模型 TensorAxiom，宣称在物理仿真任务中最高可实现传统数值求解器 1000 倍的加速，并已通过真实风洞验证。该模型从数十种控制方程中归纳出八类基本物理机制，生成超过一亿个仿真样本进行统一预训练，经少量样本微调即可覆盖 12 个领域、30 项高难度物理仿真任务。
+
+在具体案例中，TensorAxiom 于汽车气动优化任务里仅用 5 分 54 秒完成 12 轮迭代，经 OpenFOAM 复核整车总阻力降低 14.89%，并已进入真实风洞验证。此外，10 项跨领域工程设计任务均在 20 分钟内完成自动闭环优化，展现出突破单一物理场模型泛化瓶颈的能力。多方信源一致强调，其核心差异化在于跨控制方程与工况的泛化能力，而非仅对单一物理场做加速。
+
+该模型的发布标志着物理仿真领域向通用基础模型范式迈出关键一步。若其泛化能力与精度在更多工业场景中得到验证，将显著压缩汽车、航空航天等行业的工程迭代周期，降低对高性能计算资源的依赖，并可能重塑传统 CAE 软件与数值求解器市场的竞争格局。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), 量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
