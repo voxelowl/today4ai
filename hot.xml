@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 30 Dec 2026 03:25:30 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 30 Dec 2026 07:22:37 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
 <pubDate>Wed, 30 Dec 2026 03:25:30 +0800</pubDate>
@@ -12,12 +12,12 @@
 此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端与移动端应用中存在未向用户披露的隐蔽设备数据采集行为，并就此公开致歉。事件源于开发者对 Claude Desktop 中代号为“Umber Finch”的模块进行逆向拆解，发现该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了多达 153 项原生系统查询，生成包含 136 个字段的设备指纹报告，采集范围涵盖硬件唯一标识、TPM 安全芯片、代理与 hosts 修改、监听端口、Frida 等调试工具、虚拟化环境，甚至包括 5 秒内的键鼠活动统计与 Git 仓库元数据。Anthropic 工程师最初回应称，该模块仅用于识别账号农场与访问权限转售等反欺诈测试，未读取用户聊天内容或文档，且测试已经关闭。
+<pubDate>Wed, 30 Dec 2026 07:13:23 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端内置了一个名为 Umber Finch 的未披露模块，对部分用户设备进行了超出必要范围的系统指纹采集，并就此公开致歉。该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的报告，覆盖硬件标识、安全软件、代理设置、监听端口及键鼠活动等。Anthropic 强调测试未读取聊天记录、文档或用户输入内容，且 Team 与 Enterprise 账户未受影响，目前模块已关闭并正在删除已收集数据。
 
-然而，随着更多技术细节曝光，Anthropic 承认代码范围明显超出测试所需，并确认 Claude 移动端也运行过类似检查。公司表示将删除测试期间收集的所有数据，并承诺未来在类似测试中提高透明度，确保用户无需依赖第三方工具即可了解数据流向。此次事件覆盖 Free、Pro、Max 与 Ultra 账户，Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
+多方交叉信息显示，该模块由服务端下发密钥解密 WebAssembly 后运行，扫描范围包括 TPM、Frida 等调试工具及 Git 仓库元数据，被外界质疑为“间谍软件”式监控。Anthropic 工程师承认代码范围超出反欺诈测试所需，沟通不透明，并确认 Claude 移动端也运行过类似检查。公司承诺未来类似测试将提高透明度，用户更新客户端即可清除残留代码。
 
-这一风波凸显了 AI 桌面客户端在反滥用与用户隐私之间的敏感边界。尽管 Anthropic 强调其反欺诈初衷，但未告知用户即扫描调试工具与虚拟化环境、缺乏手动开关与数据保留说明，已引发开发者社区对透明度和知情权的强烈质疑。对于正加速企业化落地的 Claude 生态而言，如何在精准封号与合规采集之间建立可审计的信任机制，…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+此次事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。在缺乏手动开关与数据保留说明的情况下，静默扫描调试与虚拟化工具的做法引发开发者对知情权的强烈质疑。Anthropic 的致歉与整改承诺，或推动行业建立更明确的设备数据采集披露标准。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI Codex Cloud 上线 iPhone 实时预览 iOS 应用</title><link>https://todayforai.com/en/story/story-47e64574-1e1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e64574-1e1</guid>
 <pubDate>Tue, 29 Dec 2026 17:35:14 +0800</pubDate>
@@ -59,6 +59,14 @@
 
 作为登顶盲测榜的旗舰视频模型，MAGI-2 的全套开源将音画同步与多镜头调度能力直接交到开发者手中，有望加速国产算力生态在视频生成领域的适配与创新，同时其高显存需求也将推动社区围绕量化、蒸馏与并行推理展开新一轮优化竞赛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
+<item><title>何小鹏预计人形机器人业务三到四年后超越汽车</title><link>https://todayforai.com/en/story/story-e6833c10-588</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e6833c10-588</guid>
+<pubDate>Wed, 30 Dec 2026 07:22:37 +0800</pubDate>
+<description>&lt;p&gt;小鹏汽车 CEO 何小鹏在 TechCrunch 专访中做出大胆预测：三到四年后，公司人形机器人业务收入将超过汽车主业，成为第三大增长动力。这一判断基于小鹏自 2018 年起在机器人领域的持续投入，以及汽车与人形机器人之间高度共享的技术底座。
+
+据何小鹏透露，小鹏的汽车与人形机器人共用 VLA 系统和算力基础设施，约 75% 的汽车技术可迁移至机器人。其 IRON 人形机器人计划于明年 1 月启动量产，初期主攻企业市场，并预计在 2027 年一季度支持 30 至 40 种语言。自动驾驶与物理 AI 架构在车辆和机器人之间的复用，被视为降低研发成本、加速产品迭代的关键路径。
+
+若预测成真，小鹏将成为少数由汽车主业成功孵化出机器人增长曲线的车企。人形机器人业务能否在利润层面反超汽车，不仅考验其量产与商业化能力，也将为整个智能电动汽车行业探索“物理 AI”第二增长极提供重要参照。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;TechCrunch AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>字节跳动发布 SeedWorld 世界模型 支持 4D 场景生成</title><link>https://todayforai.com/en/story/story-aa2b5f45-130</link><guid isPermaLink="true">https://todayforai.com/en/story/story-aa2b5f45-130</guid>
 <pubDate>Tue, 29 Dec 2026 22:53:54 +0800</pubDate>
 <description>&lt;p&gt;字节跳动正式发布 SeedWorld 世界模型，提出可编程世界模型新范式，支持从文本、图片、视频、草图及三维几何体等多种输入创建 4D 动态场景，并实现多视角一致性生成与子弹时间控制。该模型能够模拟重力、惯性、碰撞等物理规律，在长时间交互中保持跨场景记忆与空间一致性，官方称其在物理预测、视听物理、相机控制、交互导航及长时模拟等多项公开基准上取得最佳成绩。
@@ -74,14 +82,6 @@
 护栏采用窄口径拦截策略，常规数理科研、数学证明生成与验证、密码学教学、防御性安全审计以及后量子密码迁移等正当用途仍被允许。谷歌预计仅极少数高度具体的请求会受影响，但承认双重用途请求仍可能出现误拒，且尚未公布误拒率，书面政策中也暂未出现密码学相关条款。独立测试 CryptoScan 显示，Neon 在 12 月 27 日答对全部 52 道已公开攻击研究题目，而 GPT-6.3 Astra 在 12 月 22 日仅答对 8 道，模型间密码分析能力差距显著，凸显护栏部署的紧迫性。
 
 此举回应了 AI 加速密码分析带来的现实风险，并与美国 NSA、CISA 等机构推动的后量子加密迁移倡议相呼应。谷歌已与七家 AI 实验室及互联网公司共同承诺支持加密迁移，并表示将持续与防御方合作，在拦截能力与误报率之间迭代优化。对开发者而言，防御性安全研究与后量子迁移工具链不受影响，但涉及密码分析的双重用途请求将面临更严格审查。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, The Decoder, 量子位 (微信公众号), Google DeepMind, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
-</item>
-<item><title>摩尔线程发布夸娥 3.0 十万卡智算集群</title><link>https://todayforai.com/en/story/story-cabd9296-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cabd9296-d36</guid>
-<pubDate>Tue, 29 Dec 2026 20:06:37 +0800</pubDate>
-<description>&lt;p&gt;摩尔线程在 2026 MUSA 开发者大会上正式发布夸娥 3.0 十万卡超级智算集群，宣称可支撑 10 万亿参数以上超大规模 AI 模型训练，AI 算力达 240 EFLOPS，系统内存 25PB、存储 350PB，运行稳定性超过 95%。同步推出的还有旗舰 GPU MTT S6000、MTT T1000、MTT SGX6000H 及 C256 超节点等硬件新品，以及诊断、仿真与精度对齐等 AI 训练套件，标志着国产 GPU 厂商正式向超大规模训练基础设施迈进。
-
-夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
-
-需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
