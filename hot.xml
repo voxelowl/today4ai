@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 09:18:53 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 10:03:07 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
+<pubDate>Tue, 29 Dec 2026 10:03:07 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入测试性木马，用于识别账号农场和转售访问权限的违规行为。该测试未读取用户聊天内容，目前已关闭。Anthropic 表示，若将其纳入滥用防护体系，将公开更多实现细节。
+
+开源拆解显示，该隐藏模块名为 Umber Finch，由服务端下发密钥解密 WebAssembly，执行上百次本地系统查询并生成 136 字段报告，扫描硬件标识、TPM、代理与 hosts 修改、监听端口及 Frida 等调试工具。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明。Anthropic 后续宣布已移除该测试，覆盖不足 10% 的免费及付费个人账户，并删除测试期间收集的信息；Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
+
+事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。开发者对透明度与用户知情权的质疑，可能推动行业建立更明确的反欺诈测试披露标准。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
 <pubDate>Mon, 28 Dec 2026 15:32:44 +0800</pubDate>
 <description>&lt;p&gt;Google DeepMind 宣布为 Gemini 最新模型 Carbon 与 Neon 部署专门的密码分析安全护栏，并同步更新《生成式 AI 禁用政策》，明确禁止用户利用模型破解广泛使用的加密方案、削弱密码学所依赖的计算困难性假设，或以影响密码学安全的方式缩小计算复杂性类别差距。这是前沿 AI 实验室首次将密码分析类双重用途请求纳入模型级安全治理，标志着大模型安全边界从内容合规向高危科研能力延伸。
@@ -10,14 +18,6 @@
 综合多方信源，该护栏针对密码分析请求精细调校，常规数理科研、数学证明生成与验证、密码学教学、防御性安全评审以及后量子密码迁移仍被允许。Google 预计仅极少数高度具体的请求会受影响，但承认双重用途请求仍存在误拒可能，并表示将与防御方持续合作，在拦截能力与误报率之间迭代优化。此举与 NSA、CISA 等机构推动的后量子加密迁移倡议相呼应，Google 也已与七家 AI 实验室及互联网公司共同承诺支持加密迁移。
 
 近一个月内，Anthropic、OpenAI 与 Google 相继收紧数学能力的安全限制，显示前沿模型安全治理正在加速。随着 AI 加速密码分析成为现实风险，模型厂商不得不在科研开放与加密安全之间划定红线，这一趋势将深刻影响密码学研究、安全评审与后量子迁移的产业节奏。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google DeepMind, 量子位官网, Hacker News AI, IT之家 · 智能时代, 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Tue, 29 Dec 2026 09:18:53 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入测试性木马，用于识别账号农场和转售访问权限的违规行为。该测试未读取用户聊天内容，目前已关闭。Anthropic 表示，若将其纳入滥用防护体系，将公开更多实现细节。
-
-开源拆解显示，该隐藏模块名为 Umber Finch，由服务端下发密钥解密 WebAssembly，执行上百次本地系统查询并生成 136 字段报告，扫描硬件标识、TPM、代理与 hosts 修改、监听端口及 Frida 等调试工具。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明。Anthropic 后续宣布已移除该测试，覆盖不足 10% 的免费及付费个人账户，并删除测试期间收集的信息；Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
-
-事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。开发者对透明度与用户知情权的质疑，可能推动行业建立更明确的反欺诈测试披露标准。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 宣称 AI 证明强 BSD 猜想 附 Lean 形式化证明</title><link>https://todayforai.com/en/story/story-e6f8427f-40f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e6f8427f-40f</guid>
 <pubDate>Mon, 28 Dec 2026 08:37:34 +0800</pubDate>
