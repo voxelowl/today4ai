@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 08:23:17 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 09:18:53 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
 <pubDate>Mon, 28 Dec 2026 15:32:44 +0800</pubDate>
@@ -12,12 +12,12 @@
 近一个月内，Anthropic、OpenAI 与 Google 相继收紧数学能力的安全限制，显示前沿模型安全治理正在加速。随着 AI 加速密码分析成为现实风险，模型厂商不得不在科研开放与加密安全之间划定红线，这一趋势将深刻影响密码学研究、安全评审与后量子迁移的产业节奏。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Decoder, Google DeepMind, 量子位官网, Hacker News AI, IT之家 · 智能时代, 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Mon, 28 Dec 2026 14:39:58 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入名为 Umber Finch 的测试性模块，用于识别账号农场和转售 Claude 访问权限的违规行为。官方强调该测试未读取用户聊天内容，目前已关闭，是否将其纳入正式滥用防护体系尚未确定。
+<pubDate>Tue, 29 Dec 2026 09:18:53 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 工程师 Addy Osmani 确认，团队曾在部分 Claude Desktop 账户中植入测试性木马，用于识别账号农场和转售访问权限的违规行为。该测试未读取用户聊天内容，目前已关闭。Anthropic 表示，若将其纳入滥用防护体系，将公开更多实现细节。
 
-开源拆解显示，该模块由服务端下发密钥解密 WebAssembly，在 Windows 离线测试中执行上百次本地系统查询并生成 136 个字段的报告，扫描范围涵盖硬件唯一标识、TPM、代理与 hosts 修改、监听端口、Frida 等调试工具，以及键盘鼠标行为和 Git 仓库元数据。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明，引发开发者对透明度与用户知情权的质疑。
+开源拆解显示，该隐藏模块名为 Umber Finch，由服务端下发密钥解密 WebAssembly，执行上百次本地系统查询并生成 136 字段报告，扫描硬件标识、TPM、代理与 hosts 修改、监听端口及 Frida 等调试工具。争议焦点在于未告知用户即扫描调试与虚拟化工具，且缺乏手动开关与数据保留说明。Anthropic 后续宣布已移除该测试，覆盖不足 10% 的免费及付费个人账户，并删除测试期间收集的信息；Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
 
-事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。尽管 Anthropic 称测试已关闭，但该模块的隐蔽下发与广泛采集能力，为行业敲响了客户端安全审计与用户知情同意的警钟。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+事件暴露了 AI 桌面客户端在反滥用与用户隐私之间的边界争议。开发者对透明度与用户知情权的质疑，可能推动行业建立更明确的反欺诈测试披露标准。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI 宣称 AI 证明强 BSD 猜想 附 Lean 形式化证明</title><link>https://todayforai.com/en/story/story-e6f8427f-40f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e6f8427f-40f</guid>
 <pubDate>Mon, 28 Dec 2026 08:37:34 +0800</pubDate>
