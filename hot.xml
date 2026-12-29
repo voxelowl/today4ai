@@ -67,6 +67,14 @@
 
 行业影响方面，SeedWorld 的发布标志着世界模型竞争从视觉逼真度转向物理可控性与交互深度。该模型可直接用于 VLA 策略优化的具身智能仿真，为机器人训练提供低成本、高保真的虚拟环境。字节跳动将控制能力开放为接口的策略，有望降低开发者构建 4D 交互场景的门槛，推动世界模型从研究演示走向产业基础设施。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
+<pubDate>Tue, 29 Dec 2026 11:56:22 +0800</pubDate>
+<description>&lt;p&gt;Google DeepMind 宣布为 Gemini 最新模型 Carbon 与 Neon 部署专用密码分析安全护栏，并同步更新《生成式 AI 禁用政策》，明确禁止用户利用模型破解广泛使用的加密方案、削弱密码学所依赖的计算困难性假设，或以影响密码学安全的方式缩小计算复杂性类别差距。这是继 Anthropic、OpenAI 之后，一个月内第三家前沿模型厂商对数学能力设限，标志着 AI 安全治理正从内容合规延伸至基础密码学安全。
+
+护栏采用窄口径拦截策略，常规数理科研、数学证明生成与验证、密码学教学、防御性安全审计以及后量子密码迁移等正当用途仍被允许。谷歌预计仅极少数高度具体的请求会受影响，但承认双重用途请求仍可能出现误拒，且尚未公布误拒率，书面政策中也暂未出现密码学相关条款。独立测试 CryptoScan 显示，Neon 在 12 月 27 日答对全部 52 道已公开攻击研究题目，而 GPT-6.3 Astra 在 12 月 22 日仅答对 8 道，模型间密码分析能力差距显著，凸显护栏部署的紧迫性。
+
+此举回应了 AI 加速密码分析带来的现实风险，并与美国 NSA、CISA 等机构推动的后量子加密迁移倡议相呼应。谷歌已与七家 AI 实验室及互联网公司共同承诺支持加密迁移，并表示将持续与防御方合作，在拦截能力与误报率之间迭代优化。对开发者而言，防御性安全研究与后量子迁移工具链不受影响，但涉及密码分析的双重用途请求将面临更严格审查。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, The Decoder, 量子位 (微信公众号), Google DeepMind, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+</item>
 <item><title>摩尔线程发布夸娥 3.0 十万卡智算集群</title><link>https://todayforai.com/en/story/story-cabd9296-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cabd9296-d36</guid>
 <pubDate>Tue, 29 Dec 2026 20:06:37 +0800</pubDate>
 <description>&lt;p&gt;摩尔线程在 2026 MUSA 开发者大会上正式发布夸娥 3.0 十万卡超级智算集群，宣称可支撑 10 万亿参数以上超大规模 AI 模型训练，AI 算力达 240 EFLOPS，系统内存 25PB、存储 350PB，运行稳定性超过 95%。同步推出的还有旗舰 GPU MTT S6000、MTT T1000、MTT SGX6000H 及 C256 超节点等硬件新品，以及诊断、仿真与精度对齐等 AI 训练套件，标志着国产 GPU 厂商正式向超大规模训练基础设施迈进。
@@ -74,14 +82,6 @@
 夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
 
 需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>AI 辅助攻击波及 50 余家支付机构 银企直联端口遭入侵</title><link>https://todayforai.com/en/story/story-6993904b-4ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6993904b-4ff</guid>
-<pubDate>Tue, 29 Dec 2026 15:57:39 +0800</pubDate>
-<description>&lt;p&gt;近期，黑客借助 AI 工具批量扫描企业 OA、ERP 系统漏洞，入侵中国 50 多家第三方支付机构的银企直联端口，篡改代码并伪造付款指令，至少一家企业被盗划数百万元。这是自 9 月底全球金融系统密集遭遇 AI 辅助攻击以来，中国大陆首个公开案例，标志着 AI 辅助攻击从概念演示转向针对企业财务系统的实际入侵。
-
-综合多方信源，攻击者利用 AI 工具自动化挖掘漏洞、篡改企业财务系统代码，再通过银企直联通道向银行发送未授权划款指令。部分机构私钥与商户密钥被窃取，多家企业紧急拔掉前置机网线并关闭自动付款功能。金蝶已向客户发出紧急通知，建议在银行端增加二次确认。公安部刑侦局通报称，作案多集中在周末、节假日和夜间，受害单位发现和报案不及时导致资金拦截追缴困难。Group-IB 统计显示，8 月至 12 月初全球已有 54 家金融机构受影响，而上半年仅 1 家。
-
-此次事件凸显 AI Agent 获得真实业务权限后的安全边界问题。银企直联作为企业资金流转的关键通道，一旦被自动化攻击突破，损失将直接且迅速。业内呼吁在权限开放与损失前阻断机制之间建立更严格的隔离与复核流程，支付机构与财务软件服务商也需重新审视系统漏洞扫描、异常交易监控和应急响应能力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Rohan Paul (@rohanpaul_ai), IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
