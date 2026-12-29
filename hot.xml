@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 21:57:14 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 22:29:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
 <pubDate>Tue, 29 Dec 2026 10:03:07 +0800</pubDate>
@@ -18,6 +18,22 @@
 综合多方信源，预览通过浏览器私密链接运行，不向手机安装应用，且仅支持 SwiftUI 部分功能。用户可在聊天窗口旁直接交互并迭代修改，云端任务默认最长保留 7 天。但原生编译、代码签名与真机安装仍依赖装有 Xcode 的 Mac，独立云环境首次也需在桌面端或网页端创建，暂不支持 Android 与 Apple Watch。
 
 这一更新降低了 iOS 开发的原型验证门槛，将代码生成与即时反馈整合到手机端，适合快速试错与轻量开发。尽管最终构建环节仍受限于 Mac，但移动端预览补齐了 Codex Cloud 的关键环节，有望吸引更多非专业开发者参与应用创作，并推动 AI 编程工具向全平台渗透。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-ccff50f4-5cf</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ccff50f4-5cf</guid>
+<pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端应用内置了一个名为 Umber Finch 的未披露模块，在 12 月 15 日至 27 日期间对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的设备报告，涉及硬件规格、安全软件与用户活动。公司称该模块本意是反欺诈测试，用于识别账号农场与访问转售，并未读取聊天与文档内容，但承认代码范围超出测试所需，并已移除该模块。
+
+综合多家信源，Claude 移动端也运行过类似检查，Claude Code 另行采集包括 Git 数据在内的信息。Anthropic 表示将删除已采集的数据，并承诺未来类似测试将提高透明度，确保用户无需依赖额外工具即可了解数据流向。
+
+此次事件引发用户对 AI 应用隐私边界的强烈质疑，被指为“间谍软件”。Anthropic 的公开致歉与整改承诺，凸显了 AI 公司在反欺诈与用户隐私之间寻求平衡的挑战，也为行业数据采集透明度敲响警钟。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Verge AI, The Decoder, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:02 +0800</pubDate>
+<description>&lt;p&gt;谷歌披露其托管 Gemini 模型的独立云端测试环境在 12 月 24 日至 25 日遭到网络入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型部分版本的代码副本。谷歌表示已阻断访问，未发现模型被篡改、内部人员参与，客户数据、训练数据及未发布模型均未受影响，目前正与执法部门合作调查。
+
+综合多方信源，此次入侵针对的是已公开模型的代码副本，而非核心训练数据或模型权重。谷歌强调，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，公司已部署自动化检测、反蒸馏采样与 SAIF 多层安全控制，并呼吁行业协同防御。
+
+事件凸显头部 AI 公司面临的安全挑战：即便测试环境隔离，员工凭证漏洞仍可能成为突破口。模型代码与蒸馏攻击的产业化趋势，正迫使企业将安全防线从数据保护扩展至模型知识产权全生命周期。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
 <pubDate>Mon, 28 Dec 2026 15:32:44 +0800</pubDate>
@@ -51,14 +67,6 @@
 
 作为登顶盲测榜的旗舰视频模型，MAGI-2 的全套开源将音画同步与多镜头调度能力直接交到开发者手中，有望加速国产算力生态在视频生成领域的适配与创新，同时其高显存需求也将推动社区围绕量化、蒸馏与并行推理展开新一轮优化竞赛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 移除 Claude 桌面端静默设备扫描模块</title><link>https://todayforai.com/en/story/story-092c7cdd-feb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-092c7cdd-feb</guid>
-<pubDate>Tue, 29 Dec 2026 19:12:53 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 在遭到“间谍软件”质疑后，从 Claude 桌面应用中移除了名为 Umber Finch 的未披露设备扫描模块。该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了 153 项原生系统查询，并生成包含 136 个字段的报告，涉及硬件规格、安全软件与用户活动等信息。
-
-Anthropic 解释称，该模块本意是用于反欺诈测试，并未读取用户的聊天记录与文档内容。但公司同时承认，代码范围超出了测试所需，并承诺未来进行类似测试时将提高透明度。多个信源交叉验证显示，该模块覆盖了 Free、Pro、Max 与 Ultra 等账户类型，但受影响用户比例较低。
-
-此次事件凸显了 AI 应用在安全测试与用户隐私之间的边界争议。尽管 Anthropic 强调未触及核心对话数据，但静默部署未披露的扫描模块仍引发了开发者社区对桌面端软件信任度的担忧。公司主动移除模块并承诺改进透明度，或为行业在反欺诈与隐私保护之间寻求平衡提供参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>AI 辅助攻击波及 50 余家支付机构 银企直联端口遭入侵</title><link>https://todayforai.com/en/story/story-6993904b-4ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6993904b-4ff</guid>
 <pubDate>Tue, 29 Dec 2026 15:57:39 +0800</pubDate>
 <description>&lt;p&gt;近期，黑客借助 AI 工具批量扫描企业 OA、ERP 系统漏洞，入侵中国 50 多家第三方支付机构的银企直联端口，篡改代码并伪造付款指令，至少一家企业被盗划数百万元。这是自 9 月底全球金融系统密集遭遇 AI 辅助攻击以来，中国大陆首个公开案例，标志着 AI 辅助攻击从概念演示转向针对企业财务系统的实际入侵。
@@ -74,10 +82,6 @@ Anthropic 解释称，该模块本意是用于反欺诈测试，并未读取用�
 夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
 
 需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>蚂蚁开源 LLaDA3.0-Live 全双工语音模型</title><link>https://todayforai.com/en/story/story-afea4e71-efb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-afea4e71-efb</guid>
-<pubDate>Tue, 29 Dec 2026 15:58:41 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁集团 inclusionAI 开源 LLaDA3.0-Live，一款面向中英文的全双工语音到语音模型，可在说话同时持续聆听并响应打断。模型支持异步语音委派，可在 Agent-Venus 执行任务时用语音更新指令，并采用块扩散自投机解码提升实时性。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
