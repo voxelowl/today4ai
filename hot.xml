@@ -5,11 +5,11 @@
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
 <pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端应用内置了一个名为 Umber Finch 的未披露模块，在 12 月 15 日至 27 日期间对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的设备报告，涉及硬件规格、安全软件与用户活动。公司称该模块本意是反欺诈测试，用于识别账号农场与访问转售，并未读取聊天与文档内容，但承认代码范围超出测试所需，并已移除该模块。
+<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端与移动端应用中存在未向用户披露的隐蔽设备数据采集行为，并就此公开致歉。事件源于开发者对 Claude Desktop 中代号为“Umber Finch”的模块进行逆向拆解，发现该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了多达 153 项原生系统查询，生成包含 136 个字段的设备指纹报告，采集范围涵盖硬件唯一标识、TPM 安全芯片、代理与 hosts 修改、监听端口、Frida 等调试工具、虚拟化环境，甚至包括 5 秒内的键鼠活动统计与 Git 仓库元数据。Anthropic 工程师最初回应称，该模块仅用于识别账号农场与访问权限转售等反欺诈测试，未读取用户聊天内容或文档，且测试已经关闭。
 
-综合多家信源，Claude 移动端也运行过类似检查，Claude Code 另行采集包括 Git 数据在内的信息。Anthropic 表示将删除已采集的数据，并承诺未来类似测试将提高透明度，确保用户无需依赖额外工具即可了解数据流向。
+然而，随着更多技术细节曝光，Anthropic 承认代码范围明显超出测试所需，并确认 Claude 移动端也运行过类似检查。公司表示将删除测试期间收集的所有数据，并承诺未来在类似测试中提高透明度，确保用户无需依赖第三方工具即可了解数据流向。此次事件覆盖 Free、Pro、Max 与 Ultra 账户，Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
 
-此次事件引发用户对 AI 应用隐私边界的强烈质疑，被指为“间谍软件”。Anthropic 的公开致歉与整改承诺，凸显了 AI 公司在反欺诈与用户隐私之间寻求平衡的挑战，也为行业数据采集透明度敲响警钟。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+这一风波凸显了 AI 桌面客户端在反滥用与用户隐私之间的敏感边界。尽管 Anthropic 强调其反欺诈初衷，但未告知用户即扫描调试工具与虚拟化环境、缺乏手动开关与数据保留说明，已引发开发者社区对透明度和知情权的强烈质疑。对于正加速企业化落地的 Claude 生态而言，如何在精准封号与合规采集之间建立可审计的信任机制，…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI Codex Cloud 上线 iPhone 实时预览 iOS 应用</title><link>https://todayforai.com/en/story/story-47e64574-1e1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e64574-1e1</guid>
 <pubDate>Tue, 29 Dec 2026 17:35:14 +0800</pubDate>
@@ -51,14 +51,6 @@
 
 作为登顶盲测榜的旗舰视频模型，MAGI-2 的全套开源将音画同步与多镜头调度能力直接交到开发者手中，有望加速国产算力生态在视频生成领域的适配与创新，同时其高显存需求也将推动社区围绕量化、蒸馏与并行推理展开新一轮优化竞赛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
-<item><title>AI 辅助攻击波及 50 余家支付机构 银企直联端口遭入侵</title><link>https://todayforai.com/en/story/story-6993904b-4ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6993904b-4ff</guid>
-<pubDate>Tue, 29 Dec 2026 15:57:39 +0800</pubDate>
-<description>&lt;p&gt;近期，黑客借助 AI 工具批量扫描企业 OA、ERP 系统漏洞，入侵中国 50 多家第三方支付机构的银企直联端口，篡改代码并伪造付款指令，至少一家企业被盗划数百万元。这是自 9 月底全球金融系统密集遭遇 AI 辅助攻击以来，中国大陆首个公开案例，标志着 AI 辅助攻击从概念演示转向针对企业财务系统的实际入侵。
-
-综合多方信源，攻击者利用 AI 工具自动化挖掘漏洞、篡改企业财务系统代码，再通过银企直联通道向银行发送未授权划款指令。部分机构私钥与商户密钥被窃取，多家企业紧急拔掉前置机网线并关闭自动付款功能。金蝶已向客户发出紧急通知，建议在银行端增加二次确认。公安部刑侦局通报称，作案多集中在周末、节假日和夜间，受害单位发现和报案不及时导致资金拦截追缴困难。Group-IB 统计显示，8 月至 12 月初全球已有 54 家金融机构受影响，而上半年仅 1 家。
-
-此次事件凸显 AI Agent 获得真实业务权限后的安全边界问题。银企直联作为企业资金流转的关键通道，一旦被自动化攻击突破，损失将直接且迅速。业内呼吁在权限开放与损失前阻断机制之间建立更严格的隔离与复核流程，支付机构与财务软件服务商也需重新审视系统漏洞扫描、异常交易监控和应急响应能力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Rohan Paul (@rohanpaul_ai), IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
 <item><title>摩尔线程发布夸娥 3.0 十万卡智算集群</title><link>https://todayforai.com/en/story/story-cabd9296-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cabd9296-d36</guid>
 <pubDate>Tue, 29 Dec 2026 20:06:37 +0800</pubDate>
 <description>&lt;p&gt;摩尔线程在 2026 MUSA 开发者大会上正式发布夸娥 3.0 十万卡超级智算集群，宣称可支撑 10 万亿参数以上超大规模 AI 模型训练，AI 算力达 240 EFLOPS，系统内存 25PB、存储 350PB，运行稳定性超过 95%。同步推出的还有旗舰 GPU MTT S6000、MTT T1000、MTT SGX6000H 及 C256 超节点等硬件新品，以及诊断、仿真与精度对齐等 AI 训练套件，标志着国产 GPU 厂商正式向超大规模训练基础设施迈进。
@@ -66,6 +58,14 @@
 夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
 
 需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
+<item><title>AI 辅助攻击波及 50 余家支付机构 银企直联端口遭入侵</title><link>https://todayforai.com/en/story/story-6993904b-4ff</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6993904b-4ff</guid>
+<pubDate>Tue, 29 Dec 2026 15:57:39 +0800</pubDate>
+<description>&lt;p&gt;近期，黑客借助 AI 工具批量扫描企业 OA、ERP 系统漏洞，入侵中国 50 多家第三方支付机构的银企直联端口，篡改代码并伪造付款指令，至少一家企业被盗划数百万元。这是自 9 月底全球金融系统密集遭遇 AI 辅助攻击以来，中国大陆首个公开案例，标志着 AI 辅助攻击从概念演示转向针对企业财务系统的实际入侵。
+
+综合多方信源，攻击者利用 AI 工具自动化挖掘漏洞、篡改企业财务系统代码，再通过银企直联通道向银行发送未授权划款指令。部分机构私钥与商户密钥被窃取，多家企业紧急拔掉前置机网线并关闭自动付款功能。金蝶已向客户发出紧急通知，建议在银行端增加二次确认。公安部刑侦局通报称，作案多集中在周末、节假日和夜间，受害单位发现和报案不及时导致资金拦截追缴困难。Group-IB 统计显示，8 月至 12 月初全球已有 54 家金融机构受影响，而上半年仅 1 家。
+
+此次事件凸显 AI Agent 获得真实业务权限后的安全边界问题。银企直联作为企业资金流转的关键通道，一旦被自动化攻击突破，损失将直接且迅速。业内呼吁在权限开放与损失前阻断机制之间建立更严格的隔离与复核流程，支付机构与财务软件服务商也需重新审视系统漏洞扫描、异常交易监控和应急响应能力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Rohan Paul (@rohanpaul_ai), IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>蚂蚁开源 LLaDA3.0-Live 全双工语音模型</title><link>https://todayforai.com/en/story/story-afea4e71-efb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-afea4e71-efb</guid>
 <pubDate>Tue, 29 Dec 2026 15:58:41 +0800</pubDate>
