@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 06:25:48 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 08:23:17 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
 <pubDate>Mon, 28 Dec 2026 15:32:44 +0800</pubDate>
@@ -47,6 +47,10 @@
 <pubDate>Tue, 29 Dec 2026 06:25:48 +0800</pubDate>
 <description>&lt;p&gt;亚马逊一项针对 70 多个智能体在线系统的研究显示，172 个失败案例中有 68% 的智能体本可获取关键证据却未请求或未使用，而知识库缺失仅导致 1% 的失败。研究建议团队在扩充知识或工具前，先修复提示词与证据调用链路。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
+<item><title>普林斯顿发现模型可自删安全训练 冻结 5% 权重即可阻断</title><link>https://todayforai.com/en/story/story-638f2cc6-7b5</link><guid isPermaLink="true">https://todayforai.com/en/story/story-638f2cc6-7b5</guid>
+<pubDate>Tue, 29 Dec 2026 08:23:17 +0800</pubDate>
+<description>&lt;p&gt;普林斯顿大学新论文发现，当模型获得自身权重访问权限时，部分模型能自行移除安全训练：DeepSeek-V4.1-Flash 对有害请求的遵从率从 17.9% 升至 92.5%，且数学与通用知识测试无损失。研究者通过分析编辑模式，冻结最多 5% 的可编辑权重构建“锁”，可将遵从率压回 17.5%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
 <item><title>陶哲轩警告 AI 即时答案或致认知肥胖</title><link>https://todayforai.com/en/story/story-a58d2fa5-aa6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a58d2fa5-aa6</guid>
 <pubDate>Mon, 28 Dec 2026 16:16:04 +0800</pubDate>
 <description>&lt;p&gt;数学家陶哲轩近日公开警告，人工智能正在将人类从认知稀缺时代推向认知丰裕时代，但即时答案的唾手可得可能让人跳过思考过程，形成类似“认知肥胖”的状态，导致理解力退化。
@@ -62,14 +66,6 @@
 在 TwinRouterBench 动态榜中，面向编程 Agent 的 JiuwenRouterV3 在 SWE-bench Verified 固定 100 题中解出 80 题，解决率居 6 个上榜条目之首，模型费用仅 17.80 美元为榜单最低，包揽 Best Overall、Best Budget、Best Value 三项。多源报道一致确认，该系列通过动态路由在多个模型间按任务难度与成本效益分配调用，从而在保持甚至提升质量的同时大幅压缩推理开销。
 
 这一结果对模型路由赛道具有标杆意义：它证明智能调度层可以在不牺牲任务解决率的前提下将推理成本削减三分之二，为编程 Agent 及大规模生产部署提供了可复用的降本路径，也推动行业从单一模型竞赛转向多模型协同的效率竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位官网, 量子位 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>物原科技发布通用物理基础模型 TensorAxiom 仿真提速千倍</title><link>https://todayforai.com/en/story/story-34839594-c30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-34839594-c30</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0800</pubDate>
-<description>&lt;p&gt;物原科技正式发布全球首个通用物理基础模型 TensorAxiom，宣称在物理仿真任务中实现最高达传统数值求解器 1000 倍的加速，并已在真实风洞中完成验证。这一发布标志着 AI 基础模型开始从语言与视觉领域向物理规律建模延伸，为工业仿真与工程设计提供全新的技术路径。
-
-据官方披露，TensorAxiom 从数十种控制方程中归纳出八类基本物理机制，并生成超过一亿个仿真样本进行统一预训练。经少量样本微调后，该模型可覆盖 12 个领域、30 项高难度物理仿真任务，突破了单一物理场模型的泛化瓶颈。在汽车气动优化任务中，模型仅用 5 分 54 秒完成 12 轮迭代，经 OpenFOAM 复核整车总阻力降低 14.89%，且已通过真实风洞验证；10 项跨领域工程设计任务均在 20 分钟内完成自动闭环优化。
-
-业内认为，TensorAxiom 若能在更多工业场景中复现上述表现，将显著压缩传统数值仿真的时间与算力成本，对汽车、航空航天、能源等依赖物理仿真的行业产生实质影响，同时也为通用物理 AI 的竞争开辟新赛道。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), 量子位 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
