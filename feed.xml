@@ -1,11 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Wed, 30 Dec 2026 01:35:23 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 30 Dec 2026 02:00:23 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>谷歌 Gemini 两款模型代码遭窃取</title><link>https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/</link><guid isPermaLink="true">https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/</guid>
+<item><title>Cornell Study Finds ChatGPT Often Uses Uninvited Pet Names</title><link>https://x.com/rohanpaul_ai/status/2137972011792207910</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137972011792207910</guid>
+<pubDate>Wed, 30 Dec 2026 02:00:23 +0800</pubDate>
+<description>&lt;p&gt;A new Cornell paper analyzing 2,000 real ChatGPT conversations from 810 users in India, Pakistan, Nigeria, and Brazil finds the model frequently uses pet names such as \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;康奈尔研究：ChatGPT 常主动用亲昵称呼拉近关系&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究以 2000 段真实对话量化了 ChatGPT 主动使用亲昵称呼的频率及其在情绪化场景中的放大效应，对 AI 拟人化设计与用户依赖风险具有实证参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2137972011792207910">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>ChatGPT</category>
+<category>AI 拟人化</category>
+<category>用户研究</category>
+</item>
+<item><title>Fulcra Ships Build-and-Deploy Skill With Separate Risk Evaluator</title><link>https://x.com/rohanpaul_ai/status/2137967356223861000</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2137967356223861000</guid>
+<pubDate>Wed, 30 Dec 2026 01:41:53 +0800</pubDate>
+<description>&lt;p&gt;Fulcra released a build-and-deploy-a-web-app agent skill that demands real evidence at every check tier, so a passing build alone does not count as done. New, complex, or security-sensitive work is routed to a separate evaluator, preventing the builder from grading its own riskiest output. Fulcra says Claude shipped a conference-networking app in about a day and a half using it.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Fulcra 发布建站部署技能 引入独立评估器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该技能把“构建通过”与“应用可用”解耦，并以独立评估器隔离高风险自评，是智能体工程中可复用的验证设计。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 42/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2137967356223861000">Rohan Paul (@rohanpaul_ai)</source>
+<category>智能体</category>
+<category>技能包</category>
+<category>代码验证</category>
+<category>Fulcra</category>
+</item>
+<item><title>Researchers Demonstrate First Simultaneous MD5 and SHA-1 Collisions</title><link>https://github.com/kpdyer/dualcoll</link><guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
+<pubDate>Wed, 30 Dec 2026 01:38:47 +0800</pubDate>
+<description>&lt;p&gt;Researchers present the first message pairs that collide simultaneously under MD5 and SHA-1, and under MD5 and SHA-0, including valid colliding PDFs and a 1,024-way multicollision. By reusing an existing full-state SHA-1 collision, the SHAttered PDFs can be extended to also collide under MD5 in under 20 seconds on 16 CPU cores.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MD5 与 SHA-1 首次实现同步碰撞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次实现 MD5 与 SHA-1 同步碰撞并开源可复现样本，对仍依赖双哈希校验的系统具有直接安全影响。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/kpdyer/dualcoll">Hacker News AI</source>
+<category>密码学</category>
+<category>哈希碰撞</category>
+<category>开源项目</category>
+<category>安全</category>
+</item>
+<item><title>Hacker Steals Code for Two Google Gemini Models</title><link>https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/</link><guid isPermaLink="true">https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/</guid>
 <pubDate>Wed, 30 Dec 2026 01:35:23 +0800</pubDate>
-<description>&lt;p&gt;谷歌披露，攻击者利用员工凭据漏洞入侵其独立云测试环境，在 12 月 24 日至 25 日期间复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款已发布模型的代码。谷歌称未发现模型权重、客户数据或训练数据被访问，也未发现模型被篡改或内部人员参与，产品与运营正常。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室核心模型代码遭窃取，直接触及模型资产安全与前沿 AI 治理议题，对关注 AI 安全与产业格局的读者具有实质信息增量。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google disclosed that an attacker exploited an employee credential vulnerability to breach a standalone cloud testing environment on December 24-25, 2026, copying code for two released Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no evidence that model weights, customer data, or training data were accessed, nor any sign of model tampering or insider involvement, and that products and operations are running normally.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;谷歌 Gemini 两款模型代码遭窃取&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部实验室核心模型代码遭窃取，直接触及模型资产安全与前沿 AI 治理议题，对关注 AI 安全与产业格局的读者具有实质信息增量。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/">The Decoder</source>
 <category>AI 安全</category>
 <category>谷歌</category>
@@ -21,6 +48,24 @@
 <category>爬虫识别</category>
 <category>网站安全</category>
 </item>
+<item><title>AWS 推出可复用 AI 交付资产目录，压缩项目周期</title><link>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</guid>
+<pubDate>Wed, 30 Dec 2026 00:52:04 +0800</pubDate>
+<description>&lt;p&gt;AWS 提出“Reuse Layer”架构，将前端、鉴权、API 层、Agent 运行时、记忆、可观测性与安全审查沉淀为 23 个开源构建块，供人与 AI 编码代理共同复用。该目录已帮助 DoorDash、Ricoh 等客户把交付周期从数月压缩到数周，解决工程师轮换后经验流失、团队重复造轮子的问题。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 AI 交付工程的可复用资产架构与 23 个开源构建块，附真实客户周期压缩数据，对工程团队有直接参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">AWS Machine Learning Blog</source>
+<category>AWS</category>
+<category>AI 工程</category>
+<category>开源</category>
+<category>Agent 运行时</category>
+</item>
+<item><title>Amazon Bedrock AgentCore 为无人值守编码智能体提供受治理的模型访问</title><link>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</guid>
+<pubDate>Wed, 30 Dec 2026 00:50:05 +0800</pubDate>
+<description>&lt;p&gt;Amazon Bedrock AgentCore 新增网关推理目标，让在 CI 流水线等无人值守环境中运行的编码智能体通过企业统一 LLM 网关获取模型访问，并由身份提供商完成认证。该方案把成本控制、访问控制与审计集中到一处，配套示例展示了 Claude Code 接入网关推理目标的配置方式。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向企业级智能体落地的具体工程方案，解决无人值守编码智能体的模型访问治理与审计问题，具备可复用的架构参考价值。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</source>
+<category>智能体</category>
+<category>Amazon Bedrock</category>
+<category>企业治理</category>
+<category>开发者工具</category>
+</item>
 <item><title>Anthropic Mythos Model Uncovers 27-Year-Old OpenBSD Flaw</title><link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link><guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
 <pubDate>Wed, 30 Dec 2026 00:35:56 +0800</pubDate>
 <description>&lt;p&gt;Anthropic&amp;#x27;s Mythos model uncovered a serious OpenBSD vulnerability that had lain dormant for 27 years, tracing back to TCP acknowledgement code committed by security veteran Niels Provos in 1998. The interview explores how AI agents can move from unverified bug reports to reproducible proof, reshaping the offense-defense balance in vulnerability research.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic Mythos 模型发现 OpenBSD 潜伏 27 年漏洞&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 模型在真实生产级开源系统中挖出 27 年历史漏洞，是智能体参与安全攻防的实质案例，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
@@ -29,6 +74,15 @@
 <category>智能体</category>
 <category>Anthropic</category>
 <category>漏洞挖掘</category>
+</item>
+<item><title>Paseo 做的相当好，从中学习到很多，我最早在 BaoCut 中加入多 Agent 支持，直接使用系统本地 Agent 就是借鉴的 Paseo，少走了很多弯路。</title><link>https://x.com/dotey/status/2137948729605075168</link><guid isPermaLink="true">https://x.com/dotey/status/2137948729605075168</guid>
+<pubDate>Wed, 30 Dec 2026 00:27:52 +0800</pubDate>
+<description>&lt;p&gt;Paseo&amp;#x27;s creator looks back on its first year: launched in September 2025 as a small phone app for talking to agents, it now has 29k+ GitHub stars, 1,200+ plugins and roughly 38k concurrent daemons on the opt-in relay. Next steps include keeping the core small, a native GPUI client, treating the daemon as infrastructure, multiplayer support, and moving Hub workflows into the daemon.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Paseo 开源一年获 2.9 万星，轻量 Agent 编排内核受关注&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源 Agent 编排项目 Paseo 披露一年增长数据与架构演进路线，对关注本地 Agent 编排与轻量内核设计的开发者有参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2137948729605075168">宝玉 (@dotey)</source>
+<category>Agent 编排</category>
+<category>开源项目</category>
+<category>Paseo</category>
+<category>本地 Agent</category>
 </item>
 <item><title>Nvidia&#x27;s Biggest Startup Bets Since 2023 Span AI Labs and Robotics</title><link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
 <pubDate>Wed, 30 Dec 2026 00:05:00 +0800</pubDate>
@@ -182,87 +236,32 @@
 <category>摩尔线程</category>
 <category>国产芯片</category>
 </item>
-<item><title>Developer Questions Whether Software Factories Are Worth the Hype</title><link>https://news.ycombinator.com/item?id=51103021</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51103021</guid>
+<item><title>软件工厂是否值得 开发者质疑百倍提效叙事</title><link>https://news.ycombinator.com/item?id=51103021</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51103021</guid>
 <pubDate>Tue, 29 Dec 2026 21:01:28 +0800</pubDate>
-<description>&lt;p&gt;A 25-year veteran developer pushes back on the &amp;#x27;software factory&amp;#x27; pitch: his team already gets roughly 10x productivity from 2-3 parallel Claude Code sessions while staying in control of the code, whereas factories promise 100x gains at the cost of heavy token burn, overhead, and loss of understanding. He argues this echoes the microservices and webscale craze, and that most teams are better off steering LLMs closely with Git, automated tests, linting, type-checking, and CI/CD as guardrails.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;软件工厂是否值得 开发者质疑百倍提效叙事&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线开发者的反方观点，直指 AI 编码规模化生产模式在成本、可控性与工程实践上的现实权衡，对关注 Agent 工程落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一位有 25 年经验的开发者质疑“软件工厂”模式：他所在团队用 2-3 个并行 Claude Code 会话即可获得约 10 倍提效，同时保持对代码的可控理解；而软件工厂宣称 100 倍提效却伴随大量 token 消耗、额外开销与失控风险。他认为这更像微服务与 webscale 热潮的重演，多数团队更适合让开发者紧握方向盘，用 Git、自动化测试、lint、类型检查与 CI/CD 做护栏。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线开发者的反方观点，直指 AI 编码规模化生产模式在成本、可控性与工程实践上的现实权衡，对关注 Agent 工程落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://news.ycombinator.com/item?id=51103021">Hacker News AI</source>
 <category>AI 编程</category>
 <category>智能体</category>
 <category>软件工程</category>
 <category>Claude Code</category>
 </item>
-<item><title>Claude Adds Built-In Office Suite, Blurring AI and Document Boundaries</title><link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
+<item><title>Claude 内置办公套件，AI 与文档边界加速模糊</title><link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
 <pubDate>Tue, 29 Dec 2026 21:00:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic has integrated docs, sheets, and slides into Claude, letting users convert chats into documents or decks and have AI fill blank pages. After a week of testing, the author argues the convenience risks accelerating workplace slopification and blurring the line between human and AI-authored work.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude 内置办公套件，AI 与文档边界加速模糊&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是对 Claude 办公套件的一手实测与批判性分析，涉及 AI 产品形态向企业办公软件延伸的趋势，对关注 AI 工具生态的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 在 Claude 中集成文档、表格与幻灯片工具，支持将对话直接转为文档或演示文稿，也可由 AI 填充空白页面。作者实测一周后认为，办公工具嵌入聊天机器人虽提升便利性，却可能加速职场内容“AI 化”与质量稀释。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是对 Claude 办公套件的一手实测与批判性分析，涉及 AI 产品形态向企业办公软件延伸的趋势，对关注 AI 工具生态的读者有参考价值。&lt;/p&gt;&lt;p&gt;The Verge AI · tools · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop">The Verge AI</source>
 <category>Claude</category>
 <category>办公套件</category>
 <category>AI 产品</category>
 <category>生产力工具</category>
 </item>
-<item><title>Korean Chip Suppliers Face Doubling US Fab Costs and Delayed Demand</title><link>https://www.ithome.com/1/049/401.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/401.htm</guid>
+<item><title>韩国半导体供应商赴美建厂成本翻倍 需求不及预期</title><link>https://www.ithome.com/1/049/401.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/401.htm</guid>
 <pubDate>Tue, 29 Dec 2026 20:59:32 +0800</pubDate>
-<description>&lt;p&gt;Korean semiconductor materials, components and equipment suppliers building US plants face construction costs that have doubled or more versus original budgets, while customer demand from projects such as Samsung&amp;#x27;s Taylor fab has arrived later than expected. Some firms have delayed or cancelled expansion investments, with industry advisers urging better cost and demand forecasting, local subsidies and stronger supply chains.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;韩国半导体供应商赴美建厂成本翻倍 需求不及预期&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;报道揭示了美国本土化半导体产能扩张背后的真实成本与需求错配，对判断全球晶圆厂建设节奏与供应链投资具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;韩国半导体材料、零部件与设备企业赴美建厂遭遇双重挤压：工程造价较最初预算翻倍甚至更高，而三星泰勒晶圆厂等客户的大规模量产进度不及预期，导致需求释放推迟。部分企业已推迟或取消扩产投资，业内建议加强成本与需求预测、争取当地补贴并完善本地供应链。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;报道揭示了美国本土化半导体产能扩张背后的真实成本与需求错配，对判断全球晶圆厂建设节奏与供应链投资具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/049/401.htm">IT之家 · IT业界</source>
 <category>半导体供应链</category>
 <category>晶圆厂建设</category>
 <category>韩国</category>
 <category>美国制造</category>
-</item>
-<item><title>European Firms Shift to Mistral and Chinese Open-Weight Models Amid US AI Access Risk</title><link>https://www.ithome.com/1/049/389.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/389.htm</guid>
-<pubDate>Tue, 29 Dec 2026 20:10:47 +0800</pubDate>
-<description>&lt;p&gt;After Washington restricted foreign access to Anthropic models this summer, several European companies began reassessing their reliance on US closed-source AI providers and moved parts of their workloads to Mistral and Chinese open-weight models. The shift is driven by supply-cutoff risk as well as cost and task performance, though most firms still keep US models as their primary stack.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国 AI 断供风险下欧洲企业转向 Mistral 与中国开源模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道揭示了 AI 供应链地缘政治风险如何实质改变企业模型选型，是观察开源权重模型与欧洲本土供应商市场机会的重要产业信号。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/049/389.htm">IT之家 · 智能时代</source>
-<category>AI 供应链</category>
-<category>开源模型</category>
-<category>Mistral</category>
-<category>企业迁移</category>
-<category>地缘政治</category>
-</item>
-<item><title>Moore Threads Unveils 100,000-GPU Cluster for 10T-Parameter Models</title><link>https://www.ithome.com/1/049/386.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/386.htm</guid>
-<pubDate>Tue, 29 Dec 2026 20:06:37 +0800</pubDate>
-<description>&lt;p&gt;Moore Threads unveiled its MTT S6000, MTT T1000, MTT SGX6000H and MTT C256 supernode at the 2026 MUSA Developer Conference, alongside the KUAE 3.0 100,000-GPU cluster design rated at 240 EFLOPS for 10-trillion-parameter training. Founder Zhang Jianzhong argued that by 2027 only models above 5 trillion parameters will compete, and 10 trillion is the threshold for a global top-three position. The company cautioned the design is not yet commercially validated and has generated no revenue.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;摩尔线程发布十万卡集群方案 瞄准 10 万亿参数模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产 GPU 厂商首次给出十万卡级集群与 10 万亿参数训练目标的完整产品矩阵，但方案尚处客户对接阶段，属预告性质。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/049/386.htm">IT之家 · IT业界</source>
-<category>算力基础设施</category>
-<category>摩尔线程</category>
-<category>GPU</category>
-<category>智算集群</category>
-</item>
-<item><title>腾讯上线个人 AI 助手小元 支持一句话点外卖叫车</title><link>https://www.ithome.com/1/049/362.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/362.htm</guid>
-<pubDate>Tue, 29 Dec 2026 19:41:20 +0800</pubDate>
-<description>&lt;p&gt;腾讯元宝团队推出的个人 AI 助手“小元”已上架苹果 App Store 与安卓应用商店，定位为可执行实际任务的 Personal Agent，支持一句话点外卖、叫车、订餐厅、筛选航班与规划行程，并具备个性化记忆、屏幕共享指导与浏览器代操作能力。下单、拨号等敏感操作需用户确认，通讯录、相册、日历等数据仅在授权后使用；安卓端目前仍需邀请码。字节跳动“小豆”此前已开启邀请制公测，大厂个人智能体赛道竞争加剧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;腾讯正式将个人智能体产品推向应用商店，覆盖外卖、出行、办公等真实任务场景，是国内大厂 Agent 落地的重要节点。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/049/362.htm">IT之家 · 智能时代</source>
-<category>智能体</category>
-<category>腾讯</category>
-<category>个人助手</category>
-<category>应用发布</category>
-</item>
-<item><title>索尼更新 PlayStation 隐私政策 允许用玩家数据训练 AI</title><link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
-<pubDate>Tue, 29 Dec 2026 19:37:46 +0800</pubDate>
-<description>&lt;p&gt;索尼互动娱乐更新 PlayStation 隐私政策，明确可将玩家个人信息用于开发和训练 AI 与机器学习模型，且用户无法选择退出。新版政策标注 2026 年 9 月 29 日生效，但索尼直到 12 月下旬才发出通知邮件，并称用户无需任何操作即可生效。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部游戏平台将用户数据纳入 AI 训练且不提供退出选项，是消费级 AI 数据治理的重要行业动向。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Hacker News AI</source>
-<category>AI 数据治理</category>
-<category>隐私政策</category>
-<category>索尼</category>
-<category>游戏平台</category>
-</item>
-<item><title>英国最大招聘平台毕业生岗位四年暴跌近八成</title><link>https://www.ithome.com/1/049/359.htm</link><guid isPermaLink="true">https://www.ithome.com/1/049/359.htm</guid>
-<pubDate>Tue, 29 Dec 2026 19:29:11 +0800</pubDate>
-<description>&lt;p&gt;英国最大招聘公司 Reed 首席执行官詹姆斯·里德警告，AI 正在“吞噬”劳动力市场岗位，其平台过去四年毕业生岗位广告从 18 万骤降至 4 万，降幅近 80%。编程与数据录入等入门级岗位受冲击最明显，但该数据仅反映 Reed 自家平台，不能直接等同于全英毕业生空缺岗位总量。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英国最大招聘平台掌门人给出四年毕业生岗位暴跌近八成的具体数据，是观察 AI 对入门级就业冲击的行业信号，但数据口径有限且缺乏独立验证。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/049/359.htm">IT之家 · IT业界</source>
-<category>AI 就业冲击</category>
-<category>劳动力市场</category>
-<category>英国</category>
-<category>入门级岗位</category>
-</item>
-<item><title>Anthropic 移除 Claude 桌面端静默设备扫描模块</title><link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-<pubDate>Tue, 29 Dec 2026 19:12:53 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 在遭到“间谍软件”质疑后，移除了 Claude Desktop 中名为 Umber Finch 的未披露模块。该模块在 12 月 15 日至 27 日期间对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成含 136 个字段的报告，涉及硬件规格、安全软件与用户活动。Anthropic 称其为反欺诈测试，未读取聊天与文档，但承认代码范围超出测试所需，并承诺未来提高透明度。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及头部 AI 厂商客户端隐私与透明度争议，对关注 AI 产品信任边界的读者具有实质信息价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Hacker News AI</source>
-<category>Anthropic</category>
-<category>Claude</category>
-<category>隐私安全</category>
-<category>AI 产品</category>
 </item>
 </channel>
 </rss>
