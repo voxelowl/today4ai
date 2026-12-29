@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Tue, 29 Dec 2026 19:29:11 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 20:06:37 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>Anthropic 承认在 Claude Desktop 植入测试性木马</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
 <pubDate>Tue, 29 Dec 2026 10:03:07 +0800</pubDate>
@@ -51,6 +51,14 @@ Anthropic 解释称，该模块本意是用于反欺诈测试，并未读取用�
 
 此次事件凸显 AI Agent 获得真实业务权限后的安全边界问题。银企直联作为企业资金流转的关键通道，一旦被自动化攻击突破，损失将直接且迅速。业内呼吁在权限开放与损失前阻断机制之间建立更严格的隔离与复核流程，支付机构与财务软件服务商也需重新审视系统漏洞扫描、异常交易监控和应急响应能力。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;InfoQ 中文, Rohan Paul (@rohanpaul_ai), IT之家 · IT业界, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
+<item><title>摩尔线程发布夸娥 3.0 十万卡智算集群</title><link>https://todayforai.com/en/story/story-cabd9296-d36</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cabd9296-d36</guid>
+<pubDate>Tue, 29 Dec 2026 20:06:37 +0800</pubDate>
+<description>&lt;p&gt;摩尔线程在 2026 MUSA 开发者大会上正式发布夸娥 3.0 十万卡超级智算集群，宣称可支撑 10 万亿参数以上超大规模 AI 模型训练，AI 算力达 240 EFLOPS，系统内存 25PB、存储 350PB，运行稳定性超过 95%。同步推出的还有旗舰 GPU MTT S6000、MTT T1000、MTT SGX6000H 及 C256 超节点等硬件新品，以及诊断、仿真与精度对齐等 AI 训练套件，标志着国产 GPU 厂商正式向超大规模训练基础设施迈进。
+
+夸娥 3.0 采用十万卡单体液冷超节点设计，MTT S6000 原生支持 FP4 至 FP64 全精度，官方称其 AI 算力为上一代 MTT S5000 的 3 倍。公司披露已与之江实验室在万卡集群上完成 1.188 万亿参数 MoE 模型预训练，单步效率提升 44.3%。创始人张建中判断，2027 年 5 万亿参数以上模型才具竞争力，10 万亿参数级才可能进入全球前三，并称当前中美 AI 算力差距为 7:1。
+
+需要指出的是，摩尔线程明确提示夸娥 3.0 尚待商业化验证，目前处于客户技术对接阶段，尚未形成销售收入。该集群的发布展示了国产算力向十万卡级超大规模训练基础设施跃迁的雄心，但实际交付能力、软件生态成熟度与商业落地节奏仍待市场检验，对国产 AI 训练底座格局的影响有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, IT之家 · IT业界&lt;/p&gt;</description>
+</item>
 <item><title>Sand.ai 开源旗舰视频模型 MAGI-2 全套权重与推理代码</title><link>https://todayforai.com/en/story/story-654b9391-e9f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-654b9391-e9f</guid>
 <pubDate>Tue, 29 Dec 2026 14:47:36 +0800</pubDate>
 <description>&lt;p&gt;Sand.ai 正式开源旗舰视频生成模型 MAGI-2 的基础模型权重与推理代码，该模型一个月前发布，支持全模态参考、原生音画同步生成与多镜头调度，曾在 Artificial Analysis 图生视频带音频盲测榜以 1165 Elo 登顶。开源首日即获多家开源社区与十余家产业伙伴适配，覆盖芯片、算力、推理框架与创作应用，但参考配置需 8 张约 288GB 显存 GPU，单卡峰值显存占用达 210GB。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
@@ -70,10 +78,6 @@ Anthropic 解释称，该模块本意是用于反欺诈测试，并未读取用�
 新法首次将设备维修、海外算力租赁和模型蒸馏纳入监管框架。最先进的英伟达 Blackwell 芯片对华销售必须拒绝；H200 级芯片需提前 15 天向国会报备，且对华销量不得超过美国客户的一半。已装机设备的维修、校准、软件升级与远程支持可能需申请许可证，荷兰、日本等盟友须在 150 天内跟进类似管制。中国公司海外租用先进芯片需获许可证，大量调用美国模型进行蒸馏的公司与模型将被列入公开名单。出口企业还须在出货前部署芯片位置验证机制，合规成本与供应链安排将面临调整。
 
 该法案标志着美国对华 AI 技术封锁从单一芯片出口扩展至全生命周期管控，涵盖硬件维护、云端算力与模型知识产权。全球 AI 芯片供应链、云服务商及依赖美国模型的中国开发者将面临更严格的合规审查与业务重构压力。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
-</item>
-<item><title>亚马逊 Bedrock 推出 OpenAI 托管智能体预览版</title><link>https://todayforai.com/en/story/story-6c23384b-893</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6c23384b-893</guid>
-<pubDate>Tue, 29 Dec 2026 01:08:11 +0800</pubDate>
-<description>&lt;p&gt;亚马逊 Bedrock 推出面向 OpenAI 模型的托管智能体服务预览版，将智能体循环、会话状态与 Codex 执行框架交由平台托管，推理与状态留在 Bedrock，工具执行仍在用户自有算力上完成。该服务让开发者无需自建循环与存储即可运行有状态的长时任务，并沿用现有身份与权限体系。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
