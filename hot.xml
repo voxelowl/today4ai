@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 30 Dec 2026 02:57:11 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 30 Dec 2026 03:25:30 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
+<pubDate>Wed, 30 Dec 2026 03:25:30 +0800</pubDate>
+<description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
+
+综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
+
+此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey)&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 承认 Claude 隐蔽采集设备数据并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
 <pubDate>Tue, 29 Dec 2026 22:02:07 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面端与移动端应用中存在未向用户披露的隐蔽设备数据采集行为，并就此公开致歉。事件源于开发者对 Claude Desktop 中代号为“Umber Finch”的模块进行逆向拆解，发现该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了多达 153 项原生系统查询，生成包含 136 个字段的设备指纹报告，采集范围涵盖硬件唯一标识、TPM 安全芯片、代理与 hosts 修改、监听端口、Frida 等调试工具、虚拟化环境，甚至包括 5 秒内的键鼠活动统计与 Git 仓库元数据。Anthropic 工程师最初回应称，该模块仅用于识别账号农场与访问权限转售等反欺诈测试，未读取用户聊天内容或文档，且测试已经关闭。
@@ -10,14 +18,6 @@
 然而，随着更多技术细节曝光，Anthropic 承认代码范围明显超出测试所需，并确认 Claude 移动端也运行过类似检查。公司表示将删除测试期间收集的所有数据，并承诺未来在类似测试中提高透明度，确保用户无需依赖第三方工具即可了解数据流向。此次事件覆盖 Free、Pro、Max 与 Ultra 账户，Team 与 Enterprise 账户未受影响，用户更新客户端即可清除残留代码。
 
 这一风波凸显了 AI 桌面客户端在反滥用与用户隐私之间的敏感边界。尽管 Anthropic 强调其反欺诈初衷，但未告知用户即扫描调试工具与虚拟化环境、缺乏手动开关与数据保留说明，已引发开发者社区对透明度和知情权的强烈质疑。对于正加速企业化落地的 Claude 生态而言，如何在精准封号与合规采集之间建立可审计的信任机制，…&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, The Decoder, Hacker News AI, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
-<pubDate>Wed, 30 Dec 2026 02:57:11 +0800</pubDate>
-<description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
-
-综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
-
-此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
 <item><title>OpenAI Codex Cloud 上线 iPhone 实时预览 iOS 应用</title><link>https://todayforai.com/en/story/story-47e64574-1e1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e64574-1e1</guid>
 <pubDate>Tue, 29 Dec 2026 17:35:14 +0800</pubDate>
