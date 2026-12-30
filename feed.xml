@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 02:37:17 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 03:16:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Strict Launches Peer-to-Peer Mac Screen Sharing over Tailscale</title><link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link><guid isPermaLink="true">https://strict.ai/blog/peer-to-peer-mac-screen-sharing</guid>
+<pubDate>Thu, 31 Dec 2026 03:16:35 +0800</pubDate>
+<description>&lt;p&gt;Strict has launched a zero-relay screen-sharing tool for Mac fleets that reuses Tailscale&amp;#x27;s encrypted peer-to-peer WireGuard network and builds a low-latency capture and encoding pipeline on ScreenCaptureKit and hardware VideoToolbox. It requires no accounts, cloud signaling, or per-seat subscriptions, targeting graphical tasks such as Xcode notarization dialogs, Keychain prompts, and iOS Simulator checks on headless Mac minis managed over SSH.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Strict 推出基于 Tailscale 的 Mac 点对点屏幕共享&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工具给出了可复用的 Apple Silicon 媒体管线实现思路，并以零中继、零账号方式解决 Mac 机群远程图形界面管理的具体痛点。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://strict.ai/blog/peer-to-peer-mac-screen-sharing">Hacker News AI</source>
+<category>屏幕共享</category>
+<category>Tailscale</category>
+<category>Mac</category>
+<category>远程桌面</category>
+<category>ScreenCaptureKit</category>
+</item>
+<item><title>Claude 5.6 Safeguards Block Genealogical Research Use</title><link>https://imgur.com/a/3YQon9a</link><guid isPermaLink="true">https://imgur.com/a/3YQon9a</guid>
+<pubDate>Thu, 31 Dec 2026 03:13:52 +0800</pubDate>
+<description>&lt;p&gt;A user reports that Claude 5.6&amp;#x27;s new safeguards block AI agent workflows for genealogical research, including parental lineage and health-trait investigation. The post offers only anecdotal experience without trigger conditions, policy text, or reproducible evidence, so it is a preliminary observation of model safety boundaries.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Claude 5.6 新增限制阻断家谱研究&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿模型安全策略对具体研究场景的影响，但证据仅为个人体验，信息增量有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 38/100&lt;/p&gt;</description>
+<source url="https://imgur.com/a/3YQon9a">Hacker News AI</source>
+<category>大模型</category>
+<category>Claude</category>
+<category>安全策略</category>
+<category>智能体</category>
+</item>
 <item><title>Why I Abandoned Fully Automated Agent Loops for Human in the Loop</title><link>https://x.com/dotey/status/2138343685464948914</link><guid isPermaLink="true">https://x.com/dotey/status/2138343685464948914</guid>
 <pubDate>Thu, 31 Dec 2026 02:37:17 +0800</pubDate>
 <description>&lt;p&gt;After testing yetone&amp;#x27;s agent workflow and running an automated loop for a while, the author reverted to handling issues one by one with an agent. Automated loops tend to produce PRs that get merged without reflection, erasing the reasoning behind each decision, whereas human-in-the-loop keeps context and sparks new ideas. The author frames this as a personal preference sample rather than a verdict on the workflow.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;放弃全自动 loop 后我更信任人在回路&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一线实践者对全自动 Agent loop 与人在回路取舍的真实体验样本，对 Agent 工作流设计有参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 34/100&lt;/p&gt;</description>
@@ -48,6 +67,15 @@
 <category>编译器</category>
 <category>开发工具</category>
 <category>Cranelift</category>
+</item>
+<item><title>Arena 用 3 款游戏对比 19 个模型一年进展</title><link>https://x.com/arena/status/2138317616515317847</link><guid isPermaLink="true">https://x.com/arena/status/2138317616515317847</guid>
+<pubDate>Thu, 31 Dec 2026 00:53:42 +0800</pubDate>
+<description>&lt;p&gt;Arena 通过 3 款游戏、29 个构建版本和过去 10 个月发布的 19 个模型，展示 AI 在复杂游戏开发任务上的年度进展。文章给出跑酷、钟楼躲避和巨浪冲浪三个具体任务，但未披露模型名单、评分方法或量化结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体游戏任务展示多模型年度进展，具备一定观察价值，但缺少模型名单、评测方法与量化结果，信息增量有限。&lt;/p&gt;&lt;p&gt;Arena.ai (@arena) · llm · signal 38/100&lt;/p&gt;</description>
+<source url="https://x.com/arena/status/2138317616515317847">Arena.ai (@arena)</source>
+<category>Arena</category>
+<category>模型评测</category>
+<category>游戏开发</category>
+<category>AI 进展</category>
 </item>
 <item><title>Ladybird Browser Ships Native Windows Alpha Build</title><link>https://ladybird.org/posts/windows-alpha/</link><guid isPermaLink="true">https://ladybird.org/posts/windows-alpha/</guid>
 <pubDate>Thu, 31 Dec 2026 00:50:14 +0800</pubDate>
@@ -240,34 +268,6 @@
 <category>开源模型</category>
 <category>音乐生成</category>
 <category>自回归模型</category>
-</item>
-<item><title>阿里发布 Qwen-Image-3.5 支持百步连续编辑</title><link>https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/</link><guid isPermaLink="true">https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/</guid>
-<pubDate>Wed, 30 Dec 2026 21:26:54 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴 ATH 发布 Qwen-Image-3.5 图像生成与编辑模型，核心突破是在超过 100 次连续编辑中保持像素级一致性，并宣称生成速度更快、指令遵循更准。官方演示包括蒙娜丽莎换装 500 套、手写信逐字增长 158 步以及 42 步推箱子游戏，同时图像生成成本较 Qwen-Image-3.0 降低最高 60%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;连续百步编辑一致性是图像编辑模型的关键能力跃迁，且附带明确成本降幅，对关注多模态生成的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">The Decoder</source>
-<category>多模态</category>
-<category>图像编辑</category>
-<category>阿里巴巴</category>
-<category>Qwen</category>
-</item>
-<item><title>三星向苹果提出移动 DRAM 涨价约 30% 并获接受</title><link>https://www.ithome.com/1/050/025.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/025.htm</guid>
-<pubDate>Wed, 30 Dec 2026 21:10:28 +0800</pubDate>
-<description>&lt;p&gt;受 AI 服务器用 HBM 与 DDR5 挤占产能影响，移动 DRAM 供应趋紧，群智咨询预计 2027 年一季度 LPDDR4X 4GB 与 LPDDR5X 12GB 合约价分别环比上涨 21% 和 13%，三星已向苹果提出约 30% 的涨价要求并获接受。同期手机 UFS 3.1 256GB 合约价预计下跌 8%，eMMC 5.1 16GB 跌 16%，消费级 512GB SSD 跌 4%，存储市场呈现 DRAM 与 NAND 的明显分化。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 服务器产能挤占导致移动 DRAM 涨价、NAND 跌价的分化格局，是算力基础设施供需变化向终端传导的实质信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/050/025.htm">IT之家 · IT业界</source>
-<category>存储芯片</category>
-<category>DRAM</category>
-<category>NAND</category>
-<category>三星</category>
-<category>苹果</category>
-<category>AI 服务器</category>
-</item>
-<item><title>LeCun 称思维链只是权宜之计</title><link>https://x.com/rohanpaul_ai/status/2138260458490716171</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138260458490716171</guid>
-<pubDate>Wed, 30 Dec 2026 21:06:34 +0800</pubDate>
-<description>&lt;p&gt;Yann LeCun 在演讲中直言，大模型通过生成大量 token 模拟的思维链只是权宜之计，并非真正的推理。他认为人类与动物的思考主要依赖心理意象和心智模型，而非语言符号，因此把思考过程等同于符号空间中的操作并不成立。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;LeCun 对思维链本质的公开质疑触及大模型推理范式的核心争议，值得关注推理路线演进的读者留意。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138260458490716171">Rohan Paul (@rohanpaul_ai)</source>
-<category>大模型</category>
-<category>思维链</category>
-<category>推理</category>
 </item>
 </channel>
 </rss>
