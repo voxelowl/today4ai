@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 30 Dec 2026 07:34:02 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
 <pubDate>Wed, 30 Dec 2026 07:34:02 +0800</pubDate>
@@ -34,6 +34,14 @@
 据 GitHub 对 Provos 的访谈披露，Mythos 模型在分析海量代码时定位到了 TCP 选择性确认与转发确认逻辑中的缺陷，并给出了可复现的证据链。访谈同时强调，AI 智能体在漏洞挖掘中的核心价值不在于堆砌未经验证的报告，而在于输出可验证的复现路径，从而帮助防御方预判系统失效模式。Provos 还结合 bcrypt 与蜜罐等安全实践，讨论了自动化手段如何改变攻防节奏。
 
 这一案例标志着 AI 智能体正从辅助代码审查走向独立发现深层系统漏洞，对长期依赖人工审计和模糊测试的安全生态构成实质冲击。随着模型能够穿透数十年历史代码并精准定位缺陷，软件供应链的维护者将面临更紧迫的旧代码重审压力，攻防双方围绕自动化漏洞挖掘的竞速也将进一步升级。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;GitHub Blog · AI &amp;amp; ML, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>月之暗面发布 Kimi K3.2 Flash 登顶开源智能体榜</title><link>https://todayforai.com/en/story/story-3072cbcf-f76</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3072cbcf-f76</guid>
+<pubDate>Wed, 30 Dec 2026 02:34:30 +0800</pubDate>
+<description>&lt;p&gt;月之暗面正式发布首个 Flash 系列模型 Kimi K3.2 Flash，主打速度与成本效率，提供 100 万 tokens 上下文窗口并原生支持图像与视频输入。该模型已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配，API 定价为每百万输入 token 2 元、输出 8 元，缓存命中输入仅 0.04 元，未来数周将开放 API 与模型权重。
+
+多源评测显示，Kimi K3.2 Flash 在 Artificial Analysis 智能指数上取得 43 分，与上一代旗舰 K3.1 Pro 持平，领先 DeepSeek V4.1 Flash 5 分；在 Agent Arena Index 中，其 Max 版本以 1245 分登顶开源权重模型榜首，领先 K3.1 Pro 88 分，单任务中位成本仅 0.33 美元，较 GPT-6.2 Astra 低 91%、较 Claude Sonnet 5.5 低 65% 且分数反超 15 分。在 Code Arena WebDev 榜单中，该模型升至总榜第五并成为第一开源权重模型，领先第二名 70 分，成本较 GPT-6.2 Astra 低 94.5%。不过官方承认其在复杂任务上仍弱于 K3.1 Pro 及其他前沿模型，且单任务输出 token 高达 277K，为 K3.1 Pro 的 3.4 倍，成本效率仍是主要短板。
+
+若权重如期开源，Kimi K3.2 Flash 将以远低于闭源前沿模型的成本取得接近或更高的智能体与代码能力，重塑性价比帕累托前沿。其原生多模态与百万上下文能力，叠加国产芯片适配，为开发者提供了轻量…&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;OpenRouter (@OpenRouter), Artificial Analysis (@ArtificialAnlys), Artificial Analysis, Kimi 博客 (月之暗面), Arena.ai (@arena), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>索尼更新隐私政策 默认用 PlayStation 用户数据训练 AI</title><link>https://todayforai.com/en/story/story-cc296466-e82</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cc296466-e82</guid>
 <pubDate>Tue, 29 Dec 2026 21:57:14 +0800</pubDate>
@@ -74,10 +82,6 @@
 从技术架构看，SeedWorld 的核心突破在于将空间布局、物体运动、相机视角与事件逻辑的控制能力开放为标准化接口，并原生生成音频与清晰几何结构。这意味着世界模型不再局限于被动生成视频，而是转向可精确编程的动态环境构建。官方强调，该模型在多项主流世界模型基准上超越此前最佳结果，其多视角一致渲染与长时程物理预测能力已具备工程可用性。
 
 行业影响方面，SeedWorld 的发布标志着世界模型竞争从视觉逼真度转向物理可控性与交互深度。该模型可直接用于 VLA 策略优化的具身智能仿真，为机器人训练提供低成本、高保真的虚拟环境。字节跳动将控制能力开放为接口的策略，有望降低开发者构建 4D 交互场景的门槛，推动世界模型从研究演示走向产业基础设施。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>vLLM-Omni 推出 Cloud TPU 后端 支持图像与视频生成</title><link>https://todayforai.com/en/story/story-ad5cea47-28f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ad5cea47-28f</guid>
-<pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
-<description>&lt;p&gt;vLLM 项目发布 vllm-omni-torchtpu 0.34.0，为 vLLM-Omni 多模态推理栈新增 Cloud TPU 后端，使流水线与调度器无需改动模型代码即可运行在 TPU v7x（Ironwood）上。首版覆盖 FLUX、Qwen-Image、Wan 与 LTX-2 四个扩散模型家族，并借助 Pallas 注意力内核、可选编译与单机最多 8 卡并行实现推理加速。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;vLLM 官方博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
