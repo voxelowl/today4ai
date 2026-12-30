@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 01:47:11 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 02:37:17 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Why I Abandoned Fully Automated Agent Loops for Human in the Loop</title><link>https://x.com/dotey/status/2138343685464948914</link><guid isPermaLink="true">https://x.com/dotey/status/2138343685464948914</guid>
+<pubDate>Thu, 31 Dec 2026 02:37:17 +0800</pubDate>
+<description>&lt;p&gt;After testing yetone&amp;#x27;s agent workflow and running an automated loop for a while, the author reverted to handling issues one by one with an agent. Automated loops tend to produce PRs that get merged without reflection, erasing the reasoning behind each decision, whereas human-in-the-loop keeps context and sparks new ideas. The author frames this as a personal preference sample rather than a verdict on the workflow.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;放弃全自动 loop 后我更信任人在回路&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一线实践者对全自动 Agent loop 与人在回路取舍的真实体验样本，对 Agent 工作流设计有参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 34/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2138343685464948914">宝玉 (@dotey)</source>
+<category>智能体</category>
+<category>人在回路</category>
+<category>工作流</category>
+<category>开发者实践</category>
+</item>
+<item><title>NEJM AI Makes AI Checks Standard in Peer Review</title><link>https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</link><guid isPermaLink="true">https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</guid>
+<pubDate>Thu, 31 Dec 2026 02:17:47 +0800</pubDate>
+<description>&lt;p&gt;The medical journal NEJM AI will make AI-assisted manuscript checks a standard part of peer review starting in 2027, while cutting the minimum number of outside reviewers from two to one. Editors will use licensed enterprise AI tools to flag statistical errors and confounding factors, with human editors retaining all final decisions.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NEJM AI 将 AI 审查纳入同行评审标准流程&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是学术出版领域将 AI 正式嵌入同行评审流程的标志性政策变化，对科研评审与 AI 治理具有参考价值。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/">The Decoder</source>
+<category>同行评审</category>
+<category>AI 治理</category>
+<category>学术出版</category>
+<category>NEJM AI</category>
+</item>
 <item><title>Software Stocks Split as Cybersecurity ETF Surges 94% in 2026</title><link>https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/</link><guid isPermaLink="true">https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/</guid>
 <pubDate>Thu, 31 Dec 2026 01:47:11 +0800</pubDate>
 <description>&lt;p&gt;The software ETF IGV fell just 1% in 2026, but excluding a dozen cybersecurity names the rest of the sector dropped roughly 20%, with Salesforce, ServiceNow, Adobe and Intuit down 40% to 57%. AI budgets are shifting from traditional SaaS applications toward security and compute, with the cybersecurity ETF up 94% and semiconductors up 40%, making the touted software comeback a structural split rather than a recovery.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;软件股分化加剧 网络安全板块年内涨 94%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体收益数据揭示 AI 预算再分配对软件与安全板块的撕裂效应，对判断 AI 产业资金流向有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
@@ -21,6 +39,15 @@
 <category>Anthropic</category>
 <category>Grok</category>
 <category>行业争议</category>
+</item>
+<item><title>rustc-brr Speeds Up Rust Development Builds by Up to 18.6x</title><link>https://github.com/eisbaw/rustc-brr</link><guid isPermaLink="true">https://github.com/eisbaw/rustc-brr</guid>
+<pubDate>Thu, 31 Dec 2026 01:09:31 +0800</pubDate>
+<description>&lt;p&gt;rustc-brr patches rustc and Cargo to make Rust development builds 2.3x to 3.9x faster, with post-edit builds 3.0x to 18.6x faster. The tradeoff is that brr build defaults to Cranelift instead of LLVM, making generated programs run 1.4x slower on median and 3.0x to 3.9x slower in ruff. It is research code for one fixed nightly version on Linux, not a daily-use toolchain.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;rustc-brr 让 Rust 开发构建提速最高 18.6 倍&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Rust 开发者的编译器加速实验，给出可复现的构建与运行耗时数据，并明确说明性能取舍与适用范围。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/eisbaw/rustc-brr">Hacker News AI</source>
+<category>Rust</category>
+<category>编译器</category>
+<category>开发工具</category>
+<category>Cranelift</category>
 </item>
 <item><title>Ladybird Browser Ships Native Windows Alpha Build</title><link>https://ladybird.org/posts/windows-alpha/</link><guid isPermaLink="true">https://ladybird.org/posts/windows-alpha/</guid>
 <pubDate>Thu, 31 Dec 2026 00:50:14 +0800</pubDate>
@@ -56,6 +83,15 @@
 <category>提示工程</category>
 <category>开源技能</category>
 <category>创意发散</category>
+</item>
+<item><title>Dropbox Automates Launch Content with AWS Quick Flows</title><link>https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</guid>
+<pubDate>Thu, 31 Dec 2026 00:32:47 +0800</pubDate>
+<description>&lt;p&gt;Dropbox built the Launch Readiness Content Orchestration Platform on AWS Quick, compressing a multi-day manual launch-content process spanning more than 20 systems into minutes. The case shows how enterprises can combine knowledge retrieval and generative content creation in multi-step AI workflows, though it is a vendor-bound customer story without reusable technical specifics.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Dropbox 用 AWS Quick 将发布材料生成缩至分钟级&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了企业级 AI 工作流在真实发布流程中的落地效果，但属于 AWS 客户案例且缺少可复用技术细节，注意力价值有限。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · tools · signal 38/100&lt;/p&gt;</description>
+<source url="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/">AWS Machine Learning Blog</source>
+<category>企业 AI 工作流</category>
+<category>AWS</category>
+<category>Dropbox</category>
+<category>内容自动化</category>
 </item>
 <item><title>SpaceX Engineers Secretly Used Anthropic Models to Train Grok</title><link>https://www.ithome.com/1/050/061.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/061.htm</guid>
 <pubDate>Wed, 30 Dec 2026 23:58:41 +0800</pubDate>
@@ -232,41 +268,6 @@
 <category>大模型</category>
 <category>思维链</category>
 <category>推理</category>
-</item>
-<item><title>英伟达投资的新云厂商面临 2027 年算力需求考验</title><link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
-<pubDate>Wed, 30 Dec 2026 21:00:00 +0800</pubDate>
-<description>&lt;p&gt;英伟达通过投资、采购与合同为 CoreWeave、Crusoe、Lambda 等新云厂商托底，形成芯片卖出再租回的循环依赖。随着 2027 年临近，这些公司高度依赖英伟达的需求与融资支持，一旦英伟达收缩，整个新云板块可能承压。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章揭示了英伟达与新云厂商之间投资、采购与租赁交织的循环依赖，是理解 AI 算力基础设施风险的重要产业分析。&lt;/p&gt;&lt;p&gt;The Verge AI · compute · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">The Verge AI</source>
-<category>英伟达</category>
-<category>算力基础设施</category>
-<category>新云厂商</category>
-<category>AI 泡沫</category>
-</item>
-<item><title>资深工程师一年未开编辑器，AI 编程重塑开发方式</title><link>https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</link><guid isPermaLink="true">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</guid>
-<pubDate>Wed, 30 Dec 2026 20:57:39 +0800</pubDate>
-<description>&lt;p&gt;一位资深工程师自述已超过一年未打开文本编辑器，日常以写 Prompt 驱动 AI 完成编码，PR 评审改为依据描述与工作证据而非逐行读代码。作者认为传统手写代码的乐趣正在消失，但 AI 代理带来的产品构建能力如同获得超能力，并预判这一转变将像互联网一样快速重塑行业。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自一线工程师的亲身实践观察，具体描述了 AI 代理接管编码与 PR 评审后的工作流变化，对关注 AI 编程范式演进的读者具有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">Hacker News AI</source>
-<category>AI 编程</category>
-<category>智能体</category>
-<category>软件工程</category>
-<category>开发者体验</category>
-</item>
-<item><title>1X NEO 人形机器人启动首批交付 仅限团队亲友</title><link>https://www.ithome.com/1/050/017.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/017.htm</guid>
-<pubDate>Wed, 30 Dec 2026 20:47:40 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 投资的人形机器人公司 1X 已启动家用机器人 NEO 的首批交付，但仅面向团队成员的亲友，普通预订用户尚无明确收货时间表。公司同时放弃原计划的真人远程操控“专家模式”，以回应家庭隐私担忧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能头部公司首次交付家用机器人，虽范围有限且无技术参数，但交付节奏与远程操控方案调整具有行业信号意义。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/050/017.htm">IT之家 · IT业界</source>
-<category>具身智能</category>
-<category>人形机器人</category>
-<category>1X</category>
-<category>OpenAI</category>
-</item>
-<item><title>谷歌测试环境遭未授权外泄 模型权重是否失窃成疑</title><link>https://simonwillison.net/2026/Dec/30/helen-toner/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
-<pubDate>Wed, 30 Dec 2026 20:44:22 +0800</pubDate>
-<description>&lt;p&gt;谷歌发布措辞含糊的公告，称其测试环境发生未授权数据外泄，但未明确是否涉及模型权重。前 OpenAI 董事会成员 Helen Toner 指出，若权重未被窃取，谷歌应立即澄清；否则这将是已知首例头部 AI 公司模型权重失窃事件。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及头部 AI 公司模型权重安全这一高敏感议题，虽信息尚不完整，但对关注 AI 安全与产业风险的读者具有实质价值。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://simonwillison.net/2026/Dec/30/helen-toner/">Simon Willison 博客</source>
-<category>AI 安全</category>
-<category>模型权重</category>
-<category>Google</category>
 </item>
 </channel>
 </rss>
