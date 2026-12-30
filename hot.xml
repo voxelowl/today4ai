@@ -67,14 +67,6 @@ SeedWorld 的核心突破在于将空间布局、物体运动、相机视角与�
 
 此举凸显定制 ASIC 在 AI 基础设施中的分量，也意味着 OpenAI 的算力部署将获得更高的资金杠杆。对甲骨文而言，通过持有并出租定制芯片，可强化其在 AI 云服务市场的资产壁垒；对博通来说，供应商融资模式则有助于锁定大客户订单。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>OpenAI Codex Cloud 上线 iPhone 实时预览 iOS 应用</title><link>https://todayforai.com/en/story/story-47e64574-1e1</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47e64574-1e1</guid>
-<pubDate>Tue, 29 Dec 2026 17:35:14 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 为 Codex Cloud 推出移动端实时预览功能，开发者可在 iPhone 或 iPad 上通过自然语言生成并即时试玩 iOS 应用，无需打开 Xcode 或保持 Mac 开机。该功能已向 ChatGPT Plus、Pro 和 Business 订阅用户开放，标志着 AI 辅助开发向移动场景迈出关键一步。
-
-综合多方信源，预览通过浏览器私密链接运行，不向手机安装应用，且仅支持 SwiftUI 部分功能。用户可在聊天窗口旁直接交互并迭代修改，云端任务默认最长保留 7 天。但原生编译、代码签名与真机安装仍依赖装有 Xcode 的 Mac，独立云环境首次也需在桌面端或网页端创建，暂不支持 Android 与 Apple Watch。
-
-这一更新降低了 iOS 开发的原型验证门槛，将代码生成与即时反馈整合到手机端，适合快速试错与轻量开发。尽管最终构建环节仍受限于 Mac，但移动端预览补齐了 Codex Cloud 的关键环节，有望吸引更多非专业开发者参与应用创作，并推动 AI 编程工具向全平台渗透。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;机器之心 (微信公众号), The Decoder, IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
-</item>
 <item><title>摩尔线程发布全国产晶圆庐山与旗舰 GPU S6000</title><link>https://todayforai.com/en/story/story-a453429d-fb4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a453429d-fb4</guid>
 <pubDate>Wed, 30 Dec 2026 19:51:56 +0800</pubDate>
 <description>&lt;p&gt;摩尔线程在 MUSA 开发者大会上发布全国产晶圆“庐山”工程，并推出新一代旗舰 GPU S6000，宣称打通从芯片设计、晶圆制造、封测到超节点与十万卡级智算集群的全链条国产化。公司同时宣布 MUSA 开发者规模突破 100 万，生态建设进入新阶段。
@@ -82,6 +74,14 @@ SeedWorld 的核心突破在于将空间布局、物体运动、相机视角与�
 “庐山”工程历时三年，联合数百家上下游伙伴共同推进。旗舰 GPU S6000 的 AI 算力达到上一代 3 倍，16 芯片集成的 SGX6000H 整机训练性能为上一代 5 倍，宣称可支撑 10 万亿参数大模型训练。同期发布的还有 C256 超节点及 96GB 显存消费级显卡。京东透露已基于该方案搭建万卡级集群，并计划明年扩至十万卡。
 
 此次发布标志着国产 GPU 从单点芯片突破迈向全链条自主可控，为超大规模 AI 训练提供了本土化算力底座。开发者生态的快速扩张与头部互联网公司的规模化部署，将加速国产算力在智算中心和大模型训练场景中的商业化落地，对全球 AI 算力竞争格局产生实质影响。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;量子位 (微信公众号), 量子位官网&lt;/p&gt;</description>
+</item>
+<item><title>小米发布 Xiaomi-Robotics-2 通用机器人基座模型</title><link>https://todayforai.com/en/story/story-a7c05748-0e0</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a7c05748-0e0</guid>
+<pubDate>Wed, 30 Dec 2026 18:52:56 +0800</pubDate>
+<description>&lt;p&gt;小米正式发布通用机器人基座模型 Xiaomi-Robotics-2，主打真实场景开箱即用与长时自主作业能力。官方宣称，该模型仅凭自然语言指令即可在未见环境中完成 200 余项开放任务，覆盖柔性物体操作、铰链机构与精细工具使用，并在汽车工厂实现两台机器人连续 20 小时折叠 3294 个料箱的落地验证。
+
+技术细节上，Xiaomi-Robotics-2 以单一权重支持多任务泛化，仅用 20% 数据微调即可达到上一代模型与 π0.5 的全量数据表现，效率提升显著。在 RoboCasa365 基准测试中，其平均任务成功率达 69.2%，位列 Non-agentic 组第一；在 48 项开放任务评测中，平均进度 78.1%、成功率 54.2%。小米同时宣布计划开源该模型并提供 API 服务，降低开发者接入门槛。
+
+此举标志着小米在具身智能赛道从硬件向“基座模型+生态”延伸，以开源和 API 策略抢占机器人开发者入口。若长时自主作业能力在更多场景复现，将加速通用机器人在工业与商业场景的规模化部署，并对现有具身智能基座模型格局形成直接竞争。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 量子位官网&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
