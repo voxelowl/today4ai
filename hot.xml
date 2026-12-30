@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Wed, 30 Dec 2026 07:22:37 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
-<pubDate>Wed, 30 Dec 2026 03:25:30 +0800</pubDate>
+<pubDate>Wed, 30 Dec 2026 07:34:02 +0800</pubDate>
 <description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
 
 综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
@@ -75,13 +75,9 @@
 
 行业影响方面，SeedWorld 的发布标志着世界模型竞争从视觉逼真度转向物理可控性与交互深度。该模型可直接用于 VLA 策略优化的具身智能仿真，为机器人训练提供低成本、高保真的虚拟环境。字节跳动将控制能力开放为接口的策略，有望降低开发者构建 4D 交互场景的门槛，推动世界模型从研究演示走向产业基础设施。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;字节 Seed 官方动态, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>Google DeepMind 为 Gemini 加装密码分析安全护栏</title><link>https://todayforai.com/en/story/story-dc0b83dd-c6c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-dc0b83dd-c6c</guid>
-<pubDate>Tue, 29 Dec 2026 11:56:22 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 宣布为 Gemini 最新模型 Carbon 与 Neon 部署专用密码分析安全护栏，并同步更新《生成式 AI 禁用政策》，明确禁止用户利用模型破解广泛使用的加密方案、削弱密码学所依赖的计算困难性假设，或以影响密码学安全的方式缩小计算复杂性类别差距。这是继 Anthropic、OpenAI 之后，一个月内第三家前沿模型厂商对数学能力设限，标志着 AI 安全治理正从内容合规延伸至基础密码学安全。
-
-护栏采用窄口径拦截策略，常规数理科研、数学证明生成与验证、密码学教学、防御性安全审计以及后量子密码迁移等正当用途仍被允许。谷歌预计仅极少数高度具体的请求会受影响，但承认双重用途请求仍可能出现误拒，且尚未公布误拒率，书面政策中也暂未出现密码学相关条款。独立测试 CryptoScan 显示，Neon 在 12 月 27 日答对全部 52 道已公开攻击研究题目，而 GPT-6.3 Astra 在 12 月 22 日仅答对 8 道，模型间密码分析能力差距显著，凸显护栏部署的紧迫性。
-
-此举回应了 AI 加速密码分析带来的现实风险，并与美国 NSA、CISA 等机构推动的后量子加密迁移倡议相呼应。谷歌已与七家 AI 实验室及互联网公司共同承诺支持加密迁移，并表示将持续与防御方合作，在拦截能力与误报率之间迭代优化。对开发者而言，防御性安全研究与后量子迁移工具链不受影响，但涉及密码分析的双重用途请求将面临更严格审查。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代, The Decoder, 量子位 (微信公众号), Google DeepMind, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+<item><title>vLLM-Omni 推出 Cloud TPU 后端 支持图像与视频生成</title><link>https://todayforai.com/en/story/story-ad5cea47-28f</link><guid isPermaLink="true">https://todayforai.com/en/story/story-ad5cea47-28f</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+<description>&lt;p&gt;vLLM 项目发布 vllm-omni-torchtpu 0.34.0，为 vLLM-Omni 多模态推理栈新增 Cloud TPU 后端，使流水线与调度器无需改动模型代码即可运行在 TPU v7x（Ironwood）上。首版覆盖 FLUX、Qwen-Image、Wan 与 LTX-2 四个扩散模型家族，并借助 Pallas 注意力内核、可选编译与单机最多 8 卡并行实现推理加速。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;vLLM 官方博客&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
