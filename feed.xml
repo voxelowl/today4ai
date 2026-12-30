@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 04:37:33 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 05:24:12 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Sabi Unveils Nimbus-1, First Non-Contact EEG Chip</title><link>https://x.com/rohanpaul_ai/status/2138385688714436659</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138385688714436659</guid>
+<pubDate>Thu, 31 Dec 2026 05:24:12 +0800</pubDate>
+<description>&lt;p&gt;Sabi has published technical specs for Nimbus-1, a chip that reads EEG signals through hair and 5 mm of air without gel or scalp contact, retaining 71% of signal strength versus 6% for standard EEG chips. The design targets up to 70,000 sensors per cap, offering a new path for non-invasive brain-computer interfaces.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Sabi 发布全球首款非接触式脑电芯片 Nimbus-1&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;非接触式脑电芯片在信号保真度上实现数量级提升，直接关系到无创脑机接口的可行性与规模化部署。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 68/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138385688714436659">Rohan Paul (@rohanpaul_ai)</source>
+<category>脑机接口</category>
+<category>脑电芯片</category>
+<category>非接触传感</category>
+<category>Sabi</category>
+</item>
+<item><title>Grace Debuts Self-Hosted Compiler Outperforming Rust and Clang</title><link>https://grace.egoist.dev/</link><guid isPermaLink="true">https://grace.egoist.dev/</guid>
+<pubDate>Thu, 31 Dec 2026 05:11:31 +0800</pubDate>
+<description>&lt;p&gt;Grace is a systems language targeting x86-64, ARM64 and WebAssembly that emphasizes proving its own code, now with a self-hosted compiler. Its benchmarks claim wins or ties against Rust 1.100 across all 33 core and stdlib workloads, up to 11.5x faster SQLite performance, and a 574 ms self-host build of 71k lines of code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grace 发布自举编译器 性能超越 Rust 与 Clang&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以自举编译器和可验证正确性切入，并给出可复现的跨语言性能对比，对关注编译技术与系统软件生态的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://grace.egoist.dev/">Hacker News AI</source>
+<category>系统编程语言</category>
+<category>编译器</category>
+<category>性能基准</category>
+<category>开源</category>
+</item>
 <item><title>Codex Scheduled Task Monitors Cloudflare Cost Anomalies Daily</title><link>https://x.com/dotey/status/2138373951344853121</link><guid isPermaLink="true">https://x.com/dotey/status/2138373951344853121</guid>
 <pubDate>Thu, 31 Dec 2026 04:37:33 +0800</pubDate>
 <description>&lt;p&gt;The author shares a practical Codex scheduled-task setup that pulls Cloudflare usage and estimated costs daily, breaking down Worker, R2 and D1 spending and suggesting optimizations. It addresses a real failure mode: a BI tool without aggregation repeatedly scans full tables, exhausting D1 limits and inflating bills.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Codex 定时任务每日监控 Cloudflare 费用异常&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可直接复用的 Codex 定时任务提示词与成本监控工作流，并附带 D1 全表扫描导致账单失控的真实案例，具备实用价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 62/100&lt;/p&gt;</description>
@@ -93,9 +111,9 @@
 <category>工作流</category>
 <category>开发者实践</category>
 </item>
-<item><title>Google Cloud 开源 SpannerCG 代码图谱</title><link>https://x.com/Marktechpost/status/2138339762658570712</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2138339762658570712</guid>
+<item><title>Google Cloud Open-Sources SpannerCG Code Graph for AI Agents</title><link>https://x.com/Marktechpost/status/2138339762658570712</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2138339762658570712</guid>
 <pubDate>Thu, 31 Dec 2026 02:21:42 +0800</pubDate>
-<description>&lt;p&gt;Google Cloud 开源 SpannerCG，将代码仓库一次性索引为共享代码图谱，让 Claude Code、Codex 等编码智能体通过 MCP 直接查询源码、调用路径与依赖关系，而非逐文件搜索。官方测试称 token 消耗最多降低 50%、工具调用最多减少 65%，但外部测试显示收益并不稳定，Django 相关问题 token 反而增加 79%。项目采用 MIT 许可、支持 34 种语言，共享版本需 Spanner Enterprise，按每节点小时 1.23 美元计费。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为编码智能体提供共享代码图谱的 MCP 方案，附官方与外部实测数据，对 Agent 工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · tools · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google Cloud has open-sourced SpannerCG, a shared code graph that indexes each repository once into Spanner so coding agents like Claude Code, Codex and Antigravity can query source, call paths and dependents over MCP instead of searching files. Google reports up to 50% fewer tokens and 65% fewer tool calls in its own tests, while an outside test found tool calls dropped on 5 of 6 tasks but tokens fell on only one, with a Django question using 79% more. The code is MIT-licensed and covers 34 languages; the shared version requires Spanner Enterprise at $1.23 per node-hour.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google Cloud 开源 SpannerCG 代码图谱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为编码智能体提供共享代码图谱的 MCP 方案，附官方与外部实测数据，对 Agent 工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · tools · signal 68/100&lt;/p&gt;</description>
 <source url="https://x.com/Marktechpost/status/2138339762658570712">Marktechpost (@Marktechpost)</source>
 <category>代码图谱</category>
 <category>MCP</category>
@@ -211,25 +229,25 @@
 <category>模型访问</category>
 <category>训练数据</category>
 </item>
-<item><title>Spain Arrests Man Suspected of AI-Powered Cyberattack on Traffic Authority</title><link>https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/</link><guid isPermaLink="true">https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/</guid>
+<item><title>西班牙逮捕涉嫌用 AI 攻击交通管理系统的男子</title><link>https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/</link><guid isPermaLink="true">https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/</guid>
 <pubDate>Wed, 30 Dec 2026 23:42:51 +0800</pubDate>
-<description>&lt;p&gt;Spanish authorities arrested a man suspected of using AI to carry out a cyberattack on the country&amp;#x27;s traffic authority. The case is a recent law-enforcement example of AI being weaponized for cybercrime, though the source provides only headline-level information without attack methods, impact, or investigation details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;西班牙逮捕涉嫌用 AI 攻击交通管理系统的男子&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 被用于网络攻击的执法案例具有行业安全信号价值，但原文仅有标题，事实密度低。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;西班牙警方逮捕一名男子，其被怀疑利用 AI 技术对交通管理机构发动网络攻击。该案是 AI 被用于网络犯罪的最新执法案例，但原文仅提供标题级信息，缺少攻击手法、影响范围与调查进展等细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 被用于网络攻击的执法案例具有行业安全信号价值，但原文仅有标题，事实密度低。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/">Hacker News AI</source>
 <category>AI 安全</category>
 <category>网络攻击</category>
 <category>执法</category>
 </item>
-<item><title>How to Disable Gemini Pop-ups in Google Docs</title><link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
+<item><title>Google Docs 关闭 Gemini 弹窗的实用方法</title><link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
 <pubDate>Wed, 30 Dec 2026 23:27:00 +0800</pubDate>
-<description>&lt;p&gt;The article gives step-by-step menu instructions to remove the Gemini writing prompt in Google Docs and points to a browser extension that hides AI elements across Google Search, Gmail, YouTube and other products. It is a practical how-to collection rather than news about new AI capabilities.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google Docs 关闭 Gemini 弹窗的实用方法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;属于可独立使用的实用技巧，但仅涉及关闭既有 AI 界面，信息增量与行业重要性有限。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;文章提供关闭 Google Docs 中 Gemini 写作提示框的具体菜单路径，并介绍可隐藏 Google 搜索、Gmail、YouTube 等产品内 AI 元素的浏览器扩展。内容属于面向普通用户的实用技巧合集，不涉及模型或产品的新进展。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;属于可独立使用的实用技巧，但仅涉及关闭既有 AI 界面，信息增量与行业重要性有限。&lt;/p&gt;&lt;p&gt;TechCrunch AI · tools · signal 38/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">TechCrunch AI</source>
 <category>Google Docs</category>
 <category>Gemini</category>
 <category>实用技巧</category>
 </item>
-<item><title>Samsung Electronics Falls 34% in Worst Quarter Since 2000</title><link>https://www.ithome.com/1/050/054.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/054.htm</guid>
+<item><title>三星电子单季跌 34% 创 26 年最差</title><link>https://www.ithome.com/1/050/054.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/054.htm</guid>
 <pubDate>Wed, 30 Dec 2026 23:05:47 +0800</pubDate>
-<description>&lt;p&gt;Samsung Electronics fell 34% in Q4 2026, its worst quarterly performance in 26 years, as investors questioned whether AI-driven memory chip profits can last; SK Hynix posted its worst quarter since 2008. Analysts have cut 2027-2028 earnings forecasts, shifting focus from record profits to the durability of AI infrastructure spending.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;三星电子单季跌 34% 创 26 年最差&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;存储芯片巨头单季暴跌 34% 是 AI 资本开支周期见顶担忧的直接市场信号，对判断算力基础设施走向具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;受市场对 AI 前景担忧加剧、存储芯片价格走弱影响，三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最差单季表现，SK 海力士同步创 2008 年以来最大单季跌幅。分析师已下调两家存储巨头 2027 至 2028 年盈利预期，市场焦点从创纪录利润转向 AI 资本开支能否持续。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;存储芯片巨头单季暴跌 34% 是 AI 资本开支周期见顶担忧的直接市场信号，对判断算力基础设施走向具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/050/054.htm">IT之家 · IT业界</source>
 <category>存储芯片</category>
 <category>AI 资本开支</category>
@@ -253,22 +271,6 @@
 <category>字节跳动</category>
 <category>具身智能</category>
 <category>3D 生成</category>
-</item>
-<item><title>AWS CEO 称企业引入 AI 后约一成员工或需转岗</title><link>https://x.com/rohanpaul_ai/status/2138285228242448492</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138285228242448492</guid>
-<pubDate>Wed, 30 Dec 2026 22:45:00 +0800</pubDate>
-<description>&lt;p&gt;AWS CEO Matt Garman 提出企业引入 AI 后员工分化的经验比例：10%–20% 能快速上手，约 70% 需要培训支持，约 10% 可能无法适应而需另寻出路。他强调这些数字并非精确统计，但方向上符合其观察，并警告只押注头部 20%、裁掉 80% 的做法是糟糕结局。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自头部云厂商 CEO 的企业 AI 落地人力结构判断，对关注 AI 组织变革的读者有参考价值，但属经验性观点而非可验证数据。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 42/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138285228242448492">Rohan Paul (@rohanpaul_ai)</source>
-<category>企业 AI 落地</category>
-<category>组织变革</category>
-<category>AWS</category>
-</item>
-<item><title>Jack Clark 预测 2027 年科学家将转向解读机器发现</title><link>https://x.com/rohanpaul_ai/status/2138285227705319572</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138285227705319572</guid>
-<pubDate>Wed, 30 Dec 2026 22:45:00 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 联合创始人 Jack Clark 预测，从 2027 年起，顶尖科学家将逐步从亲自做研究转向理解和解释机器所取得的科学发现，并认为这会催生一个全新的知识领域。该判断来自一档播客访谈，属于对 AI 科研范式变化的个人展望，尚无具体数据或可验证成果支撑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;来自 Anthropic 联合创始人的前沿判断，触及 AI 参与科学发现后的科研分工变化，但仅为播客中的个人预测，缺乏实证支撑。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138285227705319572">Rohan Paul (@rohanpaul_ai)</source>
-<category>AI for Science</category>
-<category>Anthropic</category>
-<category>行业观点</category>
 </item>
 </channel>
 </rss>
