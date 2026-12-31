@@ -1,20 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 09:15:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 09:40:26 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>DeepMind 论文提出 MemOrch 记忆编排方法</title><link>https://x.com/rohanpaul_ai/status/2138443772291694717</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138443772291694717</guid>
+<item><title>OpenAI Says AI Models Are Reshaping Compute Infrastructure</title><link>https://www.ithome.com/1/050/101.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/101.htm</guid>
+<pubDate>Thu, 31 Dec 2026 09:40:26 +0800</pubDate>
+<description>&lt;p&gt;OpenAI hardware VP Richard Ho said AI models are already improving its custom ASIC and AMD processor designs and helping identify supply-chain bottlenecks. He said OpenAI has not ruled out similar collaborations with Nvidia or Google, nor building its own wafer fab for full vertical integration.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 称 AI 模型正推动算力基础设施进化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 硬件负责人首次公开谈及 AI 辅助芯片设计、供应链优化与自建晶圆厂的可能性，是算力基础设施路线的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/101.htm">IT之家 · IT业界</source>
+<category>算力基础设施</category>
+<category>OpenAI</category>
+<category>芯片设计</category>
+<category>供应链</category>
+</item>
+<item><title>吉利 EvaBot 具身机器人 2027 年落地工厂与门店</title><link>https://www.ithome.com/1/050/097.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/097.htm</guid>
+<pubDate>Thu, 31 Dec 2026 09:27:32 +0800</pubDate>
+<description>&lt;p&gt;吉利汽车集团在内部战略解析会上披露具身智能三形态布局，其中具身机器人 EvaBot 计划 2027 年在自有制造基地和门店实现特定场景任务落地。同时吉利将成立能源、电子、智能体三大事业群级产业军团，加速向 AI 科技型企业转型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吉利首次系统披露具身智能三形态与 EvaBot 落地时间表，并同步推进组织架构向 AI 转型，是汽车厂商切入具身智能赛道的实质动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/097.htm">IT之家 · 智能时代</source>
+<category>具身智能</category>
+<category>人形机器人</category>
+<category>吉利汽车</category>
+<category>产业转型</category>
+</item>
+<item><title>Frore Builds Custom 3D Cold Plate for Broadcom 3000W AI XPU</title><link>https://www.ithome.com/1/050/094.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/094.htm</guid>
+<pubDate>Thu, 31 Dec 2026 09:19:33 +0800</pubDate>
+<description>&lt;p&gt;Frore Systems has partnered with Broadcom to build a custom LiquidJet ultra-short-loop 3D cold plate for a 3000W AI XPU on the 3.5D XDSiP platform, tuned to 400W/cm² compute hotspots and 100W/cm² HBM heat flux with a thermal resistance of just 0.0079℃/W. Using semiconductor fabrication on metal wafers instead of conventional 2D microchannel cold plates, Frore claims a 25% gain in tokens per watt and has won a CES 2027 Innovation Award.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Frore 为博通 3000W AI XPU 定制 3D 冷板&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 3000W 级 AI 芯片的芯片级散热架构突破，直接关系超大规模 AI 算力部署的功耗与密度上限。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/094.htm">IT之家 · IT业界</source>
+<category>芯片散热</category>
+<category>博通</category>
+<category>先进封装</category>
+<category>算力基础设施</category>
+</item>
+<item><title>SSH 即注册的云端 Linux 电脑内置编码智能体</title><link>https://computerplease.dev/</link><guid isPermaLink="true">https://computerplease.dev/</guid>
+<pubDate>Thu, 31 Dec 2026 09:19:32 +0800</pubDate>
+<description>&lt;p&gt;Computer, Please 提供一台免注册的云端 Linux 电脑：任意用户名加 SSH 公钥即可登录，密钥指纹直接映射到独立磁盘，文件持久保留。底层用 unkernel 将 Linux 编译为 WebAssembly，运行在 Cloudflare Durable Object 中，由 kwemu 模拟 aarch64，SQLite 存储磁盘。同一 Durable Object 内还跑着基于 Workers AI 的编码智能体，可在虚拟机内执行 Bash 并编辑文件，无需用户提供 API 密钥。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 SSH 密钥指纹作为身份与存储隔离的极简云端 Linux 设计，加上 WebAssembly 内核与内置编码智能体的组合，对关注 AI 开发工具与云原生架构的读者有实操参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<source url="https://computerplease.dev/">Hacker News AI</source>
+<category>云端开发环境</category>
+<category>WebAssembly</category>
+<category>编码智能体</category>
+<category>Cloudflare</category>
+</item>
+<item><title>DeepMind Paper Proposes MemOrch to Curb Chatbot Memory Misuse</title><link>https://x.com/rohanpaul_ai/status/2138443772291694717</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138443772291694717</guid>
 <pubDate>Thu, 31 Dec 2026 09:15:00 +0800</pubDate>
-<description>&lt;p&gt;Google DeepMind 新论文指出，带记忆的聊天机器人即便掌握了正确事实，也可能因过度个性化、泄露隐私或附和用户错误信念而答错。其提出的 MemOrch 在生成前对记忆做“使用、静默尊重、丢弃”三类标注，并用 AI 检查器复核草稿；在 5 个模型上平均失败率从 24.4%–37.7% 降至 17.5%–19.9%，完整方案每题成本约 9.8–15.2 美分，仅规划步骤即可获得大部分收益。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;针对记忆型聊天机器人“有记忆却用错”的系统性失效给出可量化方法，对做 Agent 与个性化产品的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 74/100&lt;/p&gt;</description>
+<description>&lt;p&gt;A new Google DeepMind paper finds that memory-enabled chatbots can still answer badly even with correct facts, by over-personalizing, leaking private details, or echoing users&amp;#x27; false beliefs. Its proposed MemOrch labels each memory as use, respect silently, or drop before generation and uses AI checkers to review drafts; across five models average failure rates fell from 24.4%–37.7% to 17.5%–19.9%, at 9.8–15.2 cents per question for the full version, with the planning step alone capturing most of the gain.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;DeepMind 论文提出 MemOrch 记忆编排方法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;针对记忆型聊天机器人“有记忆却用错”的系统性失效给出可量化方法，对做 Agent 与个性化产品的团队有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 74/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138443772291694717">Rohan Paul (@rohanpaul_ai)</source>
 <category>大模型</category>
 <category>记忆机制</category>
 <category>Google DeepMind</category>
 <category>论文</category>
 </item>
-<item><title>Ramp 数据称 1% 初创公司占 80% AI 支出</title><link>https://x.com/rohanpaul_ai/status/2138437433889009872</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138437433889009872</guid>
+<item><title>Ramp Data Shows 1% of Startups Drive 80% of AI Spend</title><link>https://x.com/rohanpaul_ai/status/2138437433889009872</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138437433889009872</guid>
 <pubDate>Thu, 31 Dec 2026 08:49:49 +0800</pubDate>
-<description>&lt;p&gt;Y Combinator CEO Garry Tan 援引 Ramp 的信用卡数据称，仅 1% 的初创公司贡献了约 80% 的 AI 支出，AI 投入在创业生态中高度集中。DoorDash 联合创始人 Andy Fang 同时举例，过去需整支团队一个季度完成的迁移工作，如今一人两周即可完成，显示 AI 工具正在压缩工程人力需求。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以支付数据量化 AI 支出在初创生态中的极端集中度，并给出 AI 压缩工程人力的具体案例，对判断 AI 商业化与采用格局有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Y Combinator CEO Garry Tan cited Ramp card data showing that just 1% of startups account for roughly 80% of all AI spending, indicating highly concentrated AI adoption. DoorDash co-founder Andy Fang added that migrations that once took a full team a quarter now take one person two weeks, underscoring how AI tools are compressing engineering headcount needs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Ramp 数据称 1% 初创公司占 80% AI 支出&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以支付数据量化 AI 支出在初创生态中的极端集中度，并给出 AI 压缩工程人力的具体案例，对判断 AI 商业化与采用格局有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138437433889009872">Rohan Paul (@rohanpaul_ai)</source>
 <category>AI 支出</category>
 <category>初创生态</category>
@@ -206,66 +242,31 @@
 <category>忙碌海狸</category>
 <category>可计算性</category>
 </item>
-<item><title>An AI Skeptic Finds His Job Reshaped by Agents</title><link>https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</link><guid isPermaLink="true">https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</guid>
+<item><title>AI 让产品设计师不敢休假</title><link>https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</link><guid isPermaLink="true">https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</guid>
 <pubDate>Thu, 31 Dec 2026 05:55:23 +0800</pubDate>
-<description>&lt;p&gt;A self-described AI skeptic describes how agent tools reshaped his daily product design workflow and made him postpone a long-planned sabbatical. The piece is a personal essay with no specific models, benchmarks, or verifiable results, offering mainly a first-hand view of how AI is changing knowledge work.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 让产品设计师不敢休假&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以个人视角讨论 AI 对工作方式的冲击，属于观点评论而非技术或产业增量，可作为从业者心态参考但信息密度有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 34/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一位自称 AI 怀疑论者的产品设计师讲述自己如何被智能体工具改变工作方式，并因此推迟长期休假计划。文章属于个人体验式评论，没有给出具体模型、参数或可验证的实测数据，核心价值在于呈现一线从业者对 AI 工作流冲击的主观感受。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以个人视角讨论 AI 对工作方式的冲击，属于观点评论而非技术或产业增量，可作为从业者心态参考但信息密度有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 34/100&lt;/p&gt;</description>
 <source url="https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation">Hacker News AI</source>
 <category>AI 工作流</category>
 <category>观点评论</category>
 <category>智能体</category>
 </item>
-<item><title>Sabi Unveils Nimbus-1, First Non-Contact EEG Chip</title><link>https://x.com/rohanpaul_ai/status/2138385688714436659</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138385688714436659</guid>
+<item><title>Sabi 发布全球首款非接触式脑电芯片 Nimbus-1</title><link>https://x.com/rohanpaul_ai/status/2138385688714436659</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138385688714436659</guid>
 <pubDate>Thu, 31 Dec 2026 05:24:12 +0800</pubDate>
-<description>&lt;p&gt;Sabi has published technical specs for Nimbus-1, a chip that reads EEG signals through hair and 5 mm of air without gel or scalp contact, retaining 71% of signal strength versus 6% for standard EEG chips. The design targets up to 70,000 sensors per cap, offering a new path for non-invasive brain-computer interfaces.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Sabi 发布全球首款非接触式脑电芯片 Nimbus-1&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;非接触式脑电芯片在信号保真度上实现数量级提升，直接关系到无创脑机接口的可行性与规模化部署。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Sabi 发布 Nimbus-1 脑电芯片技术报告，宣称可在 5 毫米距离隔空读取脑电信号并保留 71% 信号强度，而传统 EEG 芯片仅保留 6%。该芯片无需导电凝胶或头皮接触，可穿透头发工作，并计划在单顶帽子中集成多达 7 万个传感器，为无创脑机接口提供新路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;非接触式脑电芯片在信号保真度上实现数量级提升，直接关系到无创脑机接口的可行性与规模化部署。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 68/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138385688714436659">Rohan Paul (@rohanpaul_ai)</source>
 <category>脑机接口</category>
 <category>脑电芯片</category>
 <category>非接触传感</category>
 <category>Sabi</category>
 </item>
-<item><title>Grace Debuts Self-Hosted Compiler Outperforming Rust and Clang</title><link>https://grace.egoist.dev/</link><guid isPermaLink="true">https://grace.egoist.dev/</guid>
+<item><title>Grace 发布自举编译器 性能超越 Rust 与 Clang</title><link>https://grace.egoist.dev/</link><guid isPermaLink="true">https://grace.egoist.dev/</guid>
 <pubDate>Thu, 31 Dec 2026 05:11:31 +0800</pubDate>
-<description>&lt;p&gt;Grace is a systems language targeting x86-64, ARM64 and WebAssembly that emphasizes proving its own code, now with a self-hosted compiler. Its benchmarks claim wins or ties against Rust 1.100 across all 33 core and stdlib workloads, up to 11.5x faster SQLite performance, and a 574 ms self-host build of 71k lines of code.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grace 发布自举编译器 性能超越 Rust 与 Clang&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以自举编译器和可验证正确性切入，并给出可复现的跨语言性能对比，对关注编译技术与系统软件生态的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Grace 是一款面向 x86-64、ARM64 与 WebAssembly 的系统编程语言，主打可证明自身代码正确性，并已实现自举编译器。官方基准显示其在 33 项核心与标准库负载中全部追平或超过 Rust 1.100，SQLite 场景最高快 11.5 倍，71k 行代码自举编译仅需 574 毫秒。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以自举编译器和可验证正确性切入，并给出可复现的跨语言性能对比，对关注编译技术与系统软件生态的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://grace.egoist.dev/">Hacker News AI</source>
 <category>系统编程语言</category>
 <category>编译器</category>
 <category>性能基准</category>
 <category>开源</category>
-</item>
-<item><title>Codex Scheduled Task Monitors Cloudflare Cost Anomalies Daily</title><link>https://x.com/dotey/status/2138373951344853121</link><guid isPermaLink="true">https://x.com/dotey/status/2138373951344853121</guid>
-<pubDate>Thu, 31 Dec 2026 04:37:33 +0800</pubDate>
-<description>&lt;p&gt;The author shares a practical Codex scheduled-task setup that pulls Cloudflare usage and estimated costs daily, breaking down Worker, R2 and D1 spending and suggesting optimizations. It addresses a real failure mode: a BI tool without aggregation repeatedly scans full tables, exhausting D1 limits and inflating bills.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Codex 定时任务每日监控 Cloudflare 费用异常&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供可直接复用的 Codex 定时任务提示词与成本监控工作流，并附带 D1 全表扫描导致账单失控的真实案例，具备实用价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 62/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2138373951344853121">宝玉 (@dotey)</source>
-<category>Codex</category>
-<category>Cloudflare</category>
-<category>成本监控</category>
-<category>定时任务</category>
-</item>
-<item><title>AI 智能体在 41 个开放物理问题上刷新 30 项纪录</title><link>https://x.com/rohanpaul_ai/status/2138371621677334752</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138371621677334752</guid>
-<pubDate>Thu, 31 Dec 2026 04:28:18 +0800</pubDate>
-<description>&lt;p&gt;一项由多家顶尖实验室参与的新研究提出 OpenPhysics-Bench，用 50 个物理任务（其中 41 个为开放问题）检验 AI 能否做真实科研。20 种智能体配置各运行 6 小时、8 核 CPU，共 1,200 次运行，在 41 个开放任务中的 30 个上超过已发表最佳结果，独立复核确认了 35 项新结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;首次以开放问题而非已知答案评测 AI 科研能力，并给出可复核的超越已发表结果的比例，是 AI for Science 的重要实证进展。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138371621677334752">Rohan Paul (@rohanpaul_ai)</source>
-<category>AI for Science</category>
-<category>智能体</category>
-<category>基准测试</category>
-<category>物理</category>
-</item>
-<item><title>Silver Bulletin 年终评论：AI 未来并非众望所归</title><link>https://www.natesilver.net/p/nobody-asked-for-this-ai-future</link><guid isPermaLink="true">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</guid>
-<pubDate>Thu, 31 Dec 2026 04:14:05 +0800</pubDate>
-<description>&lt;p&gt;Silver Bulletin 在 2026 年最后一期通讯中放弃常规年度回顾，转而以评论文章讨论 AI 行业走向，认为当前 AI 发展路径并非公众真正期待的未来。文章同时披露该通讯 2027 年将扩编团队并推出新模型产品，但正文中段被截断，核心论证与具体事实依据无法完整核实。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;属于对 AI 行业走向的评论分析，具备一定观点增量，但正文中段缺失导致论证无法核实，注意力价值有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
-<source url="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">Hacker News AI</source>
-<category>AI 行业评论</category>
-<category>媒体与 AI</category>
-<category>Silver Bulletin</category>
-</item>
-<item><title>微软 MAI 年度回顾：前沿智能成本降至 2%</title><link>https://microsoft.ai/news/mai-2026-year-in-review/</link><guid isPermaLink="true">https://microsoft.ai/news/mai-2026-year-in-review/</guid>
-<pubDate>Thu, 31 Dec 2026 04:00:00 +0800</pubDate>
-<description>&lt;p&gt;微软 MAI 发布 2026 年度回顾，宣称其模型在编码、网络安全、语音与图像等方向以远低于竞品的成本达到前沿水平，例如编码模型以约 40% 价格实现 GPT-6.1 Sol 98% 的基准表现，网络安全模型成本不足 GPT-6 Astra 的 2%。文章还提到相关能力已进入 GitHub Copilot、安全防护与 Dragon Copilot 临床对话场景。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;微软 MAI 以成本效率为核心给出多模态模型进展与部署数据，对关注前沿模型性价比与产业落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Microsoft AI · MAI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://microsoft.ai/news/mai-2026-year-in-review/">Microsoft AI · MAI</source>
-<category>大模型</category>
-<category>微软</category>
-<category>成本效率</category>
-<category>多模态</category>
 </item>
 </channel>
 </rss>
