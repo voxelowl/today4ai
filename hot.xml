@@ -12,12 +12,12 @@
 Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost), 千问AI平台 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>阿里发布 Qwen-Audio-4 语音模型 登顶全球语音合成榜</title><link>https://todayforai.com/en/story/story-cd85f021-244</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd85f021-244</guid>
-<pubDate>Thu, 31 Dec 2026 13:32:00 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴正式发布新一代语音模型系列 Qwen-Audio-4，一次性推出全双工实时交互、语音合成与语音识别三款产品，并同步在千问 AI 平台开放 API。其中语音合成模型 Qwen-Audio-4-TTS 在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，支持 138 种语言与 24 种方言，成为本轮发布最受关注的硬指标突破。
+<pubDate>Thu, 31 Dec 2026 16:46:07 +0800</pubDate>
+<description>&lt;p&gt;阿里巴巴正式发布 Qwen-Audio-4 系列语音模型，涵盖全双工实时交互、语音合成与语音识别三款产品，并同步通过千问 AI 平台开放 API。其中 TTS 模型在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，标志着阿里在语音生成领域进入全球领先梯队。
 
-三款模型各有侧重。Qwen-Audio-4-Live 为原生全双工实时语音模型，可在连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 价格低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；TTS 模型新增 7 种中英文口音，可独立控制声音特征与说话风格。值得关注的是，部分后训练在平头哥自研真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，实现语言模型与声学模型联合训练。
+三款模型各有侧重：Qwen-Audio-4-Live 采用前台语音模型加后台推理模型的双层架构，支持连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 定价低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言，可独立控制声音特征与说话风格。值得注意的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。
 
-不过第三方评测也揭示了局限：Artificial Analysis 的 Speech Arena 显示，Qwen-Audio-4-TTS 在英文 Provider Voice 与 Controlled Voice 两项榜单均列第一，但中文榜单仅排第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。整体来看，阿里在语音全栈能力与自研芯片训练闭环上迈出关键一步，但中文场景的领先优势仍待巩固。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;千问AI平台 (微信公众号), Artificial Analysis (@ArtificialAnlys), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
+不过，第三方评测机构 Artificial Analysis 指出，Qwen-Audio-4-TTS 在英文榜单登顶，但中文榜单仅列第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。此外，Live 模型的 FDB 成绩为自报数据，ASR 单文件上限 5 分钟，三款模型均未开源权重。尽管如此，该系列模型在实时交互架构与多语种覆盖上的突破，仍为语音 AI 赛道树立了新的竞争标杆。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Marktechpost (@Marktechpost), 量子位官网, IT之家 · 智能时代, 千问AI平台 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 将安全列为头号优先 或放缓模型研发</title><link>https://todayforai.com/en/story/story-cece455c-3ae</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cece455c-3ae</guid>
 <pubDate>Thu, 31 Dec 2026 19:07:55 +0800</pubDate>
@@ -47,6 +47,14 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 <pubDate>Thu, 31 Dec 2026 16:50:53 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 的语音到语音指数显示，阿里 Qwen Audio 4 Live（alpha）以 88.9 分升至第五，较 Qwen Audio 3.1 Realtime Flash 的 84.7 分提升明显，并在 𝜏-Voice 2.0 上以 89.6% 位列第一。代价是输入音频成本升至每小时 2.34 美元，首音频延迟 1.76 秒为前十最慢。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
+<item><title>Anthropic 紧急移除 Claude 隐蔽设备扫描模块</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
+<pubDate>Thu, 31 Dec 2026 15:24:18 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 已从 Claude 桌面端及移动端应用中紧急移除一个未向用户披露的设备扫描模块。该模块代号 Umber Finch，可在后台等待服务器下发密钥后对用户设备进行深度检查，安全机构 Symbolic Software 逆向分析称其具备 185 项侦测能力并定性为间谍软件，引发广泛争议。
+
+综合多方信源，该测试于 12 月 15 日至 27 日期间进行，覆盖不到 10% 的 Free、Pro、Max 与 Ultra 个人账户，团队版与企业版未参与。模块可采集硬件标识、系统安全状态、代理与虚拟机环境、调试工具及键鼠操作频次等信息，执行上百次本地系统查询并生成含 136 个字段的报告。Anthropic 承认代码功能超出测试所需，强调未读取聊天记录、文档或键入内容，目前已关闭模块、删除已收集数据，并承诺未来提高透明度。
+
+事件暴露了 AI 客户端在反滥用风控与用户隐私边界之间的深层矛盾。多名安全主管与重度用户已退订 Claude，信任修复压力陡增。如何在识别账号农场与违规转售的同时保障用户知情权与数据最小化，将成为 AI 产品合规运营的关键议题。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, Hacker News AI, The Verge AI&lt;/p&gt;</description>
+</item>
 <item><title>Pangram 检测器改一词即反转结论</title><link>https://todayforai.com/en/story/story-0d6cbdbd-fee</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d6cbdbd-fee</guid>
 <pubDate>Thu, 31 Dec 2026 20:59:32 +0800</pubDate>
 <description>&lt;p&gt;AI 文本检测工具 Pangram 被实测发现判定极不稳定：同一篇贴文仅将两处“Claude”替换为“Chrome”，结论就从 100% AI 生成翻转为 100% 人类撰写，删掉一个逗号也能改变结果。该案例源于 Anthropic 员工致歉帖被误判为 AI 生成，凸显此类检测器在学术与法律场景中只能作辅助参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
@@ -58,14 +66,6 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 <item><title>智能与耗时前沿几乎全由上月新模型占据</title><link>https://todayforai.com/en/story/story-a4bfad6e-f5c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a4bfad6e-f5c</guid>
 <pubDate>Thu, 31 Dec 2026 09:01:18 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 将智能指数与单任务耗时绘制成前沿曲线，结果显示帕累托前沿上几乎全部模型都是近一个月发布的新品，仅 Anthropic、OpenAI 与 Google 三家上榜。其中 GPT-6 Luna 以低推理档位 29 秒/任务成为最快模型，而智能最高的 Claude Opus 5.6 在最高档位下需 27 分钟/任务。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
-<pubDate>Thu, 31 Dec 2026 10:53:44 +0800</pubDate>
-<description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
-
-综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
-
-此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
