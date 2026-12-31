@@ -9,7 +9,7 @@
 
 综合多方信源，该模型支持单次最多 10 张参考图组合、RGBA 透明通道输出及数十种语言原生渲染，智能体模式可结合联网搜索补充世界知识。官方演示覆盖 500 套换装、158 步手写信与 42 步推箱子游戏，验证长序列指令遵循能力。在 Artificial Analysis 图像编辑榜中，Qwen-Image-3.5 从上一代第 31 名跃升至第 5，物体增删替换子项排名第 1；文生图物理一致性从第 30 升至第 3。成本方面，1K 分辨率输出价格降至每千张 12 美元，较上一代下降 70%，但参考图调用价格从 0.003 美元涨至 0.008 美元。
 
-Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost)&lt;/p&gt;</description>
+Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost), 千问AI平台 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
 <pubDate>Thu, 31 Dec 2026 10:53:44 +0800</pubDate>
@@ -19,6 +19,14 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 
 此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
 </item>
+<item><title>阿里发布 Qwen-Audio-4 语音模型 登顶全球语音合成榜</title><link>https://todayforai.com/en/story/story-cd85f021-244</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd85f021-244</guid>
+<pubDate>Thu, 31 Dec 2026 13:32:00 +0800</pubDate>
+<description>&lt;p&gt;阿里巴巴正式发布新一代语音模型系列 Qwen-Audio-4，一次性推出全双工实时交互、语音合成与语音识别三款产品，并同步在千问 AI 平台开放 API。其中语音合成模型 Qwen-Audio-4-TTS 在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，支持 138 种语言与 24 种方言，成为本轮发布最受关注的硬指标突破。
+
+三款模型各有侧重。Qwen-Audio-4-Live 为原生全双工实时语音模型，可在连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 价格低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；TTS 模型新增 7 种中英文口音，可独立控制声音特征与说话风格。值得关注的是，部分后训练在平头哥自研真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，实现语言模型与声学模型联合训练。
+
+不过第三方评测也揭示了局限：Artificial Analysis 的 Speech Arena 显示，Qwen-Audio-4-TTS 在英文 Provider Voice 与 Controlled Voice 两项榜单均列第一，但中文榜单仅排第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。整体来看，阿里在语音全栈能力与自研芯片训练闭环上迈出关键一步，但中文场景的领先优势仍待巩固。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;千问AI平台 (微信公众号), Artificial Analysis (@ArtificialAnlys), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>Anthropic 紧急移除 Claude 隐蔽设备扫描模块</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
 <pubDate>Thu, 31 Dec 2026 15:24:18 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 在 Claude 桌面端内置的隐蔽设备检测模块 Umber Finch 被开发者逆向曝光后，公司承认其采集范围超出反欺诈测试所需，已紧急停用并删除数据。该模块在 12 月 15 日至 27 日期间覆盖不足 10% 的免费及付费账户，执行多达 153 项系统查询并生成含 136 个字段的报告，涉及硬件标识、安全设置、代理与虚拟机环境，甚至统计键鼠操作频次。
@@ -26,14 +34,6 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 多方信源交叉印证，该模块由服务端下发密钥解锁，用户无感知且无法单独关闭，移动端也曾运行类似检查。Anthropic 强调未读取聊天记录、文档或键入内容，测试目标为识别账号农场与访问权限转售，但承认代码功能越界，并承诺未来提高透明度。
 
 事件已引发安全主管与重度用户退订 Claude，凸显 AI 客户端在反滥用风控与用户隐私边界之间的尖锐矛盾。开发者与用户对静默采集的强烈反弹，可能迫使行业重新审视桌面端安全检测的知情同意与数据最小化原则。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · 智能时代, Hacker News AI, The Decoder, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>阿里发布 Qwen-Audio-4 语音模型 登顶全球语音合成榜</title><link>https://todayforai.com/en/story/story-cd85f021-244</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd85f021-244</guid>
-<pubDate>Wed, 30 Dec 2026 14:06:28 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴正式发布 Qwen-Audio-4 系列语音模型，涵盖全双工实时交互、语音合成与语音识别三款产品，并已通过千问平台开放 API。其中 TTS 模型在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，标志着国产语音模型在核心评测中取得领先位置。
-
-据多方信源交叉验证，Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言；Qwen-Audio-4-Live 为原生全双工实时语音模型，在 FDB 评测六项指标中拿下五项第一，API 低至每分钟 0.18 元；Qwen-Audio-4-ASR 语种扩展至 153 种，可原生实时分离多说话人角色。值得关注的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。不过 Artificial Analysis 的 Speech Arena 榜单显示，该 TTS 模型在英文 Provider Voice 与 Controlled Voice 两个榜单均列第一，中文榜单仅列第三，且 API 目前仅通过阿里云中国区提供。
-
-此次发布不仅展示了阿里在语音大模型领域的技术积累，更透露出其在自研芯片上完成关键训练环节的意图。全双工实时交互与超低价 API 有望加速语音智能体在客服、教育、车载等场景的规模化落地，而中文榜单的排名差距也提示国产模型在母语场景仍有提升空间。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), 量子位官网&lt;/p&gt;</description>
 </item>
 <item><title>智能与耗时前沿几乎全由上月新模型占据</title><link>https://todayforai.com/en/story/story-a4bfad6e-f5c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a4bfad6e-f5c</guid>
 <pubDate>Thu, 31 Dec 2026 09:01:18 +0800</pubDate>
