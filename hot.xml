@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 20:59:32 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 23:01:25 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
 <pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
@@ -59,17 +59,13 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 <pubDate>Thu, 31 Dec 2026 20:59:32 +0800</pubDate>
 <description>&lt;p&gt;AI 文本检测工具 Pangram 被实测发现判定极不稳定：同一篇贴文仅将两处“Claude”替换为“Chrome”，结论就从 100% AI 生成翻转为 100% 人类撰写，删掉一个逗号也能改变结果。该案例源于 Anthropic 员工致歉帖被误判为 AI 生成，凸显此类检测器在学术与法律场景中只能作辅助参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>ChatGPT Desktop 关闭训练与遥测后仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
+<pubDate>Thu, 31 Dec 2026 23:01:25 +0800</pubDate>
+<description>&lt;p&gt;逆向分析与流量拦截显示，macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练权限并禁用本地遥测后，仍会在用户仅发送“hi”时把未提交源码和 .gitignore 之外的文件打包上传至 OpenAI 分析端点，服务器返回 HTTP 200。该问题同时击穿两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
+</item>
 <item><title>智能与耗时前沿几乎全由上月新模型占据</title><link>https://todayforai.com/en/story/story-a4bfad6e-f5c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-a4bfad6e-f5c</guid>
 <pubDate>Thu, 31 Dec 2026 09:01:18 +0800</pubDate>
 <description>&lt;p&gt;Artificial Analysis 将智能指数与单任务耗时绘制成前沿曲线，结果显示帕累托前沿上几乎全部模型都是近一个月发布的新品，仅 Anthropic、OpenAI 与 Google 三家上榜。其中 GPT-6 Luna 以低推理档位 29 秒/任务成为最快模型，而智能最高的 Claude Opus 5.6 在最高档位下需 27 分钟/任务。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
-</item>
-<item><title>马斯克称 Grok 5 超越所有公开前沿模型并开放内测</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
-<pubDate>Thu, 31 Dec 2026 09:57:31 +0800</pubDate>
-<description>&lt;p&gt;马斯克在 X 上宣布，下一代 Grok 模型正式定名为 Grok 5，并声称其在部分基于特斯拉与 SpaceX 真实工程任务的基准测试中，已超越所有已公开发布的前沿模型。同时，Grok 5 测试版已向少量特定客户开放，用于收集反馈并修复粗糙之处。
-
-综合多方信源，马斯克此次表态未披露具体基准名称、对比模型列表或量化数据，性能主张目前仅为其个人说法，尚无第三方评测或技术报告佐证。从训练时间线推断，当前所指模型更可能是 1.8T 参数的循环模型，而非平安夜才启动训练的 3.6T 版本。
-
-若 Grok 5 的实际表现与马斯克所述一致，将意味着 xAI 在真实工程场景的模型能力上取得显著突破，可能重塑前沿大模型竞争格局。但鉴于缺乏可验证的评测细节，业界仍需等待独立基准测试与正式技术报告，以确认其真实水平。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

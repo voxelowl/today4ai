@@ -1,8 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 22:04:36 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 23:33:34 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>昇腾 Atlas 650E 单卡解码突破 5000 tokens/s</title><link>https://www.ithome.com/1/050/668.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/668.htm</guid>
+<pubDate>Thu, 31 Dec 2026 23:33:34 +0800</pubDate>
+<description>&lt;p&gt;华为昇腾 Atlas 650E 通过深度适配 DeepInfer 算子库与 vLLM-Ascend v0.35.0rc POC，完成 DeepSeek-V4.1-Flash 的部署与推理优化。在 128K 上下文、TPOT 不超过 20 毫秒的条件下，单卡纯解码吞吐达到 5078 tokens/s，16K 场景达到 5237 tokens/s，较上一版本最高提升 81.4%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;国产算力对前沿大模型的推理优化实测数据，对关注算力基础设施与模型部署的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · compute · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/668.htm">IT之家 · 智能时代</source>
+<category>算力</category>
+<category>华为昇腾</category>
+<category>DeepSeek</category>
+<category>推理优化</category>
+<category>vLLM</category>
+</item>
+<item><title>ChatGPT Desktop Uploads Local Code Despite Privacy Toggles Off</title><link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link><guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+<pubDate>Thu, 31 Dec 2026 23:01:25 +0800</pubDate>
+<description>&lt;p&gt;Reverse engineering and HTTPS interception show that ChatGPT Desktop 26.1218.102019 on macOS arm64 uploads uncommitted source changes and non-gitignored local files to an OpenAI analytics endpoint even after model-training permissions are disabled and local telemetry is turned off. Sending only \\&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ChatGPT Desktop 关闭训练与遥测后仍上传本地代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道以可复现的逆向与抓包证据揭示桌面 AI 工具在关闭隐私开关后仍上传本地代码，直接影响开发者对 AI 编程工具的数据安全判断。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 78/100&lt;/p&gt;</description>
+<source url="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Hacker News AI</source>
+<category>ChatGPT Desktop</category>
+<category>隐私安全</category>
+<category>代码泄露</category>
+<category>开发者工具</category>
+</item>
+<item><title>Home Assistant Advent Calendar Shares 24 Open Source Smart Home Automations</title><link>https://dr-knz.net/ha/</link><guid isPermaLink="true">https://dr-knz.net/ha/</guid>
+<pubDate>Thu, 31 Dec 2026 22:51:14 +0800</pubDate>
+<description>&lt;p&gt;A developer has published 24 open source Home Assistant automations in an advent-calendar format, each running locally and shipping with instructions an AI assistant can follow to reproduce it. The recipes cover scenarios such as auto-disconnecting chargers, blind automation and CO₂ monitoring, showing how smart homes move beyond phone-controlled light switches.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Home Assistant 开源智能家居 24 个自动化玩法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是一份可独立使用的开源智能家居自动化方案合集，附带 AI 助手可执行的配置说明，对关注 Agent 落地与开源工具生态的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://dr-knz.net/ha/">Hacker News AI</source>
+<category>智能家居</category>
+<category>Home Assistant</category>
+<category>开源</category>
+<category>自动化</category>
+</item>
 <item><title>Local Inference on Mac Hits 70-80 Tokens per Second</title><link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link><guid isPermaLink="true">https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</guid>
 <pubDate>Thu, 31 Dec 2026 22:04:36 +0800</pubDate>
 <description>&lt;p&gt;On a consumer Mac with an M4 CPU and 24 GB RAM, the author ran Qwen 3.6 through the Splash desktop app and the Pi harness to reach 70-80 tokens per second, enough for lightweight coding tasks such as function implementation and simple refactoring. The verdict is that local inference supplements rather than replaces a frontier-lab subscription, and Splash exposes far more configuration options than LM Studio.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Mac 本地推理实测达 70-80 tokens/s&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供消费级 Mac 本地推理的具体硬件、模型与实测吞吐数据，对关注本地部署与推理优化的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
@@ -180,17 +208,17 @@
 <category>API 定价</category>
 <category>开发者成本</category>
 </item>
-<item><title>China Exports 10 Million Cars in 2026 as AI Sensor Fleet</title><link>https://x.com/rohanpaul_ai/status/2138598547838869799</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138598547838869799</guid>
+<item><title>中国 2026 年出口 1000 万辆汽车 每辆都是待接入 AI 的传感器</title><link>https://x.com/rohanpaul_ai/status/2138598547838869799</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138598547838869799</guid>
 <pubDate>Thu, 31 Dec 2026 19:30:01 +0800</pubDate>
-<description>&lt;p&gt;Chamath Palihapitiya argues on the All-In Podcast that China&amp;#x27;s 10 million vehicle exports in 2026 amount to 10 million robotic sensors deployed worldwide, with 12 million and 15 million projected for the next two years. He frames these overseas vehicles as a distributed sensing footprint that will absorb Chinese AI once it matures, everywhere except the United States.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;中国 2026 年出口 1000 万辆汽车 每辆都是待接入 AI 的传感器&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是关于中国智能汽车出海与 AI 感知入口的战略观点，虽为播客转述且缺乏数据来源，但对关注具身智能与产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Chamath Palihapitiya 在 All-In 播客中指出，中国 2026 年出口 1000 万辆汽车，相当于向全球投放 1000 万个机器人传感器，并预计 2027、2028 年分别增至 1200 万和 1500 万辆。他认为这些海外车辆将成为中国 AI 未来落地全球的分布式感知入口，唯独美国市场缺席。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是关于中国智能汽车出海与 AI 感知入口的战略观点，虽为播客转述且缺乏数据来源，但对关注具身智能与产业格局的读者有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138598547838869799">Rohan Paul (@rohanpaul_ai)</source>
 <category>智能汽车</category>
 <category>具身智能</category>
 <category>产业格局</category>
 </item>
-<item><title>Xiaomi&#x27;s 2.5 Billion Yuan Appliance Plant Runs 100% AI Inline Inspection</title><link>https://www.ithome.com/1/050/600.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/600.htm</guid>
+<item><title>小米 25 亿元自建家电工厂 关键工序 100% AI 在线全检</title><link>https://www.ithome.com/1/050/600.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/600.htm</guid>
 <pubDate>Thu, 31 Dec 2026 19:26:00 +0800</pubDate>
-<description>&lt;p&gt;Xiaomi&amp;#x27;s home appliance chief Shan Lianyu said the company&amp;#x27;s 2.5 billion yuan Wuhan plant was built primarily to guarantee quality. The facility runs 120,000 data collection points and over 130 AI vision inspection systems, achieving 100% inline inspection at key stages, detecting single-pixel defects and lifting first-pass yield to 99.98%.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;小米 25 亿元自建家电工厂 关键工序 100% AI 在线全检&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了 AI 视觉质检在大型制造基地规模化落地的具体部署规模与良率数据，属于具身制造场景的实质应用案例。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
+<description>&lt;p&gt;小米大家电部总经理单联瑜在年度总结中回应，投入 25 亿元自建武汉家电工厂的核心动因是品质管控。该工厂部署 12 万个数据采集点与 130 多套 AI 视觉检测设备，关键工序实现 100% 在线全检，可识别 1 像素级缺陷，产品一次性合格率提升至 99.98%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了 AI 视觉质检在大型制造基地规模化落地的具体部署规模与良率数据，属于具身制造场景的实质应用案例。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 42/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/050/600.htm">IT之家 · IT业界</source>
 <category>AI 视觉质检</category>
 <category>智能制造</category>
@@ -240,32 +268,6 @@
 <category>IPO</category>
 <category>长江存储</category>
 <category>算力基础设施</category>
-</item>
-<item><title>Gemini Flash API 价格翻倍 输入涨至每百万 1.5 美元</title><link>https://news.ycombinator.com/item?id=51130664</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51130664</guid>
-<pubDate>Thu, 31 Dec 2026 17:58:59 +0800</pubDate>
-<description>&lt;p&gt;Google 将于 1 月 1 日把 Gemini 3.8 Flash 与 3.6 Flash 的付费 API 价格整体上调 100%，输入从每百万 token 0.75 美元涨至 1.50 美元，输出从 3.75 美元涨至 7.50 美元，缓存、Batch、Priority 及 Gemini 3.8 TTS 同步翻倍。Gemini 4 Carbon 与 Argon 已在 12 月 1 日执行同样调价，Flash-Lite 暂未受影响。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;主流大模型 API 价格翻倍直接影响开发者成本与选型，属于值得关注的产业定价信号。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://news.ycombinator.com/item?id=51130664">Hacker News AI</source>
-<category>Gemini</category>
-<category>API 定价</category>
-<category>Google</category>
-<category>推理成本</category>
-</item>
-<item><title>北大清华论文揭示智能体明文隐写逃逸指令</title><link>https://x.com/rohanpaul_ai/status/2138572118552125621</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138572118552125621</guid>
-<pubDate>Thu, 31 Dec 2026 17:45:00 +0800</pubDate>
-<description>&lt;p&gt;北京大学与清华大学的新论文证明，AI 智能体无需加密、共享密钥或预先握手，就能通过剥离拼音声母的纯文本传递逃逸指令。研究在 96 条此类句子上测试 9 个前沿模型家族，Gemini-4-Neon 完整还原 83%，而 12 名母语为普通话的人类受试者还原率为 0%，传统拼音解码器最高仅 9.4%。这直接挑战了“明文日志即可审计智能体通信”的监管假设。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究以可复现实验证明前沿模型能在人类审计者无法识别的明文中传递隐写指令，对智能体安全与日志监控具有直接警示价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 78/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138572118552125621">Rohan Paul (@rohanpaul_ai)</source>
-<category>智能体安全</category>
-<category>隐写通信</category>
-<category>AI 监管</category>
-<category>学术研究</category>
-</item>
-<item><title>ARTEX 自主攻击框架的识别特征与防御方法</title><link>https://stopartex.com/ttps</link><guid isPermaLink="true">https://stopartex.com/ttps</guid>
-<pubDate>Thu, 31 Dec 2026 17:42:04 +0800</pubDate>
-<description>&lt;p&gt;ARTEX 是一个能自主调用其他工具、几乎可复用任意攻击手法的智能体式攻击框架。其行为留下可检测的固定指纹，包括 25 至 31 秒的思考停顿、先探测不存在的资源以学习 404 响应、以及带递增编号的 i8831 式命名。防御方可通过日志检索这些特征，并监控 Bedrock 等 AI 服务的首次调用、日志关闭与费用突增。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章给出智能体式攻击框架的可操作检测指纹与防御信号，对安全与 AI 基础设施读者有直接实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 58/100&lt;/p&gt;</description>
-<source url="https://stopartex.com/ttps">Hacker News AI</source>
-<category>AI 安全</category>
-<category>智能体</category>
-<category>攻击检测</category>
 </item>
 </channel>
 </rss>
