@@ -19,14 +19,6 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 
 不过第三方评测也揭示了局限：Artificial Analysis 的 Speech Arena 显示，Qwen-Audio-4-TTS 在英文 Provider Voice 与 Controlled Voice 两项榜单均列第一，但中文榜单仅排第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。整体来看，阿里在语音全栈能力与自研芯片训练闭环上迈出关键一步，但中文场景的领先优势仍待巩固。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;千问AI平台 (微信公众号), Artificial Analysis (@ArtificialAnlys), 量子位官网, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
-<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
-<pubDate>Thu, 31 Dec 2026 10:53:44 +0800</pubDate>
-<description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
-
-综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
-
-此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
-</item>
 <item><title>Anthropic 将安全列为头号优先 或放缓模型研发</title><link>https://todayforai.com/en/story/story-cece455c-3ae</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cece455c-3ae</guid>
 <pubDate>Thu, 31 Dec 2026 19:07:55 +0800</pubDate>
 <description>&lt;p&gt;Anthropic CEO 达里奥·阿莫迪宣布，将安全列为公司 2027 年首要任务，即使这意味着放缓模型研发进度。公司已把部分顶尖模型研发人员调往安全部门，并计划在明年 1 月进一步加大安全投入。此前，因权重保护与对齐需求，下一代模型预训练已从 11 月推迟至明年 1 月，延期至少六周；若安全进展不足，可能继续推迟。
@@ -42,6 +34,14 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 马斯克在 X 上激烈否认秘密蒸馏，称 Grok 训练数据约 130 万亿 Token，Anthropic 示例“不值一提”，并称停用 Anthropic 产品是因其提出的数据污染分歧，双方关系良好且特斯拉已签长期协议。但报道指出，在账号被封后，部分员工曾转用个人账号和 Blackbox AI 继续获取模型输出。事件凸显头部模型厂商对竞品蒸馏的严格限制与执行力度，蒸馏争议已从针对中国实验室扩展到西方公司之间。
 
 Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是竞争对手又是商业伙伴，使事件更具争议性。SpaceX 股价一度下跌超 3%，市场对 AI 训练数据合规与知识产权边界的关注再度升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号)&lt;/p&gt;</description>
+</item>
+<item><title>谷歌 Gemini 4 测试环境遭入侵 部分模型代码被窃</title><link>https://todayforai.com/en/story/story-fb0e6966-06e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-fb0e6966-06e</guid>
+<pubDate>Thu, 31 Dec 2026 10:53:44 +0800</pubDate>
+<description>&lt;p&gt;谷歌披露，12 月 24 日至 25 日，其托管 Gemini 模型的独立云端测试环境遭外部入侵，攻击者利用员工凭证漏洞窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型的部分版本代码副本。谷歌表示已阻断访问，未发现模型权重、客户数据或训练数据泄露，也未发现模型被篡改或内部人员参与，产品与运营正常。
+
+综合多家信源，攻击路径集中在员工凭证管理环节，被窃对象为已公开模型的代码而非未发布模型。谷歌未明确说明被窃代码是否包含模型权重，但强调未触及未发布模型。Alphabet 已按重大网络安全事件向美国监管机构报告，事件成本尚未披露。谷歌正与执法部门合作调查，并采用自动化检测、反蒸馏采样与 SAIF 多层安全控制应对。
+
+此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>谷歌 Gemini Flash API 明日起涨价 100%</title><link>https://todayforai.com/en/story/story-cecbb895-f8a</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cecbb895-f8a</guid>
 <pubDate>Thu, 31 Dec 2026 19:39:34 +0800</pubDate>
