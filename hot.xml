@@ -19,14 +19,6 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 
 此次事件凸显前沿 AI 实验室模型资产与测试环境的安全边界问题。谷歌指出，针对领先 AI 企业的模型窃取与蒸馏攻击正快速演变，并呼吁行业协同防御。对开发者与产业而言，模型代码与权重资产的防护、员工凭证管理及测试环境隔离将成为 AI 安全的新焦点。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Hacker News AI, IT之家 · 智能时代, The Decoder, 宝玉 (@dotey), The Verge AI&lt;/p&gt;</description>
 </item>
-<item><title>Anthropic 承认 Claude 桌面端暗藏设备扫描模块并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
-<pubDate>Wed, 30 Dec 2026 11:30:44 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面客户端中曾内置一个名为 Umber Finch 的未披露模块，用于对部分用户设备进行系统指纹采集。该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的报告，涉及硬件标识、安全软件状态、代理与虚拟机环境、键鼠活动频次乃至 Git 仓库元数据。Anthropic 称此举旨在识别账号农场与访问权限转售等滥用行为，且未读取用户聊天记录或输入内容，但承认代码范围超出测试所需，并已关闭该模块、删除所收集数据。
-
-多方信源交叉验证显示，该模块由服务端下发密钥解密 WebAssembly 后执行，用户无感知且无法单独关闭。Anthropic 工程师 Addy Osmani 公开致歉，承认沟通不透明，并确认 Claude 的 iOS 与 Android 客户端也运行过类似检查。公司承诺未来若将此类反滥用机制纳入正式防护体系，将提前披露实现细节并提高透明度。安全研究者已发布检测脚本，供用户核查本机日志中该模块是否曾启动或上报。
-
-此次事件凸显了 AI 桌面客户端在反滥用风控与用户隐私知情权之间的尖锐边界争议。尽管 Anthropic 强调未触碰对话内容，但静默扫描调试工具、虚拟化环境及输入行为等做法，已引发开发者对“间谍软件”式监控的强烈质疑。在 AI 产品日益深入本地系统的背景下，如何在打击黑产与保障用户知情权之间取得平衡，将成为行业必须回应的治理课题。&lt;/p&gt;&lt;p&gt;6 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai), InfoQ 中文, The Verge AI&lt;/p&gt;</description>
-</item>
 <item><title>阿里发布 Qwen-Audio-4 语音模型 登顶全球语音合成榜</title><link>https://todayforai.com/en/story/story-cd85f021-244</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd85f021-244</guid>
 <pubDate>Wed, 30 Dec 2026 14:06:28 +0800</pubDate>
 <description>&lt;p&gt;阿里巴巴正式发布 Qwen-Audio-4 系列语音模型，涵盖全双工实时交互、语音合成与语音识别三款产品，并已通过千问平台开放 API。其中 TTS 模型在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，标志着国产语音模型在核心评测中取得领先位置。
@@ -34,6 +26,14 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 据多方信源交叉验证，Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言；Qwen-Audio-4-Live 为原生全双工实时语音模型，在 FDB 评测六项指标中拿下五项第一，API 低至每分钟 0.18 元；Qwen-Audio-4-ASR 语种扩展至 153 种，可原生实时分离多说话人角色。值得关注的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。不过 Artificial Analysis 的 Speech Arena 榜单显示，该 TTS 模型在英文 Provider Voice 与 Controlled Voice 两个榜单均列第一，中文榜单仅列第三，且 API 目前仅通过阿里云中国区提供。
 
 此次发布不仅展示了阿里在语音大模型领域的技术积累，更透露出其在自研芯片上完成关键训练环节的意图。全双工实时交互与超低价 API 有望加速语音智能体在客服、教育、车载等场景的规模化落地，而中文榜单的排名差距也提示国产模型在母语场景仍有提升空间。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Artificial Analysis (@ArtificialAnlys), 量子位官网&lt;/p&gt;</description>
+</item>
+<item><title>Anthropic 承认 Claude 桌面端暗藏设备扫描模块并致歉</title><link>https://todayforai.com/en/story/story-f328547f-5eb</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f328547f-5eb</guid>
+<pubDate>Wed, 30 Dec 2026 11:30:44 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 近日承认，其 Claude 桌面客户端中曾内置一个名为 Umber Finch 的未披露模块，用于对部分用户设备进行系统指纹采集。该模块在 12 月 15 日至 27 日期间，对不足 10% 的免费及付费账户执行了 153 项原生系统查询，生成包含 136 个字段的报告，涉及硬件标识、安全软件状态、代理与虚拟机环境、键鼠活动频次乃至 Git 仓库元数据。Anthropic 称此举旨在识别账号农场与访问权限转售等滥用行为，且未读取用户聊天记录或输入内容，但承认代码范围超出测试所需，并已关闭该模块、删除所收集数据。
+
+多方信源交叉验证显示，该模块由服务端下发密钥解密 WebAssembly 后执行，用户无感知且无法单独关闭。Anthropic 工程师 Addy Osmani 公开致歉，承认沟通不透明，并确认 Claude 的 iOS 与 Android 客户端也运行过类似检查。公司承诺未来若将此类反滥用机制纳入正式防护体系，将提前披露实现细节并提高透明度。安全研究者已发布检测脚本，供用户核查本机日志中该模块是否曾启动或上报。
+
+此次事件凸显了 AI 桌面客户端在反滥用风控与用户隐私知情权之间的尖锐边界争议。尽管 Anthropic 强调未触碰对话内容，但静默扫描调试工具、虚拟化环境及输入行为等做法，已引发开发者对“间谍软件”式监控的强烈质疑。在 AI 产品日益深入本地系统的背景下，如何在打击黑产与保障用户知情权之间取得平衡，将成为行业必须回应的治理课题。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, The Decoder, 宝玉 (@dotey), Rohan Paul (@rohanpaul_ai), InfoQ 中文, The Verge AI&lt;/p&gt;</description>
 </item>
 <item><title>SpaceX 被曝用 Claude 训练 Grok 遭 Anthropic 封禁</title><link>https://todayforai.com/en/story/story-c12f108f-583</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c12f108f-583</guid>
 <pubDate>Thu, 31 Dec 2026 07:34:06 +0800</pubDate>

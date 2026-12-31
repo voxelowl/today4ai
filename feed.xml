@@ -1,8 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 09:40:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Thu, 31 Dec 2026 10:15:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>MIT Paper Finds Models Echo 89% of Claims but Endorse None</title><link>https://x.com/rohanpaul_ai/status/2138458871631069512</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138458871631069512</guid>
+<pubDate>Thu, 31 Dec 2026 10:15:00 +0800</pubDate>
+<description>&lt;p&gt;A new MIT paper finds that after reading group texts, models agree with 78% to 89% of claims when asked what they think, yet endorse only 19% and 0% when asked for their own judgment. The authors identified 16 internal parameters whose direct modification raised endorsement to 58% and 83% without any source texts, showing that reading material teaches models to report rather than to hold a position. The paper warns that using AI to simulate customers or voters carries systematic bias.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;MIT 论文揭示模型阅读后附和率 89% 却零认同&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示了用 AI 模拟人群意见时的关键失效模式，并给出可复现的内部参数定位证据，对模型对齐与合成用户研究具有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138458871631069512">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>MIT</category>
+<category>模型对齐</category>
+<category>合成用户</category>
+<category>研究论文</category>
+</item>
+<item><title>纬钛机器人发布视触觉数采手套 力分辨率 0.01N</title><link>https://www.ithome.com/1/050/112.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/112.htm</guid>
+<pubDate>Thu, 31 Dec 2026 10:03:06 +0800</pubDate>
+<description>&lt;p&gt;纬钛机器人发布 VT-TacGlove 视触觉数据采集手套，官方称其为全球首款此类产品，指尖传感器平均厚度 2.8mm，力分辨率低至 0.01N。手套可同步采集指尖视触觉图像、全掌压力分布与手部空间姿态，支持无本体数据采集，面向工业装配与仓储物流场景。价格、重量、续航与开售时间尚未公布。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;具身智能触觉数据采集硬件的新品发布，给出了厚度、力分辨率、定位精度等具体参数，对机器人数据采集方向有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/112.htm">IT之家 · 智能时代</source>
+<category>具身智能</category>
+<category>视触觉传感器</category>
+<category>数据采集</category>
+<category>纬钛机器人</category>
+</item>
+<item><title>马斯克称 Grok 5 部分基准超越所有公开前沿模型</title><link>https://www.ithome.com/1/050/104.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/104.htm</guid>
+<pubDate>Thu, 31 Dec 2026 09:57:31 +0800</pubDate>
+<description>&lt;p&gt;马斯克在 X 上宣布下一代模型命名为 Grok 5，称其在部分基于特斯拉与 SpaceX 真实工程的基准测试中已超越所有公开发布的前沿模型，并已向特定客户开放测试版。报道同时指出，从训练时间线看，该模型更可能是 1.8T 循环模型而非平安夜才启动训练的 3.6T 版本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿模型命名、客户测试与性能宣称，但缺乏具体基准数据与可验证细节，属高管口头爆料。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 38/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/104.htm">IT之家 · 智能时代</source>
+<category>大模型</category>
+<category>Grok</category>
+<category>马斯克</category>
+</item>
+<item><title>Yale and Google Paper Finds LLMs Internally Know Their Mistakes</title><link>https://x.com/rohanpaul_ai/status/2138451322227540145</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138451322227540145</guid>
+<pubDate>Thu, 31 Dec 2026 09:45:00 +0800</pubDate>
+<description>&lt;p&gt;A new Yale and Google paper finds that LLMs internally encode far more about their own mistakes than they express in multi-turn conversation. Across 5 open models, the authors elicited 8 kinds of per-turn self-judgments and probed hidden states: stated self-judgments were weak from the first turn, while hidden-state probes predicted the same outcomes with AUROC up to 0.96 and flagged failures before the failing reply with AUROC up to 0.93. The takeaway is not to trust a model&amp;#x27;s stated confidence in long chats and to consider per-domain internal probes for early failure detection.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;耶鲁与谷歌论文称大模型内部自知错误远超口头表达&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究揭示大模型自我监控的内部信号远强于口头自评，并给出可提前预警失败的探针方法，对多轮对话可靠性与评测有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138451322227540145">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>可解释性</category>
+<category>自我监控</category>
+<category>多轮对话</category>
+<category>论文</category>
+</item>
+<item><title>Musk Says Grok 5 Beats Public Frontier Models, Opens Beta</title><link>https://x.com/rohanpaul_ai/status/2138451255156765167</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138451255156765167</guid>
+<pubDate>Thu, 31 Dec 2026 09:44:44 +0800</pubDate>
+<description>&lt;p&gt;Elon Musk announced on X that the next Grok model now exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks, justifying the Grok 5 name. He also said Grok 5 beta has been opened to a select group of users for feedback on rough edges. The claim rests solely on Musk&amp;#x27;s own statement, with no benchmark names, comparison models, or figures disclosed.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;马斯克称 Grok 5 已超越公开前沿模型并开放内测&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Grok 5 首次确认命名并进入小范围内测，是 xAI 下一代旗舰模型的重要节点，但性能主张缺乏可验证数据。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138451255156765167">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>xAI</category>
+<category>Grok 5</category>
+<category>模型发布</category>
+</item>
 <item><title>OpenAI Says AI Models Are Reshaping Compute Infrastructure</title><link>https://www.ithome.com/1/050/101.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/101.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:40:26 +0800</pubDate>
 <description>&lt;p&gt;OpenAI hardware VP Richard Ho said AI models are already improving its custom ASIC and AMD processor designs and helping identify supply-chain bottlenecks. He said OpenAI has not ruled out similar collaborations with Nvidia or Google, nor building its own wafer fab for full vertical integration.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 称 AI 模型正推动算力基础设施进化&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 硬件负责人首次公开谈及 AI 辅助芯片设计、供应链优化与自建晶圆厂的可能性，是算力基础设施路线的重要信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 58/100&lt;/p&gt;</description>
@@ -12,9 +58,17 @@
 <category>芯片设计</category>
 <category>供应链</category>
 </item>
-<item><title>吉利 EvaBot 具身机器人 2027 年落地工厂与门店</title><link>https://www.ithome.com/1/050/097.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/097.htm</guid>
+<item><title>AI Matches Experts in Cervical Pre-Cancer Screening at 8 Seconds per Slide</title><link>https://x.com/rohanpaul_ai/status/2138448831398494706</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138448831398494706</guid>
+<pubDate>Thu, 31 Dec 2026 09:35:06 +0800</pubDate>
+<description>&lt;p&gt;A joint study by the US National Cancer Institute with Aarhus University and German universities found AI detected 91.2% of serious cervical pre-cancers among 2,959 HPV-positive women, matching human experts while taking about 8 seconds per slide versus nearly 2 minutes for humans. The result points to AI&amp;#x27;s potential to speed up cervical cancer screening and widen access.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 筛查宫颈癌前病变媲美专家，单张 8 秒&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;真实临床规模数据验证 AI 筛查达到专家级准确率且速度提升十余倍，对医疗 AI 落地具有实质参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 68/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138448831398494706">Rohan Paul (@rohanpaul_ai)</source>
+<category>医疗 AI</category>
+<category>AI for Science</category>
+<category>宫颈癌筛查</category>
+</item>
+<item><title>Geely Plans EvaBot Humanoid Robots for Factories and Stores by 2027</title><link>https://www.ithome.com/1/050/097.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/097.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:27:32 +0800</pubDate>
-<description>&lt;p&gt;吉利汽车集团在内部战略解析会上披露具身智能三形态布局，其中具身机器人 EvaBot 计划 2027 年在自有制造基地和门店实现特定场景任务落地。同时吉利将成立能源、电子、智能体三大事业群级产业军团，加速向 AI 科技型企业转型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吉利首次系统披露具身智能三形态与 EvaBot 落地时间表，并同步推进组织架构向 AI 转型，是汽车厂商切入具身智能赛道的实质动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Geely Auto Group disclosed a three-part embodied intelligence strategy at an internal strategy meeting, with its EvaBot humanoid robot slated to run tasks in its own manufacturing bases and stores by 2027. The company will also form three business-group-level units covering energy, electronics and agents to accelerate its shift toward an AI technology company.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;吉利 EvaBot 具身机器人 2027 年落地工厂与门店&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吉利首次系统披露具身智能三形态与 EvaBot 落地时间表，并同步推进组织架构向 AI 转型，是汽车厂商切入具身智能赛道的实质动向。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · agent · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/050/097.htm">IT之家 · 智能时代</source>
 <category>具身智能</category>
 <category>人形机器人</category>
@@ -30,9 +84,9 @@
 <category>先进封装</category>
 <category>算力基础设施</category>
 </item>
-<item><title>SSH 即注册的云端 Linux 电脑内置编码智能体</title><link>https://computerplease.dev/</link><guid isPermaLink="true">https://computerplease.dev/</guid>
+<item><title>SSH-Only Cloud Linux Machine Ships With Built-In Coding Agent</title><link>https://computerplease.dev/</link><guid isPermaLink="true">https://computerplease.dev/</guid>
 <pubDate>Thu, 31 Dec 2026 09:19:32 +0800</pubDate>
-<description>&lt;p&gt;Computer, Please 提供一台免注册的云端 Linux 电脑：任意用户名加 SSH 公钥即可登录，密钥指纹直接映射到独立磁盘，文件持久保留。底层用 unkernel 将 Linux 编译为 WebAssembly，运行在 Cloudflare Durable Object 中，由 kwemu 模拟 aarch64，SQLite 存储磁盘。同一 Durable Object 内还跑着基于 Workers AI 的编码智能体，可在虚拟机内执行 Bash 并编辑文件，无需用户提供 API 密钥。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 SSH 密钥指纹作为身份与存储隔离的极简云端 Linux 设计，加上 WebAssembly 内核与内置编码智能体的组合，对关注 AI 开发工具与云原生架构的读者有实操参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Computer, Please offers a signup-free cloud Linux machine: any username plus an SSH key logs you in, and the key fingerprint maps to a persistent private disk. Linux is compiled to WebAssembly via unkernel and runs inside a Cloudflare Durable Object, with kwemu emulating aarch64 and SQLite backing the disk. A Workers AI coding agent runs in the same Durable Object, executing Bash and editing files inside the VM without requiring a user API key.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;SSH 即注册的云端 Linux 电脑内置编码智能体&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以 SSH 密钥指纹作为身份与存储隔离的极简云端 Linux 设计，加上 WebAssembly 内核与内置编码智能体的组合，对关注 AI 开发工具与云原生架构的读者有实操参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 62/100&lt;/p&gt;</description>
 <source url="https://computerplease.dev/">Hacker News AI</source>
 <category>云端开发环境</category>
 <category>WebAssembly</category>
@@ -74,6 +128,15 @@
 <category>AI 安全</category>
 <category>加密算法</category>
 <category>NSA</category>
+</item>
+<item><title>OpenAI 澄清 GPT-6.3 Astra 未降智，Luna 仅处理标题等小任务</title><link>https://x.com/dotey/status/2138428461983133856</link><guid isPermaLink="true">https://x.com/dotey/status/2138428461983133856</guid>
+<pubDate>Thu, 31 Dec 2026 08:14:10 +0800</pubDate>
+<description>&lt;p&gt;OpenAI 的 Tibo 澄清，GPT-6.3 Astra 并未降智或被路由到 Luna，Luna 只用于生成标题等与主智能体无关的小任务，做法类似 Claude Code 用 Haiku 处理杂务。这属于多模型分工的常规工程实践，并非模型能力缩水。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿模型路由与多模型分工的官方澄清，对关注模型行为与智能体架构的读者有参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 38/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2138428461983133856">宝玉 (@dotey)</source>
+<category>大模型</category>
+<category>OpenAI</category>
+<category>模型路由</category>
+<category>智能体</category>
 </item>
 <item><title>Transformer Paper Began as a Push for 3% Better Google Translate</title><link>https://x.com/rohanpaul_ai/status/2138428411379097807</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138428411379097807</guid>
 <pubDate>Thu, 31 Dec 2026 08:13:58 +0800</pubDate>
@@ -190,83 +253,23 @@
 <category>行业预测</category>
 <category>Khosla Ventures</category>
 </item>
-<item><title>Quarry Hosts Fossil Repositories with Dual Client Sync</title><link>https://zeitforge.app/r/dmestas/quarry</link><guid isPermaLink="true">https://zeitforge.app/r/dmestas/quarry</guid>
+<item><title>Quarry 开源托管平台兼容 Fossil 与 zit 客户端</title><link>https://zeitforge.app/r/dmestas/quarry</link><guid isPermaLink="true">https://zeitforge.app/r/dmestas/quarry</guid>
 <pubDate>Thu, 31 Dec 2026 06:50:20 +0800</pubDate>
-<description>&lt;p&gt;Quarry is an open-source hosting platform for multiple Fossil repositories, bundling timelines, wikis, tickets, forums, chat, and CI. It syncs through zit, a Fossil reimplementation sharing the same protocol, so both fossil and zit clients work unchanged.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Quarry 开源托管平台兼容 Fossil 与 zit 客户端&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Fossil 生态的开源托管与同步实现，对使用 Fossil 的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Quarry 是一个可同时托管多个 Fossil 仓库的开源平台，提供时间线、Wiki、工单、论坛、聊天与 CI 等功能。它通过 Fossil 重实现 zit 共享同步协议，使 fossil 与 zit 客户端无需修改即可克隆、拉取和推送。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Fossil 生态的开源托管与同步实现，对使用 Fossil 的开发者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 38/100&lt;/p&gt;</description>
 <source url="https://zeitforge.app/r/dmestas/quarry">Hacker News AI</source>
 <category>开源</category>
 <category>Fossil</category>
 <category>代码托管</category>
 <category>CI</category>
 </item>
-<item><title>NIST Accelerates Retirement of RSA and Legacy Public-Key Algorithms</title><link>https://csrc.nist.gov/projects/crypto-transitions</link><guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
+<item><title>NIST 加速淘汰 RSA 等传统公钥算法</title><link>https://csrc.nist.gov/projects/crypto-transitions</link><guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
 <pubDate>Thu, 31 Dec 2026 06:47:32 +0800</pubDate>
-<description>&lt;p&gt;NIST has updated its cryptographic algorithm transition status page, accelerating the migration away from quantum-vulnerable public-key algorithms such as RSA and elliptic curves toward post-quantum cryptography. The move responds to quantum computing progress and newly disclosed cryptanalytic advances from U.S. frontier labs, and the page supersedes transition guidance in SP 800-131A and NIST IR 8547.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NIST 加速淘汰 RSA 等传统公钥算法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NIST 加速淘汰传统公钥算法并推进 PQC 迁移，直接影响全球密码基础设施与安全工程选型。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;NIST 更新密码算法过渡状态页，宣布加速从 RSA、椭圆曲线等量子脆弱公钥算法向抗量子密码迁移，以应对量子计算进展与美国前沿实验室披露的密码分析突破。该页面取代 SP 800-131A 与 NIST IR 8547 中的过渡指引，并明确 NIST 对其 PQC 标准的安全性仍有信心。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;NIST 加速淘汰传统公钥算法并推进 PQC 迁移，直接影响全球密码基础设施与安全工程选型。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://csrc.nist.gov/projects/crypto-transitions">Hacker News AI</source>
 <category>密码学</category>
 <category>抗量子密码</category>
 <category>NIST</category>
 <category>安全基础设施</category>
-</item>
-<item><title>Commure AI Agents Now Write 70% of Insurance Appeals</title><link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link><guid isPermaLink="true">https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</guid>
-<pubDate>Thu, 31 Dec 2026 06:45:31 +0800</pubDate>
-<description>&lt;p&gt;Commure cofounder and CTO Dhruv Parthasarathy reveals that the company&amp;#x27;s AI agents now write and send 70% of insurance appeals, with agent-to-agent calls to insurers already happening. The interview also exposes deep friction in US healthcare billing: insurers reject 15-20% of claims on first try, and some contracts explicitly ban bots, with termination as the penalty.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Commure 智能体自动撰写 70% 医保申诉&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体比例和真实业务摩擦呈现智能体在医保理赔这一高复杂度场景的落地进展，具备行业参考价值。&lt;/p&gt;&lt;p&gt;Latent Space · agent · signal 62/100&lt;/p&gt;</description>
-<source url="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">Latent Space</source>
-<category>智能体</category>
-<category>医疗</category>
-<category>医保理赔</category>
-<category>Commure</category>
-</item>
-<item><title>Fulcra Releases Agent Skill to Build and Deploy Web Apps</title><link>https://x.com/rohanpaul_ai/status/2138397517037609024</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138397517037609024</guid>
-<pubDate>Thu, 31 Dec 2026 06:11:12 +0800</pubDate>
-<description>&lt;p&gt;Fulcra released an agent skill called build-and-deploy-a-web-app that lets an AI agent turn a user request into a plan and build a web app on top of Fulcra-provided sign-in, saved user data, sharing, and file storage. Starting from Fulcra&amp;#x27;s official SvelteKit template, sign-in works before any feature is written, and the agent then deploys the finished app for both people and AI agents to use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Fulcra 发布智能体技能，一键构建并部署 Web 应用&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;展示了智能体从需求到可部署 Web 应用的端到端技能化路径，对关注 Agent 工程化落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · agent · signal 52/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138397517037609024">Rohan Paul (@rohanpaul_ai)</source>
-<category>智能体</category>
-<category>Agent Skill</category>
-<category>Web 应用</category>
-<category>Fulcra</category>
-</item>
-<item><title>US Government Issues Follow-Up Guidance on Post-Quantum Cryptography Migration</title><link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link><guid isPermaLink="true">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
-<pubDate>Thu, 31 Dec 2026 06:10:02 +0800</pubDate>
-<description>&lt;p&gt;The ODNI, ONCD, NSA, CISA and NIST issued a follow-up joint statement on post-quantum cryptography migration, stating that mathematical discoveries by US frontier SI labs pose risks to some traditional public-key cryptography and providing detailed guidance on which algorithms to prioritize. The statement extends the December 2, 2026 joint statement and reiterates the urgency of migration.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;美国政府发布后量子密码迁移补充指引&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;美国政府跨部门联合声明直接指向前沿 AI 实验室的数学发现对传统公钥密码的威胁，并给出具体迁移优先级，对关注 AI 安全与基础设施的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">Hacker News AI</source>
-<category>后量子密码</category>
-<category>AI 安全</category>
-<category>政策监管</category>
-</item>
-<item><title>New 3-State 3-Color Turing Machine Sets Beeping Busy Beaver Record</title><link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link><guid isPermaLink="true">https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
-<pubDate>Thu, 31 Dec 2026 06:09:49 +0800</pubDate>
-<description>&lt;p&gt;The author reports a new 3-state 3-color Turing machine that quasihalts after pentationally many steps on a blank tape, setting a Beeping Busy Beaver record. The post explains quasihalting and beeps and provides the full transition table.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;3 态 3 色图灵机刷新 Beeping Busy Beaver 纪录&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是可计算性与忙碌海狸研究中的具体新纪录，附完整状态转移表，对关注理论计算机与 AI 基础数学的读者有实质信息增量。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html">Hacker News AI</source>
-<category>图灵机</category>
-<category>忙碌海狸</category>
-<category>可计算性</category>
-</item>
-<item><title>AI 让产品设计师不敢休假</title><link>https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</link><guid isPermaLink="true">https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation</guid>
-<pubDate>Thu, 31 Dec 2026 05:55:23 +0800</pubDate>
-<description>&lt;p&gt;一位自称 AI 怀疑论者的产品设计师讲述自己如何被智能体工具改变工作方式，并因此推迟长期休假计划。文章属于个人体验式评论，没有给出具体模型、参数或可验证的实测数据，核心价值在于呈现一线从业者对 AI 工作流冲击的主观感受。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;文章以个人视角讨论 AI 对工作方式的冲击，属于观点评论而非技术或产业增量，可作为从业者心态参考但信息密度有限。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 34/100&lt;/p&gt;</description>
-<source url="https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation">Hacker News AI</source>
-<category>AI 工作流</category>
-<category>观点评论</category>
-<category>智能体</category>
-</item>
-<item><title>Sabi 发布全球首款非接触式脑电芯片 Nimbus-1</title><link>https://x.com/rohanpaul_ai/status/2138385688714436659</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138385688714436659</guid>
-<pubDate>Thu, 31 Dec 2026 05:24:12 +0800</pubDate>
-<description>&lt;p&gt;Sabi 发布 Nimbus-1 脑电芯片技术报告，宣称可在 5 毫米距离隔空读取脑电信号并保留 71% 信号强度，而传统 EEG 芯片仅保留 6%。该芯片无需导电凝胶或头皮接触，可穿透头发工作，并计划在单顶帽子中集成多达 7 万个传感器，为无创脑机接口提供新路径。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;非接触式脑电芯片在信号保真度上实现数量级提升，直接关系到无创脑机接口的可行性与规模化部署。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · compute · signal 68/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2138385688714436659">Rohan Paul (@rohanpaul_ai)</source>
-<category>脑机接口</category>
-<category>脑电芯片</category>
-<category>非接触传感</category>
-<category>Sabi</category>
-</item>
-<item><title>Grace 发布自举编译器 性能超越 Rust 与 Clang</title><link>https://grace.egoist.dev/</link><guid isPermaLink="true">https://grace.egoist.dev/</guid>
-<pubDate>Thu, 31 Dec 2026 05:11:31 +0800</pubDate>
-<description>&lt;p&gt;Grace 是一款面向 x86-64、ARM64 与 WebAssembly 的系统编程语言，主打可证明自身代码正确性，并已实现自举编译器。官方基准显示其在 33 项核心与标准库负载中全部追平或超过 Rust 1.100，SQLite 场景最高快 11.5 倍，71k 行代码自举编译仅需 574 毫秒。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新系统语言以自举编译器和可验证正确性切入，并给出可复现的跨语言性能对比，对关注编译技术与系统软件生态的读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://grace.egoist.dev/">Hacker News AI</source>
-<category>系统编程语言</category>
-<category>编译器</category>
-<category>性能基准</category>
-<category>开源</category>
 </item>
 </channel>
 </rss>
