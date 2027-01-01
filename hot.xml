@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 10:03:22 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 10:49:58 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
 <pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
@@ -34,6 +34,14 @@ Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享
 三款模型各有侧重：Qwen-Audio-4-Live 采用前台语音模型加后台推理模型的双层架构，支持连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 定价低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言，可独立控制声音特征与说话风格。值得注意的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。
 
 不过，第三方评测机构 Artificial Analysis 指出，Qwen-Audio-4-TTS 在英文榜单登顶，但中文榜单仅列第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。此外，Live 模型的 FDB 成绩为自报数据，ASR 单文件上限 5 分钟，三款模型均未开源权重。尽管如此，该系列模型在实时交互架构与多语种覆盖上的突破，仍为语音 AI 赛道树立了新的竞争标杆。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Marktechpost (@Marktechpost), 量子位官网, IT之家 · 智能时代, 千问AI平台 (微信公众号)&lt;/p&gt;</description>
+</item>
+<item><title>特斯拉第三代 Optimus 首秀自主踢球与协同搬运</title><link>https://todayforai.com/en/story/story-bb58b0a4-65b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb58b0a4-65b</guid>
+<pubDate>Fri, 01 Jan 2027 10:49:58 +0800</pubDate>
+<description>&lt;p&gt;特斯拉首次公开第三代 Optimus 人形机器人的实际运行画面，展示了两台机器人进行 1v1 足球对抗、协同搬运三人座沙发以及货架分拣与掉落物自主纠错等能力。官方强调，所有动作均由机载摄像头与本地 AI 算力自主完成，无任何远程操控，标志着 Optimus 在环境感知与实时决策上迈出关键一步。
+
+演示视频长达两分半钟，保留了抓球失手后机器人自主恢复的片段，工程师表示重点在于展示从失败中恢复的能力。除足球对抗外，合力抬沙发、货架取物等任务更接近实际工作场景，但官方也承认理货等环节仍有提升空间。该版本已于 2026 年 10 月在弗里蒙特工厂启动早期生产，但暂未开放销售，马斯克预计 2027 年底才开始向外部企业客户交付。
+
+此次演示凸显了特斯拉在具身智能领域的技术积累，尤其是多机协同与自主纠错能力，为未来工厂及家庭场景的落地奠定基础。不过，从演示到规模化商用仍有距离，外界关注其量产进度与成本控制能否支撑 2027 年的交付目标。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey)&lt;/p&gt;</description>
 </item>
 <item><title>Unkernel 将 Linux 内核编译为 WebAssembly 实现轻量沙箱</title><link>https://todayforai.com/en/story/story-71fc4eb7-49c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-71fc4eb7-49c</guid>
 <pubDate>Fri, 01 Jan 2027 08:35:26 +0800</pubDate>
@@ -70,10 +78,6 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 <item><title>Grok 5 发布 1.8 万亿参数循环模型跻身前三</title><link>https://todayforai.com/en/story/story-cd5d0bc3-1dc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd5d0bc3-1dc</guid>
 <pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
 <description>&lt;p&gt;SpaceXSI 发布 Grok 5，采用 1.8 万亿参数循环架构，在 Artificial Analysis 智能指数上较 Grok 4.7 提升 25 分，进入 Gemini 4 Neon 所在梯队。第三方评测显示其在 SemiAnalysis GDPx 上以 29.9% 位列第三，单任务成本 51 美元，约为 GPT-6.3 Astra 的一半。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Latent Space&lt;/p&gt;</description>
-</item>
-<item><title>阿里 Qwen Audio 4 Live 语音对话榜升至第五</title><link>https://todayforai.com/en/story/story-10d884b7-f30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-10d884b7-f30</guid>
-<pubDate>Thu, 31 Dec 2026 16:50:53 +0800</pubDate>
-<description>&lt;p&gt;Artificial Analysis 的语音到语音指数显示，阿里 Qwen Audio 4 Live（alpha）以 88.9 分升至第五，较 Qwen Audio 3.1 Realtime Flash 的 84.7 分提升明显，并在 𝜏-Voice 2.0 上以 89.6% 位列第一。代价是输入音频成本升至每小时 2.34 美元，首音频延迟 1.76 秒为前十最慢。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
