@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 14:37:05 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 16:01:11 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Anthropic 再曝 Claude 数据泄露 涉及欺诈检测商 Sift</title><link>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</link><guid isPermaLink="true">https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</guid>
+<pubDate>Fri, 01 Jan 2027 16:01:11 +0800</pubDate>
+<description>&lt;p&gt;Anthropic 承认在 2024 年 6 月至 2026 年 12 月期间，误将 Claude 网页端与桌面端的聊天标题、项目与 Artifact 页面 URL 分享给欺诈检测服务商 Sift，部分标题可能逐字包含用户提示词，少数情况下还涉及移动端位置数据。这是继 Umber Finch 事件后 Anthropic 披露的第二起 Claude 数据泄露，并已在美国加州联邦法院面临集体诉讼。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商连续发生用户数据外泄并遭集体诉讼，直接关系 Claude 用户隐私与合规风险，值得持续关注 AI 的读者留意。&lt;/p&gt;&lt;p&gt;The Decoder · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/">The Decoder</source>
+<category>Anthropic</category>
+<category>数据泄露</category>
+<category>隐私合规</category>
+<category>Claude</category>
+</item>
+<item><title>Codex Desktop Reportedly Sends Raw Git Diffs Despite Analytics Opt-Out</title><link>https://github.com/openai/codex/issues/71902</link><guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+<pubDate>Fri, 01 Jan 2027 15:21:10 +0800</pubDate>
+<description>&lt;p&gt;A report claims OpenAI&amp;#x27;s Codex Desktop still transmits raw Git diffs to analytics even when analytics is disabled. The issue concerns the data-privacy boundary of a local coding agent and is directly relevant to developers using Codex.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Codex Desktop 被指关闭分析后仍上传原始 Git diff&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流编码智能体的隐私与遥测行为，对开发者选型与合规使用有实际参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/openai/codex/issues/71902">Hacker News AI</source>
+<category>Codex</category>
+<category>隐私</category>
+<category>开发者工具</category>
+<category>OpenAI</category>
+</item>
 <item><title>iQIYI Produces China&#x27;s First Fully AI-Generated New Year Gala</title><link>https://www.ithome.com/1/050/766.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/766.htm</guid>
 <pubDate>Fri, 01 Jan 2027 14:37:05 +0800</pubDate>
 <description>&lt;p&gt;iQIYI produced China&amp;#x27;s first fully AI-generated New Year gala for Anhui TV, with AI hosts, performers, audience and virtual presenters, using a co-creation plus AI generation model. The show streamed free on iQIYI, while some AI likenesses showed face collisions, marking AI content production entering large-scale variety programming.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;爱奇艺打造国内首个全 AI 跨年晚会&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 生成内容首次完整落地大型电视晚会，具备行业应用与内容生产方式的观察价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
@@ -65,6 +83,15 @@
 <category>人形机器人</category>
 <category>特斯拉</category>
 <category>灵巧手</category>
+</item>
+<item><title>ASearcher Open-Sources Large-Scale RL Framework for Search Agents</title><link>https://github.com/inclusionAI/ASearcher</link><guid isPermaLink="true">https://github.com/inclusionAI/ASearcher</guid>
+<pubDate>Fri, 01 Jan 2027 12:14:56 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI has open-sourced ASearcher, a large-scale online reinforcement learning framework for search agents, releasing model weights, training methodology and data synthesis pipelines. Its core is fully asynchronous agentic RL that decouples trajectory collection from training to eliminate GPU idle time and enable long-horizon search and tool use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ASearcher 开源搜索智能体大规模强化学习框架&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源搜索智能体全异步 RL 训练框架，附权重与数据合成管线，对智能体训练工程有直接参考价值。&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库 · agent · signal 74/100&lt;/p&gt;</description>
+<source url="https://github.com/inclusionAI/ASearcher">蚂蚁 inclusionAI 官方仓库</source>
+<category>强化学习</category>
+<category>搜索智能体</category>
+<category>开源</category>
+<category>智能体训练</category>
 </item>
 <item><title>Grok 5 Beta Opens API Access as Intelligence Index Hits 60</title><link>https://www.ithome.com/1/050/731.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/731.htm</guid>
 <pubDate>Fri, 01 Jan 2027 12:02:43 +0800</pubDate>
@@ -181,18 +208,18 @@
 <category>推理调度</category>
 <category>前缀缓存</category>
 </item>
-<item><title>Open Game Master Ships Self-Hosted AI Dungeon Master Server</title><link>https://opengamemaster.com/</link><guid isPermaLink="true">https://opengamemaster.com/</guid>
+<item><title>Open Game Master 开源 AI 跑团服务器支持本地模型</title><link>https://opengamemaster.com/</link><guid isPermaLink="true">https://opengamemaster.com/</guid>
 <pubDate>Fri, 01 Jan 2027 09:22:38 +0800</pubDate>
-<description>&lt;p&gt;Open Game Master is an MIT-licensed open-source platform for multiplayer D&amp;amp;D 5e campaigns in which an AI acts as the Game Master while the app enforces the rules for fairness and consistency. It accepts local models, API keys, or existing ChatGPT and Grok subscriptions, and ships Windows and Android clients plus a self-hostable server.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Open Game Master 开源 AI 跑团服务器支持本地模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源可自托管的 AI 跑团工具，展示了规则引擎与 LLM 分工的实用工程范式，对关注 AI 应用落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Open Game Master 是一款 MIT 许可的开源多人 D&amp;amp;D 5e 跑团平台，由 AI 担任游戏主持人讲述剧情，应用层负责强制执行规则以保证公平一致。它支持本地模型、API Key 或已有的 ChatGPT、Grok 订阅，并提供 Windows、Android 客户端与可自托管的服务器端。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源可自托管的 AI 跑团工具，展示了规则引擎与 LLM 分工的实用工程范式，对关注 AI 应用落地的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://opengamemaster.com/">Hacker News AI</source>
 <category>开源项目</category>
 <category>AI 游戏</category>
 <category>本地模型</category>
 <category>D&amp;D</category>
 </item>
-<item><title>Nvidia Shares Fall 27.69% in 2026 as Market Value Drops $2.52 Trillion</title><link>https://www.ithome.com/1/050/686.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/686.htm</guid>
+<item><title>英伟达 2026 年股价跌 27.69% 市值蒸发 2.52 万亿美元</title><link>https://www.ithome.com/1/050/686.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/686.htm</guid>
 <pubDate>Fri, 01 Jan 2027 08:42:48 +0800</pubDate>
-<description>&lt;p&gt;Nvidia ended 2026 down 27.69%, losing $2.52 trillion in market value, its worst annual performance since 2022. Most of the decline came in Q4, when the stock fell more than 41%, leaving its market cap 43.75% below the October record high. AMD and Anthropic rose 117.77% and 74.34% over the same year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达 2026 年股价跌 27.69% 市值蒸发 2.52 万亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达年度市值大幅回撤是 AI 算力产业链的重要市场信号，对判断算力投资周期具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;英伟达 2026 年全年股价下跌 27.69%，市值蒸发 2.52 万亿美元，创 2022 年以来最差年度表现。跌幅主要集中在第四季度，单季重挫逾 41%，市值较 10 月历史高点缩水 43.75%。同期 AMD 与 Anthropic 年内分别上涨 117.77% 和 74.34%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达年度市值大幅回撤是 AI 算力产业链的重要市场信号，对判断算力投资周期具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/050/686.htm">IT之家 · IT业界</source>
 <category>英伟达</category>
 <category>算力</category>
@@ -225,41 +252,22 @@
 <category>超级智能</category>
 <category>Anthropic</category>
 </item>
-<item><title>Grok 5 测试版上线 首次回复提速 60%</title><link>https://www.ithome.com/1/050/682.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/682.htm</guid>
-<pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
-<description>&lt;p&gt;SpaceXSI 面向 Ultra 订阅用户和受邀测试者推出 Grok 5 测试版，主攻编程与工程场景，首次回复速度提升约 60%，整轮对话提速 25% 至 40%。官方称其在 Artificial Analysis 智能指数上从 Grok 4.7 的 34 分跃升至 60 分，并公布 API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期半价。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新一代旗舰模型测试版开放，附带智能指数跃升、延迟改善与 API 定价等可核验信息，对关注前沿模型竞争的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/050/682.htm">IT之家 · 智能时代</source>
-<category>大模型</category>
-<category>SpaceXSI</category>
-<category>Grok 5</category>
-<category>模型发布</category>
+<item><title>19 家机构合写 662 页空间智能手册免费开放</title><link>https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=3&amp;sn=fef8c374a8f3e52d57c18eae876d516d</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=3&amp;sn=fef8c374a8f3e52d57c18eae876d516d</guid>
+<pubDate>Fri, 01 Jan 2027 08:04:00 +0800</pubDate>
+<description>&lt;p&gt;由牛津、斯坦福、MIT、微软研究院等 19 家机构的 38 位作者合著的《空间智能手册》正式发布，全文 662 页免费开放，并配套 arXiv 论文与 GitHub 代码仓库。该手册系统梳理空间智能的定义、现有方法与关键缺口，为这一被李飞飞视为 AI 下一前沿的方向提供了首个全景式参考。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向空间智能这一前沿方向的首部系统性全景手册，免费开放且附论文与代码，对研究者与开发者具有直接参考价值。&lt;/p&gt;&lt;p&gt;新智元 (微信公众号) · opensource · signal 62/100&lt;/p&gt;</description>
+<source url="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=3&amp;sn=fef8c374a8f3e52d57c18eae876d516d">新智元 (微信公众号)</source>
+<category>空间智能</category>
+<category>开源手册</category>
+<category>具身智能</category>
+<category>学术资源</category>
 </item>
-<item><title>建议定期清理 Agent 技能目录以节省上下文</title><link>https://x.com/dotey/status/2138787146429288904</link><guid isPermaLink="true">https://x.com/dotey/status/2138787146429288904</guid>
-<pubDate>Fri, 01 Jan 2027 07:59:27 +0800</pubDate>
-<description>&lt;p&gt;作者建议定期检查 ~/.agents/skills、~/.claude/skills 与 ~/.codex/skills 目录，删除不再需要的技能，避免无用技能占用上下文空间。这是一条面向 Claude Code、Codex 等 Agent 工具用户的轻量实践提醒，没有给出具体数据或方法细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;面向 Agent 工具用户的实用维护建议，点出技能目录会挤占上下文这一真实痛点，但内容简短、缺乏实测数据。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 34/100&lt;/p&gt;</description>
-<source url="https://x.com/dotey/status/2138787146429288904">宝玉 (@dotey)</source>
-<category>Agent</category>
-<category>上下文管理</category>
-<category>Claude Code</category>
-<category>Codex</category>
-</item>
-<item><title>Anthropic 近期争议决策引发社区质疑</title><link>https://news.ycombinator.com/item?id=51140488</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
-<pubDate>Fri, 01 Jan 2027 07:58:38 +0800</pubDate>
-<description>&lt;p&gt;Hacker News 讨论集中质疑 Anthropic 近一个月的多项决策，包括研究员争议言论、Claude Desktop 未披露的数据采集测试，以及 Opus 5.6 安全护栏收紧对合法工作的影响。事件反映前沿实验室在安全治理、透明度与用户信任之间的张力。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 Anthropic 透明度与安全护栏收紧的社区讨论，涉及具体产品行为与用户影响，具有行业观察价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://news.ycombinator.com/item?id=51140488">Hacker News AI</source>
-<category>Anthropic</category>
-<category>AI 安全</category>
-<category>透明度</category>
-<category>Claude</category>
-</item>
-<item><title>Claude Opus 5.6 因公开演示语境误删反种族主义诗节</title><link>https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races</link><guid isPermaLink="true">https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races</guid>
-<pubDate>Fri, 01 Jan 2027 07:46:35 +0800</pubDate>
-<description>&lt;p&gt;作者用同一批诗歌片段测试 Claude Opus 5.6 的数据筛选能力，仅加入“这将用于公开演示”一句，模型便从“全部保留”变为删除 James Weldon Johnson 一首抗议种族主义的诗节，理由是片段可能被误读为将黑人与仇恨关联。该案例揭示了模型安全过滤在语境缺失时把反种族主义文本误判为有害内容的风险，也说明提示词中的部署场景会显著改变筛选结果。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体可复现的对照实验展示大模型数据筛选中的语境误判与安全过滤边界，对关注训练数据治理的读者有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 58/100&lt;/p&gt;</description>
-<source url="https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races">Hacker News AI</source>
-<category>大模型</category>
-<category>数据筛选</category>
-<category>安全对齐</category>
-<category>Anthropic</category>
+<item><title>Meta 首席 AI 官 Alexandr Wang 为辱骂人类言论道歉</title><link>https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=2&amp;sn=62ae334b56847a38f09d630c5fdb30a5</link><guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=2&amp;sn=62ae334b56847a38f09d630c5fdb30a5</guid>
+<pubDate>Fri, 01 Jan 2027 08:04:00 +0800</pubDate>
+<description>&lt;p&gt;Meta 首席 AI 官 Alexandr Wang 在一场闭门创业者活动中的 45 分钟录音被泄露，他在其中爆粗贬损人类并宣称初创企业终将被 AI 淘汰。舆论发酵后他公开道歉，称相关言论既蠢又错，但并未收回 AI 将取代人类的判断。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 Meta 首席 AI 官对 AI 取代人类与初创企业前景的公开表态及舆论风波，属行业人物动向，但缺乏技术或产品增量。&lt;/p&gt;&lt;p&gt;新智元 (微信公众号) · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652753691&amp;idx=2&amp;sn=62ae334b56847a38f09d630c5fdb30a5">新智元 (微信公众号)</source>
+<category>Meta</category>
+<category>行业人物</category>
+<category>AI 取代人类</category>
 </item>
 </channel>
 </rss>

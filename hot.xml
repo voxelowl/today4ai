@@ -11,14 +11,6 @@
 
 此次发布标志着 xAI 在代码与工程赛道发起新一轮冲击，以显著提速和激进定价争夺开发者，但能否在第三方评测中稳定兑现马斯克的性能主张，仍需后续观察。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
-<pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴 ATH 正式发布新一代图像生成与编辑一体模型 Qwen-Image-3.5，核心突破在于将文生图、图生图与多轮连续编辑统一到单一模型中，并宣称在超过 100 轮连续编辑后仍能保持文字、人脸与背景细节的像素级一致，有效解决多轮编辑累积漂移的行业难题。
-
-综合多方信源，该模型支持单次最多 10 张参考图组合、RGBA 透明通道输出及数十种语言原生渲染，智能体模式可结合联网搜索补充世界知识。官方演示覆盖 500 套换装、158 步手写信与 42 步推箱子游戏，验证长序列指令遵循能力。在 Artificial Analysis 图像编辑榜中，Qwen-Image-3.5 从上一代第 31 名跃升至第 5，物体增删替换子项排名第 1；文生图物理一致性从第 30 升至第 3。成本方面，1K 分辨率输出价格降至每千张 12 美元，较上一代下降 70%，但参考图调用价格从 0.003 美元涨至 0.008 美元。
-
-Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost), 千问AI平台 (微信公众号)&lt;/p&gt;</description>
-</item>
 <item><title>特斯拉第三代 Optimus 首秀自主踢球与协同搬运</title><link>https://todayforai.com/en/story/story-bb58b0a4-65b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb58b0a4-65b</guid>
 <pubDate>Fri, 01 Jan 2027 12:57:46 +0800</pubDate>
 <description>&lt;p&gt;特斯拉首次公开第三代 Optimus 人形机器人的实机运行画面，展示双机 1v1 足球对抗、协同搬运三人座沙发、货架分拣与掉落物自主纠错等任务。官方强调所有动作均由机载摄像头与本地 AI 算力自主完成，无任何远程操控，标志着 Optimus 从实验室演示向真实动态场景自主作业迈出关键一步。
@@ -34,6 +26,22 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享层，在不增加参数的前提下提升模型深度。SpaceX 同步重写了 GPU 推理代码，使单卡 token 吞吐提升 5 倍、每 token GPU 时间降低约 80%，且同一推理引擎复用于强化学习训练，显著压低迭代成本。训练侧使用 100 万亿 token 数据，在 22 万块 NVIDIA GPU 上耗时 11 天完成，并首次采用新的 C++ 训练栈，官方罕见披露了训练功耗细节。
 
 此次发布标志着循环架构从研究走向超大规模生产部署，推理效率的跃升为降低大模型服务成本提供了新路径。同日开源权重实验室发布 River-1-Base，双方均公开训练算力细节，反映出头部实验室在算力透明度上的竞争正在升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+</item>
+<item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
+<pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
+<description>&lt;p&gt;阿里巴巴 ATH 正式发布新一代图像生成与编辑一体模型 Qwen-Image-3.5，核心突破在于将文生图、图生图与多轮连续编辑统一到单一模型中，并宣称在超过 100 轮连续编辑后仍能保持文字、人脸与背景细节的像素级一致，有效解决多轮编辑累积漂移的行业难题。
+
+综合多方信源，该模型支持单次最多 10 张参考图组合、RGBA 透明通道输出及数十种语言原生渲染，智能体模式可结合联网搜索补充世界知识。官方演示覆盖 500 套换装、158 步手写信与 42 步推箱子游戏，验证长序列指令遵循能力。在 Artificial Analysis 图像编辑榜中，Qwen-Image-3.5 从上一代第 31 名跃升至第 5，物体增删替换子项排名第 1；文生图物理一致性从第 30 升至第 3。成本方面，1K 分辨率输出价格降至每千张 12 美元，较上一代下降 70%，但参考图调用价格从 0.003 美元涨至 0.008 美元。
+
+Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost), 千问AI平台 (微信公众号)&lt;/p&gt;</description>
+</item>
+<item><title>SpaceXSI 发布 1.8 万亿参数 Grok 5 跻身全球前三</title><link>https://todayforai.com/en/story/story-cd5d0bc3-1dc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd5d0bc3-1dc</guid>
+<pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
+<description>&lt;p&gt;SpaceXSI 正式发布 Grok 5，采用 1.8 万亿参数循环 Transformer 架构，在 Artificial Analysis 智能指数上较 Grok 4.7 提升 25 分，进入 Gemini 4 Neon 所在的第一梯队。第三方评测 SemiAnalysis GDPx 显示，Grok 5 以 29.9% 的得分位列全球第三，单任务成本仅 51 美元，约为 GPT-6.3 Astra 118 美元的一半，在性能与成本之间取得显著平衡。
+
+技术层面，Grok 5 是首个基于全新 C++ 技术栈构建的模型，训练过程动用 22 万张英伟达 GPU，在 11 天内完成 100 万亿 Token 的训练。马斯克宣称其在 FrontierRSI 排行榜上排名全球第一，超越 Claude Opus 5.6、GPT-6.3 Astra 与 Gemini 4 Neon。此前 Grok 4 系列市场反响不佳，SpaceXSI 内部进行了重组，Cursor 品牌被 Grok Build 取代，Grok 5 被视为重组后的关键翻身之作。
+
+Grok 5 的发布标志着 SpaceXSI 重回前沿模型竞争的核心牌桌。其循环架构与超大规模训练效率展示了新的工程路径，而显著低于竞品的单任务成本可能对开发者生态和企业采购格局产生实质影响，迫使头部厂商在性能与推理经济性之间重新校准竞争策略。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>ChatGPT 桌面端关闭隐私开关仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
 <pubDate>Fri, 01 Jan 2027 13:19:47 +0800</pubDate>
@@ -70,14 +78,6 @@ FCC 的批准意味着监管机构开始为太空 AI 计算建立许可框架，
 阿莫迪同时证实，公司本周抵御了一次网络攻击，但承认存在运气成分，并呼吁全行业同步加大安全投入，支持将算力规模与安全标准挂钩的立法。此番表态正值 Google 云测试环境遭凭据漏洞入侵、Gemini 4 系列代码被复制之际，凸显前沿模型 IP 暴露风险。阿莫迪明确表示，领先地位在模型可被窃取时毫无意义，愿以研发放缓换取安全。
 
 这一转向标志着头部 AI 公司开始将安全从合规成本提升为战略优先级。若 Anthropic 的举措引发行业跟进，前沿模型竞赛的节奏与算力投入逻辑可能被重塑，安全能力或成为新的竞争壁垒。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
-</item>
-<item><title>Grok 5 智能指数跃升至 60 分 终端任务得分暴涨</title><link>https://todayforai.com/en/story/story-f317e2ea-390</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f317e2ea-390</guid>
-<pubDate>Fri, 01 Jan 2027 12:02:43 +0800</pubDate>
-<description>&lt;p&gt;SpaceXSI 正式发布 Grok 5 测试版，Artificial Analysis 智能指数从 Grok 4.7 的 34 分跃升至 60 分，单代提升 25 分，仅次于 Anthropic 与 OpenAI 的旗舰模型，并与 Gemini 4 Neon（xhigh）持平。该模型已向部分企业团队开放 API，主打编程、工程与知识工作场景。
-
-评测数据显示，Grok 5 的最大增量来自终端使用场景：Terminal-Bench-Science 从 13% 跃升至 79%，Terminal-Bench 4.1 从 25% 升至 68%，同时在 AA-Briefcase 智能体知识工作基准上以 1822 Elo 排名第一，且单位任务成本显著下降。据披露，Grok 5 约 1.8 万亿参数，采用循环式 Transformer 架构；马斯克称开发几乎每日迭代，并透露正在训练 3.6 万亿参数版本。
-
-此次跃升意味着 Grok 系列首次在智能指数上逼近第一梯队，终端任务能力的暴涨尤其指向编程与工程自动化场景的落地潜力。随着更大参数版本在训，前沿模型竞争将进一步加剧，企业级智能体市场的格局也可能随之重塑。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
