@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 17:01:47 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 17:10:45 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
 <pubDate>Fri, 01 Jan 2027 14:32:41 +0800</pubDate>
@@ -39,6 +39,14 @@ Grok 5 的跃升意味着 xAI 在智能体与终端任务赛道快速逼近头�
 <pubDate>Fri, 01 Jan 2027 13:17:07 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 承认自 2024 年 6 月起错误地向欺诈防控服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和设备位置，跨度约两年半。公司已修复该问题并要求用户更新 Claude 移动端或刷新网页版与桌面端，Sift 称正删除相关数据且不会用标题数据训练模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>River 开源 2.66 万亿参数基座模型</title><link>https://todayforai.com/en/story/story-8c9afa4a-832</link><guid isPermaLink="true">https://todayforai.com/en/story/story-8c9afa4a-832</guid>
+<pubDate>Fri, 01 Jan 2027 17:10:45 +0800</pubDate>
+<description>&lt;p&gt;River AI 正式开源 2.66 万亿参数基座模型 River-1-Base，以 50 倍稀疏度实现每 token 仅激活 52.8B 参数，并原生支持 100 万 token 上下文。该模型权重已在 Hugging Face 开放下载，许可要求衍生模型名称以 River-1 开头。
+
+据官方披露，该模型由 4 人团队在 NVIDIA GB300 集群上约 60 天完成端到端训练，平均 MFU 达 57.3%，稀疏度 50.4 倍为公开自回归基座模型中最高。团队称其性能超越预训练算力高 2 至 10 倍的基座与后训练模型，并在新增开源文件 BPB 评测中优于 DeepSeek-V4-Pro-Base。
+
+River-1-Base 以极小团队和极短周期完成超大规模训练，验证了高稀疏架构与 GB300 集群的效率潜力，可能降低前沿基座模型的研发门槛，对开源大模型竞争格局形成直接冲击。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>FCC 批准 Starcloud 部署 8.8 万颗算力卫星</title><link>https://todayforai.com/en/story/story-59421641-109</link><guid isPermaLink="true">https://todayforai.com/en/story/story-59421641-109</guid>
 <pubDate>Fri, 01 Jan 2027 11:28:06 +0800</pubDate>
 <description>&lt;p&gt;美国联邦通信委员会（FCC）正式批准 Starcloud 建设太空数据中心，允许其在低地球轨道部署并运营最多 8.8 万颗算力卫星，使其成为继 SpaceX 之后第二家获得此类许可的企业。这一决定为轨道 AI 计算基础设施打开了监管通道，也标志着太空数据中心从概念验证迈向规模化部署阶段。
@@ -66,14 +74,6 @@ FCC 的批准意味着监管机构开始为太空 AI 计算建立许可框架，
 <item><title>ASearcher 开源搜索智能体大规模强化学习框架</title><link>https://todayforai.com/en/story/story-b405dded-983</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b405dded-983</guid>
 <pubDate>Fri, 01 Jan 2027 12:14:56 +0800</pubDate>
 <description>&lt;p&gt;inclusionAI 开源 ASearcher，一套面向搜索智能体的大规模在线强化学习框架，同步放出模型权重、训练方法与数据合成管线。其核心是全异步智能体 RL，将轨迹采集与模型训练解耦以消除 GPU 空转，并支持长程搜索与工具调用。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
-</item>
-<item><title>SpaceX 被曝蒸馏 Claude 训练 Grok 遭 Anthropic 封禁</title><link>https://todayforai.com/en/story/story-c12f108f-583</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c12f108f-583</guid>
-<pubDate>Thu, 31 Dec 2026 20:15:18 +0800</pubDate>
-<description>&lt;p&gt;《纽约时报》援引多名知情人士报道，SpaceX 工程师在过去一年多里持续将 Anthropic 的 Claude 输出与自家 Grok 模型逐条比对，并直接用于训练。SpaceX 曾计划收集约 100 万个 Claude 生成的编程任务示例、总计约 5000 亿 Token 的数据，但在收集到约 10 万个后停止。Anthropic 发现后切断了 SpaceX 的访问权限，SpaceX 随后叫停项目并永久封禁数百名参与 Grok 训练的员工的 Claude 账号，部分特斯拉工程师的权限则已恢复。
-
-马斯克在 X 上激烈否认秘密蒸馏，称 Grok 训练数据约 130 万亿 Token，Anthropic 示例“不值一提”，并称停用 Anthropic 产品是因其提出的数据污染分歧，双方关系良好且特斯拉已签长期协议。但报道指出，在账号被封后，部分员工曾转用个人账号和 Blackbox AI 继续获取模型输出。事件凸显头部模型厂商对竞品蒸馏的严格限制与执行力度，蒸馏争议已从针对中国实验室扩展到西方公司之间。
-
-Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是竞争对手又是商业伙伴，使事件更具争议性。SpaceX 股价一度下跌超 3%，市场对 AI 训练数据合规与知识产权边界的关注再度升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
