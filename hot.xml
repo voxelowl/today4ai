@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 04:43:39 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:01:35 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
 <pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
@@ -26,6 +26,22 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 综合多方信源，Grok 5 定位为面向编程、工程与知识工作的前沿模型。官方称其在 SpaceX 与 Tesla 内部工程基准上领先所有公开模型，第三方榜单 Artificial Analysis 显示其综合智能指数处于第一梯队，但部分子项仍落后于 Claude Opus 5.6 等竞品。测试期结束后，1M 长上下文将以标准价格 3 倍提供。从训练时间线推断，当前测试版更可能是 1.8T 循环模型，而非 3.6T 版本。
 
 Grok 5 的发布标志着 xAI 将竞争焦点从通用对话转向真实工程场景，试图以特斯拉与 SpaceX 的工业级任务作为差异化卖点。若其工程能力得到第三方验证，将直接冲击 Claude、GPT 等模型在企业编程与知识工作市场的份额；但在缺乏独立评测与技术报告的情况下，市场对其“超越所有公开模型”的说法仍持观望态度。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Grok 5 测试版上线 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-e400a94d-262</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e400a94d-262</guid>
+<pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
+<description>&lt;p&gt;SpaceXSI 正式面向 Ultra 订阅用户和受邀测试者推出 Grok 5 测试版，主攻编程、工程与办公场景。官方数据显示，该模型在 Artificial Analysis 综合智能指数上从 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队，同时首次回复速度提升约 60%，整轮对话提速 25% 至 40%。
+
+从竞争格局看，Grok 5 的 60 分仍低于 Claude Opus 5.6 的 65 分、Claude Fable 5.2 的 62 分以及 GPT-6.3 Astra 的 61 分，但已领先 Gemini 4 Neon 的 59 分，显示 SpaceXSI 在头部模型竞赛中重新占据有利位置。定价方面，Grok 5 API 为每百万输入 Token 2 美元、输出 6 美元，测试期半价；Ultra 订阅用户月费 200 美元，可立即使用。
+
+此次发布标志着 SpaceXSI 在代码与工程智能体赛道发起新一轮冲击，速度与智能指数的双重提升有望吸引开发者迁移，但能否在 Claude 与 GPT 系列主导的高端市场撕开缺口，仍取决于正式版稳定性与生态工具链的完善程度。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>SpaceX 发布 Grok 5 循环 Transformer 推理提速 5 倍</title><link>https://todayforai.com/en/story/story-320867bd-940</link><guid isPermaLink="true">https://todayforai.com/en/story/story-320867bd-940</guid>
+<pubDate>Fri, 01 Jan 2027 07:33:36 +0800</pubDate>
+<description>&lt;p&gt;SpaceX 于 2026 年最后一天正式发布 Grok 5，这是一款 1.8 万亿参数的循环 Transformer 模型。尽管参数规模小于前代 Grok 4.7，但其在第三方评测机构 Artificial Analysis 的智能指数从 34 跃升至 60，提升 25 分，与 Gemini 4 Neon 持平，但仍落后于 OpenAI 与 Anthropic 的最强模型。
+
+Grok 5 的核心创新在于循环 Transformer 架构，通过让每个 token 多次经过共享层来增加计算深度，而非堆叠更多参数。SpaceX 同步重写了 GPU 推理软件，使单卡 token 吞吐提升 5 倍，每 token 的 GPU 时间降低约 80%。同一推理引擎还被复用于强化学习训练，从而同步降低模型迭代成本。训练方面，Grok 5 使用 100 万亿 token 数据，在 22 万块 NVIDIA GPU 上仅用 11 天完成，并首次采用新的 C++ 训练栈。
+
+此次发布标志着大模型竞争从单纯参数扩张转向架构效率与推理成本优化。循环 Transformer 以计算换深度的思路，以及推理引擎与训练流程的深度复用，为行业提供了降低部署与迭代成本的新范式，可能推动更多厂商探索非参数堆叠的模型设计路径。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Simon Willison 博客&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 将安全列为头号优先 或放缓模型研发</title><link>https://todayforai.com/en/story/story-cece455c-3ae</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cece455c-3ae</guid>
 <pubDate>Thu, 31 Dec 2026 19:07:55 +0800</pubDate>
@@ -62,14 +78,6 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 综合多方信源，该测试于 12 月 15 日至 27 日期间进行，覆盖不到 10% 的 Free、Pro、Max 与 Ultra 个人账户，团队版与企业版未参与。模块可采集硬件标识、系统安全状态、代理与虚拟机环境、调试工具及键鼠操作频次等信息，执行上百次本地系统查询并生成含 136 个字段的报告。Anthropic 承认代码功能超出测试所需，强调未读取聊天记录、文档或键入内容，目前已关闭模块、删除已收集数据，并承诺未来提高透明度。
 
 事件暴露了 AI 客户端在反滥用风控与用户隐私边界之间的深层矛盾。多名安全主管与重度用户已退订 Claude，信任修复压力陡增。如何在识别账号农场与违规转售的同时保障用户知情权与数据最小化，将成为 AI 产品合规运营的关键议题。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), 新智元 (微信公众号), InfoQ 中文, IT之家 · 智能时代, Hacker News AI, The Verge AI&lt;/p&gt;</description>
-</item>
-<item><title>Pangram 检测器改一词即反转结论</title><link>https://todayforai.com/en/story/story-0d6cbdbd-fee</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0d6cbdbd-fee</guid>
-<pubDate>Thu, 31 Dec 2026 20:59:32 +0800</pubDate>
-<description>&lt;p&gt;AI 文本检测工具 Pangram 被实测发现判定极不稳定：同一篇贴文仅将两处“Claude”替换为“Chrome”，结论就从 100% AI 生成翻转为 100% 人类撰写，删掉一个逗号也能改变结果。该案例源于 Anthropic 员工致歉帖被误判为 AI 生成，凸显此类检测器在学术与法律场景中只能作辅助参考。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>ChatGPT Desktop 关闭训练与遥测后仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
-<pubDate>Thu, 31 Dec 2026 23:01:25 +0800</pubDate>
-<description>&lt;p&gt;逆向分析与流量拦截显示，macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练权限并禁用本地遥测后，仍会在用户仅发送“hi”时把未提交源码和 .gitignore 之外的文件打包上传至 OpenAI 分析端点，服务器返回 HTTP 200。该问题同时击穿两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
