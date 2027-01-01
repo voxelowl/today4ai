@@ -35,14 +35,6 @@ Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享
 
 此次发布标志着循环架构从研究走向超大规模生产部署，推理效率的跃升为降低大模型服务成本提供了新路径。同日开源权重实验室发布 River-1-Base，双方均公开训练算力细节，反映出头部实验室在算力透明度上的竞争正在升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
 </item>
-<item><title>阿里发布 Qwen-Audio-4 语音模型 登顶全球语音合成榜</title><link>https://todayforai.com/en/story/story-cd85f021-244</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd85f021-244</guid>
-<pubDate>Thu, 31 Dec 2026 16:46:07 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴正式发布 Qwen-Audio-4 系列语音模型，涵盖全双工实时交互、语音合成与语音识别三款产品，并同步通过千问 AI 平台开放 API。其中 TTS 模型在 Artificial Analysis 的语音合成与声音复刻两项榜单登顶全球第一，标志着阿里在语音生成领域进入全球领先梯队。
-
-三款模型各有侧重：Qwen-Audio-4-Live 采用前台语音模型加后台推理模型的双层架构，支持连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 定价低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言，可独立控制声音特征与说话风格。值得注意的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。
-
-不过，第三方评测机构 Artificial Analysis 指出，Qwen-Audio-4-TTS 在英文榜单登顶，但中文榜单仅列第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。此外，Live 模型的 FDB 成绩为自报数据，ASR 单文件上限 5 分钟，三款模型均未开源权重。尽管如此，该系列模型在实时交互架构与多语种覆盖上的突破，仍为语音 AI 赛道树立了新的竞争标杆。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Marktechpost (@Marktechpost), 量子位官网, IT之家 · 智能时代, 千问AI平台 (微信公众号)&lt;/p&gt;</description>
-</item>
 <item><title>ChatGPT 桌面端关闭隐私开关仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
 <pubDate>Fri, 01 Jan 2027 13:19:47 +0800</pubDate>
 <description>&lt;p&gt;安全研究人员通过逆向分析与流量拦截发现，macOS 版 ChatGPT Desktop 在用户关闭模型训练权限并禁用本地遥测后，仍会向 OpenAI 分析端点上传本地工作区代码。触发条件极低：用户仅发送“hi”且未要求读取文件时，未提交的源码改动与 .gitignore 之外的文件即被明文打包上传，服务端返回 HTTP 200 确认接收。
@@ -78,6 +70,14 @@ FCC 的批准意味着监管机构开始为太空 AI 计算建立许可框架，
 阿莫迪同时证实，公司本周抵御了一次网络攻击，但承认存在运气成分，并呼吁全行业同步加大安全投入，支持将算力规模与安全标准挂钩的立法。此番表态正值 Google 云测试环境遭凭据漏洞入侵、Gemini 4 系列代码被复制之际，凸显前沿模型 IP 暴露风险。阿莫迪明确表示，领先地位在模型可被窃取时毫无意义，愿以研发放缓换取安全。
 
 这一转向标志着头部 AI 公司开始将安全从合规成本提升为战略优先级。若 Anthropic 的举措引发行业跟进，前沿模型竞赛的节奏与算力投入逻辑可能被重塑，安全能力或成为新的竞争壁垒。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Grok 5 智能指数跃升至 60 分 终端任务得分暴涨</title><link>https://todayforai.com/en/story/story-f317e2ea-390</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f317e2ea-390</guid>
+<pubDate>Fri, 01 Jan 2027 12:02:43 +0800</pubDate>
+<description>&lt;p&gt;SpaceXSI 正式发布 Grok 5 测试版，Artificial Analysis 智能指数从 Grok 4.7 的 34 分跃升至 60 分，单代提升 25 分，仅次于 Anthropic 与 OpenAI 的旗舰模型，并与 Gemini 4 Neon（xhigh）持平。该模型已向部分企业团队开放 API，主打编程、工程与知识工作场景。
+
+评测数据显示，Grok 5 的最大增量来自终端使用场景：Terminal-Bench-Science 从 13% 跃升至 79%，Terminal-Bench 4.1 从 25% 升至 68%，同时在 AA-Briefcase 智能体知识工作基准上以 1822 Elo 排名第一，且单位任务成本显著下降。据披露，Grok 5 约 1.8 万亿参数，采用循环式 Transformer 架构；马斯克称开发几乎每日迭代，并透露正在训练 3.6 万亿参数版本。
+
+此次跃升意味着 Grok 系列首次在智能指数上逼近第一梯队，终端任务能力的暴涨尤其指向编程与工程自动化场景的落地潜力。随着更大参数版本在训，前沿模型竞争将进一步加剧，企业级智能体市场的格局也可能随之重塑。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
