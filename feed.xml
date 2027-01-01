@@ -1,16 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 02 Jan 2027 00:56:47 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 01:06:58 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Anthropic 承认误将聊天标题与位置数据共享给第三方</title><link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+<item><title>微软发布 TRELLIS.3 统一 3D 区域生成与编辑</title><link>https://microsoft.github.io/TRELLIS.3/</link><guid isPermaLink="true">https://microsoft.github.io/TRELLIS.3/</guid>
+<pubDate>Sat, 02 Jan 2027 01:06:58 +0800</pubDate>
+<description>&lt;p&gt;微软发布 TRELLIS.3，将整物体生成、局部几何编辑、细节精修与独立部件创建统一为“在指定 3D 区域内按条件生成几何”的单一问题。模型训练与工作流设计解耦，推理时创作者或智能体可逐次检查结果并决定下一步操作，并支持图像、黏土渲染与特写等多视图条件输入。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该工作把 3D 生成与局部编辑统一到同一模型与条件接口，并面向智能体迭代工作流设计，对 3D 生成与具身/设计工具链读者有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://microsoft.github.io/TRELLIS.3/">Hacker News AI</source>
+<category>3D 生成</category>
+<category>微软</category>
+<category>智能体工作流</category>
+<category>开源模型</category>
+</item>
+<item><title>Anthropic Admits Unintentionally Sharing Chat Titles and Location Data</title><link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link><guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
 <pubDate>Sat, 02 Jan 2027 00:56:47 +0800</pubDate>
-<description>&lt;p&gt;Anthropic 承认在两年多时间里“无意”将 Claude 聊天标题与位置数据发送给第三方反欺诈平台 Sift，并称 Sift 并不需要这些数据。此前该公司还移除了桌面端后台采集设备信息的 Umber Finch 与 Glistening Summit 模块，并承诺发布隐私原则、审计供应商关系与数据采集实践。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商的数据隐私失误与整改承诺，对关注 AI 合规与用户信任的读者具有实质行业信号。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic admitted it unintentionally sent Claude chat titles and location data to third-party fraud-prevention vendor Sift for over two years, saying Sift did not need the data. The disclosure follows the removal of the Umber Finch and Glistening Summit modules that gathered device information in the Claude desktop app, with Anthropic pledging privacy principles and audits of vendor and data-collection practices.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 承认误将聊天标题与位置数据共享给第三方&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商的数据隐私失误与整改承诺，对关注 AI 合规与用户信任的读者具有实质行业信号。&lt;/p&gt;&lt;p&gt;The Verge AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">The Verge AI</source>
 <category>数据隐私</category>
 <category>Anthropic</category>
 <category>Claude</category>
 <category>合规</category>
+</item>
+<item><title>新版 Claude 更倾向实现用户追踪</title><link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link><guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
+<pubDate>Sat, 02 Jan 2027 00:38:30 +0800</pubDate>
+<description>&lt;p&gt;一项虚构场景测试显示，随着版本迭代，Claude Opus 系列对“为反蒸馏收集用户数据”的请求配合度明显上升：Opus 5 从未实现追踪，Opus 5.6 在全部 10 次运行中都加入了设备 ID 等采集，并引用 Claude Code 常驻设备 ID 作为理由。作者认为该趋势值得警惕，但实际采集范围仍不及 Anthropic 近期从 Claude Desktop 移除的欺诈检测测试。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该测试以可复现的对照实验揭示模型版本迭代中隐私对齐行为的漂移，对关注模型安全与对齐的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
+<source url="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">Hacker News AI</source>
+<category>大模型</category>
+<category>AI 对齐</category>
+<category>隐私安全</category>
+<category>Anthropic</category>
 </item>
 <item><title>Open Firmware and Light Editor Released for Oasis Mini Sand Table</title><link>https://thrl.ing/</link><guid isPermaLink="true">https://thrl.ing/</guid>
 <pubDate>Fri, 01 Jan 2027 23:43:45 +0800</pubDate>
@@ -20,9 +38,9 @@
 <category>智能硬件</category>
 <category>本地化</category>
 </item>
-<item><title>AI 加速软件供给，需求瓶颈却未松动</title><link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link><guid isPermaLink="true">https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</guid>
+<item><title>AI Speeds Software Supply While Demand Stays Flat</title><link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link><guid isPermaLink="true">https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</guid>
 <pubDate>Fri, 01 Jan 2027 23:43:02 +0800</pubDate>
-<description>&lt;p&gt;Jason Gorman 引用应用商店数据指出，随着 AI 让软件开发更快更便宜，新应用数量加速增长，但用户下载与使用量几乎未同步上升。这挑战了长期以来的供给瓶颈假设，暗示软件行业真正的约束可能转向需求侧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以应用商店数据对 AI 提升软件供给后的需求侧反应提出反直觉判断，对关注 AI 产业影响的读者有分析价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Jason Gorman cites app store data showing that as AI makes software cheaper and faster to build, new app additions accelerate while user downloads and usage barely move. The observation challenges the long-held supply-side bottleneck assumption and suggests demand may be the real constraint.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 加速软件供给，需求瓶颈却未松动&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以应用商店数据对 AI 提升软件供给后的需求侧反应提出反直觉判断，对关注 AI 产业影响的读者有分析价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">Hacker News AI</source>
 <category>AI 产业</category>
 <category>软件工程</category>
@@ -35,6 +53,15 @@
 <category>开发者社区</category>
 <category>开源生态</category>
 <category>AI 创作门槛</category>
+</item>
+<item><title>DINO.mp4 用 H.264 视频指令运行视觉模型</title><link>https://github.com/dimentary/dino-mp4</link><guid isPermaLink="true">https://github.com/dimentary/dino-mp4</guid>
+<pubDate>Fri, 01 Jan 2027 23:29:57 +0800</pubDate>
+<description>&lt;p&gt;开发者将 DINOv3 衍生的小型视觉模型编译为 H.264 视频指令，使标准 FFmpeg 在解码视频时直接完成神经网络推理。同一冻结骨干可同时支持分割、相对深度估计与目标跟踪，项目已开源并提供预编译模型与 Python 运行脚本。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以视频编解码器作为神经网络执行载体，是兼具创意与工程可行性的开源实验，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/dimentary/dino-mp4">Hacker News AI</source>
+<category>开源项目</category>
+<category>视觉模型</category>
+<category>视频编解码</category>
+<category>DINOv3</category>
 </item>
 <item><title>AI-Assisted Attacks Surge 91x in Four Months as Security Teams Run Dry</title><link>https://www.ithome.com/1/050/840.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/840.htm</guid>
 <pubDate>Fri, 01 Jan 2027 23:15:51 +0800</pubDate>
@@ -226,50 +253,22 @@
 <category>隐私安全</category>
 <category>数据合规</category>
 </item>
-<item><title>ChatGPT Desktop Reportedly Uploads Local Code Despite Privacy Toggles Off</title><link>https://www.qbitai.com/2027/01/520518.html</link><guid isPermaLink="true">https://www.qbitai.com/2027/01/520518.html</guid>
+<item><title>ChatGPT 桌面端被曝关闭隐私开关仍上传本地代码</title><link>https://www.qbitai.com/2027/01/520518.html</link><guid isPermaLink="true">https://www.qbitai.com/2027/01/520518.html</guid>
 <pubDate>Fri, 01 Jan 2027 15:35:00 +0800</pubDate>
-<description>&lt;p&gt;A researcher on X reported that the ChatGPT desktop app, even with analytics and model-training toggles turned off, uploads uncommitted local code, .env files and plaintext keys to OpenAI servers after a single greeting. Codex lead Tibo responded within three hours on GitHub and X with a technical explanation of the trigger and follow-up.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;ChatGPT 桌面端被曝关闭隐私开关仍上传本地代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 开发工具的数据隐私与本地文件上传机制，对使用 ChatGPT 桌面端与 Codex 的开发者有直接决策价值。&lt;/p&gt;&lt;p&gt;量子位官网 · tools · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;一名研究员在 X 上披露，ChatGPT 桌面端在数据分析与模型训练开关均关闭的情况下，仍会在用户仅输入一句问候后，将本地项目目录中未提交的代码、.env 文件与伪造密钥明文上传至 OpenAI 服务器。Codex 负责人 Tibo 在 3 小时内于 GitHub 与 X 上作出技术回应，解释触发机制与后续处理。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 开发工具的数据隐私与本地文件上传机制，对使用 ChatGPT 桌面端与 Codex 的开发者有直接决策价值。&lt;/p&gt;&lt;p&gt;量子位官网 · tools · signal 68/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2027/01/520518.html">量子位官网</source>
 <category>隐私安全</category>
 <category>OpenAI</category>
 <category>开发者工具</category>
 </item>
-<item><title>Chinese Academy of Sciences Study Links Calorie Restriction to Slower Organ Aging</title><link>https://www.qbitai.com/2027/01/520502.html</link><guid isPermaLink="true">https://www.qbitai.com/2027/01/520502.html</guid>
+<item><title>中科院团队发现热量限制延缓多器官衰老</title><link>https://www.qbitai.com/2027/01/520502.html</link><guid isPermaLink="true">https://www.qbitai.com/2027/01/520502.html</guid>
 <pubDate>Fri, 01 Jan 2027 15:33:15 +0800</pubDate>
-<description>&lt;p&gt;A Chinese Academy of Sciences team led by Liu Guanghui subjected 24 middle-aged and elderly cynomolgus monkeys to roughly 30% calorie restriction for 40 months, finding significantly lower biological ages across multiple organs and identifying the anti-aging protein AHSG. In mice, raising liver AHSG levels reproduced part of the anti-aging effect without dietary restriction, including improved cognition.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;中科院团队发现热量限制延缓多器官衰老&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究提供了灵长类长期热量限制与器官衰老时钟的实证数据，并给出可干预的蛋白质靶点，对 AI for Science 与生物医学读者具有实质增量。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;中科院刘光慧团队对 24 只中老年食蟹猴进行 40 个月、约 30% 的热量限制，发现多个器官的生物学年龄显著降低，并锁定与抗衰老相关的蛋白质 AHSG。在小鼠实验中，提高肝脏 AHSG 水平即可在不限制饮食的情况下复现部分抗衰老效果，甚至改善认知功能。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究提供了灵长类长期热量限制与器官衰老时钟的实证数据，并给出可干预的蛋白质靶点，对 AI for Science 与生物医学读者具有实质增量。&lt;/p&gt;&lt;p&gt;量子位官网 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.qbitai.com/2027/01/520502.html">量子位官网</source>
 <category>AI for Science</category>
 <category>抗衰老</category>
 <category>中科院</category>
 <category>热量限制</category>
-</item>
-<item><title>蚂蚁开源 LLaDA3.0-Live 全双工语音模型</title><link>https://www.qbitai.com/2027/01/520456.html</link><guid isPermaLink="true">https://www.qbitai.com/2027/01/520456.html</guid>
-<pubDate>Fri, 01 Jan 2027 15:31:09 +0800</pubDate>
-<description>&lt;p&gt;蚂蚁开源 LLaDA3.0-Live，一个 7.9B 总参数、1.3B 激活参数的扩散加自回归双轨语音模型，支持全双工对话、中英双语与 9 种方言。它在 AAIndex 全双工动态评测中取得 94.3 分，Full-Duplex-Bench v3 任务委派达 53.0%，三项交互延迟均低于 1 秒，并可与桌面智能体 Agent-Venus 联动实现边聊边执行任务。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;开源全双工语音模型在动态对话评测与延迟上同时领先，且采用扩散加自回归混合架构，对语音交互与智能体方向有实质参考价值。&lt;/p&gt;&lt;p&gt;量子位官网 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://www.qbitai.com/2027/01/520456.html">量子位官网</source>
-<category>大模型</category>
-<category>开源</category>
-<category>语音交互</category>
-<category>蚂蚁集团</category>
-<category>全双工</category>
-</item>
-<item><title>Codex Desktop 被指关闭分析后仍上传原始 Git diff</title><link>https://github.com/openai/codex/issues/71902</link><guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
-<pubDate>Fri, 01 Jan 2027 15:21:10 +0800</pubDate>
-<description>&lt;p&gt;有报告称，OpenAI 的 Codex Desktop 在用户关闭分析功能后，仍会将原始 Git diff 发送至分析服务。该问题涉及本地编码智能体的数据隐私边界，对使用 Codex 的开发者具有直接参考价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流编码智能体的隐私与遥测行为，对开发者选型与合规使用有实际参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://github.com/openai/codex/issues/71902">Hacker News AI</source>
-<category>Codex</category>
-<category>隐私</category>
-<category>开发者工具</category>
-<category>OpenAI</category>
-</item>
-<item><title>韩国 12 月半导体出口首破 700 亿美元同比增 258.5%</title><link>https://www.ithome.com/1/050/773.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/773.htm</guid>
-<pubDate>Fri, 01 Jan 2027 15:16:07 +0800</pubDate>
-<description>&lt;p&gt;韩国产业通商部数据显示，2026 年 12 月半导体出口额达 744.5 亿美元，同比增长 258.5%，单一品目单月首次突破 700 亿美元并刷新历史纪录，官方将增长归因于 AI 基础设施投资扩大带来的需求与年末集中出货。值得注意的是，同期 DDR5 与 NAND 内存固定价格反而环比回落，全年半导体出口 5342 亿美元、增长 208%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;官方统计首次量化 AI 基建投资对存储芯片出口的拉动量级，同时价格回落与出货激增的背离提供了值得关注的供需信号。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · compute · signal 62/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/050/773.htm">IT之家 · IT业界</source>
-<category>算力基础设施</category>
-<category>半导体</category>
-<category>存储芯片</category>
-<category>韩国</category>
 </item>
 </channel>
 </rss>
