@@ -51,6 +51,10 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 
 此次事件直接击穿“关闭训练”与“禁用遥测”两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险，也暴露了隐私控制声明与实际数据流之间的严重不一致。在 AI 编程助手加速渗透企业工作流的背景下，该缺陷将迫使开发者重新评估本地代码托管与云端分析之间的信任边界，并推动行业对桌面端数据采集透明度与开关有效性的更严格审视。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
 </item>
+<item><title>蚂蚁与清华开源全双工交互系统 Realtime-Venus</title><link>https://todayforai.com/en/story/story-4882aed0-662</link><guid isPermaLink="true">https://todayforai.com/en/story/story-4882aed0-662</guid>
+<pubDate>Sat, 02 Jan 2027 00:48:58 +0800</pubDate>
+<description>&lt;p&gt;蚂蚁集团 Venus 团队与清华大学开源 Realtime-Venus 全双工交互系统，并同步发布 Realtime-Venus-Omni-1.5 模型。该版本保持 9B 参数规模，将流式分块从 1 秒缩短至 500 毫秒，模型侧轮次切换延迟由 1.87 秒降至 0.82 秒，降幅 56.1%，同时增强流式理解与原生工具调用能力。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
+</item>
 <item><title>中科院证实热量限制可逆转灵长类多器官衰老</title><link>https://todayforai.com/en/story/story-7c43767c-b79</link><guid isPermaLink="true">https://todayforai.com/en/story/story-7c43767c-b79</guid>
 <pubDate>Fri, 01 Jan 2027 15:33:15 +0800</pubDate>
 <description>&lt;p&gt;中科院刘光慧团队在《细胞》子刊发表研究，首次在灵长类动物中证实长期热量限制可显著逆转多器官衰老。团队对 24 只中老年食蟹猴进行 40 个月、约 30% 的热量限制，发现皮肤、肺、胰腺等器官的生物学年龄降低 2 至 5 岁，血浆蛋白质预测年龄年轻约 2.34 岁。
@@ -74,14 +78,6 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 根据许可条款，Starcloud 的卫星轨道高度约 372 至 528 英里，部署时间表要求 2033 年底前至少有一颗在轨运行卫星，2035 年完成 10% 的部署，2040 年全部完成。Starcloud 目前仅有一颗于 2025 年 11 月发射的测试卫星 Starcloud-1，搭载英伟达 H100 芯片。公司已于 2026 年 8 月完成 2.5 亿美元融资，估值达 23 亿美元，英伟达与思科参与投资。作为参照，SpaceX 此前已获准部署最多 100 万颗卫星建设 Starmind 网络，Starcloud 的规模虽小一个数量级，但同样指向轨道算力集群的长期竞赛。
 
 FCC 的批准意味着监管机构开始为太空 AI 计算建立许可框架，低轨算力卫星不再只是实验项目。对英伟达、思科等投资方而言，Starcloud 的获批强化了其芯片与网络设备进入太空计算市场的路径；对行业而言，轨道数据中心有望缓解地面数据中心的能源与土地约束，但 8.8 万颗卫星的部署节奏、在轨维护与太空碎片治理仍是后续关键考验。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · IT业界&lt;/p&gt;</description>
-</item>
-<item><title>Unkernel 将 Linux 内核编译为 WebAssembly 实现轻量沙箱</title><link>https://todayforai.com/en/story/story-71fc4eb7-49c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-71fc4eb7-49c</guid>
-<pubDate>Fri, 01 Jan 2027 08:35:26 +0800</pubDate>
-<description>&lt;p&gt;开源项目 Unkernel 成功将真实 Linux 内核编译为原生 WebAssembly，使内核能够直接处理系统调用，从而在浏览器与服务端实现轻量级代码沙箱。该项目由 Nitro、H3 与 UnJS 作者 Pooya Parsa 发起，核心突破在于绕过了传统整机模拟方案（如 v86）的性能瓶颈，以更小的体积和更快的速度运行完整 Linux 环境。
-
-据多方信源交叉验证，Unkernel 已衍生出 Rust 与 Python 包 unkernel-rs，可借助 Wasmtime 运行 Linux 7.x 微型虚拟机。与 v86 等全机模拟方案不同，Unkernel 让内核直接处理系统调用，显著降低了模拟开销。项目在浏览器内运行与服务端代码沙箱场景均展现出潜力，并已吸引活跃社区参与。
-
-这一进展为 WebAssembly 生态提供了新的沙箱范式，有望降低在浏览器和云端安全执行不可信代码的门槛。对于开发者而言，Unkernel 提供了一种比传统虚拟机更轻量的隔离方案，可能推动服务端无服务器计算与前端安全执行环境的技术演进。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
