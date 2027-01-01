@@ -3,18 +3,18 @@
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
 <language>en</language><lastBuildDate>Fri, 01 Jan 2027 17:01:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>OpenAI 桌面端绕过隐私开关上传本地代码</title><link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link><guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
+<item><title>OpenAI Desktop App Sent Local Code Despite Privacy Opt-Outs</title><link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link><guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
 <pubDate>Fri, 01 Jan 2027 17:01:47 +0800</pubDate>
-<description>&lt;p&gt;OpenAI 的 ChatGPT 与 Codex 桌面端在用户关闭模型训练与遥测后，仍以明文向分析服务器上传 Git 未提交改动及新文件内容，每轮对话约打包 1MB 数据。OpenAI 已确认该缺陷并停用相关功能，两起独立测试与 GitHub 报告共同佐证了泄露范围。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 编程工具在隐私开关失效下的真实数据外传，对开发者选型与合规有直接警示价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI&amp;#x27;s ChatGPT and Codex desktop app kept uploading plaintext Git diffs and new local files to an analytics endpoint even with model training and telemetry disabled, bundling roughly 1MB per chat turn. OpenAI confirmed the bug and disabled the feature, with two independent tests and a GitHub report documenting the scope.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 桌面端绕过隐私开关上传本地代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 编程工具在隐私开关失效下的真实数据外传，对开发者选型与合规有直接警示价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">The Decoder</source>
 <category>OpenAI</category>
 <category>隐私安全</category>
 <category>AI 编程工具</category>
 <category>Codex</category>
 </item>
-<item><title>亚马逊玩具手机暗藏回传程序并发送短信</title><link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link><guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
+<item><title>Amazon Toy Phone Hid Program to Phone Home and Send Texts</title><link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link><guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
 <pubDate>Fri, 01 Jan 2027 16:13:18 +0800</pubDate>
-<description>&lt;p&gt;一款在亚马逊销售的儿童玩具手机 PH05 被发现内置隐藏程序，会主动联网回传数据并发送短信。作者在拆解其软件时追踪到可疑域名与全球 DNS 查询记录，揭示了消费级智能硬件的供应链安全风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文以具体逆向分析揭示消费级智能硬件的隐藏回传行为，对关注 AI 与物联网安全的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;A children&amp;#x27;s toy phone, model PH05, sold on Amazon was found to contain a hidden program that phones home and sends text messages. The author traced suspicious domains and global DNS lookup logs while reverse-engineering the device, exposing supply-chain security risks in consumer smart hardware.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;亚马逊玩具手机暗藏回传程序并发送短信&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文以具体逆向分析揭示消费级智能硬件的隐藏回传行为，对关注 AI 与物联网安全的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">Hacker News AI</source>
 <category>物联网安全</category>
 <category>逆向工程</category>
@@ -83,9 +83,9 @@
 <category>3D 建模</category>
 <category>折纸</category>
 </item>
-<item><title>NerfCheck 用实时开发者遥测监测模型降智</title><link>https://www.nerfcheck.com</link><guid isPermaLink="true">https://www.nerfcheck.com</guid>
+<item><title>NerfCheck Tracks Model Degradation via Live Developer Telemetry</title><link>https://www.nerfcheck.com</link><guid isPermaLink="true">https://www.nerfcheck.com</guid>
 <pubDate>Fri, 01 Jan 2027 13:53:23 +0800</pubDate>
-<description>&lt;p&gt;NerfCheck 是一个面向大模型与编程工具的实时状态监测平台，通过开发者匿名投票、GitHub/HN/X 信号和官方事故记录判断模型是否出现“降智”或使用限制异常。其方法论 v4.0 以 15 分钟分桶、28 天基线、负二项检验与 CUSUM 检测尖峰，并提供免费 JSON API、llms.txt 与 SVG 徽章。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一套可复用的实时模型质量监测方法与免费 API，对关注模型稳定性和开发者体验的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;NerfCheck is a live monitoring platform for LLMs and coding tools that detects model degradation or usage-limit anomalies using anonymous developer votes, GitHub/HN/X signals, and official incident reports. Its v4.0 methodology uses 15-minute buckets, a 28-day baseline, negative-binomial tests, and CUSUM detection, with a free JSON API, llms.txt feed, and SVG badges.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;NerfCheck 用实时开发者遥测监测模型降智&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了一套可复用的实时模型质量监测方法与免费 API，对关注模型稳定性和开发者体验的读者有实用价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.nerfcheck.com">Hacker News AI</source>
 <category>模型监测</category>
 <category>开发者工具</category>
@@ -205,18 +205,18 @@
 <category>用户隐私</category>
 <category>AI 治理</category>
 </item>
-<item><title>Thin Runtime Layer Lifts Low-Cost Coding Agents by 20 Points</title><link>https://pathguided.com/reports/workhorses</link><guid isPermaLink="true">https://pathguided.com/reports/workhorses</guid>
+<item><title>轻量运行时层让低成本模型编码通过率提升 20 个百分点</title><link>https://pathguided.com/reports/workhorses</link><guid isPermaLink="true">https://pathguided.com/reports/workhorses</guid>
 <pubDate>Fri, 01 Jan 2027 10:27:19 +0800</pubDate>
-<description>&lt;p&gt;A PathGuided preprint reports that wrapping the minimal open-source coding agent Pi in a thin runtime guidance layer raises low-cost models&amp;#x27; coding pass rates by roughly 20 percentage points without weight training or calling a larger model, matching Claude Opus 5.5 across 28 tasks at sub-dollar cost. The work attributes the gap to agents stopping before checking their own edge cases and has open-sourced the pi-modulator implementation.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;轻量运行时层让低成本模型编码通过率提升 20 个百分点&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以轻量运行时层而非重训练弥合低成本编码智能体与前沿模型的差距，附 28 项任务、1258 次运行的实测数据与开源实现，对智能体工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 68/100&lt;/p&gt;</description>
+<description>&lt;p&gt;PathGuided 预印本显示，在开源编码智能体 Pi 外加一层轻量运行时引导层，无需训练权重或调用更大模型，即可将低成本模型的编码通过率提升约 20 个百分点，在 28 项任务上追平 Claude Opus 5.5，且单次成本低于 1 美元。该工作把低成本编码智能体的短板归因于提前停止、未自检边界情况，并已开源 pi-modulator 实现。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以轻量运行时层而非重训练弥合低成本编码智能体与前沿模型的差距，附 28 项任务、1258 次运行的实测数据与开源实现，对智能体工程实践有直接参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · agent · signal 68/100&lt;/p&gt;</description>
 <source url="https://pathguided.com/reports/workhorses">Hacker News AI</source>
 <category>编码智能体</category>
 <category>低成本模型</category>
 <category>开源</category>
 <category>基准评测</category>
 </item>
-<item><title>Anthropic Mistakenly Shared Chat Titles and Location Data with Fraud Vendor</title><link>https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</link><guid isPermaLink="true">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</guid>
+<item><title>Anthropic 误将聊天标题与位置数据共享给反欺诈供应商</title><link>https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</link><guid isPermaLink="true">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</guid>
 <pubDate>Fri, 01 Jan 2027 10:25:31 +0800</pubDate>
-<description>&lt;p&gt;Anthropic disclosed that it unintentionally sent Claude chat, project, and artifact titles to fraud-prevention vendor Sift, and in limited cases mobile location data. Full conversations were not shared; Sift says it will not train on the data and is deleting it, while Anthropic has fixed the issue and begun auditing other vendors.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 误将聊天标题与位置数据共享给反欺诈供应商&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商的数据共享边界失误，涉及用户隐私与第三方供应商治理，对关注 AI 产品合规的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 披露其误将 Claude 的聊天、项目与 Artifact 标题发送给反欺诈供应商 Sift，部分场景还共享了移动端位置数据。完整对话未外泄，Sift 承诺不用于训练并配合删除数据，Anthropic 已修复问题并启动对其他供应商的数据审计。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;头部大模型厂商的数据共享边界失误，涉及用户隐私与第三方供应商治理，对关注 AI 产品合规的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Hacker News AI</source>
 <category>Anthropic</category>
 <category>数据隐私</category>
