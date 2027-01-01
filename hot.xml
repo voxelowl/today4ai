@@ -5,11 +5,19 @@
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
 <pubDate>Fri, 01 Jan 2027 14:32:41 +0800</pubDate>
-<description>&lt;p&gt;xAI 正式推出 Grok 5 测试版，首批面向每月 200 美元的 Ultra 订阅用户及受邀测试者开放。官方数据显示，该模型在 Artificial Analysis 综合智能指数上从 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队，但仍略低于 Claude Opus 5.6 的 65 分、Claude Fable 5.2 的 62 分与 GPT-6.3 Astra 的 61 分，领先 Gemini 4 Neon 的 59 分。性能方面，首次回复速度提升约 60%，整轮对话提速 25% 至 40%，主攻编程、工程与知识工作场景。
+<description>&lt;p&gt;xAI 于 2026 年最后一天面向 Ultra 订阅用户与受邀测试者推出 Grok 5 测试版，主打编程、工程与知识工作场景。官方称其首次回复速度提升约 60%，整轮对话提速 25% 至 40%，并在 Artificial Analysis 综合智能指数上从 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队。
 
-多方信源交叉显示，Grok 5 在 SpaceX 与 Tesla 真实工程基准上表现突出，马斯克称其已超越所有公开前沿模型，但该主张尚未披露基准细节与第三方佐证。官方演示中，模型调度 350 多个 AI 智能体，融合城市蓝图、NOAA 海底地形与潮汐数据及 1.1 万家商户位置，生成包含 17.5 万幢建筑、1609 公里道路和 150 多个任务的旧金山浏览器竞速游戏，展示超大规模多智能体协同能力。API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期半价；1M 长上下文将在测试期后按标准价格 3 倍计费。从训练时间线推断，该版本更可能是 1.8T 循环模型。
+Grok 5 采用 1.8 万亿参数的循环 Transformer 架构，通过让每个 token 多次经过共享层以计算换深度，参数量反而小于 Grok 4.7。训练使用 100 万亿 token、22 万块 NVIDIA GPU，耗时 11 天，并首次采用新的 C++ 训练栈。xAI 重写 GPU 推理代码后，单卡吞吐提升 5 倍、每 token GPU 时间降低约 80%，同一引擎复用于强化学习训练。第三方评测显示，其在 SemiAnalysis GDPx 上以 29.9% 位列第三，单任务成本 51 美元，约为 GPT-6.3 Astra 的一半。不过，60 分的综合成绩仍落后于 Claude Opus 5.6 的 65 分、Claude Fable 5.2 的 62 分与 GPT-6.3 Astra 的 61 分，仅与 Gemini 4 Neon 持平。
 
-此次发布标志着 xAI 在代码与工程赛道发起新一轮冲击，以显著提速和激进定价争夺开发者，但能否在第三方评测中稳定兑现马斯克的性能主张，仍需后续观察。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
+API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期半价；1M 长上下文将在测试期结束后按标准价格 3 倍计费。官方演示中，Grok 5 调度 350 多个智能体，融合城市蓝图、NOAA 地形潮汐与商户数据，生成包含 17.5 万幢建筑、1609 公里道路的旧金山浏览器竞速游戏。…&lt;/p&gt;&lt;p&gt;7 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), Latent Space, 宝玉 (@dotey), IT之家 · 智能时代, Simon Willison 博客, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Grok 5 智能指数升至 60 分 终端任务得分暴涨</title><link>https://todayforai.com/en/story/story-f317e2ea-390</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f317e2ea-390</guid>
+<pubDate>Fri, 01 Jan 2027 12:02:43 +0800</pubDate>
+<description>&lt;p&gt;Grok 5 在 Artificial Analysis 智能指数上得分 60，较 Grok 4.7 的 34 分提升 25 分，与 Gemini 4 Neon（xhigh）持平，仅次于 Anthropic 与 OpenAI 的模型。其最大增量来自终端使用场景，Terminal-Bench-Science 从 13% 跃升至 79%，Terminal-Bench 4.1 从 25% 升至 68%，同时在 AA-Briefcase 智能体知识工作基准上以 1822 Elo 排名第一，单位任务成本较前代下降 52%–89%。
+
+综合多方信源，Grok 5 测试版已向部分企业团队开放 API，定位编程、工程与知识工作场景。该模型约 1.8 万亿参数，采用循环式 Transformer 架构，马斯克称开发几乎每日迭代，并透露正在训练 3.6 万亿参数版本。Artificial Analysis 的评测数据与 IT 之家的报道相互印证，显示 Grok 5 在智能体任务与成本效率上均有显著突破。
+
+Grok 5 的跃升意味着 xAI 在智能体与终端任务赛道快速逼近头部阵营，其成本优势可能对开发者生态与企业采购决策产生实质影响。随着更大参数版本进入训练，模型能力与性价比的竞争将进一步加剧。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis, Artificial Analysis (@ArtificialAnlys), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>特斯拉第三代 Optimus 首秀自主踢球与协同搬运</title><link>https://todayforai.com/en/story/story-bb58b0a4-65b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bb58b0a4-65b</guid>
 <pubDate>Fri, 01 Jan 2027 12:57:46 +0800</pubDate>
@@ -27,29 +35,9 @@
 
 此次事件直接击穿“关闭训练”与“禁用遥测”两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险，也暴露了隐私控制声明与实际数据流之间的严重不一致。在 AI 编程助手加速渗透企业工作流的背景下，该缺陷将迫使开发者重新评估本地代码托管与云端分析之间的信任边界，并推动行业对桌面端数据采集透明度与开关有效性的更严格审视。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
 </item>
-<item><title>SpaceX 发布 Grok 5 循环 Transformer 推理提速 5 倍</title><link>https://todayforai.com/en/story/story-320867bd-940</link><guid isPermaLink="true">https://todayforai.com/en/story/story-320867bd-940</guid>
-<pubDate>Fri, 01 Jan 2027 07:40:31 +0800</pubDate>
-<description>&lt;p&gt;SpaceX Super Intelligence 于 2026 年最后一天正式发布 1.8 万亿参数模型 Grok 5，首次采用循环 Transformer 架构，在参数量低于前代 Grok 4.7 的情况下，将 Artificial Analysis 智能指数从 34 大幅拉升至 60，与 Gemini 4 Neon 持平，但仍落后于 OpenAI 与 Anthropic 的最强模型。
-
-Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享层，在不增加参数的前提下提升模型深度。SpaceX 同步重写了 GPU 推理代码，使单卡 token 吞吐提升 5 倍、每 token GPU 时间降低约 80%，且同一推理引擎复用于强化学习训练，显著压低迭代成本。训练侧使用 100 万亿 token 数据，在 22 万块 NVIDIA GPU 上耗时 11 天完成，并首次采用新的 C++ 训练栈，官方罕见披露了训练功耗细节。
-
-此次发布标志着循环架构从研究走向超大规模生产部署，推理效率的跃升为降低大模型服务成本提供了新路径。同日开源权重实验室发布 River-1-Base，双方均公开训练算力细节，反映出头部实验室在算力透明度上的竞争正在升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>SpaceXSI 发布 1.8 万亿参数 Grok 5 跻身全球前三</title><link>https://todayforai.com/en/story/story-cd5d0bc3-1dc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd5d0bc3-1dc</guid>
-<pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
-<description>&lt;p&gt;SpaceXSI 正式发布 Grok 5，采用 1.8 万亿参数循环 Transformer 架构，在 Artificial Analysis 智能指数上较 Grok 4.7 提升 25 分，进入 Gemini 4 Neon 所在的第一梯队。第三方评测 SemiAnalysis GDPx 显示，Grok 5 以 29.9% 的得分位列全球第三，单任务成本仅 51 美元，约为 GPT-6.3 Astra 118 美元的一半，在性能与成本之间取得显著平衡。
-
-技术层面，Grok 5 是首个基于全新 C++ 技术栈构建的模型，训练过程动用 22 万张英伟达 GPU，在 11 天内完成 100 万亿 Token 的训练。马斯克宣称其在 FrontierRSI 排行榜上排名全球第一，超越 Claude Opus 5.6、GPT-6.3 Astra 与 Gemini 4 Neon。此前 Grok 4 系列市场反响不佳，SpaceXSI 内部进行了重组，Cursor 品牌被 Grok Build 取代，Grok 5 被视为重组后的关键翻身之作。
-
-Grok 5 的发布标志着 SpaceXSI 重回前沿模型竞争的核心牌桌。其循环架构与超大规模训练效率展示了新的工程路径，而显著低于竞品的单任务成本可能对开发者生态和企业采购格局产生实质影响，迫使头部厂商在性能与推理经济性之间重新校准竞争策略。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, 新智元 (微信公众号)&lt;/p&gt;</description>
-</item>
 <item><title>Anthropic 承认误向 Sift 共享用户聊天标题与位置</title><link>https://todayforai.com/en/story/story-47b31831-73b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47b31831-73b</guid>
 <pubDate>Fri, 01 Jan 2027 13:17:07 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 承认自 2024 年 6 月起错误地向欺诈防控服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和设备位置，跨度约两年半。公司已修复该问题并要求用户更新 Claude 移动端或刷新网页版与桌面端，Sift 称正删除相关数据且不会用标题数据训练模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>Grok 5 智能指数升至 60 分 终端任务大幅跃升</title><link>https://todayforai.com/en/story/story-c045c225-7ba</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c045c225-7ba</guid>
-<pubDate>Fri, 01 Jan 2027 04:55:58 +0800</pubDate>
-<description>&lt;p&gt;Grok 5 在 Artificial Analysis 智能指数上得分 60，较 Grok 4.7 提升 25 分，与 Gemini 4 Neon（xhigh）持平，仅次于 Anthropic 与 OpenAI 的模型。其最大跃升来自终端任务，Terminal-Bench-Science 从 13% 升至 79%，同时在智能体知识工作基准 AA-Briefcase 上以 1822 Elo 排名第一，且单位任务成本较前代下降 52%–89%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 <item><title>FCC 批准 Starcloud 部署 8.8 万颗算力卫星</title><link>https://todayforai.com/en/story/story-59421641-109</link><guid isPermaLink="true">https://todayforai.com/en/story/story-59421641-109</guid>
 <pubDate>Fri, 01 Jan 2027 11:28:06 +0800</pubDate>
@@ -74,6 +62,18 @@ FCC 的批准意味着监管机构开始为太空 AI 计算建立许可框架，
 阿莫迪同时证实，公司本周抵御了一次网络攻击，但承认存在运气成分，并呼吁全行业同步加大安全投入，支持将算力规模与安全标准挂钩的立法。此番表态正值 Google 云测试环境遭凭据漏洞入侵、Gemini 4 系列代码被复制之际，凸显前沿模型 IP 暴露风险。阿莫迪明确表示，领先地位在模型可被窃取时毫无意义，愿以研发放缓换取安全。
 
 这一转向标志着头部 AI 公司开始将安全从合规成本提升为战略优先级。若 Anthropic 的举措引发行业跟进，前沿模型竞赛的节奏与算力投入逻辑可能被重塑，安全能力或成为新的竞争壁垒。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), The Decoder, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>ASearcher 开源搜索智能体大规模强化学习框架</title><link>https://todayforai.com/en/story/story-b405dded-983</link><guid isPermaLink="true">https://todayforai.com/en/story/story-b405dded-983</guid>
+<pubDate>Fri, 01 Jan 2027 12:14:56 +0800</pubDate>
+<description>&lt;p&gt;inclusionAI 开源 ASearcher，一套面向搜索智能体的大规模在线强化学习框架，同步放出模型权重、训练方法与数据合成管线。其核心是全异步智能体 RL，将轨迹采集与模型训练解耦以消除 GPU 空转，并支持长程搜索与工具调用。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;蚂蚁 inclusionAI 官方仓库&lt;/p&gt;</description>
+</item>
+<item><title>SpaceX 被曝蒸馏 Claude 训练 Grok 遭 Anthropic 封禁</title><link>https://todayforai.com/en/story/story-c12f108f-583</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c12f108f-583</guid>
+<pubDate>Thu, 31 Dec 2026 20:15:18 +0800</pubDate>
+<description>&lt;p&gt;《纽约时报》援引多名知情人士报道，SpaceX 工程师在过去一年多里持续将 Anthropic 的 Claude 输出与自家 Grok 模型逐条比对，并直接用于训练。SpaceX 曾计划收集约 100 万个 Claude 生成的编程任务示例、总计约 5000 亿 Token 的数据，但在收集到约 10 万个后停止。Anthropic 发现后切断了 SpaceX 的访问权限，SpaceX 随后叫停项目并永久封禁数百名参与 Grok 训练的员工的 Claude 账号，部分特斯拉工程师的权限则已恢复。
+
+马斯克在 X 上激烈否认秘密蒸馏，称 Grok 训练数据约 130 万亿 Token，Anthropic 示例“不值一提”，并称停用 Anthropic 产品是因其提出的数据污染分歧，双方关系良好且特斯拉已签长期协议。但报道指出，在账号被封后，部分员工曾转用个人账号和 Blackbox AI 继续获取模型输出。事件凸显头部模型厂商对竞品蒸馏的严格限制与执行力度，蒸馏争议已从针对中国实验室扩展到西方公司之间。
+
+Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是竞争对手又是商业伙伴，使事件更具争议性。SpaceX 股价一度下跌超 3%，市场对 AI 训练数据合规与知识产权边界的关注再度升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;The Decoder, IT之家 · 智能时代, 机器之心 (微信公众号)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
