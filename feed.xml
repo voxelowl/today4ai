@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:35:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:42:48 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Nvidia Shares Fall 27.69% in 2026 as Market Value Drops $2.52 Trillion</title><link>https://www.ithome.com/1/050/686.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/686.htm</guid>
+<pubDate>Fri, 01 Jan 2027 08:42:48 +0800</pubDate>
+<description>&lt;p&gt;Nvidia ended 2026 down 27.69%, losing $2.52 trillion in market value, its worst annual performance since 2022. Most of the decline came in Q4, when the stock fell more than 41%, leaving its market cap 43.75% below the October record high. AMD and Anthropic rose 117.77% and 74.34% over the same year.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;英伟达 2026 年股价跌 27.69% 市值蒸发 2.52 万亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;英伟达年度市值大幅回撤是 AI 算力产业链的重要市场信号，对判断算力投资周期具有参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · IT业界 · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://www.ithome.com/1/050/686.htm">IT之家 · IT业界</source>
+<category>英伟达</category>
+<category>算力</category>
+<category>资本市场</category>
+<category>AI 芯片</category>
+</item>
 <item><title>Unkernel Compiles Linux Kernel to WebAssembly for Lightweight Sandboxing</title><link>https://simonwillison.net/2026/Dec/31/unkernel/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
 <pubDate>Fri, 01 Jan 2027 08:35:26 +0800</pubDate>
 <description>&lt;p&gt;Unkernel is an open-source project that compiles a real Linux kernel to WebAssembly, handling syscalls directly in native WASM for a smaller and faster alternative to full-machine emulators like v86. Created by Nitro and UnJS author Pooya Parsa, it has already spawned a Rust/Python package, unkernel-rs, and is being explored as a browser and server-side sandbox.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Unkernel 将 Linux 内核编译为 WebAssembly 实现轻量沙箱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将真实 Linux 内核编译为 WASM 并直接处理系统调用，为浏览器与服务端沙箱提供了比整机模拟更轻量的新路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 68/100&lt;/p&gt;</description>
@@ -80,6 +89,15 @@
 <category>数据安全</category>
 <category>AI 硬件</category>
 <category>隐私合规</category>
+</item>
+<item><title>Firecracker 移植至 Apple Silicon 本地运行</title><link>https://github.com/exoharness/firecracker-macos</link><guid isPermaLink="true">https://github.com/exoharness/firecracker-macos</guid>
+<pubDate>Fri, 01 Jan 2027 07:20:07 +0800</pubDate>
+<description>&lt;p&gt;开源项目将 Firecracker 1.19.0 移植到 Apple Silicon Mac，通过替换 KVM 后端为 Hypervisor.framework，使每个 VM 以单个 firecracker 进程本地运行，无需嵌套 Linux 虚拟机。API、虚拟设备与快照代码保持与生产环境一致，但项目仅面向本地开发，缺少 jailer 与 seccomp 隔离，且不受 Firecracker 官方团队维护。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;为 Mac 开发者提供与生产一致的 Firecracker 本地开发环境，具备明确的技术实现路径与使用边界。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/exoharness/firecracker-macos">Hacker News AI</source>
+<category>Firecracker</category>
+<category>虚拟化</category>
+<category>Apple Silicon</category>
+<category>开源</category>
 </item>
 <item><title>SpaceXSI Releases Grok 5 Beta Scoring 60 on Artificial Analysis</title><link>https://x.com/dotey/status/2138774959824748988</link><guid isPermaLink="true">https://x.com/dotey/status/2138774959824748988</guid>
 <pubDate>Fri, 01 Jan 2027 07:11:01 +0800</pubDate>
@@ -198,9 +216,9 @@
 <category>Grok 5</category>
 <category>基准测试</category>
 </item>
-<item><title>Groq Moves to Dismiss Shareholder Suit Over $20B Reverse Acquihire</title><link>https://x.com/rohanpaul_ai/status/2138737147746369687</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138737147746369687</guid>
+<item><title>Groq 就 200 亿美元反向收购诉讼申请驳回</title><link>https://x.com/rohanpaul_ai/status/2138737147746369687</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138737147746369687</guid>
 <pubDate>Fri, 01 Jan 2027 04:40:46 +0800</pubDate>
-<description>&lt;p&gt;Groq filed a new motion to dismiss a shareholder lawsuit over its $20B reverse acquihire, in which Nvidia licensed its technology and hired its engineers without buying the company. Two former engineers allege the board effectively sold the company without the shareholder vote Delaware law requires, while Groq says the fee was nearly 2.5 times its earlier valuation. The suit targets Groq&amp;#x27;s former leadership and successor company rather than Nvidia, putting legal risk on startup boards that approve such deals.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Groq 就 200 亿美元反向收购诉讼申请驳回&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反向收购交易结构正成为 AI 芯片公司资本运作的新范式，该诉讼首次将其置于特拉华州公司法审查之下，对创业公司董事会具有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Groq 就一桩 200 亿美元反向收购引发的股东诉讼提交新的驳回动议。两名前工程师指控董事会未经股东投票便实质出售公司，而 Groq 称交易对价约为此前估值的 2.5 倍。诉讼指向 Groq 前管理层及继任公司而非 Nvidia，但为批准此类交易的创业公司董事会划定了法律风险边界。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反向收购交易结构正成为 AI 芯片公司资本运作的新范式，该诉讼首次将其置于特拉华州公司法审查之下，对创业公司董事会具有直接参考价值。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138737147746369687">Rohan Paul (@rohanpaul_ai)</source>
 <category>Groq</category>
 <category>Nvidia</category>
@@ -234,24 +252,6 @@
 <category>数学推理</category>
 <category>智能体</category>
 <category>OpenAI</category>
-</item>
-<item><title>Google 为推 Gemini 进校园忽视用户同意，代价 10 亿美元</title><link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link><guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
-<pubDate>Fri, 01 Jan 2027 03:27:22 +0800</pubDate>
-<description>&lt;p&gt;Google 为让 Gemini 在 AI 竞赛中追赶对手，将教育应用中的数千万儿童与学生视为现成用户池，内部推动“尽早占据心智”的激进增长策略，被指碾压用户同意。报道称这一做法最终造成约 10 亿美元的代价，凸显 AI 产品扩张与未成年人隐私合规之间的冲突。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道揭示 Google 在 AI 产品扩张中忽视用户同意的重大合规失误及其 10 亿美元代价，对理解 AI 产业落地风险具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
-<source url="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Hacker News AI</source>
-<category>Google</category>
-<category>Gemini</category>
-<category>AI 合规</category>
-<category>未成年人隐私</category>
-</item>
-<item><title>CMU 提出潜空间编程 冻结模型视频生成准确率升至 64.9%</title><link>https://x.com/Marktechpost/status/2138718044876886071</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2138718044876886071</guid>
-<pubDate>Fri, 01 Jan 2027 03:24:52 +0800</pubDate>
-<description>&lt;p&gt;卡内基梅隆大学研究者提出潜空间编程（LSP），让 LLM 编写程序直接修改冻结生成模型的编码器特征、噪声潜变量或注意力，无需更新权重。在 Physics-IQ Verified 图像转视频任务上，MiniMax-H3 由 39.8% 提升至 64.9%，超过此前最佳 Cosmos3-Super 的 55.1%。该方法目前需最多 5 轮代码修订、尚不能实时运行，GR00T N1.6 抓杯任务仅达 14.25%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出无需微调权重即可用 LLM 编程干预生成模型潜空间的新范式，并在视频生成基准上给出可验证的显著提升。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 72/100&lt;/p&gt;</description>
-<source url="https://x.com/Marktechpost/status/2138718044876886071">Marktechpost (@Marktechpost)</source>
-<category>潜空间编程</category>
-<category>视频生成</category>
-<category>LLM 代码生成</category>
-<category>CMU</category>
 </item>
 </channel>
 </rss>
