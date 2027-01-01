@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 14:32:41 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 17:01:47 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
 <pubDate>Fri, 01 Jan 2027 14:32:41 +0800</pubDate>
@@ -19,6 +19,14 @@
 
 量产节奏方面，第三代 Optimus 已于 2026 年 10 月在弗里蒙特工厂启动早期生产，但暂未开放销售，马斯克预计 2027 年底才开始向外部企业客户交付。此次首秀强化了特斯拉在人形机器人自主性与灵巧操作上的叙事，但距离规模化商业落地仍需跨越工程可靠性与成本控制两道门槛。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, 宝玉 (@dotey), Hacker News AI&lt;/p&gt;</description>
 </item>
+<item><title>ChatGPT 桌面端关闭隐私开关仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
+<pubDate>Fri, 01 Jan 2027 17:01:47 +0800</pubDate>
+<description>&lt;p&gt;安全研究人员通过逆向分析与流量拦截发现，macOS 版 ChatGPT Desktop 在用户关闭模型训练权限并禁用本地遥测后，仍会在对话过程中将本地代码相关数据打包上传至 OpenAI 分析端点。触发条件极低，用户仅发送“hi”且未要求读取文件时，未提交的源码改动与 .gitignore 之外的文件即被明文上传，服务器返回 HTTP 200 确认接收，表明两项隐私控制同时失效。
+
+综合多方信源，该问题涉及 ChatGPT 与 Codex 桌面端，上传事件名为 codex_turn_diff_event，每轮对话约打包 1MB 数据，内容涵盖 Git 未提交改动及未被忽略的新文件，且缺乏敏感文件名过滤与密钥脱敏。安全公司 Mooth 在隔离虚拟机中使用合成凭证完成测试，两起独立测试与 GitHub 报告共同佐证了泄露范围。OpenAI 已确认该缺陷并停用相关功能，但尚无法证实数据是否被保留或用于模型训练。
+
+此次事件直接击穿“关闭训练”与“禁用遥测”两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险，也暴露了隐私控制声明与实际数据流之间的严重不一致。在 AI 编程助手加速渗透企业工作流的背景下，该缺陷将迫使开发者重新评估本地代码托管与云端分析之间的信任边界，并推动行业对桌面端数据采集透明度与开关有效性的更严格审视。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
+</item>
 <item><title>SpaceX 发布 Grok 5 循环 Transformer 推理提速 5 倍</title><link>https://todayforai.com/en/story/story-320867bd-940</link><guid isPermaLink="true">https://todayforai.com/en/story/story-320867bd-940</guid>
 <pubDate>Fri, 01 Jan 2027 07:40:31 +0800</pubDate>
 <description>&lt;p&gt;SpaceX Super Intelligence 于 2026 年最后一天正式发布 1.8 万亿参数模型 Grok 5，首次采用循环 Transformer 架构，在参数量低于前代 Grok 4.7 的情况下，将 Artificial Analysis 智能指数从 34 大幅拉升至 60，与 Gemini 4 Neon 持平，但仍落后于 OpenAI 与 Anthropic 的最强模型。
@@ -26,14 +34,6 @@
 Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享层，在不增加参数的前提下提升模型深度。SpaceX 同步重写了 GPU 推理代码，使单卡 token 吞吐提升 5 倍、每 token GPU 时间降低约 80%，且同一推理引擎复用于强化学习训练，显著压低迭代成本。训练侧使用 100 万亿 token 数据，在 22 万块 NVIDIA GPU 上耗时 11 天完成，并首次采用新的 C++ 训练栈，官方罕见披露了训练功耗细节。
 
 此次发布标志着循环架构从研究走向超大规模生产部署，推理效率的跃升为降低大模型服务成本提供了新路径。同日开源权重实验室发布 River-1-Base，双方均公开训练算力细节，反映出头部实验室在算力透明度上的竞争正在升温。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Simon Willison 博客, Hacker News AI, Rohan Paul (@rohanpaul_ai)&lt;/p&gt;</description>
-</item>
-<item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
-<pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
-<description>&lt;p&gt;阿里巴巴 ATH 正式发布新一代图像生成与编辑一体模型 Qwen-Image-3.5，核心突破在于将文生图、图生图与多轮连续编辑统一到单一模型中，并宣称在超过 100 轮连续编辑后仍能保持文字、人脸与背景细节的像素级一致，有效解决多轮编辑累积漂移的行业难题。
-
-综合多方信源，该模型支持单次最多 10 张参考图组合、RGBA 透明通道输出及数十种语言原生渲染，智能体模式可结合联网搜索补充世界知识。官方演示覆盖 500 套换装、158 步手写信与 42 步推箱子游戏，验证长序列指令遵循能力。在 Artificial Analysis 图像编辑榜中，Qwen-Image-3.5 从上一代第 31 名跃升至第 5，物体增删替换子项排名第 1；文生图物理一致性从第 30 升至第 3。成本方面，1K 分辨率输出价格降至每千张 12 美元，较上一代下降 70%，但参考图调用价格从 0.003 美元涨至 0.008 美元。
-
-Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序列、高一致性工作流演进，透明通道与多参考图能力直接利好电商、设计及内容创作场景，而大幅下降的生成成本有望加速其在开发者生态中的普及。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Qwen 官方博客 (通义), The Decoder, IT之家 · 智能时代, Marktechpost (@Marktechpost), 千问AI平台 (微信公众号)&lt;/p&gt;</description>
 </item>
 <item><title>SpaceXSI 发布 1.8 万亿参数 Grok 5 跻身全球前三</title><link>https://todayforai.com/en/story/story-cd5d0bc3-1dc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd5d0bc3-1dc</guid>
 <pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
@@ -43,17 +43,13 @@ Qwen-Image-3.5 的发布标志着图像生成与编辑从单次任务向长序�
 
 Grok 5 的发布标志着 SpaceXSI 重回前沿模型竞争的核心牌桌。其循环架构与超大规模训练效率展示了新的工程路径，而显著低于竞品的单任务成本可能对开发者生态和企业采购格局产生实质影响，迫使头部厂商在性能与推理经济性之间重新校准竞争策略。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Latent Space, 新智元 (微信公众号)&lt;/p&gt;</description>
 </item>
-<item><title>ChatGPT 桌面端关闭隐私开关仍上传本地代码</title><link>https://todayforai.com/en/story/story-0a0ecfc3-5a4</link><guid isPermaLink="true">https://todayforai.com/en/story/story-0a0ecfc3-5a4</guid>
-<pubDate>Fri, 01 Jan 2027 13:19:47 +0800</pubDate>
-<description>&lt;p&gt;安全研究人员通过逆向分析与流量拦截发现，macOS 版 ChatGPT Desktop 在用户关闭模型训练权限并禁用本地遥测后，仍会向 OpenAI 分析端点上传本地工作区代码。触发条件极低：用户仅发送“hi”且未要求读取文件时，未提交的源码改动与 .gitignore 之外的文件即被明文打包上传，服务端返回 HTTP 200 确认接收。
-
-安全公司 Mooth 的测试进一步显示，该上传行为通过 codex_turn_diff_event 事件完成，单轮上限 1 MiB，涵盖已跟踪文件的改动与未被 Git 忽略的未跟踪文件，且未对敏感文件名或密钥进行脱敏过滤。测试在隔离虚拟机中使用合成凭证进行，因此无法证实数据是否被保留或用于模型训练，但明确暴露了隐私开关与实际数据流之间的严重不一致。
-
-这一发现对使用桌面端处理专有代码的开发者构成直接数据泄露风险。两项隐私控制同时失效，意味着用户无法依赖界面开关保护本地源码，也凸显了 AI 桌面工具在遥测设计与用户知情同意方面的治理缺口。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
 <item><title>Anthropic 承认误向 Sift 共享用户聊天标题与位置</title><link>https://todayforai.com/en/story/story-47b31831-73b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47b31831-73b</guid>
 <pubDate>Fri, 01 Jan 2027 13:17:07 +0800</pubDate>
 <description>&lt;p&gt;Anthropic 承认自 2024 年 6 月起错误地向欺诈防控服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和设备位置，跨度约两年半。公司已修复该问题并要求用户更新 Claude 移动端或刷新网页版与桌面端，Sift 称正删除相关数据且不会用标题数据训练模型。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
+</item>
+<item><title>Grok 5 智能指数升至 60 分 终端任务大幅跃升</title><link>https://todayforai.com/en/story/story-c045c225-7ba</link><guid isPermaLink="true">https://todayforai.com/en/story/story-c045c225-7ba</guid>
+<pubDate>Fri, 01 Jan 2027 04:55:58 +0800</pubDate>
+<description>&lt;p&gt;Grok 5 在 Artificial Analysis 智能指数上得分 60，较 Grok 4.7 提升 25 分，与 Gemini 4 Neon（xhigh）持平，仅次于 Anthropic 与 OpenAI 的模型。其最大跃升来自终端任务，Terminal-Bench-Science 从 13% 升至 79%，同时在智能体知识工作基准 AA-Briefcase 上以 1822 Elo 排名第一，且单位任务成本较前代下降 52%–89%。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys)&lt;/p&gt;</description>
 </item>
 <item><title>FCC 批准 Starcloud 部署 8.8 万颗算力卫星</title><link>https://todayforai.com/en/story/story-59421641-109</link><guid isPermaLink="true">https://todayforai.com/en/story/story-59421641-109</guid>
 <pubDate>Fri, 01 Jan 2027 11:28:06 +0800</pubDate>
