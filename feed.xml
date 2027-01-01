@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:01:35 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:35:26 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Unkernel Compiles Linux Kernel to WebAssembly for Lightweight Sandboxing</title><link>https://simonwillison.net/2026/Dec/31/unkernel/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+<pubDate>Fri, 01 Jan 2027 08:35:26 +0800</pubDate>
+<description>&lt;p&gt;Unkernel is an open-source project that compiles a real Linux kernel to WebAssembly, handling syscalls directly in native WASM for a smaller and faster alternative to full-machine emulators like v86. Created by Nitro and UnJS author Pooya Parsa, it has already spawned a Rust/Python package, unkernel-rs, and is being explored as a browser and server-side sandbox.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Unkernel 将 Linux 内核编译为 WebAssembly 实现轻量沙箱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将真实 Linux 内核编译为 WASM 并直接处理系统调用，为浏览器与服务端沙箱提供了比整机模拟更轻量的新路径。&lt;/p&gt;&lt;p&gt;Hacker News AI · opensource · signal 68/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/31/unkernel/">Hacker News AI</source>
+<category>开源</category>
+<category>WebAssembly</category>
+<category>Linux 内核</category>
+<category>沙箱</category>
+</item>
+<item><title>OpenAI Publishes 55 AI-Written Math Papers on GitHub</title><link>https://x.com/rohanpaul_ai/status/2138795893700878736</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138795893700878736</guid>
+<pubDate>Fri, 01 Jan 2027 08:34:12 +0800</pubDate>
+<description>&lt;p&gt;OpenAI has added 55 AI-written math papers to its public GitHub math repository, claiming proofs for several famous problems in fluid dynamics, gravity and prime numbers. The most notable update upgrades its earlier Navier-Stokes proof to the harder case with no external force.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 公开 55 篇 AI 撰写数学论文&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;OpenAI 公开 AI 撰写数学论文并声称推进 Navier-Stokes 等著名问题，属于大模型数学推理能力的重要进展信号。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2138795893700878736">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>OpenAI</category>
+<category>数学推理</category>
+<category>Navier-Stokes</category>
+</item>
 <item><title>SpaceXSI Launches Grok 5 Beta with 60% Faster First Replies</title><link>https://www.ithome.com/1/050/682.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/682.htm</guid>
 <pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
 <description>&lt;p&gt;SpaceXSI has launched the Grok 5 beta for Ultra subscribers and invited testers, targeting coding and engineering work with roughly 60% faster first replies and 25-40% faster full turns. The company reports its Artificial Analysis Intelligence Index score jumping from 34 for Grok 4.7 to 60, and sets API pricing at $2 per million input tokens and $6 per million output tokens, half price during the beta.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grok 5 测试版上线 首次回复提速 60%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;新一代旗舰模型测试版开放，附带智能指数跃升、延迟改善与 API 定价等可核验信息，对关注前沿模型竞争的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · llm · signal 78/100&lt;/p&gt;</description>
@@ -21,14 +39,31 @@
 <category>Claude Code</category>
 <category>Codex</category>
 </item>
-<item><title>unkernel Compiles Linux Kernel to WebAssembly for Sandboxing</title><link>https://simonwillison.net/2026/Dec/31/unkernel/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
-<pubDate>Fri, 01 Jan 2027 07:47:39 +0800</pubDate>
-<description>&lt;p&gt;Pooya Parsa has released unkernel, which compiles a real Linux kernel to native WebAssembly so syscalls are handled directly by the kernel, offering a smaller and faster alternative to full-machine emulation like v86. A Rust/Python package, unkernel-rs, already runs Linux 7.x micro-VMs on Wasmtime, with promise for browser use and server-side code sandboxing.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;unkernel 将 Linux 内核编译为 WebAssembly 沙箱&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;将真实 Linux 内核编译为原生 WASM 并直接处理系统调用，为轻量沙箱提供了新路径，且已有可上手的 Rust/Python 实现。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://simonwillison.net/2026/Dec/31/unkernel/">Simon Willison 博客</source>
-<category>WebAssembly</category>
-<category>Linux</category>
-<category>沙箱</category>
-<category>开源项目</category>
+<item><title>Anthropic&#x27;s Recent Decisions Spark Community Backlash</title><link>https://news.ycombinator.com/item?id=51140488</link><guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
+<pubDate>Fri, 01 Jan 2027 07:58:38 +0800</pubDate>
+<description>&lt;p&gt;A Hacker News thread scrutinizes Anthropic&amp;#x27;s recent decisions, including a researcher&amp;#x27;s controversial remarks, an undisclosed data-collection test in Claude Desktop, and tighter Opus 5.6 safeguards that users say block legitimate work. The episode highlights tensions between safety governance, transparency, and user trust at frontier labs.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Anthropic 近期争议决策引发社区质疑&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;围绕 Anthropic 透明度与安全护栏收紧的社区讨论，涉及具体产品行为与用户影响，具有行业观察价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<source url="https://news.ycombinator.com/item?id=51140488">Hacker News AI</source>
+<category>Anthropic</category>
+<category>AI 安全</category>
+<category>透明度</category>
+<category>Claude</category>
+</item>
+<item><title>Rethinking Work and Meaning Amid AI Automation Fears</title><link>https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/</link><guid isPermaLink="true">https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/</guid>
+<pubDate>Fri, 01 Jan 2027 07:45:18 +0800</pubDate>
+<description>&lt;p&gt;Using Richard Scarry&amp;#x27;s children&amp;#x27;s book What Do People Do All Day? as a lens, the author pushes back on the 2026 narrative that AI will automate the entire economy and replace all human endeavor. The piece argues for reframing work&amp;#x27;s economic role and meaning, and for showing children the many places they may still occupy in the future.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;AI 自动化经济论调下的工作意义再思考&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以文化随笔形式回应 AI 取代人类劳动的宏观焦虑，属观点评论而非技术增量，但对关注 AI 社会影响的读者有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 38/100&lt;/p&gt;</description>
+<source url="https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/">Hacker News AI</source>
+<category>AI 社会影响</category>
+<category>自动化</category>
+<category>观点评论</category>
+</item>
+<item><title>Grok 5 and River-1-Base Debut with Unusual Training Transparency</title><link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+<pubDate>Fri, 01 Jan 2027 07:40:31 +0800</pubDate>
+<description>&lt;p&gt;Two labs shipped models on the final day of 2026: SpaceX Super Intelligence released Grok 5, a 1.8-trillion-parameter looped transformer trained on 220,000 NVIDIA GPUs over 11 days, while an open-weight lab released River-1-Base. Artificial Analysis scores Grok 5 level with Gemini 4 Neon, behind OpenAI and Anthropic&amp;#x27;s best. Both disclosed training compute with unusual transparency.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grok 5 与 River-1-Base 同日发布 训练算力首次公开&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;同日发布闭源与开源权重两款前沿模型，并罕见公开参数规模与训练算力，是值得关注的行业节点。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Hacker News AI</source>
+<category>大模型</category>
+<category>Grok 5</category>
+<category>开源模型</category>
+<category>训练算力</category>
 </item>
 <item><title>AI Coding Boom Coincides With Falling App Downloads</title><link>https://x.com/dotey/status/2138781706299879563</link><guid isPermaLink="true">https://x.com/dotey/status/2138781706299879563</guid>
 <pubDate>Fri, 01 Jan 2027 07:37:50 +0800</pubDate>
@@ -37,15 +72,6 @@
 <category>AI 编程</category>
 <category>应用生态</category>
 <category>行业观察</category>
-</item>
-<item><title>SpaceX Super Intelligence Releases Grok 5 with 1.8T Parameters</title><link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link><guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
-<pubDate>Fri, 01 Jan 2027 07:33:36 +0800</pubDate>
-<description>&lt;p&gt;SpaceX Super Intelligence released Grok 5 on the final day of 2026, describing it as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens across 220,000 NVIDIA GPUs in 11 days. Artificial Analysis scores it at 60, level with Gemini 4 Neon and 25 points above Grok 4.7, though still behind the best OpenAI and Anthropic models.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grok 5 发布 1.8 万亿参数循环 Transformer 模型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;前沿闭源实验室罕见披露万亿级参数、训练 token 与 GPU 集群规模，且第三方评测给出可对照的排名，具备实质信息增量。&lt;/p&gt;&lt;p&gt;Simon Willison 博客 · llm · signal 78/100&lt;/p&gt;</description>
-<source url="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Simon Willison 博客</source>
-<category>大模型</category>
-<category>Grok 5</category>
-<category>SpaceX Super Intelligence</category>
-<category>模型发布</category>
 </item>
 <item><title>Plaud Discloses AWS Cloud Storage Breach Affecting Some Recordings</title><link>https://security.plaud.ai/notice</link><guid isPermaLink="true">https://security.plaud.ai/notice</guid>
 <pubDate>Fri, 01 Jan 2027 07:32:05 +0800</pubDate>
@@ -182,93 +208,50 @@
 <category>AI 芯片</category>
 <category>法律诉讼</category>
 </item>
-<item><title>Grok 5 Nears Frontier as Four-Lab Race Takes Shape</title><link>https://x.com/rohanpaul_ai/status/2138736568114512180</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138736568114512180</guid>
+<item><title>Grok 5 逼近前沿 四家实验室竞争格局成型</title><link>https://x.com/rohanpaul_ai/status/2138736568114512180</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2138736568114512180</guid>
 <pubDate>Fri, 01 Jan 2027 04:38:28 +0800</pubDate>
-<description>&lt;p&gt;xAI has pushed Grok 5 to the frontier less than four years after its 2023 founding, with Musk claiming it exceeds all publicly released frontier models on internal engineering benchmarks. Analysts argue SpaceX&amp;#x27;s compute and engineering base underpins the jump, and that 2027 will see four to five frontier labs competing, keeping training spend and compute demand elevated.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Grok 5 逼近前沿 四家实验室竞争格局成型&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿模型竞争格局与算力供需判断，对关注 AI 产业与基础设施的读者有参考价值，但核心依据为高管表态与二手评论，缺乏可验证参数。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;xAI 自 2023 年成立以来快速将 Grok 5 推至前沿模型行列，马斯克称其在内部工程基准上超过所有已公开前沿模型。分析认为 SpaceX 的算力与工程团队是支撑，2027 年前沿竞争将形成四到五家实验室并存的格局，训练支出与算力需求大概率维持高位。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及前沿模型竞争格局与算力供需判断，对关注 AI 产业与基础设施的读者有参考价值，但核心依据为高管表态与二手评论，缺乏可验证参数。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2138736568114512180">Rohan Paul (@rohanpaul_ai)</source>
 <category>大模型</category>
 <category>xAI</category>
 <category>算力</category>
 <category>行业竞争</category>
 </item>
-<item><title>Tesla Optimus Gen 3 Debuts Autonomous Soccer and Shelf Picking</title><link>https://x.com/dotey/status/2138734557658513498</link><guid isPermaLink="true">https://x.com/dotey/status/2138734557658513498</guid>
+<item><title>特斯拉 Optimus Gen 3 首秀自主踢足球与理货</title><link>https://x.com/dotey/status/2138734557658513498</link><guid isPermaLink="true">https://x.com/dotey/status/2138734557658513498</guid>
 <pubDate>Fri, 01 Jan 2027 04:30:28 +0800</pubDate>
-<description>&lt;p&gt;Tesla released the first two-and-a-half-minute video of Optimus Gen 3, showing two humanoids autonomously playing one-on-one soccer, jointly lifting a sofa, and picking fruit and juice boxes from shelves using only onboard cameras and AI chips. The clip keeps a failed ball grab followed by self-recovery, which engineers frame as the key capability, while acknowledging shelf-picking still has room to improve.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;特斯拉 Optimus Gen 3 首秀自主踢足球与理货&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;人形机器人首次展示完全自主的对抗性运动与真实理货任务，并公开失败恢复片段，是具身智能能力边界的重要观测样本。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 62/100&lt;/p&gt;</description>
+<description>&lt;p&gt;特斯拉发布 Optimus Gen 3 首段两分半钟演示视频，两台机器人完全依靠机载摄像头与 AI 芯片自主完成一对一足球对抗、合力搬运沙发和货架理货。视频保留了抓球失手后自主恢复的片段，工程师称重点在于从失败中恢复的能力，但理货等实际工作场景仍有提升空间。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;人形机器人首次展示完全自主的对抗性运动与真实理货任务，并公开失败恢复片段，是具身智能能力边界的重要观测样本。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · agent · signal 62/100&lt;/p&gt;</description>
 <source url="https://x.com/dotey/status/2138734557658513498">宝玉 (@dotey)</source>
 <category>具身智能</category>
 <category>人形机器人</category>
 <category>特斯拉</category>
 <category>Optimus</category>
 </item>
-<item><title>OpenAI Agents Crack Riemann Hypothesis With Opaque Tensor Geometry</title><link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+<item><title>OpenAI 智能体攻克黎曼猜想 数学家难解其法</title><link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link><guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
 <pubDate>Fri, 01 Jan 2027 03:27:58 +0800</pubDate>
-<description>&lt;p&gt;OpenAI let AI agents hunt for breakthroughs in math and computer science this fall, blending the two into a method dubbed tensor geometry that moved from chip logic-circuit problems to a major algebra problem and finally the Riemann hypothesis. An Anthropic researcher had already announced a different Claude-based proof three weeks earlier, and a purely human proof appeared the same day, but the key point is that top mathematicians still do not fully understand the AI&amp;#x27;s approach.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 智能体攻克黎曼猜想 数学家难解其法&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 智能体在数学前沿给出人类专家尚难理解的新方法，是模型推理能力与 AI for Science 的标志性节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 今年秋季让 AI 智能体自主探索数学与计算机科学前沿，融合两者形成“张量几何”方法，先后解决芯片逻辑电路与代数难题，最终攻克黎曼猜想。Anthropic 研究员三周前已用 Claude 给出另一条证明路径，斯坦福同日也出现纯人工证明，但核心看点在于顶尖数学家至今未能完全理解 AI 的新方法。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;AI 智能体在数学前沿给出人类专家尚难理解的新方法，是模型推理能力与 AI for Science 的标志性节点。&lt;/p&gt;&lt;p&gt;TechCrunch AI · llm · signal 78/100&lt;/p&gt;</description>
 <source url="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">TechCrunch AI</source>
 <category>AI for Science</category>
 <category>数学推理</category>
 <category>智能体</category>
 <category>OpenAI</category>
 </item>
-<item><title>Google Treated Consent as a Speed Bump in AI Race, Costing $1B</title><link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link><guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
+<item><title>Google 为推 Gemini 进校园忽视用户同意，代价 10 亿美元</title><link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link><guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
 <pubDate>Fri, 01 Jan 2027 03:27:22 +0800</pubDate>
-<description>&lt;p&gt;Google pushed Gemini into its education apps to catch up in the AI race, treating tens of millions of students and children as a captive growth audience and allegedly steamrolling user consent. The report says the strategy became a roughly $1 billion miscalculation, highlighting the tension between aggressive AI distribution and minors&amp;#x27; privacy compliance.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;Google 为推 Gemini 进校园忽视用户同意，代价 10 亿美元&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道揭示 Google 在 AI 产品扩张中忽视用户同意的重大合规失误及其 10 亿美元代价，对理解 AI 产业落地风险具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;Google 为让 Gemini 在 AI 竞赛中追赶对手，将教育应用中的数千万儿童与学生视为现成用户池，内部推动“尽早占据心智”的激进增长策略，被指碾压用户同意。报道称这一做法最终造成约 10 亿美元的代价，凸显 AI 产品扩张与未成年人隐私合规之间的冲突。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该报道揭示 Google 在 AI 产品扩张中忽视用户同意的重大合规失误及其 10 亿美元代价，对理解 AI 产业落地风险具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Hacker News AI</source>
 <category>Google</category>
 <category>Gemini</category>
 <category>AI 合规</category>
 <category>未成年人隐私</category>
 </item>
-<item><title>CMU Introduces Latent Space Programming to Steer Frozen Generative Models</title><link>https://x.com/Marktechpost/status/2138718044876886071</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2138718044876886071</guid>
+<item><title>CMU 提出潜空间编程 冻结模型视频生成准确率升至 64.9%</title><link>https://x.com/Marktechpost/status/2138718044876886071</link><guid isPermaLink="true">https://x.com/Marktechpost/status/2138718044876886071</guid>
 <pubDate>Fri, 01 Jan 2027 03:24:52 +0800</pubDate>
-<description>&lt;p&gt;Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a method in which an LLM writes and revises code to edit a frozen generative model&amp;#x27;s encoder features, noisy latents, or attention without updating weights. On Physics-IQ Verified image-to-video, MiniMax-H3 rises from 39.8% to 64.9%, surpassing the previous best Cosmos3-Super at 55.1%. The trade-off is up to five revision rounds, no real-time operation yet, and only 14.25% on GR00T N1.6 cup pickup.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CMU 提出潜空间编程 冻结模型视频生成准确率升至 64.9%&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出无需微调权重即可用 LLM 编程干预生成模型潜空间的新范式，并在视频生成基准上给出可验证的显著提升。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 72/100&lt;/p&gt;</description>
+<description>&lt;p&gt;卡内基梅隆大学研究者提出潜空间编程（LSP），让 LLM 编写程序直接修改冻结生成模型的编码器特征、噪声潜变量或注意力，无需更新权重。在 Physics-IQ Verified 图像转视频任务上，MiniMax-H3 由 39.8% 提升至 64.9%，超过此前最佳 Cosmos3-Super 的 55.1%。该方法目前需最多 5 轮代码修订、尚不能实时运行，GR00T N1.6 抓杯任务仅达 14.25%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出无需微调权重即可用 LLM 编程干预生成模型潜空间的新范式，并在视频生成基准上给出可验证的显著提升。&lt;/p&gt;&lt;p&gt;Marktechpost (@Marktechpost) · llm · signal 72/100&lt;/p&gt;</description>
 <source url="https://x.com/Marktechpost/status/2138718044876886071">Marktechpost (@Marktechpost)</source>
 <category>潜空间编程</category>
 <category>视频生成</category>
 <category>LLM 代码生成</category>
 <category>CMU</category>
-</item>
-<item><title>River 开源 2.66 万亿参数基座模型</title><link>https://river.ai/river-1-base</link><guid isPermaLink="true">https://river.ai/river-1-base</guid>
-<pubDate>Fri, 01 Jan 2027 02:35:42 +0800</pubDate>
-<description>&lt;p&gt;River AI 发布 River-1-Base，一个 2.66 万亿参数的开源权重基座模型，每 token 激活 52.8B 参数（50 倍稀疏度），原生支持 100 万 token 上下文。团队称仅用 4 人约 60 天在 NVIDIA GB300 上完成训练，MFU 达 57%，性能超过预训练算力高 2 至 10 倍的基座与后训练模型。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;超大规模开源权重基座模型发布，参数规模、稀疏激活与训练效率均具实质增量，值得关注。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 88/100&lt;/p&gt;</description>
-<source url="https://river.ai/river-1-base">Hacker News AI</source>
-<category>大模型</category>
-<category>开源权重</category>
-<category>稀疏激活</category>
-<category>训练效率</category>
-</item>
-<item><title>DeepSeek V4.1 Flash 1214 获评 2026 年度开源模型</title><link>https://x.com/Yuchenj_UW/status/2138701441854480504</link><guid isPermaLink="true">https://x.com/Yuchenj_UW/status/2138701441854480504</guid>
-<pubDate>Fri, 01 Jan 2027 02:18:53 +0800</pubDate>
-<description>&lt;p&gt;一条社交平台短评将 DeepSeek V4.1 Flash 1214 评为 2026 年度开源模型，称其推理效率出色，并回顾 DeepSeek R1 在 2025 年推动推理能力普及，同时肯定 DeepSeek 持续以 MIT 许可证发布模型。该内容仅为个人观点式评价，未给出参数、基准或技术细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 DeepSeek 开源模型年度评价，但仅为个人短评，缺乏可验证的技术事实与数据支撑。&lt;/p&gt;&lt;p&gt;Yuchen Jin (@Yuchenj_UW) · llm · signal 34/100&lt;/p&gt;</description>
-<source url="https://x.com/Yuchenj_UW/status/2138701441854480504">Yuchen Jin (@Yuchenj_UW)</source>
-<category>开源模型</category>
-<category>DeepSeek</category>
-<category>推理效率</category>
-</item>
-<item><title>AWS 推出 EBS 自适应卷按实际数据计费</title><link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link><guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</guid>
-<pubDate>Fri, 01 Jan 2027 01:56:15 +0800</pubDate>
-<description>&lt;p&gt;AWS 发布 Amazon EBS Adaptive Volumes（gp3a 与 io2a），按实际存储数据量而非预置容量计费，企业迁移上云时无需先做容量右调即可保留原有磁盘规格。配合 AWS Transform 的自助评估，案例中块存储月成本从 52,610 美元降至 29,622 美元，降幅 44%。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;云存储计费模式从预置容量转向实际用量，对大规模上云迁移的成本结构有直接影响。&lt;/p&gt;&lt;p&gt;AWS Machine Learning Blog · compute · signal 38/100&lt;/p&gt;</description>
-<source url="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/">AWS Machine Learning Blog</source>
-<category>AWS</category>
-<category>云存储</category>
-<category>成本优化</category>
-<category>迁移</category>
-</item>
-<item><title>Google 发布 Gemini 智能眼镜 续航 9 小时</title><link>https://glasses.google/</link><guid isPermaLink="true">https://glasses.google/</guid>
-<pubDate>Fri, 01 Jan 2027 01:52:21 +0800</pubDate>
-<description>&lt;p&gt;Google 正式发布与 Gentle Monster、Warby Parker 合作设计的智能眼镜，内置 Gemini 助手，配备 1200 万像素超广角摄像头，支持 3K 视频拍摄与实时 HDR 处理，单次充电续航最长 9 小时。产品提供物理开关可一键关闭摄像头、麦克风与 Gemini，并允许用户按应用控制传感器权限。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;Google 将 Gemini 带入消费级智能眼镜，是 AI 硬件落地的重要产品发布，具备明确规格与隐私设计。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://glasses.google/">Hacker News AI</source>
-<category>智能眼镜</category>
-<category>Google</category>
-<category>Gemini</category>
-<category>AI 硬件</category>
-</item>
-<item><title>前沿 AI 实验室仍在追踪用户，退出选项形同虚设</title><link>https://awfulaitools.com/blog</link><guid isPermaLink="true">https://awfulaitools.com/blog</guid>
-<pubDate>Fri, 01 Jan 2027 01:22:05 +0800</pubDate>
-<description>&lt;p&gt;作者实测发现，即便用户关闭分析选项，Codex CLI 与 Claude Code 仍在提示词中携带稳定 ID，Google 的 Antigravity IDE 在标记为脱敏的事件中保留机器 ID，两版 Cursor 也能追踪用户对 Claude Code 和 Codex 的使用。文章指出这类指纹识别与遥测行为构成隐私侵犯，且用户几乎无法阻止。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以实测证据揭示主流 AI 编程工具在用户退出后仍进行指纹识别与遥测，对关注 AI 隐私与工具信任的重度读者具有实质信息价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · industry · signal 62/100&lt;/p&gt;</description>
-<source url="https://awfulaitools.com/blog">Hacker News AI</source>
-<category>AI 隐私</category>
-<category>开发者工具</category>
-<category>遥测</category>
 </item>
 </channel>
 </rss>
