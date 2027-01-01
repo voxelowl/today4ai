@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Fri, 01 Jan 2027 08:35:26 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Fri, 01 Jan 2027 10:03:22 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
+<item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
+<pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
+<description>&lt;p&gt;xAI 正式面向 Ultra 订阅用户和受邀测试者推出 Grok 5 测试版，主打编程、工程与知识工作场景。官方数据显示，该模型在 Artificial Analysis 综合智能指数上从 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队，首次回复速度提升约 60%，整轮对话提速 25% 至 40%。
+
+综合多方信源，Grok 5 在第三方榜单上仍略低于 Claude Opus 5.6 的 65 分、Claude Fable 5.2 的 62 分和 GPT-6.3 Astra 的 61 分，但领先 Gemini 4 Neon 的 59 分。马斯克宣称该模型在特斯拉与 SpaceX 真实工程基准上超越所有公开前沿模型，但未披露基准细节与对比数据，目前仅为个人表态。API 定价为每百万输入 Token 2 美元、输出 6 美元，测试期半价；1M 长上下文将在测试期后按标准价格 3 倍计费。从训练时间线推断，当前版本更可能是 1.8T 循环模型。
+
+Grok 5 的发布标志着 xAI 在编程与工程赛道发起新一轮冲击，以显著的速度优势和极具竞争力的 API 定价争夺开发者与企业客户。不过，其真实工程能力仍需第三方评测与公开技术报告验证，与头部竞品的差距也意味着第一梯队竞争远未定局。&lt;/p&gt;&lt;p&gt;4 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, Rohan Paul (@rohanpaul_ai), 宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
 <item><title>阿里发布 Qwen-Image-3.5 支持百轮连续编辑</title><link>https://todayforai.com/en/story/story-3c09f4c8-502</link><guid isPermaLink="true">https://todayforai.com/en/story/story-3c09f4c8-502</guid>
 <pubDate>Thu, 31 Dec 2026 15:51:00 +0800</pubDate>
 <description>&lt;p&gt;阿里巴巴 ATH 正式发布新一代图像生成与编辑一体模型 Qwen-Image-3.5，核心突破在于将文生图、图生图与多轮连续编辑统一到单一模型中，并宣称在超过 100 轮连续编辑后仍能保持文字、人脸与背景细节的像素级一致，有效解决多轮编辑累积漂移的行业难题。
@@ -26,22 +34,6 @@ Grok 5 的核心突破在于以计算换深度：每个 token 多次通过共享
 三款模型各有侧重：Qwen-Audio-4-Live 采用前台语音模型加后台推理模型的双层架构，支持连续对话中执行复杂任务，在 FDB 全双工评测六项指标中拿下五项第一，API 定价低至每分钟 0.18 元；Qwen-Audio-4-ASR 支持 153 种语言与多人分角色实时转写，16 个重点语种平均错误率较上代下降 42.2%；Qwen-Audio-4-TTS 支持 138 种语言与 24 种方言，可独立控制声音特征与说话风格。值得注意的是，部分后训练已在平头哥真武 810 芯片上完成，单卡每小时可处理 465 万 token 与 60 小时语音，性能对标英伟达 H20。
 
 不过，第三方评测机构 Artificial Analysis 指出，Qwen-Audio-4-TTS 在英文榜单登顶，但中文榜单仅列第三，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview，且 API 目前仅通过阿里云中国区提供。此外，Live 模型的 FDB 成绩为自报数据，ASR 单文件上限 5 分钟，三款模型均未开源权重。尽管如此，该系列模型在实时交互架构与多语种覆盖上的突破，仍为语音 AI 赛道树立了新的竞争标杆。&lt;/p&gt;&lt;p&gt;5 sources&lt;/p&gt;&lt;p&gt;Artificial Analysis (@ArtificialAnlys), Marktechpost (@Marktechpost), 量子位官网, IT之家 · 智能时代, 千问AI平台 (微信公众号)&lt;/p&gt;</description>
-</item>
-<item><title>马斯克宣布 Grok 5 开放内测 称工程基准超越所有公开模型</title><link>https://todayforai.com/en/story/story-1e66a759-28e</link><guid isPermaLink="true">https://todayforai.com/en/story/story-1e66a759-28e</guid>
-<pubDate>Fri, 01 Jan 2027 04:43:39 +0800</pubDate>
-<description>&lt;p&gt;马斯克在 X 上宣布，xAI 下一代模型正式定名 Grok 5，并已向少量特定客户开放测试版，用于收集反馈、打磨产品。他声称，Grok 5 在部分基于特斯拉与 SpaceX 真实工程任务的基准测试中，已超越所有已公开发布的前沿模型。这是 Grok 5 首次以官方名义对外亮相，但性能主张目前仅来自马斯克个人表态，未披露基准名称、对比模型或具体数据。
-
-综合多方信源，Grok 5 定位为面向编程、工程与知识工作的前沿模型。官方称其在 SpaceX 与 Tesla 内部工程基准上领先所有公开模型，第三方榜单 Artificial Analysis 显示其综合智能指数处于第一梯队，但部分子项仍落后于 Claude Opus 5.6 等竞品。测试期结束后，1M 长上下文将以标准价格 3 倍提供。从训练时间线推断，当前测试版更可能是 1.8T 循环模型，而非 3.6T 版本。
-
-Grok 5 的发布标志着 xAI 将竞争焦点从通用对话转向真实工程场景，试图以特斯拉与 SpaceX 的工业级任务作为差异化卖点。若其工程能力得到第三方验证，将直接冲击 Claude、GPT 等模型在企业编程与知识工作市场的份额；但在缺乏独立评测与技术报告的情况下，市场对其“超越所有公开模型”的说法仍持观望态度。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代, Hacker News AI&lt;/p&gt;</description>
-</item>
-<item><title>Grok 5 测试版上线 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-e400a94d-262</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e400a94d-262</guid>
-<pubDate>Fri, 01 Jan 2027 08:01:35 +0800</pubDate>
-<description>&lt;p&gt;SpaceXSI 正式面向 Ultra 订阅用户和受邀测试者推出 Grok 5 测试版，主攻编程、工程与办公场景。官方数据显示，该模型在 Artificial Analysis 综合智能指数上从 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队，同时首次回复速度提升约 60%，整轮对话提速 25% 至 40%。
-
-从竞争格局看，Grok 5 的 60 分仍低于 Claude Opus 5.6 的 65 分、Claude Fable 5.2 的 62 分以及 GPT-6.3 Astra 的 61 分，但已领先 Gemini 4 Neon 的 59 分，显示 SpaceXSI 在头部模型竞赛中重新占据有利位置。定价方面，Grok 5 API 为每百万输入 Token 2 美元、输出 6 美元，测试期半价；Ultra 订阅用户月费 200 美元，可立即使用。
-
-此次发布标志着 SpaceXSI 在代码与工程智能体赛道发起新一轮冲击，速度与智能指数的双重提升有望吸引开发者迁移，但能否在 Claude 与 GPT 系列主导的高端市场撕开缺口，仍取决于正式版稳定性与生态工具链的完善程度。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Unkernel 将 Linux 内核编译为 WebAssembly 实现轻量沙箱</title><link>https://todayforai.com/en/story/story-71fc4eb7-49c</link><guid isPermaLink="true">https://todayforai.com/en/story/story-71fc4eb7-49c</guid>
 <pubDate>Fri, 01 Jan 2027 08:35:26 +0800</pubDate>
@@ -74,6 +66,10 @@ Anthropic 与 OpenAI 均已加强模型防护，而 SpaceX 与 Anthropic 既是�
 除标准档外，Priority 档位、上下文缓存、批量调用以及 Gemini 3.8 Flash TTS 语音模型的价格也同步翻倍。值得注意的是，Gemini 4 Carbon 与 Argon 已于 12 月 1 日先行执行了同样的调价，而 Gemini Flash-Lite 系列暂未列入此次涨价安排，仍可作为低成本替代选项。谷歌提前数月将调价信息公示在定价页，为开发者留出了重新评估推理成本的窗口。
 
 此次涨价反映了谷歌在 Flash 系列模型上逐步退出补贴、回归标准定价的策略。对于大量使用 Flash 模型进行批量推理、缓存调用或语音合成的开发者而言，成本压力将直接传导至产品定价与架构选型，部分团队可能转向 Flash-Lite 或重新权衡多模型组合方案。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Hacker News AI, IT之家 · 智能时代&lt;/p&gt;</description>
+</item>
+<item><title>Grok 5 发布 1.8 万亿参数循环模型跻身前三</title><link>https://todayforai.com/en/story/story-cd5d0bc3-1dc</link><guid isPermaLink="true">https://todayforai.com/en/story/story-cd5d0bc3-1dc</guid>
+<pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
+<description>&lt;p&gt;SpaceXSI 发布 Grok 5，采用 1.8 万亿参数循环架构，在 Artificial Analysis 智能指数上较 Grok 4.7 提升 25 分，进入 Gemini 4 Neon 所在梯队。第三方评测显示其在 SemiAnalysis GDPx 上以 29.9% 位列第三，单任务成本 51 美元，约为 GPT-6.3 Astra 的一半。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Latent Space&lt;/p&gt;</description>
 </item>
 <item><title>阿里 Qwen Audio 4 Live 语音对话榜升至第五</title><link>https://todayforai.com/en/story/story-10d884b7-f30</link><guid isPermaLink="true">https://todayforai.com/en/story/story-10d884b7-f30</guid>
 <pubDate>Thu, 31 Dec 2026 16:50:53 +0800</pubDate>
