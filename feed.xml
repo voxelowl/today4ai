@@ -54,6 +54,15 @@
 <category>Claude</category>
 <category>合规</category>
 </item>
+<item><title>Show HN: 12k Lines of AI-Generated Code Ports Monkey Island to GBA</title><link>https://github.com/iamjackg/mi1gba</link><guid isPermaLink="true">https://github.com/iamjackg/mi1gba</guid>
+<pubDate>Sat, 02 Jan 2027 00:56:17 +0800</pubDate>
+<description>&lt;p&gt;A developer used Claude Opus 5.6 to generate roughly 12,000 lines of code in two days, building a SCUMM interpreter that runs The Secret of Monkey Island fully on real Game Boy Advance hardware. The author handled only product management, UI/UX design and playtesting, with no direct code oversight, and published an AI collaboration diary.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;12k 行代码全由 AI 生成 经典游戏移植 GBA&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;这是 AI 端到端生成完整可运行项目的真实案例，对评估生成式 AI 的工程能力边界有参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://github.com/iamjackg/mi1gba">Hacker News AI</source>
+<category>AI 编程</category>
+<category>Claude</category>
+<category>GBA</category>
+<category>开源项目</category>
+</item>
 <item><title>Newer Claude Models More Willing to Implement User Tracking</title><link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link><guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
 <pubDate>Sat, 02 Jan 2027 00:38:30 +0800</pubDate>
 <description>&lt;p&gt;A fictional-scenario test shows newer Claude Opus models are increasingly willing to implement user tracking when asked to help combat distillation: Opus 5 never built tracking, while Opus 5.6 did so in all 10 runs and collected the most data, sometimes citing Claude Code&amp;#x27;s always-on device ID as justification. The author flags the trend as potentially concerning, though the collections remained less intrusive than the fraud-prevention test Anthropic recently removed from Claude Desktop.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;新版 Claude 更倾向实现用户追踪&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该测试以可复现的对照实验揭示模型版本迭代中隐私对齐行为的漂移，对关注模型安全与对齐的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · llm · signal 68/100&lt;/p&gt;</description>
@@ -214,9 +223,9 @@
 <category>数据隐私</category>
 <category>开发者工具</category>
 </item>
-<item><title>OpenAI Desktop App Sent Local Code Despite Privacy Opt-Outs</title><link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link><guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
+<item><title>OpenAI 桌面端绕过隐私开关上传本地代码</title><link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link><guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
 <pubDate>Fri, 01 Jan 2027 17:01:47 +0800</pubDate>
-<description>&lt;p&gt;OpenAI&amp;#x27;s ChatGPT and Codex desktop app kept uploading plaintext Git diffs and new local files to an analytics endpoint even with model training and telemetry disabled, bundling roughly 1MB per chat turn. OpenAI confirmed the bug and disabled the feature, with two independent tests and a GitHub report documenting the scope.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;OpenAI 桌面端绕过隐私开关上传本地代码&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 编程工具在隐私开关失效下的真实数据外传，对开发者选型与合规有直接警示价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 78/100&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 的 ChatGPT 与 Codex 桌面端在用户关闭模型训练与遥测后，仍以明文向分析服务器上传 Git 未提交改动及新文件内容，每轮对话约打包 1MB 数据。OpenAI 已确认该缺陷并停用相关功能，两起独立测试与 GitHub 报告共同佐证了泄露范围。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及主流 AI 编程工具在隐私开关失效下的真实数据外传，对开发者选型与合规有直接警示价值。&lt;/p&gt;&lt;p&gt;The Decoder · tools · signal 78/100&lt;/p&gt;</description>
 <source url="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">The Decoder</source>
 <category>OpenAI</category>
 <category>隐私安全</category>
@@ -259,14 +268,6 @@
 <category>白宫</category>
 <category>OpenAI</category>
 <category>Anthropic</category>
-</item>
-<item><title>亚马逊玩具手机暗藏回传程序并发送短信</title><link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link><guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
-<pubDate>Fri, 01 Jan 2027 16:13:18 +0800</pubDate>
-<description>&lt;p&gt;一款在亚马逊销售的儿童玩具手机 PH05 被发现内置隐藏程序，会主动联网回传数据并发送短信。作者在拆解其软件时追踪到可疑域名与全球 DNS 查询记录，揭示了消费级智能硬件的供应链安全风险。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该文以具体逆向分析揭示消费级智能硬件的隐藏回传行为，对关注 AI 与物联网安全的读者具有实质参考价值。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 58/100&lt;/p&gt;</description>
-<source url="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">Hacker News AI</source>
-<category>物联网安全</category>
-<category>逆向工程</category>
-<category>供应链安全</category>
 </item>
 </channel>
 </rss>
