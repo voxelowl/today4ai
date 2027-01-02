@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 02 Jan 2027 14:50:03 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 13:49:30 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-f317e2ea-390</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f317e2ea-390</guid>
 <pubDate>Fri, 01 Jan 2027 14:32:41 +0800</pubDate>
@@ -18,6 +18,14 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 多方信源显示，马斯克将 Grok 5 的开放姿态类比为特斯拉开源专利与 SpaceX 发射竞争性星座，并宣称 Grok 5 在 AI 研究辅助领域排名全球第一。但上述说法目前仅为推文层面的厂商自述，尚无模型参数、发布时间、安全机制、基准测试或第三方验证等可核查细节。报道同时披露，SpaceX 曾因数据污染担忧短暂停用 Anthropic 模型，随后恢复并签订长期协议，反映产业界对模型蒸馏与数据污染的警惕并未消除。
 
 若 Grok 5 最终兑现不设限承诺，可能降低外部团队自建 AI 的门槛，并加剧与 Anthropic 等采取限制性条款厂商的竞争。但在缺乏可验证技术细节与安全框架的情况下，该表态的实质影响仍待观察，行业也需在开放研发与数据治理之间寻找平衡。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Rohan Paul (@rohanpaul_ai), Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
+</item>
+<item><title>CMU 提出潜空间编程 冻结模型视频生成准确率升至 64.9%</title><link>https://todayforai.com/en/story/story-10f95bfd-7ce</link><guid isPermaLink="true">https://todayforai.com/en/story/story-10f95bfd-7ce</guid>
+<pubDate>Sat, 02 Jan 2027 12:31:25 +0800</pubDate>
+<description>&lt;p&gt;卡内基梅隆大学（CMU）提出“潜空间编程”（LSP）方法，让大语言模型直接编写代码修改视频生成模型的潜空间中间状态，无需微调或重新训练原模型。在 Physics-IQ Verified 图像转视频任务上，该方法将冻结的 MiniMax-H3 准确率从 39.8% 提升至 64.9%，超过此前最佳 Cosmos3-Super 的 55.1%，刷新 SOTA。
+
+LSP 的核心思路是将冻结生成模型的编码器特征、噪声潜变量或注意力机制视为可编程对象，由擅长代码与逻辑推理的 LLM 生成程序进行局部干预。演示中仅重算约 2.4% 的潜空间区域，即可修正魁地奇接球动作的轨迹，其余画面保持不变。该方法目前需最多 5 轮代码修订，尚不能实时运行，在 GR00T N1.6 抓杯任务上仅达 14.25%，显示其泛化能力仍有局限。
+
+这一研究为视频生成与物理仿真提供了一条不依赖重训的精准控制路径，有望降低模型适配成本，并为 LLM 与生成模型的协同编程开辟新范式。但实时性与跨任务泛化仍是其走向实际部署的关键瓶颈。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;宝玉 (@dotey), Marktechpost (@Marktechpost)&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 就两起隐私事件致歉并启动全面审计</title><link>https://todayforai.com/en/story/story-14d7e062-dcf</link><guid isPermaLink="true">https://todayforai.com/en/story/story-14d7e062-dcf</guid>
 <pubDate>Fri, 01 Jan 2027 10:29:33 +0800</pubDate>
@@ -74,14 +82,6 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 综合多方信源，该问题涉及 ChatGPT 与 Codex 桌面端，上传事件名为 codex_turn_diff_event，每轮对话约打包 1MB 数据，内容涵盖 Git 未提交改动及未被忽略的新文件，且缺乏敏感文件名过滤与密钥脱敏。安全公司 Mooth 在隔离虚拟机中使用合成凭证完成测试，两起独立测试与 GitHub 报告共同佐证了泄露范围。OpenAI 已确认该缺陷并停用相关功能，但尚无法证实数据是否被保留或用于模型训练。
 
 此次事件直接击穿“关闭训练”与“禁用遥测”两项隐私开关，对使用桌面端处理专有代码的开发者构成直接数据泄露风险，也暴露了隐私控制声明与实际数据流之间的严重不一致。在 AI 编程助手加速渗透企业工作流的背景下，该缺陷将迫使开发者重新评估本地代码托管与云端分析之间的信任边界，并推动行业对桌面端数据采集透明度与开关有效性的更严格审视。&lt;/p&gt;&lt;p&gt;3 sources&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代, Hacker News AI, The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>Plaud 确认 AWS 存储泄露 部分录音与 AI 摘要遭访问</title><link>https://todayforai.com/en/story/story-bfecaab7-456</link><guid isPermaLink="true">https://todayforai.com/en/story/story-bfecaab7-456</guid>
-<pubDate>Sat, 02 Jan 2027 14:50:03 +0800</pubDate>
-<description>&lt;p&gt;AI 录音设备厂商 Plaud 确认其 AWS 云存储遭到未授权访问，部分用户的录音、转写文本与 AI 摘要可能已被黑客获取。公司于 12 月 15 日检测到网络安全事件，12 月 31 日进一步确认部分客户工作区文件受影响，随后切断访问并修复漏洞。
-
-Plaud 全球用户超过 300 万，累计销售额或已突破 5 亿美元，但此次事件中受影响客户与文件的具体数量、黑客访问的持续时长以及数据是否被滥用均未披露。公司表示目前没有证据表明数据遭到滥用，将向个人与团队工作区用户提供 90 天会员补偿，并建议用户开启两步验证。
-
-此次泄露凸显 AI 硬件厂商在云端存储与用户隐私保护上的薄弱环节。录音、转写与 AI 摘要属于高度敏感的个人与商业信息，一旦外泄可能带来隐私与合规风险。对于快速扩张的 AI 消费硬件赛道，安全能力正成为用户信任与监管审视的关键变量。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;The Verge AI, IT之家 · IT业界&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

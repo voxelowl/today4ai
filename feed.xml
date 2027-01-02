@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Latest Intelligence</title><link>https://todayforai.com/en/news</link><description>Curated frontier AI news, 24h window, from todayforai.com.</description>
-<language>en</language><lastBuildDate>Sat, 02 Jan 2027 15:15:00 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 15:45:00 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>谷歌新法让模型靠批改作业提升数学能力</title><link>https://x.com/rohanpaul_ai/status/2139266694472499308</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139266694472499308</guid>
+<pubDate>Sat, 02 Jan 2027 15:45:00 +0800</pubDate>
+<description>&lt;p&gt;谷歌一项新研究发现，小模型无需标准答案，仅通过练习批改自己生成的解答即可提升数学推理能力。方法是在模型解答中注入错误，奖励其给干净版本打更高分；Qwen3-1.7B 在 AIME 上从 41.3% 升至 47.2%，而常规强化学习无增益。该收益随模型规模增大而衰减，在 Qwen3-8B 上消失。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出无需标注答案的批改式强化学习信号，为缺乏验证数据的小模型训练提供可复用新思路。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/rohanpaul_ai/status/2139266694472499308">Rohan Paul (@rohanpaul_ai)</source>
+<category>大模型</category>
+<category>强化学习</category>
+<category>数学推理</category>
+<category>Google</category>
+</item>
 <item><title>Andrew Ng Says True AGI Remains Decades Away</title><link>https://x.com/rohanpaul_ai/status/2139259145056592275</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139259145056592275</guid>
 <pubDate>Sat, 02 Jan 2027 15:15:00 +0800</pubDate>
 <description>&lt;p&gt;Andrew Ng said in a Fortune Magazine interview that AGI, defined as AI able to perform any intellectual task a human can, remains many decades or longer away. He argued that AGI talk distracts from pressing near-term priorities, offering an opinion rather than new technical evidence.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;吴恩达称通用人工智能仍需数十年&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;吴恩达对 AGI 时间表与行业注意力分配的公开表态，对判断技术路线与资源投向有参考价值，但属观点性内容、信息增量有限。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 38/100&lt;/p&gt;</description>
@@ -36,6 +45,15 @@
 <category>Palantir</category>
 <category>AI 人才</category>
 <category>行业观点</category>
+</item>
+<item><title>Generate Xiaohongshu Book Cards with LLMs and SVG</title><link>https://x.com/dotey/status/2139238218117587304</link><guid isPermaLink="true">https://x.com/dotey/status/2139238218117587304</guid>
+<pubDate>Sat, 02 Jan 2027 13:51:50 +0800</pubDate>
+<description>&lt;p&gt;Baoyu shares a workflow for creating Xiaohongshu-style book cards without image-generation models: using an Open Artifacts template, LLMs such as Claude, Gemini, and GPT generate SVG illustrations and card layouts directly. The approach turns visual content creation into code generation for fast knowledge cards and podcast digests.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;用大语言模型生成 SVG 读书卡&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提供了可立即复用的提示词与插件模板，展示了用大语言模型生成 SVG 视觉内容的实用工作流。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · tools · signal 58/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2139238218117587304">宝玉 (@dotey)</source>
+<category>大语言模型</category>
+<category>SVG</category>
+<category>Open Artifacts</category>
+<category>提示词模板</category>
 </item>
 <item><title>Musk and LeCun Agree LLMs Cannot Control Robots in Real Time</title><link>https://www.ithome.com/1/050/945.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/945.htm</guid>
 <pubDate>Sat, 02 Jan 2027 13:49:30 +0800</pubDate>
@@ -117,6 +135,15 @@
 <category>性能优化</category>
 <category>Grok 5</category>
 </item>
+<item><title>CMU Introduces Latent Space Programming for Training-Free Video Control</title><link>https://x.com/dotey/status/2139217978306466214</link><guid isPermaLink="true">https://x.com/dotey/status/2139217978306466214</guid>
+<pubDate>Sat, 02 Jan 2027 12:31:25 +0800</pubDate>
+<description>&lt;p&gt;Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a method that lets code-capable LLMs directly program the latent-space intermediate states of generative models without retraining or modifying model weights. In a demo, recomputing only about 2.4% of local latent regions corrected a Quidditch catch trajectory, and LSP raised MiniMax-H3 from 39.8% to 64.9% on Physics-IQ Verified.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;CMU 提出潜空间编程 无需训练精准控制视频生成&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;提出无需训练即可在潜空间层面精准控制视频生成的新范式，并给出可验证的基准提升，对生成模型控制方向具有实质参考价值。&lt;/p&gt;&lt;p&gt;宝玉 (@dotey) · llm · signal 78/100&lt;/p&gt;</description>
+<source url="https://x.com/dotey/status/2139217978306466214">宝玉 (@dotey)</source>
+<category>潜空间编程</category>
+<category>视频生成</category>
+<category>卡内基梅隆大学</category>
+<category>生成模型控制</category>
+</item>
 <item><title>Sequoia&#x27;s Alfred Lin Outlines Four-Stage Enterprise AI Rebuild</title><link>https://x.com/rohanpaul_ai/status/2139213848116605280</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139213848116605280</guid>
 <pubDate>Sat, 02 Jan 2027 12:15:00 +0800</pubDate>
 <description>&lt;p&gt;Sequoia co-lead Alfred Lin describes a four-stage enterprise AI rebuild: company-wide tool adoption, standardization, building an in-house harness, and finally rebuilding the tech stack to eliminate legacy debt. He cites DoorDash and Stripe, noting Stripe&amp;#x27;s product release volume hit a record after its rebuild.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;红杉林君睿：企业 AI 改造需经历四阶段重构&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;顶级投资人对企业 AI 落地路径的阶段化判断，为技术栈重构与产品提速提供可参考的行业框架。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · industry · signal 58/100&lt;/p&gt;</description>
@@ -184,17 +211,17 @@
 <category>行业趋势</category>
 <category>Anthropic</category>
 </item>
-<item><title>Musk Says Grok 5 Will Drop Restrictions on AI Development</title><link>https://x.com/rohanpaul_ai/status/2139162275743408184</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139162275743408184</guid>
+<item><title>马斯克称 Grok 5 将取消 AI 开发限制</title><link>https://x.com/rohanpaul_ai/status/2139162275743408184</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139162275743408184</guid>
 <pubDate>Sat, 02 Jan 2027 08:50:04 +0800</pubDate>
-<description>&lt;p&gt;Elon Musk confirmed on social media that Grok 5 will impose no restrictions on AI development work and will fully help users build their own AI, with Grok&amp;#x27;s terms of service to be updated accordingly. The claim is currently only a social-media statement, with no verifiable model details, release timing, or safety mechanisms provided.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;马斯克称 Grok 5 将取消 AI 开发限制&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 Grok 5 的路线表态与服务条款变更，但仅有推文级口头承诺，缺乏可验证的技术细节。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 38/100&lt;/p&gt;</description>
+<description>&lt;p&gt;马斯克在社交平台确认，Grok 5 将不对 AI 开发工作设限，并全面帮助用户构建自己的 AI，同时修改 Grok 服务条款以匹配这一理念。该表态目前仅有推文层面的口头承诺，尚无模型参数、发布时间或安全机制等可验证细节。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;涉及 Grok 5 的路线表态与服务条款变更，但仅有推文级口头承诺，缺乏可验证的技术细节。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 38/100&lt;/p&gt;</description>
 <source url="https://x.com/rohanpaul_ai/status/2139162275743408184">Rohan Paul (@rohanpaul_ai)</source>
 <category>Grok 5</category>
 <category>xAI</category>
 <category>模型政策</category>
 </item>
-<item><title>Musk Says Rivals Can Use Grok 5 for AI Research</title><link>https://www.ithome.com/1/050/862.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/862.htm</guid>
+<item><title>马斯克称不限制对手用 Grok 5 做 AI 研发</title><link>https://www.ithome.com/1/050/862.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/862.htm</guid>
 <pubDate>Sat, 02 Jan 2027 08:45:32 +0800</pubDate>
-<description>&lt;p&gt;Elon Musk said SpaceX will not restrict users from using Grok 5 to research AI and superintelligence, even for competitors, contrasting with Anthropic&amp;#x27;s policy of refusing to help train models from scratch. The report also notes SpaceX briefly disabled Anthropic models over data-contamination concerns before restoring access under a long-term agreement, highlighting diverging stances on distillation and data contamination.&lt;/p&gt;&lt;p&gt;&lt;i&gt;原文标题：&lt;/i&gt;马斯克称不限制对手用 Grok 5 做 AI 研发&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映前沿实验室在模型使用限制、蒸馏与数据污染上的路线分歧，具备行业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
+<description>&lt;p&gt;马斯克公开表示不会限制用户用 Grok 5 开展 AI 与超级智能研发，即使对象是 SpaceX 的竞争对手，与 Anthropic 拒绝协助从零训练模型的政策形成对照。报道同时披露 SpaceX 曾因数据污染担忧短暂停用 Anthropic 模型，随后恢复并签订长期协议，凸显前沿实验室在模型蒸馏与数据污染上的路线分歧。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;反映前沿实验室在模型使用限制、蒸馏与数据污染上的路线分歧，具备行业信号价值。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 58/100&lt;/p&gt;</description>
 <source url="https://www.ithome.com/1/050/862.htm">IT之家 · 智能时代</source>
 <category>Grok 5</category>
 <category>Anthropic</category>
@@ -228,33 +255,6 @@
 <category>数据隐私</category>
 <category>基准测试</category>
 <category>编码智能体</category>
-</item>
-<item><title>300 行 C 代码哈希表性能超越 Rust HashMap</title><link>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</link><guid isPermaLink="true">https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</guid>
-<pubDate>Sat, 02 Jan 2027 07:40:58 +0800</pubDate>
-<description>&lt;p&gt;作者用约 300 行 C 实现哈希表并与 Rust 内置 HashMap 做性能对比，结论是性能提升主要来自数据布局、缓存局部性与位运算等底层细节，而非语言本身。文章属于面向系统编程的实践教程，对关注底层性能优化的开发者有参考价值。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;以具体实现与基准对比展示底层数据结构性能优化细节，适合系统编程与性能工程读者。&lt;/p&gt;&lt;p&gt;Hacker News AI · tools · signal 38/100&lt;/p&gt;</description>
-<source url="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">Hacker News AI</source>
-<category>C</category>
-<category>Rust</category>
-<category>哈希表</category>
-<category>性能优化</category>
-</item>
-<item><title>纽约州 AI 安全法生效 重大事件须 72 小时内上报</title><link>https://www.ithome.com/1/050/853.htm</link><guid isPermaLink="true">https://www.ithome.com/1/050/853.htm</guid>
-<pubDate>Sat, 02 Jan 2027 07:40:07 +0800</pubDate>
-<description>&lt;p&gt;纽约州《负责任的人工智能安全与教育法》于 1 月 1 日正式生效，要求前沿 AI 开发商在发生重大安全事件后 72 小时内上报州政府，并在发布新模型或重大改动时公开透明度报告。年营收超 5 亿美元的大型开发商还须制定公开的 AI 安全框架、每季度提交灾难性风险评估，Anthropic、谷歌、Meta、微软、OpenAI 和 SpaceX 均已完成登记。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;美国州级前沿 AI 监管首次落地执行，明确了重大安全事件定义、报告时限与罚则，对 AI 企业的合规路径有直接影响。&lt;/p&gt;&lt;p&gt;IT之家 · 智能时代 · industry · signal 68/100&lt;/p&gt;</description>
-<source url="https://www.ithome.com/1/050/853.htm">IT之家 · 智能时代</source>
-<category>AI 监管</category>
-<category>AI 安全</category>
-<category>纽约州</category>
-<category>前沿模型</category>
-</item>
-<item><title>伯克利与 eBay 研究：全程用 AI 提升质量却降低投入感</title><link>https://x.com/rohanpaul_ai/status/2139138349587697995</link><guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2139138349587697995</guid>
-<pubDate>Sat, 02 Jan 2027 07:15:00 +0800</pubDate>
-<description>&lt;p&gt;加州大学伯克利分校与 eBay 的联合实验让 103 名员工在无 AI、写作前用 AI、初稿后用 AI 和全程用 AI 四种条件下完成 15 分钟办公任务。结果显示，只要引入 AI，工作质量评分就从 2.77 提升至 4.71 至 5.08（满分 7 分），但全程使用 AI 会使自评投入感下降 0.61 分（5 分制）并削弱归属感，而先写初稿再用 AI 的组别未出现明显下滑。&lt;/p&gt;&lt;p&gt;&lt;i&gt;Why it matters：&lt;/i&gt;该研究用对照实验量化了 AI 介入时机对工作质量与员工投入感的不同影响，为 AI 协作流程设计提供了可操作的新证据。&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai) · llm · signal 68/100&lt;/p&gt;</description>
-<source url="https://x.com/rohanpaul_ai/status/2139138349587697995">Rohan Paul (@rohanpaul_ai)</source>
-<category>AI 协作</category>
-<category>人机交互</category>
-<category>工作质量</category>
-<category>学术研究</category>
 </item>
 </channel>
 </rss>
