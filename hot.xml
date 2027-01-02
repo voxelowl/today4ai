@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Today for AI — Hot Radar</title><link>https://todayforai.com/en/hot</link><description>Multi-source trending AI stories ranked by cross-source heat.</description>
-<language>en</language><lastBuildDate>Sat, 02 Jan 2027 09:39:18 +0800</lastBuildDate><ttl>10</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 13:49:30 +0800</lastBuildDate><ttl>10</ttl>
 <atom:link href="https://raw.githubusercontent.com/voxelowl/today4ai/main/hot.xml" rel="self" type="application/rss+xml"/>
 <item><title>xAI 发布 Grok 5 测试版 首次回复提速 60%</title><link>https://todayforai.com/en/story/story-f317e2ea-390</link><guid isPermaLink="true">https://todayforai.com/en/story/story-f317e2ea-390</guid>
 <pubDate>Fri, 01 Jan 2027 14:32:41 +0800</pubDate>
@@ -26,6 +26,14 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 据官方声明，Anthropic 将发布可被追责的用户隐私运营原则，审计全部供应商关系与自身数据收集实践，删除不必要的数据，并加大基础设施投入以杜绝同类问题。多方信源交叉印证，两起事件均涉及用户隐私处理失误，且对外披露节奏滞后，引发外界对 AI 公司数据治理透明度的关注。
 
 此次事件与整改承诺对 AI 行业具有警示意义。随着大模型服务深入企业场景，用户数据收集、供应商管理与事件响应机制正成为监管与公众审视焦点。Anthropic 主动公开审计范围与运营原则，或推动行业建立更严格的隐私披露标准，但实际执行效果仍有待观察。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Anthropic AI (@AnthropicAI), Yuchen Jin (@Yuchenj_UW)&lt;/p&gt;</description>
+</item>
+<item><title>马斯克与杨立昆达成共识 大模型无法实时控制机器人</title><link>https://todayforai.com/en/story/story-e01371bc-3f6</link><guid isPermaLink="true">https://todayforai.com/en/story/story-e01371bc-3f6</guid>
+<pubDate>Sat, 02 Jan 2027 13:49:30 +0800</pubDate>
+<description>&lt;p&gt;马斯克与杨立昆在 X 平台就人形机器人 Optimus 的架构展开讨论，罕见达成一项核心共识：现有大模型因功耗与延迟过高，无法直接用于实时控制机器人。马斯克明确表示，没有大模型能把功耗和延迟压到可实时控制机器人的水平，这一判断与杨立昆长期批评自回归模型误差累积的立场相互呼应。
+
+马斯克同时披露了 Optimus 的分工方案：绝大部分智能集中在编码器侧，采用卷积块进行视频语义压缩，由大量小 Transformer 承担主要智能，自回归解码器则“小得惊人”，与主流大模型结构相反。据其披露，Optimus 平均约 55 毫秒执行一次动作，视觉处理延迟约 110 毫秒。马斯克还主张“LLM”一词应被淘汰，因为大模型已普遍多模态，应统称 large model。上述讨论仅为架构思路，未给出参数规模、训练数据或实测结果。
+
+这一共识对具身智能赛道具有直接指向意义：将大模型直接部署为机器人实时控制器在功耗与延迟上面临硬约束，行业需要在编码器与解码器之间重新分配智能，采用轻量解码器配合高效视觉压缩的架构路线。马斯克与杨立昆的公开一致，也为“端到端大模型控制机器人”的主流叙事提供了来自产业与学术两端的审慎注脚。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;Rohan Paul (@rohanpaul_ai), IT之家 · 智能时代&lt;/p&gt;</description>
 </item>
 <item><title>Anthropic 承认误向 Sift 共享聊天标题与位置数据</title><link>https://todayforai.com/en/story/story-47b31831-73b</link><guid isPermaLink="true">https://todayforai.com/en/story/story-47b31831-73b</guid>
 <pubDate>Sat, 02 Jan 2027 00:56:47 +0800</pubDate>
@@ -74,10 +82,6 @@ Grok 5 的发布标志着 xAI 在经历 Grok 4 系列反响不佳与内部重组
 在具体能力上，Grok 5 的火箭工程测试成绩从 33.1% 跃升至 94.8%，编程成本仅为 Claude Opus 5.6 的 27%。官方 Demo 展示了单次对话调度 2.9 万个 Agent、生成 450 万行代码构建可玩曼哈顿的能力，凸显其大规模 Agent 编排水平。官方称该模型以 22 万张 GPU、100 万亿 Token 在 11 天内完成训练，并已启动下一代模型训练。
 
 Grok 5 的发布标志着 SpaceXSI 在智能体编排与工程任务上取得显著突破，成本优势可能对现有竞争格局形成冲击。尽管综合智能指数仍居第三，但其在特定工程场景的跃升与超大规模 Agent 调度能力，为开发者提供了新的高性价比选择，也预示着 AI 竞赛正从单一模型能力转向系统级编排效率的比拼。&lt;/p&gt;&lt;p&gt;2 sources&lt;/p&gt;&lt;p&gt;新智元 (微信公众号), The Decoder&lt;/p&gt;</description>
-</item>
-<item><title>NerfCheck 用实时开发者遥测监测模型降智</title><link>https://todayforai.com/en/story/story-6b847227-2b7</link><guid isPermaLink="true">https://todayforai.com/en/story/story-6b847227-2b7</guid>
-<pubDate>Sat, 02 Jan 2027 09:39:18 +0800</pubDate>
-<description>&lt;p&gt;NerfCheck 是一个面向大模型与编程工具的实时状态监测平台，通过开发者匿名投票、GitHub/HN/X 信号和官方事故记录判断模型是否出现“降智”或使用限制异常。其方法论 v4.0 以 15 分钟分桶、28 天基线、负二项检验与 CUSUM 检测尖峰，并提供免费 JSON API、llms.txt 与 SVG 徽章。&lt;/p&gt;&lt;p&gt;1 sources&lt;/p&gt;&lt;p&gt;Hacker News AI&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
